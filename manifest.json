@@ -1,0 +1,2791 @@
+{
+  "files": [
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉林大学2024级计科培养方案核查_2026-09-14/核查报告.md",
+      "backup": "files/10 学习/学业安排/吉林大学2024级计科培养方案核查_2026-09-14/核查报告.md",
+      "bytes": 5852,
+      "sha256": "0b9bb95878d67274479342854e5ec89c8858d85812952093576c3e1bc8a19d36"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00-从这里开始.md",
+      "backup": "files/10 学习/课程/数据库/00-从这里开始.md",
+      "bytes": 3132,
+      "sha256": "a61849764225a963b3d1840d46f54dceb9091d27c3d965b2ad6850a7fef99a32"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/uni.sql",
+      "backup": "files/10 学习/课程/数据库/uni.sql",
+      "bytes": 11347,
+      "sha256": "4f229210e610f9829a1a93db482d3b87fc401d8967b49b106d5c9442ab04fb50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
+      "bytes": 1828,
+      "sha256": "9be1123a5897c7f20e5f1522736bd9cd7cea91e0f17171e52c48a4f22b5ad898"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/01-初始化教材示例库.sql",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/01-初始化教材示例库.sql",
+      "bytes": 2439,
+      "sha256": "702a44969bd9e99599a59fc74b07d4a34f2ebbce1c852e3d35e7fe9c277d7237"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/02-第一组练习.sql",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/02-第一组练习.sql",
+      "bytes": 837,
+      "sha256": "d93f2a197389a5a5266b74a2bcd66440246e1a2ff0c9279b1237a8c217f5a7ad"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/03-PostgreSQL与MySQL差异速查.md",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/03-PostgreSQL与MySQL差异速查.md",
+      "bytes": 750,
+      "sha256": "4a2df0e03c635e74ad6de2ae4492909d6538d654dc939e7108157a48cee91863"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/PostgreSQL练习.code-workspace",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/PostgreSQL练习.code-workspace",
+      "bytes": 427,
+      "sha256": "0e73af40c3f9ff5253b71b5c3ca460a20af59ee9801cf743bd3f68aa04b5749f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/打开DBeaver.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/打开DBeaver.command",
+      "bytes": 28,
+      "sha256": "347abe10d35183786b06eed7044b8eabf52729d6828757801a341719b8626f1f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/检查环境.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/检查环境.command",
+      "bytes": 671,
+      "sha256": "f33e57718bbb0be6663dcb60d2fc9506049ba5c9623376038667003171e237dc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/用VSCode打开.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/用VSCode打开.command",
+      "bytes": 93,
+      "sha256": "605203a2a108b65f1ea0c85223aec3c39002de122e131f5c876757ddd7941900"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/进入PostgreSQL.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/进入PostgreSQL.command",
+      "bytes": 385,
+      "sha256": "5c9f115d45507ed6e07aa497f2b9500b540867b775336a3f779525ecce7e2b95"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/进入增强终端.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/进入增强终端.command",
+      "bytes": 290,
+      "sha256": "5633c64473d99f3d4701ca10cdba6c00995929572b7fb86c70e72bb041647b8c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/01-教材与参考书/00-教材使用说明.md",
+      "backup": "files/10 学习/课程/数据库/01-教材与参考书/00-教材使用说明.md",
+      "bytes": 824,
+      "sha256": "b482f1dcf7299479218ff9cf4ada66a7a8bc33923f2a07f04a6f69561787f1ac"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库系统/DDL-MySQL+drop.sql",
+      "backup": "files/10 学习/课程/数据库/数据库系统/DDL-MySQL+drop.sql",
+      "bytes": 3527,
+      "sha256": "e42db6c43c06de39203d1fc987048fb259464c08707535c086232c123961f326"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库系统/smallRelationsInsertFile.sql",
+      "backup": "files/10 学习/课程/数据库/数据库系统/smallRelationsInsertFile.sql",
+      "bytes": 9677,
+      "sha256": "fe06e2a6224fe7003ebb3f79f9b54737f0422776752a95ae041f013f298d4873"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/PPT/00-整理说明.md",
+      "backup": "files/10 学习/课程/数据库/PPT/00-整理说明.md",
+      "bytes": 23055,
+      "sha256": "d422b61c8336788147c3d26b486ace04afca619f11786e437601f7483713efe7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/主目录实验文件/uni.sql",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/主目录实验文件/uni.sql",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/README.md",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/README.md",
+      "bytes": 2276,
+      "sha256": "3cf01b290d803521f75af745bd488f807a644eede15ffaa6ca6bd44b071582f3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/启动关系代数练习.command",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/启动关系代数练习.command",
+      "bytes": 583,
+      "sha256": "97a7e5f05125d8b8b84828344cfbc34e5df08d4ed6df5ada41e06a9e20dffcb0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/递进练习.md",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/递进练习.md",
+      "bytes": 2293,
+      "sha256": "62fd1d022fe07ea2ed294849ecb32e22a682f6cebccc12ae4fe423de35470b81"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/advisor.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/advisor.txt",
+      "bytes": 133,
+      "sha256": "4b69aa2e7c724f17f305dfc2ca47663bde8307a936e9c3dece071b7c2decaf6c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/classroom.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/classroom.txt",
+      "bytes": 137,
+      "sha256": "01f63001207d3e1b18bc339f4f8f78bef140708d9bc9378c431aca2dd92bf386"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/course.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/course.txt",
+      "bytes": 560,
+      "sha256": "c312d25f031d4dde0ac29a6b09f8916095c52ff52168d343faf043d315c4bd07"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/department.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/department.txt",
+      "bytes": 205,
+      "sha256": "2a7b84c3e998b7025ab0b942ee8336995e04e6d6c62b764701846ed4858ad5b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/instructor.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/instructor.txt",
+      "bytes": 386,
+      "sha256": "529ec990a57372e8139b7f98a8fa7b22bb0bc596b5bc30bb44e6876aa03b845e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/loadAll.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/loadAll.txt",
+      "bytes": 351,
+      "sha256": "69f5a365de6ef1881f8b78105fa24b7c5e43f0098c39899741db6d09fc345362"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/prereq.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/prereq.txt",
+      "bytes": 150,
+      "sha256": "62dedce77f84cabfac5b255bfc4a7aaeefe45534f4d4429ae71947ec6dfb41be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/section.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/section.txt",
+      "bytes": 656,
+      "sha256": "a20a9aea32755624376897a3108a2612426f8ab2cbe9a664577dbc95b213bd6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/student.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/student.txt",
+      "bytes": 394,
+      "sha256": "bf077d4034cc5e06e0de806da4a1579979443c5b2e9ac57fc36dcd200fe31fe4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/takes.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/takes.txt",
+      "bytes": 738,
+      "sha256": "ee15d07bf92ab69a48e35dc58caf700bdfac11ed00d38f24c897e24f56cc59fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/teaches.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/teaches.txt",
+      "bytes": 487,
+      "sha256": "d549608ec86641bccf48c8c5813ae8ae748b4d62dafc012c7020fec9f7c2af5d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/time_slot.txt",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/raeval-university/time_slot.txt",
+      "bytes": 402,
+      "sha256": "c10e3e6a172f08b95af20318af7dbc781d1069d5ba6619c848c345b6e74bcf73"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/00_从这里开始.md",
+      "backup": "files/10 学习/课程/计算机网络/00_从这里开始.md",
+      "bytes": 2063,
+      "sha256": "a3aab180c56ab6ac29f1bc0fda448822befe25ae2516b52f980bc422ebc1f961"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/00_直接发给ChatGPT_网络课程学习总包.md",
+      "backup": "files/10 学习/课程/计算机网络/00_直接发给ChatGPT_网络课程学习总包.md",
+      "bytes": 20638,
+      "sha256": "8501c402fa8b4afd5e4b5b61beca38194d9deaaa844eb1f489bf4ba0a6b4299d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/c7200_i0_log.txt",
+      "backup": "files/10 学习/课程/计算机网络/c7200_i0_log.txt",
+      "bytes": 64,
+      "sha256": "9a8cda6f0e4a3213badbd76ae2dcf397a40e1ca2d5a168392210c8dbb94b1015"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/dynamips_log.txt",
+      "backup": "files/10 学习/课程/计算机网络/dynamips_log.txt",
+      "bytes": 239,
+      "sha256": "215d38cd972925af7cae113b59893f5a9a17a5ec145a9d2c4bb579ae5458c357"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/LICENSE",
+      "backup": "files/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/LICENSE",
+      "bytes": 11353,
+      "sha256": "4e1c111f78ffe82cb37727d202c86583dd9660571c75da4c00ec9112f90edfc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/QEMU-Image-Namings.md",
+      "backup": "files/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/QEMU-Image-Namings.md",
+      "bytes": 30294,
+      "sha256": "4dedb36ff6ff05e8bdc88299c1a523bdec302ed3dd28ccd6e3a89c2412c06215"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/README.md",
+      "backup": "files/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/README.md",
+      "bytes": 46636,
+      "sha256": "052eea523d0acdff7f598dc330f6fd472e4f3834a80204afa01783e79ebae328"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/google9970037f4251407f.html",
+      "backup": "files/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/google9970037f4251407f.html",
+      "bytes": 53,
+      "sha256": "739b9de38b01400d126f8673a957345d8b7776823e7021d72caaf83c8bbc0683"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/.github/FUNDING.yml",
+      "backup": "files/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/.github/FUNDING.yml",
+      "bytes": 850,
+      "sha256": "6e3628c8fd88f30fe4b4854edeb9ea4b3cf825e6de3dad45d341219a52f5cc18"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/LICENSE",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/LICENSE",
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/MAINTAINERS.md",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/MAINTAINERS.md",
+      "bytes": 773,
+      "sha256": "aef256151b5ec174803584c8bfcfde348b5393ca1b5c37cf63a2319e5ff91e97"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/PRINCIPALS.md",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/PRINCIPALS.md",
+      "bytes": 3084,
+      "sha256": "0c02f72087bf5531447522b417eb219326c946d12f1590245611903ed8be206b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/README.md",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/README.md",
+      "bytes": 7454,
+      "sha256": "0546ce9e898280f2f2815fa9bf9d5c7c04c98a567575cf1d01b1cfab90e16147"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/actionlint.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/actionlint.yml",
+      "bytes": 91,
+      "sha256": "445468014ab76e6981220a028219a41a12534b7937ebb6d4b444902c53194adf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-latest.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-latest.sh",
+      "bytes": 2665,
+      "sha256": "f88b25e562bb306d8bd190280f6d1e5290b787a06e35ceab2d1b1935b1322864"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build.sh",
+      "bytes": 15120,
+      "sha256": "de999c95e82943bfb1b9dfa6ac8ef19768acdfeb119e9387f9021e8713858895"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.test.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.test.yml",
+      "bytes": 1702,
+      "sha256": "101d9fa9f14bc8183062fe1d238ff9fb4346da5038685c59b9c69e55df144bb6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.yml",
+      "bytes": 2381,
+      "sha256": "8f63dd056893a1949587c639fb9eeffe438fb872fe76bc8e4f8b7f9cb65a14fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/release.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/release.sh",
+      "bytes": 4981,
+      "sha256": "d080efe97468019bb6de392439debfe38a825a2a30ed9bc690eedf0e948e6b69"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/renovate.json",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/renovate.json",
+      "bytes": 244,
+      "sha256": "ef6935100439e781375fdaedd2f68bcb4a3eab571226e53ac93a81ff0c7a1ba4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/requirements-container.txt",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/requirements-container.txt",
+      "bytes": 147,
+      "sha256": "340e6d72411d0dacb4a133f4054431505e7763816c8b352c87f7ba6a6fed4bf4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/ruff.toml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/ruff.toml",
+      "bytes": 1615,
+      "sha256": "4acdb2d19f2432dcdb9485e4b1aebc3a40b6d684be70849526b0902cae8c0ebb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/test.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/test.sh",
+      "bytes": 4033,
+      "sha256": "9cfc21b99c3ae0a4db5687a8d8db40f1d726dba43132d48c18de32ac99d3f763"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-functions/check-commands.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-functions/check-commands.sh",
+      "bytes": 213,
+      "sha256": "b4177fc8252b74ba577de102a73696acd4fdcf5bbafb90d0251149b38648164c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-functions/get-public-image-config.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-functions/get-public-image-config.sh",
+      "bytes": 375,
+      "sha256": "02543f68ae6ea0413af0a921dc908c4a55e9bf70ee7ee276616750b5cc8cb5a4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-functions/gh-functions.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/build-functions/gh-functions.sh",
+      "bytes": 636,
+      "sha256": "48dfc1a90cf217aac271fc453650f09b3f982c8651aa047cb8f1c68810ca07d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/configuration.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/configuration.py",
+      "bytes": 22072,
+      "sha256": "93831463434266678f0814645e78fadea47126c6664608dd2796419796bfd76a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/extra.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/extra.py",
+      "bytes": 2025,
+      "sha256": "4c32e94e8cca154b3da8d63975d07ca1b397a4c29cfd69818bfa2d9c11f640aa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/logging.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/logging.py",
+      "bytes": 1639,
+      "sha256": "42e0442a325087f14fbfa7c1e552103b11133045269bf32bf12fa6e4b1014e90"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/plugins.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/plugins.py",
+      "bytes": 332,
+      "sha256": "884fe39e604b3a635592e28132242db3ed603d7e7f867fa893e1d26937d72a6a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/ldap/extra.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/ldap/extra.py",
+      "bytes": 1281,
+      "sha256": "49d2bccf5286223402725fe27ce4c59668def7c7012ff95b73cca8b6af5671d0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/ldap/ldap_config.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/configuration/ldap/ldap_config.py",
+      "bytes": 4935,
+      "sha256": "a8d54380f3e39dd583044b9e0117b9c7de9229c98f8011b905b1f97d9ef8fcac"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/configuration.docker.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/configuration.docker.py",
+      "bytes": 2539,
+      "sha256": "1e2d0ea2a5e619f301931bd3489f648a5e80c35244fc6596f8318343187b5244"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/docker-entrypoint.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/docker-entrypoint.sh",
+      "bytes": 2021,
+      "sha256": "851937f7e0993ff35cba66bc00dbd0a2980409ac77a67fb8597c967549036392"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/granian.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/granian.py",
+      "bytes": 304,
+      "sha256": "44ccb080e0f427a6f2ebb3077abc23fb32b08579dec0ac3bfb67c109613fd5fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/launch-netbox.sh",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/launch-netbox.sh",
+      "bytes": 566,
+      "sha256": "a191496941c5a0cc658216ff143022d1cf376be5e4edc4e1c5b8f4f1bc2734bf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/ldap_config.docker.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/ldap_config.docker.py",
+      "bytes": 526,
+      "sha256": "a8b96e4568cc5d766d9ca7799068c4a96f034c69e1d36e93707a08bb6c7dc832"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/super_user.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker/super_user.py",
+      "bytes": 1905,
+      "sha256": "a61cfe30ca4ba3008d0c28716e9df323df3d04764134719e418490e23a06cb51"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/FUNDING.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/FUNDING.yml",
+      "bytes": 736,
+      "sha256": "f113bf8f7e31d7a0d23003fece4d35952901f0cf45e4080b9f9952f6c83d6086"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/no-response.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/no-response.yml",
+      "bytes": 491,
+      "sha256": "d7ea13f1e17544ce59d9271a731f48d285ac9118112d040f336ad4f0bc373818"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/pull_request_template.md",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/pull_request_template.md",
+      "bytes": 1839,
+      "sha256": "87631726a94042cb0709a3e185daf02bbfd0b105c4758748dc2ba4980057c600"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/workflows/push.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/workflows/push.yml",
+      "bytes": 3824,
+      "sha256": "58e4990e9c4890dd12ca6cfcd66e71e1f2fb843deb203e7e319c67d96d95729e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/workflows/release.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/workflows/release.yml",
+      "bytes": 3013,
+      "sha256": "f104d1bd8ba12ce9fdd646a35271ee3cd6f62b3730e6900bb5735681d77ff3d3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/ISSUE_TEMPLATE/bug_report.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/ISSUE_TEMPLATE/bug_report.yml",
+      "bytes": 5092,
+      "sha256": "a336c64e023a03798afd806d888d4fdae5b78806731aab00f66679936c4911df"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/ISSUE_TEMPLATE/config.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/ISSUE_TEMPLATE/config.yml",
+      "bytes": 753,
+      "sha256": "daa3ed672505716699ff6e2b1da5cd307546350e53194df5f2caaf3a45478150"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/ISSUE_TEMPLATE/feature_request.yml",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.github/ISSUE_TEMPLATE/feature_request.yml",
+      "bytes": 2772,
+      "sha256": "6a89ae5bb20bcf45f5cd5ee9d0d30ea590a5c9934b0dfe92ca32f252a9a1ead4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/test-configuration/test_config.py",
+      "backup": "files/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/test-configuration/test_config.py",
+      "bytes": 301,
+      "sha256": "44b7b4e5b3f456db1d943db472e54f5418e083288379d9bef6ac8634645d39e2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/04_GitHub实验资料/00_从这里开始.md",
+      "backup": "files/10 学习/课程/计算机网络/04_GitHub实验资料/00_从这里开始.md",
+      "bytes": 2248,
+      "sha256": "db7c991899b1f2021ad2a606dbaec529ad03f8d09aa4a74e786bbbef10ae6747"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/04_GitHub实验资料/02_校验清单/原始下载文件校验.tsv",
+      "backup": "files/10 学习/课程/计算机网络/04_GitHub实验资料/02_校验清单/原始下载文件校验.tsv",
+      "bytes": 2276,
+      "sha256": "ffd494671b4b0a43eb2513af0ed3e0fa092307bd1287b5b09b19701726940d94"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/04_GitHub实验资料/02_校验清单/整理版文件校验.tsv",
+      "backup": "files/10 学习/课程/计算机网络/04_GitHub实验资料/02_校验清单/整理版文件校验.tsv",
+      "bytes": 2276,
+      "sha256": "6968ceafc272bce449fa621a0544f5d42548e0e545be8e18fcbafafe83d40035"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/00_从这里开始.md",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/00_从这里开始.md",
+      "bytes": 5126,
+      "sha256": "e0b6ac4ccb2ca67418b901a2eecd09158945ec64f8af4c9767bde236e5c951dc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/01_Cisco7200与课程路由器说明.md",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/01_Cisco7200与课程路由器说明.md",
+      "bytes": 4085,
+      "sha256": "26155a7dce0512594238c1fe2e5c9c9e4ee9ddfaa3662b8afbc454d11f07c63b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/说明.md",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/说明.md",
+      "bytes": 376,
+      "sha256": "b79370497a3cf46c16e8379de069a29e3f560c4e060daeb62378f80c187f6321"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3配置_旧_未使用/gns3_server.conf",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3配置_旧_未使用/gns3_server.conf",
+      "bytes": 1915,
+      "sha256": "a9b7adf2d7c719a19431748bcfb63f8a9bce2bf54ffa305f727109ade0e1b8e7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/ios_base_startup-config.txt",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/ios_base_startup-config.txt",
+      "bytes": 400,
+      "sha256": "8e9babc71b14166b751ce82fc9b5de71120dc1de4f6becff263c0a8d23d23e17"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/ios_etherswitch_startup-config.txt",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/ios_etherswitch_startup-config.txt",
+      "bytes": 3306,
+      "sha256": "cdfd5069f9e505eef6f40b0372a2f572e5ae9546b91c2ec69d0d1d29fdb6f355"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/iou_l2_base_startup-config.txt",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/iou_l2_base_startup-config.txt",
+      "bytes": 1619,
+      "sha256": "e7f523d36a1ae61ff1d58677e5bc05b323e5495b90eb1870acc07747df018d4b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/iou_l3_base_startup-config.txt",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/iou_l3_base_startup-config.txt",
+      "bytes": 1388,
+      "sha256": "09c8c5d27d5d1244089f58b260ae92c7a09f5b1d16e046b08b83358540432d78"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/vpcs_base_config.txt",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/configs/vpcs_base_config.txt",
+      "bytes": 199,
+      "sha256": "1ec4e164b1aea8037022362b094925425bc742aea8c0c7739570c3136696ac14"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/6wind.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/6wind.svg",
+      "bytes": 1690,
+      "sha256": "fd4da6c84189aaf7de836ba46ecf091e88d6cf0493e57b2805a8d38958cc8ec5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/alpine-virt-qemu.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/alpine-virt-qemu.svg",
+      "bytes": 7330,
+      "sha256": "fe962cfafdb3bfe70754c0570ad14c553283712a73c7db92050bfbd2c6f7f769"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/arista_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/arista_bybaro.svg",
+      "bytes": 2980,
+      "sha256": "05694a768a35e6d467d85dd9fd97350ed380a0e9c82e234c2f92c4cad113c076"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/asterfusion-vAsterNOS.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/asterfusion-vAsterNOS.svg",
+      "bytes": 2384,
+      "sha256": "c5eba5278faed409ac8f3cb23c866349bd31a9bf32322e22ce7b2ae28c7d12d1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/cisco-fmcv.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/cisco-fmcv.svg",
+      "bytes": 22606,
+      "sha256": "f25280d443b22137fca8ffa00a28187be2b71669b42dade133abf1c3c39bdd35"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/cisco-ise.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/cisco-ise.svg",
+      "bytes": 221165,
+      "sha256": "3d7a67235d3d95361b5bfe6a00e18683e75b801ecf9e2168bcdf90feb5d827fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/csr1000v_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/csr1000v_bybaro.svg",
+      "bytes": 8113,
+      "sha256": "9c5fe0c6c1ea1959aaa44e3994ec27f43dc719798354ec17e99c89ff44bb72ae"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/cumulus_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/cumulus_bybaro.svg",
+      "bytes": 3600,
+      "sha256": "6b2da4a5bb34455e7ac6527616fee9e7af5dc6fbdf3c63b3f459c25d0dcf2fa7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/firefox.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/firefox.svg",
+      "bytes": 15949,
+      "sha256": "3576ab484649bb8fecef6e733e7c918ec5bcc00e0d53110fe192c11fc349a34b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/fortigate_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/fortigate_bybaro.svg",
+      "bytes": 7355,
+      "sha256": "0a9a55cc50bfeb286af129b63ec98e9124fce385098cd75186ddc3d2836e0620"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/fortinet.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/fortinet.svg",
+      "bytes": 2988,
+      "sha256": "edfa92d7fe03789e777af82240060f17a8d82b12c1b09c33a6578e5edf0fc0a1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/juniper-vmx.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/juniper-vmx.svg",
+      "bytes": 10636,
+      "sha256": "ea7f110cb49cb8d98191b81fa5e8afcdc2dffb763fa5818dcf93b74ae37cd6a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/juniper-vqfx.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/juniper-vqfx.svg",
+      "bytes": 10664,
+      "sha256": "98cbdb6d05d95ecb7403c52edf078a079ed1bd4fe41c59fc24b1485146b46f64"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/junos_olive_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/junos_olive_bybaro.svg",
+      "bytes": 2925,
+      "sha256": "ecd773b3d30beb37174d58868bfd28f6930fa801abab9e1564f203019e0146c6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/linux_guest.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/linux_guest.svg",
+      "bytes": 64495,
+      "sha256": "c7fcc8bcbf5893e91101eaff532e4ec195e451335d64062de3c59c32759d2d8e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/loadbalancer.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/loadbalancer.svg",
+      "bytes": 23056,
+      "sha256": "4aea41d70320e792f194ed92a8ad35e26e9906bba205c22ab769bb88267a8acb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/loadbalancer_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/loadbalancer_docker.svg",
+      "bytes": 57999,
+      "sha256": "bb1af347649744d1464047cac47a200804ce1b0e86199ade65524c7babe024e2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/mgmt_station.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/mgmt_station.svg",
+      "bytes": 60981,
+      "sha256": "5a367b06c25dcbcfa22a08f371cbc3c07f67563b1165ff369aebac72c4febc37"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/mgmt_station_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/mgmt_station_docker.svg",
+      "bytes": 96531,
+      "sha256": "a36ac9c087a0a9330844024edd38621477bd6b886d5b93bcb94d99ec1b26c265"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/microsoft.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/microsoft.svg",
+      "bytes": 2138,
+      "sha256": "1b437c880ec05cc8306edb82812de2d0d7eb375d3413fc19c4481a3ba7659a14"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/multilayer_switch_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/multilayer_switch_docker.svg",
+      "bytes": 54704,
+      "sha256": "bbd68be79260bb11ea6c0cf1f949f09c3a1411dfc14db6a11c4e8f7ec3b0005f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/multilayer_switch_green_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/multilayer_switch_green_docker.svg",
+      "bytes": 54998,
+      "sha256": "3ba3e0577d97401b7bf4b56ed7270cb315f1da52831233ad89859aa163e33fec"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/multilayer_switch_red_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/multilayer_switch_red_docker.svg",
+      "bytes": 54999,
+      "sha256": "49f8e7cbe2cfb3bb40117ff2688a486751a3dcb2603cab0e56e7a7272a845236"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/opensuse.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/opensuse.svg",
+      "bytes": 13150,
+      "sha256": "a43cab4554b09c043093ff8903d3e30e70b3216386539c96f8ef5e0c1d75d72d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/openvswitch_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/openvswitch_bybaro.svg",
+      "bytes": 3895,
+      "sha256": "b30db221382de2e8153ad360f75df3d47018d5ad9d994fdc08d49cf4c2ce3df7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/ostinato-3d-icon.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/ostinato-3d-icon.svg",
+      "bytes": 55589,
+      "sha256": "3e118cd56e599aec086bae3536172c6870699700938cf965e6edc17a6ff980e0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/pan-vm-fw.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/pan-vm-fw.svg",
+      "bytes": 26493,
+      "sha256": "9622b9f27ab3bffc8da7a4a2a8a7aa42813f9638506b89f71dbbbae60a67e093"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/qemu_guest_win10_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/qemu_guest_win10_bybaro.svg",
+      "bytes": 7198,
+      "sha256": "f349e642d2f848e8c071746c6cc5ea1d59c87bd48fe27e632e45b435c1c850b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/qemu_guest_win7_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/qemu_guest_win7_bybaro.svg",
+      "bytes": 7606,
+      "sha256": "7d5b0418b949a4d23d65e299d3bf1f0bb997580182f73255a154b85c7326b54d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/qemu_guest_win8_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/qemu_guest_win8_bybaro.svg",
+      "bytes": 7200,
+      "sha256": "d0d4829e467b4ea77b2ce615ddf4bc16fadb48d7694fb8f681c6790e4c2f8ccf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_docker.svg",
+      "bytes": 45777,
+      "sha256": "deb99dfed84450592499d55391efdd352dca5ec732abdb31f2888c298e0e8657"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_green.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_green.svg",
+      "bytes": 10870,
+      "sha256": "d340fefcd8bf95b27c1ce25a1bb93eaa9f8930ada21ef5a7262aa78f7d05e62d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_green_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_green_docker.svg",
+      "bytes": 45785,
+      "sha256": "9af1459aa751aa775c0fabe6fb72dbb872f640e99e4eed1968d31de1fa2f5352"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_red.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_red.svg",
+      "bytes": 10864,
+      "sha256": "f207a085f287acd2c15b62a40e28a419ea089e62766a67a845294b2daf9531d8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_red_docker.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/router_red_docker.svg",
+      "bytes": 45788,
+      "sha256": "492e649bb2f98e2ae6d69c506347b43e8213fbd450194b2e0c65e5d96fd72263"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/ubuntu.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/ubuntu.svg",
+      "bytes": 54611,
+      "sha256": "24636ef5b277a773de4788e15eaf13fc616fb1cc6526fc4d1d847e722cb5d699"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/vRIN.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/vRIN.svg",
+      "bytes": 12548,
+      "sha256": "d87bf5cb3cb79b427a9aa68a4ee9c28484e4b193e21ce9c9c8710bc8be911aa3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/vsrx_bybaro.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/vsrx_bybaro.svg",
+      "bytes": 8372,
+      "sha256": "7cd03d27cfc31f4c8092f5f4e434b2e0b76c82a2e5fcff5d58c72e26d0e64312"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/vyos.svg",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/旧配置_未使用/GNS3工作区_旧_未使用/symbols/vyos.svg",
+      "bytes": 1744,
+      "sha256": "c9fafed5e366c9aa47f0ebefbb720f70a9ae2b9d3580e9b49a4b61bfcf97bb2f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/00_使用说明.md",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/00_使用说明.md",
+      "bytes": 2865,
+      "sha256": "8c437186b1d318dd0b705a701513f371a0496117789882d9e6a8ea934ff0980f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/启动Scapy实验.command",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/启动Scapy实验.command",
+      "bytes": 3655,
+      "sha256": "a1fdda60261628c655b7bdcc2dce03ece5f1b43296a70a87a3feb0c808ab1d1f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/给ChatGPT的实验上下文.md",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/给ChatGPT的实验上下文.md",
+      "bytes": 1766,
+      "sha256": "73318e74a23f426f69c88653ad37e050bf99b018e08c67a300bd23a3fa366484"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/验证环境.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/验证环境.sh",
+      "bytes": 622,
+      "sha256": "33fefd6492f35906aaeff4ea2bcf16e235fcfe4481874e907b647792a3a38e82"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/构建镜像/Dockerfile",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/构建镜像/Dockerfile",
+      "bytes": 470,
+      "sha256": "99ec0c818fa3e83a1d4394351d2d0841764ad87f871e609968e4288659417248"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/构建镜像/发包.py",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/构建镜像/发包.py",
+      "bytes": 5477,
+      "sha256": "34eef969d078d50b8c9482e84e7664b64206275e2c91eeeef51b5a94b9d99ea6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/构建镜像/接收.py",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/构建镜像/接收.py",
+      "bytes": 2271,
+      "sha256": "b9edb91e40f9361070c0dba20657c81387b44d4c7d57946fa9dc072343c3feb8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/远程计算/构建Scapy镜像.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/远程计算/构建Scapy镜像.sh",
+      "bytes": 327,
+      "sha256": "7b96687527f1bf94c198f47de66d1c4b8f7e2872ad79f88f0849c8c7da294486"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/远程计算/配置远程计算.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/Scapy发包实验/远程计算/配置远程计算.sh",
+      "bytes": 2936,
+      "sha256": "56647eaf4755d0dc6f2671687d7a539afce4c7b044a68f7c189bc74e72de649a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/停止GNS3本地服务.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/停止GNS3本地服务.sh",
+      "bytes": 577,
+      "sha256": "d75f1106a172d51ff10fc806ddfe6344048374e8cf81f662baeb3b52236053ff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/启动GNS3本地服务.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/启动GNS3本地服务.sh",
+      "bytes": 1223,
+      "sha256": "0a63e001927190d57700184f79cf9d89a9636e3e76825f30dc6861fafc5b046e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/打开GNS3.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/打开GNS3.sh",
+      "bytes": 167,
+      "sha256": "1cf505b0943be8e28900e424fe2343b560ac536ab41a41e71d804a48361bafe9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/打开Wireshark.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/打开Wireshark.sh",
+      "bytes": 75,
+      "sha256": "e282b142590b942f4306484eafd37465d5b2956bc3bc71c46632248ce3de4b00"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/打开课程路由器验证工程.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/打开课程路由器验证工程.sh",
+      "bytes": 531,
+      "sha256": "57e87e5f628e58431052b2f0794d543d9a3947576a64c1f3f0806b3775a15cf1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/检查仿真环境.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/检查仿真环境.sh",
+      "bytes": 2187,
+      "sha256": "9bb427475fa90486ca87e3a5e634176321f8135527e5740079c65d87ca380cbd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/启动脚本/生成Wireshark抓包样例.sh",
+      "backup": "files/10 学习/课程/计算机网络/05_仿真平台/启动脚本/生成Wireshark抓包样例.sh",
+      "bytes": 521,
+      "sha256": "dc79c9443d498a7f3797d408b2fe509584adf0efdb6a0233740d50af83bf86a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/README.md",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/README.md",
+      "bytes": 887,
+      "sha256": "21a6aa548967110b407918b32c29f891a246be0e7cf8e149d9f838c659a1f63d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/drizzle.config.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/drizzle.config.ts",
+      "bytes": 148,
+      "sha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/eslint.config.mjs",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/eslint.config.mjs",
+      "bytes": 465,
+      "sha256": "870f1adccecf3051cbcd9fd307cef51d7633cf510979c181a81f4b1797273493"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/next.config.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/next.config.ts",
+      "bytes": 133,
+      "sha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/package-lock.json",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/package-lock.json",
+      "bytes": 437212,
+      "sha256": "8fc456458a67513cb78e870e8f9d4664cefa0c3911ad94dcf0c7dd6c92e9deea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/package.json",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/package.json",
+      "bytes": 1278,
+      "sha256": "3f718157d046be145ec6173cbac5b1cfd3880c64215bb56d63eb34841c8f01f3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/postcss.config.mjs",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/postcss.config.mjs",
+      "bytes": 94,
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/tsconfig.json",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/tsconfig.json",
+      "bytes": 666,
+      "sha256": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/vite.config.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/vite.config.ts",
+      "bytes": 1697,
+      "sha256": "f7c14b8a38546bb6a7ec93cba22f8e8f131da9fbfe8b39327422ed5bb98d4613"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/types/raw.d.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/types/raw.d.ts",
+      "bytes": 81,
+      "sha256": "4b5327e610ba84c0413093c2f7e54d4e7dbf3039037c47b503197ad77dd03896"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/chatgpt-auth.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/chatgpt-auth.ts",
+      "bytes": 2404,
+      "sha256": "17a965f8948b21510cdf8ecbd70c5fdf58100e10970463f6a8fd2cc4795f8044"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/globals.css",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/globals.css",
+      "bytes": 13219,
+      "sha256": "33000b988291f83e5e0ed6f70a6e5b183476a902dfa9302802e603fd37b931b8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/layout.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/layout.tsx",
+      "bytes": 1714,
+      "sha256": "120b5067a300aa94d72b9b9a0c62cedff79da8c8973ce928296c435332bf0959"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/page.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/page.tsx",
+      "bytes": 3221,
+      "sha256": "2b41bdd7c626d04d75e780be54c9c2271a833665819bdbb62bb238e60ed47bcc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/archive/page.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/archive/page.tsx",
+      "bytes": 1830,
+      "sha256": "035fffe4dc5ce97f0d587c01c1dd6d55a1585ee9657e573a15a153fd374f7fea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/about/page.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/about/page.tsx",
+      "bytes": 1966,
+      "sha256": "4d555ef877d7e7065c4bcb33c3fb025b56bc63bf07b7596eda417f01cabcf698"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/app/notes/[slug]/page.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/app/notes/[slug]/page.tsx",
+      "bytes": 2523,
+      "sha256": "48809a66e598fb1e5381e497be03181e6e6f9c0ef87d702e13fd2ae32675762f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/.vinext/fonts/geist-8ac0455e797f/style.css",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/.vinext/fonts/geist-8ac0455e797f/style.css",
+      "bytes": 2039,
+      "sha256": "e463c75f227f4eec6b13581fffe157e8bb7a5a69692718e232409a009a16962e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/.vinext/fonts/geist-mono-00e989178794/style.css",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/.vinext/fonts/geist-mono-00e989178794/style.css",
+      "bytes": 2466,
+      "sha256": "edc8688987c3b6da88aae626179aeeb37f1994afa71c54ff00dc63f877998634"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/tests/rendered-html.test.mjs",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/tests/rendered-html.test.mjs",
+      "bytes": 3547,
+      "sha256": "d69538542140ad5fe7a6b7c0830b54cc301c94850e86708cd39480b2bdcd6929"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/content/articles/evening.md",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/content/articles/evening.md",
+      "bytes": 843,
+      "sha256": "aaef882f3036d01a26616c41d7b8f7b5e878732813038b6a8db978c442e20e2b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/content/articles/keeping.md",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/content/articles/keeping.md",
+      "bytes": 938,
+      "sha256": "d14786b24f6feac66927069b9bba117238d298b4734eb9cd0eb269d9defe1150"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/content/articles/welcome.md",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/content/articles/welcome.md",
+      "bytes": 833,
+      "sha256": "1eaf4c8da5430e578ed06450e5b4697473da98e3da2f6c31fb0304d275fe9468"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/components/MarkdownBody.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/components/MarkdownBody.tsx",
+      "bytes": 282,
+      "sha256": "dfcb4738e4540daaf30a849c4703c8278021f8cc7cb529e33786d0587d00cf98"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/components/NoteCard.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/components/NoteCard.tsx",
+      "bytes": 684,
+      "sha256": "b901cd7534a383085990325c20e8be6e1176c4e25682a61e39ad015266138024"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/components/SiteFooter.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/components/SiteFooter.tsx",
+      "bytes": 394,
+      "sha256": "bb718bcd1bc30d42f55329ae60f661dbde301320aad406db3f6cc981c677d74f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/components/SiteHeader.tsx",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/components/SiteHeader.tsx",
+      "bytes": 579,
+      "sha256": "18b221d23119a9bd52ee0ac17133c9009ada8d2d03eb2181294f35d5024b6b02"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/examples/d1/app/api/notes/route.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/examples/d1/app/api/notes/route.ts",
+      "bytes": 1700,
+      "sha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/examples/d1/db/schema.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/examples/d1/db/schema.ts",
+      "bytes": 370,
+      "sha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/lib/articles.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/lib/articles.ts",
+      "bytes": 1786,
+      "sha256": "ef11118be8c5d1d293a69e23f7786d1f018e71f290f4672614ae1538da8c1908"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/db/index.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/db/index.ts",
+      "bytes": 423,
+      "sha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/db/schema.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/db/schema.ts",
+      "bytes": 169,
+      "sha256": "13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/.openai/hosting.json",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/.openai/hosting.json",
+      "bytes": 91,
+      "sha256": "61e867cb5a4ecc55a1ae77dae2ab37a6adc615e6dbf73757c74665bf2e0b129c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/worker/index.ts",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/worker/index.ts",
+      "bytes": 1731,
+      "sha256": "2ed36d7fa996e946d9d7695c5925e7760246f6bf8fa35c06f1bc515c087dc450"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/.wrangler/deploy/config.json",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/.wrangler/deploy/config.json",
+      "bytes": 70,
+      "sha256": "3bb45bee9081f928ffba85d40a8dcf66a59f80b03f5ce36ee5d35c2a0ed92e3c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/个人文章站/drizzle/meta/_journal.json",
+      "backup": "files/10 学习/课程/计算机网络/个人文章站/drizzle/meta/_journal.json",
+      "bytes": 61,
+      "sha256": "90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/00_从这里开始.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/00_从这里开始.md",
+      "bytes": 6115,
+      "sha256": "d55a07886c6d26d368fce59461c1558d9e9be01e71a734617de212a36535e3e0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/01_课程总项目_NetPath实验台.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/01_课程总项目_NetPath实验台.md",
+      "bytes": 7720,
+      "sha256": "8dcadd569d7120a9980fc027f58d6a23072969e1548f61a00f30e0b61f519a8d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/02_环境配置状态.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/02_环境配置状态.md",
+      "bytes": 3942,
+      "sha256": "536de007daf3abf07ea08d3ff5568b33ef52eb18bd2a9266cea5b9fc02b3701c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/03_AI协作提示词.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/03_AI协作提示词.md",
+      "bytes": 1081,
+      "sha256": "21576d1136cbad315de1efda1405e0488113c8f0da9556f1cba32da5b9fc74c4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/04_英文旧名对照.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/04_英文旧名对照.md",
+      "bytes": 1423,
+      "sha256": "47e8a4e8d459fc991f62bc9093e1d51623a0d1163a7793589ad82e25e6c07faf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/20_课程项目/01_NetPath访问诊断器/00_项目说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/20_课程项目/01_NetPath访问诊断器/00_项目说明.md",
+      "bytes": 949,
+      "sha256": "ab8cdd6c88cf5ef4b9ce764629f0fc40e558d602559e34e6b08d84516d5782da"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/20_课程项目/01_NetPath访问诊断器/NetPath诊断器.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/20_课程项目/01_NetPath访问诊断器/NetPath诊断器.py",
+      "bytes": 1134,
+      "sha256": "174259fa64bdda71f18cc3b4f5c01fa14d48ed6c91c37658e62c5043e3e528eb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/同步到虚拟机.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/同步到虚拟机.sh",
+      "bytes": 435,
+      "sha256": "380d80764ecf470166df9766db480538320c9466ebee3ae74fe707cc43adfec3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/安装Mac工具.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/安装Mac工具.sh",
+      "bytes": 732,
+      "sha256": "a2235ca90d922a7c16990ddd62e3a3aa12145fe440127e2123f373605fcef40e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/安装VM工具.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/安装VM工具.sh",
+      "bytes": 2019,
+      "sha256": "9f976b82f6d5c2485bd30901cabefdb6c26cd4525e09ca59fe067db6ead99773"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/检查环境.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/检查环境.sh",
+      "bytes": 4623,
+      "sha256": "90b8cade2930e30f8d337ac713ffb65467679186eb4f8a434d9699704877c1a6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/运行第01实验.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/90_工具脚本/运行第01实验.sh",
+      "bytes": 1145,
+      "sha256": "f2d81eff1f4e00a1c7fc8562d915b211f1786d67a0f9b9909cf1eca4c892b029"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/06_Docker容器网络/Docker网桥演示.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/06_Docker容器网络/Docker网桥演示.sh",
+      "bytes": 1246,
+      "sha256": "21ed4c9fbf0945e4f4da10602b389a0404f9662fdf30f805d1d82d261be27e55"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/06_Docker容器网络/实验说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/06_Docker容器网络/实验说明.md",
+      "bytes": 695,
+      "sha256": "5c7a939ad8fea805bcbe21ee1b97cae85635142c2f426a0912398e606995e197"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/05_Mininet拓扑/基础拓扑.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/05_Mininet拓扑/基础拓扑.py",
+      "bytes": 884,
+      "sha256": "01053cb710f2dd6b238a98203ac8963e6cfa8d91465b8101e2ec963bb69bea1c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/05_Mininet拓扑/实验说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/05_Mininet拓扑/实验说明.md",
+      "bytes": 654,
+      "sha256": "1663743f1ef6340c2bf0af33979db0e1aed2bded3057965d278c3bc654b49b21"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/04_命名空间小网络/双主机路由器.sh",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/04_命名空间小网络/双主机路由器.sh",
+      "bytes": 1621,
+      "sha256": "e3f2d299e652419e1e754975d1cb3aa96d869908384b0412a47d5dc7da4a96ff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/04_命名空间小网络/实验说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/04_命名空间小网络/实验说明.md",
+      "bytes": 710,
+      "sha256": "44754a61cdc755f28e24ae6906c3664c9e75a07f4f38205c87b830cc3b499c5d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/TCP客户端.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/TCP客户端.py",
+      "bytes": 985,
+      "sha256": "71d1c7ef0771da5dc75be73679698ef292e638e5dadcd0068c13c446e14381ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/TCP服务端.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/TCP服务端.py",
+      "bytes": 1267,
+      "sha256": "b55712371e6600f0e4bc4970e4c4492a7161b486187f281445b94d85c571562d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/UDP客户端.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/UDP客户端.py",
+      "bytes": 1036,
+      "sha256": "eb0409c932461dfac25903c60ca1b858238451dbe7a4c31266da4c520c230156"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/UDP服务端.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/UDP服务端.py",
+      "bytes": 1070,
+      "sha256": "85a12003fed43ca92c14b4a4e47239a9c105743968f8474172cbc2db21617be5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/实验说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/01_TCP_UDP回显/实验说明.md",
+      "bytes": 1699,
+      "sha256": "b346082148a0f0f2a900ac299e3a7b1066b879fe5fb95e4a733da62d6f18403d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/02_DNS_HTTP访问链路/DNS探测.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/02_DNS_HTTP访问链路/DNS探测.py",
+      "bytes": 781,
+      "sha256": "9a5bcd7f206506acc6d68c62254cd0ff379e17b7fcaff2794540623ffeb71b7a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/02_DNS_HTTP访问链路/原始HTTP请求.py",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/02_DNS_HTTP访问链路/原始HTTP请求.py",
+      "bytes": 1356,
+      "sha256": "dfb9fc14dc1477335e9dc9b86e64abbc98300f7488ef82cfc49901820ebc2700"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/02_DNS_HTTP访问链路/实验说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/02_DNS_HTTP访问链路/实验说明.md",
+      "bytes": 1415,
+      "sha256": "91976d271d6f417aeceb1b1457e1eb144504e0f716f513599d6824c5153ae24a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/03_Linux路由基础/实验说明.md",
+      "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/03_Linux路由基础/实验说明.md",
+      "bytes": 1015,
+      "sha256": "c54844ef60e0c3f4e8c99b662873fb9341f18688d68cd28d39cede137fc5003a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03_GitHub课程资料/00_从这里开始.md",
+      "backup": "files/10 学习/课程/计算机网络/03_GitHub课程资料/00_从这里开始.md",
+      "bytes": 3371,
+      "sha256": "912683a905057a45faf0ada1f732f3797c8f9ed08d3c7f3a358a07587a51139b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/原始下载文件校验.tsv",
+      "backup": "files/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/原始下载文件校验.tsv",
+      "bytes": 4342,
+      "sha256": "414464b5fc6eaf8848a11e7deb53cc3fd85ece5ba5bb65e6ea709aaca1b268f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/整理版文件校验.tsv",
+      "backup": "files/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/整理版文件校验.tsv",
+      "bytes": 3219,
+      "sha256": "6080e6145280d19d213e450cfb84d028c631c953a3f77588ab70548c371bde8f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/软件工程/学习导航.md",
+      "backup": "files/10 学习/课程/软件工程/学习导航.md",
+      "bytes": 1203,
+      "sha256": "3d9e61a6052d93f4217f3b098ffdbf3e2d4772c3ae99dd8552b5f6ae07ea84eb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/软件工程/来源说明.md",
+      "backup": "files/10 学习/课程/软件工程/来源说明.md",
+      "bytes": 1004,
+      "sha256": "76d19f49c111bda912584bb8f3d7892bce580d50db4a87f56af0b74250506d25"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
+      "bytes": 77,
+      "sha256": "a2d7a9b078b9c3c91d390fce36258b87aff3255c4c4b0e9416ccd136a9598c81"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/Makefile",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/Makefile",
+      "bytes": 1949,
+      "sha256": "5afaca6f82ff963bb57d50c23164561e40f8b4ed97abdcb91cd441440644d4c4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/pyproject.toml",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/pyproject.toml",
+      "bytes": 164,
+      "sha256": "2689e8669a6ea67c364756863a11f0a83b11ec9c8c55888075b4c3d5275864b0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/requirements.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/requirements.txt",
+      "bytes": 64,
+      "sha256": "42eec6271d76c39e3042bec2767646691cbc5b1aacc190dd12bcea8f02b75673"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/收起说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/收起说明.md",
+      "bytes": 1021,
+      "sha256": "303bd71bb2b92a1f0f337ffc68b8ae6d82960f15516264e92385f62a73df0f0c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/下载课程资源.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/下载课程资源.sh",
+      "bytes": 6428,
+      "sha256": "6a3fba5f8095bc36ffc2a07a3e0a2517cbe748f9dbea4795e6ec2a02a8f782f3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/加载本机环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/加载本机环境.sh",
+      "bytes": 498,
+      "sha256": "570a7b28fcd75e52b4d0e32d3dfc7a188dff99134b5f5c63d485fcd14640d4ce"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/安装虚拟机实验环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/安装虚拟机实验环境.sh",
+      "bytes": 496,
+      "sha256": "870e5c435f1cafee37a4646ecc647d3ebb7a5b140bb45f591e57925275ade646"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/检查本机环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/本机脚本/检查本机环境.sh",
+      "bytes": 2146,
+      "sha256": "0b4534d099979a8a1a572be9dba347bc532b6931154b426d9f9707c8e1c21616"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/使用说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/使用说明.md",
+      "bytes": 1470,
+      "sha256": "8ff1536ee95bf5f375a4e8e109393ff057644cecbc0bae17c9a6dd1326da76ea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/工具来源与校验.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/工具来源与校验.md",
+      "bytes": 705,
+      "sha256": "cb11084cb3003065813b8ef0a8dfaf137dee8f013046dfb2ce86cd3b91c6ff39"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/打开JFLAP.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/打开JFLAP.sh",
+      "bytes": 271,
+      "sha256": "33524faec22ac082998a03f7b99d4444c6e0655ea0dde43126a5542cf2a68012"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/检查教材环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/检查教材环境.sh",
+      "bytes": 2837,
+      "sha256": "db7911bb5fe25df28667a45a0e5d6a4348ea5d27da916ab9d51a99dd940c8e62"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/运行教材示例.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/运行教材示例.sh",
+      "bytes": 859,
+      "sha256": "449f80b2ab93a2a2a1f8cc0a024ff59d04d13881d222da4a97099f30b310b576"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/配置与验证报告.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/教材题目专用环境/配置与验证报告.md",
+      "bytes": 2306,
+      "sha256": "ee33974791de7026fdde2734971607ba05e7e6ec2d0c5a030e5ef66312b455bd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/Makefile",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/Makefile",
+      "bytes": 78,
+      "sha256": "d18348cd0a2d60684985457913592db5adf8f690e55f0fdc18312dd154cd1429"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/使用说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/使用说明.md",
+      "bytes": 943,
+      "sha256": "64bc783db89ca04290b5513be26f808ae33484ff0994a659c48b91b5fe398fac"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/加载环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/加载环境.sh",
+      "bytes": 197,
+      "sha256": "c2b806e704f7750e41c1000e8babe6152f41b373140f903ba43c9a8f44697da9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/检查环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/检查环境.sh",
+      "bytes": 527,
+      "sha256": "96e6d5c28a55554612ad5666adb550d76724383da63f0d155dd58d9555ef7c3a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/验证实验环境.sh",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/验证实验环境.sh",
+      "bytes": 1202,
+      "sha256": "ee89304c055d151bc27b0aeffc5ce983ca7f2d57b384de55134b91da90a2a5a9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/示例/C语言/环境测试.c",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/06_环境与工具/Linux虚拟机实验环境/示例/C语言/环境测试.c",
+      "bytes": 82,
+      "sha256": "6784a218be865ce78edd10220d512078e0a99069c98a7f3c57ee84ef09e41642"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/00_先读这个-教材题目主线.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/00_先读这个-教材题目主线.md",
+      "bytes": 4960,
+      "sha256": "19be02804080f236e0da0fc3322c6c699ce9b6f04650bd76beb8f6dcc9307ebd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/01_十二周学习计划.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/01_十二周学习计划.md",
+      "bytes": 7867,
+      "sha256": "ab2ab97d3f0240f0e033dff9d0f3f7a0e1a97f9fd9fab9b1d14fc8d2ec114f5d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/02_教材题型实验对照表.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/02_教材题型实验对照表.md",
+      "bytes": 4920,
+      "sha256": "024f75bbb26ecf769fff3e43a58d03829a58ca7962b8d6aafeceaaa837c58cfd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/03_每日学习与复习循环.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/03_每日学习与复习循环.md",
+      "bytes": 2379,
+      "sha256": "2121caf7768034cba52b927f6c9ab94e8e23b76d06c03ba09601cd22bc844b25"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/04_教材与资料页码索引.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/04_教材与资料页码索引.md",
+      "bytes": 3846,
+      "sha256": "09bd528815c8d92b6943ba2e1c6ac4e1b3e30dde1484aa31e5805c9e139fbe93"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/05_工具选择与环境说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/05_工具选择与环境说明.md",
+      "bytes": 3725,
+      "sha256": "5fc0e7421860beb48b145d7f82f2c813d1ff30ae5a14c91e7040e367bd8fd5db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/06_教材深度分析与方案取舍.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/06_教材深度分析与方案取舍.md",
+      "bytes": 7614,
+      "sha256": "ed319ec32c1fc3c7ad3a1c4a91f9ba6d33f035dbf83129963c7f7a679ca65360"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/99_旧方案归档-2026-07-30/六周实践学习计划.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/99_旧方案归档-2026-07-30/六周实践学习计划.md",
+      "bytes": 5129,
+      "sha256": "f2f1310d37c1cd882e0e8bf138e8f16dfdbdf96ac6509571dc5d44027867ca82"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/99_旧方案归档-2026-07-30/每日反馈循环.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/99_旧方案归档-2026-07-30/每日反馈循环.md",
+      "bytes": 1183,
+      "sha256": "c94f37768eda0117302e4ce1c3de00e49544fe1d4d8dc888ef537cb11346adcf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/01_学习路线/99_旧方案归档-2026-07-30/资源索引.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/01_学习路线/99_旧方案归档-2026-07-30/资源索引.md",
+      "bytes": 3010,
+      "sha256": "862f890b114efaf11ee8f608e4975317e2bf92fe5ac6f1b88c92ce47f0366bcd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/整理记录/移动记录.json",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/整理记录/移动记录.json",
+      "bytes": 1977,
+      "sha256": "6b849ec93a2e8b1ee547b0d88d5b32cf54d4079db957e8379aecddaea0bc13be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/整理记录/汇报文档修改前/00_选题与研究报告.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/整理记录/汇报文档修改前/00_选题与研究报告.md",
+      "bytes": 21098,
+      "sha256": "c34bf4f34a77bd1a2f88b4c50f89fb25dc7e9542371675eee4254365080da051"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/整理记录/汇报文档修改前/03_资料清单与阅读顺序.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/整理记录/汇报文档修改前/03_资料清单与阅读顺序.md",
+      "bytes": 10699,
+      "sha256": "0c740f37682de52b1d35e1db05da514323822a6252b4b1c99bd5769d3785b02a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/05_学习支持/笔记模板/每日实验记录.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/05_学习支持/笔记模板/每日实验记录.md",
+      "bytes": 217,
+      "sha256": "7f1ac49aa5b751aa958227fb5d3a370663283b25d015be2cefa43d5fca6ae251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/05_学习支持/AI协作提示词/编译原理协作提示词.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/05_学习支持/AI协作提示词/编译原理协作提示词.md",
+      "bytes": 1562,
+      "sha256": "725b1fc25d7591fd58d21688855779ed0b21b76d37b6ba556566aea892bd40e2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/课程资料导航.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/课程资料导航.md",
+      "bytes": 1057,
+      "sha256": "707f7d28bd34be7a6a217bf9c625d7fbf338ee4c27156ba17d7bd17adcc7f616"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/02_斯坦福CS143/00_课程信息/教学大纲.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/02_斯坦福CS143/00_课程信息/教学大纲.html",
+      "bytes": 4628,
+      "sha256": "ad8e7ed4d1a02acdc33794bad050e6160b9535eface60f5b649ee0fe26166fd1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/02_斯坦福CS143/00_课程信息/课程主页.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/02_斯坦福CS143/00_课程信息/课程主页.html",
+      "bytes": 5942,
+      "sha256": "e7d22f83318da685dc64ca4397a3ed5c04f2d5711db2d301011211ffd0d6ed56"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/02_2010春季版/教学大纲.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/02_2010春季版/教学大纲.html",
+      "bytes": 48626,
+      "sha256": "b24456432e5c8c8fae630f2ef16b3c1b9b066aeec35a7b1483533beaa85a60cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/02_2010春季版/课程主页.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/02_2010春季版/课程主页.html",
+      "bytes": 41969,
+      "sha256": "db7adc5eece3182e5565ce9989023c41c70559c51634555f10d540c415170fc8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/02_2010春季版/项目页面.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/02_2010春季版/项目页面.html",
+      "bytes": 48078,
+      "sha256": "768cc4b07a02bd21a845f734a4cad5af2d25962dea0c8f3921cc51372dc6730a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/01_2005秋季版/课程主页.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/01_2005秋季版/课程主页.html",
+      "bytes": 48045,
+      "sha256": "05ce0203363cc24fabfeae1141221d65f0571b7e14a340229acc36275a265394"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/01_2005秋季版/项目页面.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/03_MIT6.035/01_2005秋季版/项目页面.html",
+      "bytes": 52325,
+      "sha256": "066dcb89159088d132b8d579018c15159242be60cb11413b522de2f9a8583ca7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/教程主页.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/教程主页.html",
+      "bytes": 10206,
+      "sha256": "c8f45c7be4411b74b570f1aa2ea314229cefefdc3856ba555383a08f008a90d3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第01章-教程简介与词法分析.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第01章-教程简介与词法分析.html",
+      "bytes": 25451,
+      "sha256": "26ac2c425750bc9d2399a7f212c690f584e4a55f62878d8f86478457024acae9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第02章-语法分析与抽象语法树.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第02章-语法分析与抽象语法树.html",
+      "bytes": 148402,
+      "sha256": "2d2f9a7cd95200bc02d529946893b144a72d1f284d56144215f26556013d2d8d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第03章-生成LLVM中间代码.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第03章-生成LLVM中间代码.html",
+      "bytes": 161053,
+      "sha256": "6108980b3351f25d41e394f2df4a2b45f24e744349ea8518a551242fa2b04706"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第04章-即时编译与优化.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第04章-即时编译与优化.html",
+      "bytes": 192982,
+      "sha256": "10213b05e7c41f5ff7758619ead5cb7476f693bb903f2c5c246bf427e6dfc3b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第05章-控制流.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第05章-控制流.html",
+      "bytes": 255401,
+      "sha256": "c730e2a24946c51b1f392d1278d1eb27b7426b7b18b4a63d40de9a155eb74a76"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第06章-用户自定义运算符.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第06章-用户自定义运算符.html",
+      "bytes": 272017,
+      "sha256": "dd445b00629b9315abb82bf3af869a545ba1385ebfa1dc6fb2042b28c233ef38"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第07章-可变变量.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第07章-可变变量.html",
+      "bytes": 317287,
+      "sha256": "0b103d0f2cdd62d926ea34d5970ccf5fb844dd8dcf5917eb746cb6301b1f49e3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第08章-生成目标文件.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第08章-生成目标文件.html",
+      "bytes": 227582,
+      "sha256": "d39acae1a685dfa3c643da0b10712dc9226dae4c04fef92bf12ab44e3a609e58"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第09章-调试信息.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第09章-调试信息.html",
+      "bytes": 301403,
+      "sha256": "d62620340c0d494cadeaee04bd7c51bd26c3d2a89af1d682f9c9ada2f70835f6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第10章-总结与扩展.html",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/公开课程/04_LLVM语言实现教程/第10章-总结与扩展.html",
+      "bytes": 23471,
+      "sha256": "6b8be76cbe3fa2191f876231ec8a1d1bbe38e2ca22a2cf79fdd2fd08ed2dbd89"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/02_教材与课程/01_本地教材/主教材-使用说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/02_教材与课程/01_本地教材/主教材-使用说明.md",
+      "bytes": 1907,
+      "sha256": "8d28c3d92a9033ae51029f1edf8bbb585ad1282ddb2af05979c91547f6cbaf17"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/00_开始与导航/主要重命名对照表.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/00_开始与导航/主要重命名对照表.md",
+      "bytes": 968,
+      "sha256": "d740cddf472bfabfe5e5d941a5a521f5acdda4e18618785a5c2378eb483171d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/00_开始与导航/从这里开始.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/00_开始与导航/从这里开始.md",
+      "bytes": 2552,
+      "sha256": "7ac098641e58a502bab06572c65fca7f1804949a0b7c8c96ab1624577946f218"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/00_开始与导航/整理与命名说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/00_开始与导航/整理与命名说明.md",
+      "bytes": 1831,
+      "sha256": "8239c7c16b2029a4010f76c6062fb8cb2a77d045e0269fe714c208d74616b21f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/00_开始与导航/文件总索引.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/00_开始与导航/文件总索引.md",
+      "bytes": 3673,
+      "sha256": "a29ad2df1d379d2a8f8b47495a9df380038c127e600d853f4d8c0e6981b87a4f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/实验导航.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/实验导航.md",
+      "bytes": 1609,
+      "sha256": "eda0f685acfb7c3ba011ea9987cee4858e86f6cface0d62ccaf8c18e1a867f6f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/02_语法分析/实验任务.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/02_语法分析/实验任务.md",
+      "bytes": 870,
+      "sha256": "9387471eb2bea4611875a4cddf2b23865ee8c10924ad0262677b2a8360099c44"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/04_中间代码与生成/实验任务.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/04_中间代码与生成/实验任务.md",
+      "bytes": 667,
+      "sha256": "f35dc915916281062c39c773cc9da1cd8fd4341521edad6119e6cc4569df2146"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/01_词法分析/实验任务.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/01_词法分析/实验任务.md",
+      "bytes": 686,
+      "sha256": "b6a6e1a9960d220cbaf14b49adb15b7e360f4f1fcaa508917a1e2908621c88d4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/03_语义分析/实验任务.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/03_语义分析/实验任务.md",
+      "bytes": 615,
+      "sha256": "98fce6813cca2c1210a140ba743114a6bc2d0db1b154a19d29f300dd15c695a1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/00_热身-微型语言/实验任务.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/00_热身-微型语言/实验任务.md",
+      "bytes": 668,
+      "sha256": "10e39e077ced012d5ca830eec59c65befd98750cd5d9e99ab6caa952b5199f2c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/00_热身-微型语言/微型语言解释器.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/00_热身-微型语言/微型语言解释器.py",
+      "bytes": 7575,
+      "sha256": "e9147e13e59a2b87a554ffd172ea80fa9df35109ab408f5507dafdb48967320a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/00_热身-微型语言/测试/test_微型语言解释器.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/00_热身-微型语言/测试/test_微型语言解释器.py",
+      "bytes": 1282,
+      "sha256": "d73691f62f88c261cd62d7d7b48d3b4d69709cc4987c1f22e8b2067de42c09db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/README.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/README.md",
+      "bytes": 2494,
+      "sha256": "5cc9f0e6a694fa5badb56739e5f5a142724c0eaae1cd52550f51569d1c60ee55"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/05_四元式优化/四元式优化跟踪器.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/05_四元式优化/四元式优化跟踪器.py",
+      "bytes": 8443,
+      "sha256": "20624bbca523c5f86088c79196521d3647a3d46d866af1f41b8684b5b41b7165"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/测试/test_教材同步工具.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/测试/test_教材同步工具.py",
+      "bytes": 4509,
+      "sha256": "4c361355d28287b78ce5fdc9df6653c9f7947730ab870f934cf6094f1d964094"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/06_运行时栈/活动记录演示器.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/06_运行时栈/活动记录演示器.py",
+      "bytes": 6447,
+      "sha256": "a0acc70466b96f3e7afa7011739a345e991fb72220f10ed0fa201bc7e74501a1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/03_LL1分析/LL1集合校验器.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/03_LL1分析/LL1集合校验器.py",
+      "bytes": 12441,
+      "sha256": "f6b8c4f84ec57f7f3321e8b6b88b32fe06abe5c4a97cdaead8fbde72445fcf35"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/04_符号表/符号表偏移练习.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/00_教材同步实验/04_符号表/符号表偏移练习.py",
+      "bytes": 5172,
+      "sha256": "25a37e3d6e1ac0020c8eea04d835989764e4280f7abfd574206b24661b22a98b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/00_下载与校验报告.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/00_下载与校验报告.md",
+      "bytes": 2894,
+      "sha256": "def32a84e683b3a9fe7559bba50bd75c38e1dae5dcc0de54134ce5ef936db453"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/00_实验导航.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/00_实验导航.md",
+      "bytes": 2949,
+      "sha256": "936754839c6f12d8b379d7f41e25698e7cb971e9737ec4bcf62df749bf3088fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/代码使用说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/代码使用说明.md",
+      "bytes": 1191,
+      "sha256": "3aa930ffac92b3661f96e813f1a7c9e244cd885e90a7420b2cdb201288a814b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/01_原始代码（GBK）/tm.cpp",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/01_原始代码（GBK）/tm.cpp",
+      "bytes": 31945,
+      "sha256": "14b0b1d626771710d56b9aef4697fda56fc226a37810409e9543281fb7a63ed7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/01_原始代码（GBK）/tm.h",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/01_原始代码（GBK）/tm.h",
+      "bytes": 117,
+      "sha256": "2195eef882787d3320b274d61b2998f3952cb2cd34da9864d7bfb878f7b3db97"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/02_跨平台参考版（UTF-8）/tm.cpp",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/02_跨平台参考版（UTF-8）/tm.cpp",
+      "bytes": 37424,
+      "sha256": "89685dcf9bdb92c16f04c65cf39b4951bc20dbd96777f3cc9b484047e8cc12fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/02_跨平台参考版（UTF-8）/tm.h",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/02_跨平台参考版（UTF-8）/tm.h",
+      "bytes": 136,
+      "sha256": "310bcc2dceb0b9de730c70ec98089c871752d37a1b79ff28572b16bc641793cc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/book.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/book.txt",
+      "bytes": 652878,
+      "sha256": "e3bf0202b6de5c8a57fa45a1ae2d26d47e849007975e55e306d5090f231b133c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/build_report.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/build_report.py",
+      "bytes": 5034,
+      "sha256": "126522f67decd745a100b1d704a071cfbaa36521008efba71d47b722eca5cf00"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_中间代码优化.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_中间代码优化.txt",
+      "bytes": 9143,
+      "sha256": "9edd87bbc0efcca66e1f93c262908cdc830d9379d5c41d108623cd2c5ce697a9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_中间代码生成.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_中间代码生成.txt",
+      "bytes": 32614,
+      "sha256": "16ac4a403ee71776abe4bcb66a7c8755ff92a6d20be061b5b8a9a3fb8d397ca4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_目标代码生成.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_目标代码生成.txt",
+      "bytes": 16547,
+      "sha256": "7df1812286c7a8e12b06cf0fe34b50814855abf500032ab22fdfa08f33ebb27c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_编译引论.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_编译引论.txt",
+      "bytes": 9612,
+      "sha256": "9a4264bdc83b249b5b2e056a792c33d05f14e707e282a1c5ab25f947f7f090fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_语义分析基础.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/01_语义分析基础.txt",
+      "bytes": 21358,
+      "sha256": "123be9f6e2cce3b336bf73e94f255808b1cb7392c40c158055be43e982ca434d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/02_中间代码优化.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/02_中间代码优化.txt",
+      "bytes": 17041,
+      "sha256": "3b03540c330e03dd2653ee322105cebe311a9601add7e5f2484c1f27daf6ced8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/02_中间代码生成.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/02_中间代码生成.txt",
+      "bytes": 26392,
+      "sha256": "b8be8862fe1c8709e713830a1c1c5f8c5b5e228417c56c6db0d5fcc51fcde798"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/02_符号表组织与管理.txt",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/course/02_符号表组织与管理.txt",
+      "bytes": 23732,
+      "sha256": "ae86e006b7676c1f5433b07bdc0f94c54df15cd21ee44cf91643e43988d9f2e4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.vscode/extensions.json",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.vscode/extensions.json",
+      "bytes": 354,
+      "sha256": "778c87d2e06e38f8e2571217ab290f703bcc94b48029c04ffea004e758fcb964"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.vscode/settings.json",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/.vscode/settings.json",
+      "bytes": 419,
+      "sha256": "bb3694cf2c5abfb3cdc81ac0eaec928d522d0efc033e2803fb66c2b5567522bb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/实验说明.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/实验说明.md",
+      "bytes": 3408,
+      "sha256": "39ee1c80d281aeecced337306af8c73d2c6daf3d197e34cd6830fca5ef7850f4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/手动练习.sql",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/手动练习.sql",
+      "bytes": 2232,
+      "sha256": "f2953aceb7029b6ee8026010ce1561a70ff35d881448462156112112b26b3f13"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/自测问题.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/自测问题.md",
+      "bytes": 1195,
+      "sha256": "ae6cb98b67602a9b7d9376b778d8d51410f520b0f64dc0fa2edc24a32bb09cdf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/运行实验.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/04_数据库练习/01_三级模式与数据独立性/运行实验.py",
+      "bytes": 6574,
+      "sha256": "68ebf3eb1ae7de71975883e4077a7f2208c16c72f84e30a3b966577f8dce3d89"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/00_选题与研究报告.md",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/00_选题与研究报告.md",
+      "bytes": 21087,
+      "sha256": "3170d32091cbd62f8b2c213c262a243c066328fbd354169d2ed5003cce004c98"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/01_逐页汇报与两周安排.md",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/01_逐页汇报与两周安排.md",
+      "bytes": 10497,
+      "sha256": "a69641bb96e7276945d83b2f311aac06d258fc50e52f03b38b9b508457d7c1a2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/02_实验方案与操作.md",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/02_实验方案与操作.md",
+      "bytes": 11195,
+      "sha256": "588e0eaef16ad32533dbf678660401620460aeb58a99aa93e7e176b27b8abe5c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/03_资料清单与阅读顺序.md",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/03_资料清单与阅读顺序.md",
+      "bytes": 10687,
+      "sha256": "e02c417b4994246dd2c567cd09aeb9c558338d8a6d1361413cbd9f53b9d21ef1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/demo.py",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/demo.py",
+      "bytes": 9393,
+      "sha256": "66ac84a89118f05bdb8608bbcecc367d8701a87888b9bfdeba604711b7eb52b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/已验证结果.json",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/已验证结果.json",
+      "bytes": 3159,
+      "sha256": "0bde53a3f214b6348a0cfeed392e7548be423580667bd280f507dacd8e6a08fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/参考论文/下载来源与校验.json",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/参考论文/下载来源与校验.json",
+      "bytes": 921,
+      "sha256": "3912049c7be33b5bd8e794be5f27f0a159d9e0d9301a8908cc32c24e46b265fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/六级备考计划_2026年12月.md",
+      "backup": "files/10 学习/英语/六级备考计划_2026年12月.md",
+      "bytes": 22325,
+      "sha256": "46cf4449bd9d7dfa29e9314fec5cf11e84d7f7f0cdccea40da372ee2761af355"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
+      "bytes": 5811,
+      "sha256": "a177dc67e1493a6de1a26cdc81503910d4c503f83348459e975707c7df05cf05"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
+      "bytes": 7483,
+      "sha256": "e394732e6b6b8618093721eb1ccbeeb60d55d007cfdd5b56266f41c766546786"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
+      "bytes": 7881,
+      "sha256": "25611fc6a328138cb2fd0e639c995876ccba27d6ef8361cfd941746f1ea358ba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
+      "bytes": 7827,
+      "sha256": "a90231abe7aaa0074a62f9c3727dc4f4f8fb7ab452dfbdbb18563b2c5d8f6c4c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
+      "bytes": 5964,
+      "sha256": "ff1195fbb2c0e1531c86a3dc57ab6a1b3efb981202d169994cda18e2e78f870b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
+      "bytes": 5293,
+      "sha256": "95dcb0c26712ff45c3482072491d37b24504d06fea810888ab0e6db9cd606eff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
+      "bytes": 5075,
+      "sha256": "9c87eea247dae530a0a2f55489f24a954217643fdaeca229929d2ef444f075ca"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
+      "bytes": 6404,
+      "sha256": "3412536a25eea6b372568db779edee5cc16747a229c1bb3307873b521f9f9255"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
+      "bytes": 5358,
+      "sha256": "34ee7a0196ca423d7bff57cfccba31f974c324ed0ed3a4f8854638c3fce3e479"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
+      "bytes": 599,
+      "sha256": "290238ed3a3a39207a9e400cc52ae3ab128a4892fc94bdf340105f7c331e4a8b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
+      "bytes": 318,
+      "sha256": "e07b247fd682f76f14f52b9a9d81b0682fcfca99a5d55fba46ec57317cece446"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
+      "bytes": 259,
+      "sha256": "765fa8d324f8b0e98e28f3a06d1eaccaaed1e2079342df5df5fb54a3425feadb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
+      "bytes": 355,
+      "sha256": "49b11be4fa4a6b923e089698e2878c0d3d44ebace761c266c5375d5caca112c9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
+      "bytes": 535,
+      "sha256": "00fed4c4612a859c143a543aa23b15c8fc14427907f43e1421492e6f416479cc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
+      "bytes": 418,
+      "sha256": "5c841aabeaad4574f4e187146cb853b7d412605a0b957d1cbe689656595abb90"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
+      "bytes": 6792,
+      "sha256": "758ea828ac53c17cbb0ed85f8a7cf6dc79e74832b9af88bca0620631cab529fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
+      "bytes": 5774,
+      "sha256": "b7920f2ac6c54ffa5fcde8a611464c92bb5c1475b498b53f3bbd5a851902aedd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "bytes": 3953,
+      "sha256": "0881a2f03d929703ac10fc308b81db9382f8812776821857e5bc0b24c673dda9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
+      "bytes": 4546,
+      "sha256": "6ab58c6a1b0181891784a1c7a13632bc3c40f70473f8ece7eed560f315714830"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
+      "bytes": 8530,
+      "sha256": "96aaa6d6496a047ce321b9442bc36caeb89ed3781b7695e127b387caa0d01784"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "bytes": 8517,
+      "sha256": "6ee19b094111960931c280660f69e8168617278b1eac0006ff93b0a413c9d07f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
+      "bytes": 8473,
+      "sha256": "85f93393e3e2ae2da3c77737c3d942104e33094d4acefd9e91d091ee1eacf0c8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
+      "bytes": 7220,
+      "sha256": "50acb587f41c990dc6f1f1176568676f0761fd5feaf6f34465ed34a23e257b0a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
+      "bytes": 6299,
+      "sha256": "0ea5476cca834f3bf8ea72ddb56348d7ccf86a88c15b7b9971e0ecb1dbe343ad"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
+      "bytes": 7764,
+      "sha256": "da5bac3852ada99fd3250bde2f46ff4dea3b5ed695bbf94524e47e46a3dc68fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
+      "bytes": 5811,
+      "sha256": "a177dc67e1493a6de1a26cdc81503910d4c503f83348459e975707c7df05cf05"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
+      "bytes": 7483,
+      "sha256": "e394732e6b6b8618093721eb1ccbeeb60d55d007cfdd5b56266f41c766546786"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
+      "bytes": 7881,
+      "sha256": "25611fc6a328138cb2fd0e639c995876ccba27d6ef8361cfd941746f1ea358ba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
+      "bytes": 7827,
+      "sha256": "a90231abe7aaa0074a62f9c3727dc4f4f8fb7ab452dfbdbb18563b2c5d8f6c4c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
+      "bytes": 5964,
+      "sha256": "ff1195fbb2c0e1531c86a3dc57ab6a1b3efb981202d169994cda18e2e78f870b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
+      "bytes": 5293,
+      "sha256": "95dcb0c26712ff45c3482072491d37b24504d06fea810888ab0e6db9cd606eff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
+      "bytes": 5075,
+      "sha256": "9c87eea247dae530a0a2f55489f24a954217643fdaeca229929d2ef444f075ca"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
+      "bytes": 6404,
+      "sha256": "3412536a25eea6b372568db779edee5cc16747a229c1bb3307873b521f9f9255"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
+      "bytes": 5358,
+      "sha256": "34ee7a0196ca423d7bff57cfccba31f974c324ed0ed3a4f8854638c3fce3e479"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
+      "bytes": 599,
+      "sha256": "290238ed3a3a39207a9e400cc52ae3ab128a4892fc94bdf340105f7c331e4a8b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
+      "bytes": 318,
+      "sha256": "e07b247fd682f76f14f52b9a9d81b0682fcfca99a5d55fba46ec57317cece446"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
+      "bytes": 259,
+      "sha256": "765fa8d324f8b0e98e28f3a06d1eaccaaed1e2079342df5df5fb54a3425feadb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
+      "bytes": 355,
+      "sha256": "49b11be4fa4a6b923e089698e2878c0d3d44ebace761c266c5375d5caca112c9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
+      "bytes": 535,
+      "sha256": "00fed4c4612a859c143a543aa23b15c8fc14427907f43e1421492e6f416479cc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
+      "bytes": 418,
+      "sha256": "5c841aabeaad4574f4e187146cb853b7d412605a0b957d1cbe689656595abb90"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
+      "bytes": 6792,
+      "sha256": "758ea828ac53c17cbb0ed85f8a7cf6dc79e74832b9af88bca0620631cab529fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
+      "bytes": 5774,
+      "sha256": "b7920f2ac6c54ffa5fcde8a611464c92bb5c1475b498b53f3bbd5a851902aedd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "bytes": 3953,
+      "sha256": "0881a2f03d929703ac10fc308b81db9382f8812776821857e5bc0b24c673dda9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
+      "bytes": 4546,
+      "sha256": "6ab58c6a1b0181891784a1c7a13632bc3c40f70473f8ece7eed560f315714830"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
+      "bytes": 8530,
+      "sha256": "96aaa6d6496a047ce321b9442bc36caeb89ed3781b7695e127b387caa0d01784"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "bytes": 8517,
+      "sha256": "6ee19b094111960931c280660f69e8168617278b1eac0006ff93b0a413c9d07f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
+      "bytes": 8473,
+      "sha256": "85f93393e3e2ae2da3c77737c3d942104e33094d4acefd9e91d091ee1eacf0c8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
+      "bytes": 7220,
+      "sha256": "50acb587f41c990dc6f1f1176568676f0761fd5feaf6f34465ed34a23e257b0a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
+      "bytes": 6299,
+      "sha256": "0ea5476cca834f3bf8ea72ddb56348d7ccf86a88c15b7b9971e0ecb1dbe343ad"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
+      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
+      "bytes": 7764,
+      "sha256": "da5bac3852ada99fd3250bde2f46ff4dea3b5ed695bbf94524e47e46a3dc68fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/README.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/README.md",
+      "bytes": 2081,
+      "sha256": "b28aaecb116126bf3be3ddde34593d5c1b84bd0d8a00ba9efa6123a9954f12a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/信息源与检索入口.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/信息源与检索入口.md",
+      "bytes": 2598,
+      "sha256": "52ca2f47289b8a557e290f303b34c7efb88d6ec08a35d22f66d558f0d626b222"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/申请材料清单与模板.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/申请材料清单与模板.md",
+      "bytes": 5041,
+      "sha256": "7bb1aea8f235ed98e88d23bd96722eb8ce155b098c2688091de0eb1a34573131"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/吉大开放日/README.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/吉大开放日/README.md",
+      "bytes": 588,
+      "sha256": "92d1cab3afa0d09852dbf7f8986148b6bf547f02dd1aaa213d9aa7034c2ea2ac"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/文件清单与整理记录_2026-07-23.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/文件清单与整理记录_2026-07-23.md",
+      "bytes": 2344,
+      "sha256": "0bcd576ee752629a4aedf55f598f18e4c6576e6bc574d7c5739fcaf71ad79af2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/联网来源清单_2026-07-23.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/联网来源清单_2026-07-23.md",
+      "bytes": 3450,
+      "sha256": "fa4f3440db631c1b005630206ad5d79ad8b062b6b65e5c56420b7eb3a434a900"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级个人培养方案与推免课程核查_2026-09-14.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级个人培养方案与推免课程核查_2026-09-14.md",
+      "bytes": 10179,
+      "sha256": "e605ea7ef216e9573ba8e9d88e7cb4ba26bb411579b013ba9fb8347d5dda36ad"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级剩余课程分学期安排_课表复核版_2026-09-14.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级剩余课程分学期安排_课表复核版_2026-09-14.md",
+      "bytes": 9644,
+      "sha256": "9888bf15e8e5a43e7c288e8f5b7ff2fe58211b2071c2834d409066b91f19b8fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/下一步任务清单.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/下一步任务清单.md",
+      "bytes": 2690,
+      "sha256": "e9f2d4bec23659a2f7d58f08b942d7ac6b1551cad07d368a22496f5e354fbd87"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/个人成绩与风险审计.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/个人成绩与风险审计.md",
+      "bytes": 5050,
+      "sha256": "e6b41557c03d7338c3ad313a0603cb46228d1fb0ed511413c0eb756c470e897b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/保研综合分析与行动方案_2026-07-23.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/保研综合分析与行动方案_2026-07-23.md",
+      "bytes": 13042,
+      "sha256": "edfbe01a0b235e5ad1a08e7687d0e620bf36f4faa35e2030393e5f7d136df4b9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/build_learning_manual.py",
+      "backup": "files/20 科研/研究项目/医学图像分割训练/build_learning_manual.py",
+      "bytes": 29708,
+      "sha256": "a4dc5fb961c20c7ab074adcfad6ba829fa0c8a10c62bbdac795c9a3363971460"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/论文学习指导手册.md",
+      "backup": "files/20 科研/研究项目/医学图像分割训练/论文学习指导手册.md",
+      "bytes": 45743,
+      "sha256": "66ddacebc67176f05e22e7a172d3c93cc8b49f05574fd74033cad570f806edd9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/build_report.py",
+      "backup": "files/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/build_report.py",
+      "bytes": 24641,
+      "sha256": "6d562a3de6fef6bd566c6c3128da450b991913e67c230c0c1c71dfe8c253b71d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/generate_figures.py",
+      "backup": "files/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/generate_figures.py",
+      "bytes": 5482,
+      "sha256": "b6c42f2a738d5329b75a3ff6384c4095c3b421de092bb05ce559432a941d2bc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/乳腺超声分割实验环境与代码框架理解报告.md",
+      "backup": "files/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/乳腺超声分割实验环境与代码框架理解报告.md",
+      "bytes": 14491,
+      "sha256": "99a09b3a9dc8d097a9a12099c18cb0019254cc64cc7dcd2757c626a3ca7f32eb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/.vscode/settings.json",
+      "backup": "files/20 科研/研究项目/医学图像分割训练/.vscode/settings.json",
+      "bytes": 1018,
+      "sha256": "6e31cf004e215ba801527c076dfd8a257b750dfcd82171de9ad77639ef6bc953"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/LICENSE",
+      "backup": "files/20 科研/研究项目/分子图神经网络/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/README.md",
+      "backup": "files/20 科研/研究项目/分子图神经网络/README.md",
+      "bytes": 4853,
+      "sha256": "b7d7c30028764e81786fde23e55c44d9b5d0a328ca7655aa32e445528f0dc377"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_test.txt",
+      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_test.txt",
+      "bytes": 203571,
+      "sha256": "535c304425b4c186bdb227f7e18125ff2aaff9f587bedac4070e52ed857f12b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_train.txt",
+      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_train.txt",
+      "bytes": 1824264,
+      "sha256": "53c2f7f1f1c26af1757991ee7351ac21df568102ec5c7d05dd069cc4194dda12"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_test.txt",
+      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_test.txt",
+      "bytes": 208831,
+      "sha256": "7264abb95bd4ab288a72459a5c0dce72fe262aa6c24e9c670a43baa40c6f9e39"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_train.txt",
+      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_train.txt",
+      "bytes": 1880872,
+      "sha256": "65e0d63755d0d3b46aa9515839ae6365f23567ef21c4db8d74991b150e897e6c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/output/result--hiv--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
+      "backup": "files/20 科研/研究项目/分子图神经网络/output/result--hiv--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
+      "bytes": 495,
+      "sha256": "352f4e52e4bc42334231dc1139644dd4440ec89079f2ad95a6dd51a499b2f189"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/output/result--photovoltaic--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
+      "backup": "files/20 科研/研究项目/分子图神经网络/output/result--photovoltaic--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
+      "bytes": 4740,
+      "sha256": "feb49505a605df7fce45bd7126456b0441b5e80ebc257efed2224e20210b05b3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/main/preprocess.py",
+      "backup": "files/20 科研/研究项目/分子图神经网络/main/preprocess.py",
+      "bytes": 5014,
+      "sha256": "bba6b80b148d5081f993c0aaf2332978013d6c905b0fd9642d3b9ad30a7ba094"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/main/train.py",
+      "backup": "files/20 科研/研究项目/分子图神经网络/main/train.py",
+      "bytes": 9893,
+      "sha256": "a109f7f2c0b711cc6309a7138a65761fd081c87767f70579ad526c4ff8ab47da"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/main/train.sh",
+      "backup": "files/20 科研/研究项目/分子图神经网络/main/train.sh",
+      "bytes": 696,
+      "sha256": "daa64647fc615cfddb1c6e545a62b31afe83b16d36d76f8fd368c3ebfb9a648c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/model.py",
+      "backup": "files/20 科研/研究项目/植物病害识别/model.py",
+      "bytes": 2213,
+      "sha256": "d9f978858afa1ffe059eb0c99a950ace6228a4877bfe18d8b92404a3de6c7f53"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/results_baseline.txt",
+      "backup": "files/20 科研/研究项目/植物病害识别/results_baseline.txt",
+      "bytes": 572,
+      "sha256": "0d367a77f04241b70c18b110e52e71023542dcd04f53c7b51f2f65a6453ec12d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/train.py",
+      "backup": "files/20 科研/研究项目/植物病害识别/train.py",
+      "bytes": 2660,
+      "sha256": "8906da3b6066cffccf31553249fba4905f3591567463226a6c1a5be8d0a0e14f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/utils.py",
+      "backup": "files/20 科研/研究项目/植物病害识别/utils.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/README.md",
+      "bytes": 1622,
+      "sha256": "d996fdee419b9772d9ade4fdd06d8d3b28bdb3dbf575897be4e05fae9c1a6c22"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/papers/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/papers/README.md",
+      "bytes": 1660,
+      "sha256": "4f81b80c9c343dcb412864fd99c3200e041a07e433b29c7d84d50d78540e09d6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/papers/notes/08_Prompt-DDG.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/papers/notes/08_Prompt-DDG.md",
+      "bytes": 2217,
+      "sha256": "89c3f5b738a91b087f3ec252b8a4416cc88996d11b398588bdda6c6f3fdfa895"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/papers/notes/12_IFUM.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/papers/notes/12_IFUM.md",
+      "bytes": 1857,
+      "sha256": "a4aaf538d28f8d0f8640edb6ce205374d13d503923466aa8bbc7b693326506f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/experiments/2026-04-26_first_run.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/experiments/2026-04-26_first_run.md",
+      "bytes": 1645,
+      "sha256": "592f857cdea91d4d2efce4a1a5db0c1a4ea653619663911e97e0d456c853fa14"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/experiments/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/experiments/README.md",
+      "bytes": 544,
+      "sha256": "a3ec192ec4bb4ce70df3f98e9f6c03cd7a2c8a644048423ffd77ec656f373316"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/models/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/models/README.md",
+      "bytes": 512,
+      "sha256": "2c187697dc9ce849621039b8ae5e12db06db069ec5ac005a5878339e18515028"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/docs/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/docs/README.md",
+      "bytes": 268,
+      "sha256": "bc1e57ab520b4f321d0d2de23d9e04a7c355fa9f438054a150f165a8f9843c82"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_ai_capability_brief.py",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_ai_capability_brief.py",
+      "bytes": 9493,
+      "sha256": "8809906a104e541230576d532bbe8fedb5c239badbd4733ba68a673094a352f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_progress_report.py",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_progress_report.py",
+      "bytes": 29100,
+      "sha256": "f0686029bbdddfe975b859a8d88a97749a884d967bdae6fddcd2a4e601b4475c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/parse_log.py",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/parse_log.py",
+      "bytes": 4740,
+      "sha256": "00eacc46720935fc078859f75f193f5b3984373cab554be25e96b1b1004941fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/run_prompt_ddg.sh",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/run_prompt_ddg.sh",
+      "bytes": 714,
+      "sha256": "6e20958df5b05c87dbf5009cfcdc5b1d7b4eb185d6fa4e04e5fb8e709eaea439"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/ideas/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/ideas/README.md",
+      "bytes": 635,
+      "sha256": "5158da761b4c4cf5e444867cb4fb23aff107118ad0f10676395e059eeabe03bf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/README.md",
+      "bytes": 1018,
+      "sha256": "ee853845ba1df90fa37ddd3f4877eee23a09a7d2bb00c9553c4005c58909afa9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/README.md",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/README.md",
+      "bytes": 2063,
+      "sha256": "ab55fc69ac013e71e695a8967995705034ca0ea93548d1c22c5367ae85f55f78"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/run.sh",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/run.sh",
+      "bytes": 1248,
+      "sha256": "2087b8224444ce2cad99fd414af2041f8ac481003e3264d61516f58ab7b29a67"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/setup.sh",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/setup.sh",
+      "bytes": 1726,
+      "sha256": "afe4f3b847b97d35d91ef4c1160c633fc560e1fa4fc59002d308decfa1fd5486"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/full.json",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/full.json",
+      "bytes": 373,
+      "sha256": "2988044453e70cebd793f61cd8dccbc92715b7a0ea8e2f6cbdaabf7550bc6b73"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/mini.json",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/mini.json",
+      "bytes": 371,
+      "sha256": "8c686b5551492851e5d60d7976892d6051827bcbf7f982ac8a46b78f05f06db0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/sanity.json",
+      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/sanity.json",
+      "bytes": 367,
+      "sha256": "a2d90b8c11435b55215587fcabab200550fc589f398acede5de41618d1cd8dc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/README.md",
+      "backup": "files/30 生活/个人事务/注意力管理/README.md",
+      "bytes": 802,
+      "sha256": "880acf407a8e1578dce48cfc669353d19c45e3c903fabe9bf909faf2b2fac7fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/人生主干.md",
+      "backup": "files/30 生活/个人事务/注意力管理/人生主干.md",
+      "bytes": 3286,
+      "sha256": "606235253e5a2b4adea579a2aded238878603a9605462be684ff36aefb428ab8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/README.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/README.md",
+      "bytes": 1359,
+      "sha256": "8b425d8eb3e16d6550fda81bfa07c5529f20a1d60eb9ad2ad96afb759720a496"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/README.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/README.md",
+      "bytes": 4755,
+      "sha256": "64d96a57321aae04bc2f72afcb55b7db73e537fb9fa8242030f56710735e6069"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/sources.json",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/sources.json",
+      "bytes": 8487,
+      "sha256": "993b26e9a913d3e03e411c9c3fda812735b97fb57051345433b7eb578902aa36"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/刷新.command",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/刷新.command",
+      "bytes": 97,
+      "sha256": "ef6230765e81f81a01ecaadbd4c716683ff9ac012661f6bcc37c84f0d41a0a7f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/来源与证据边界.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/来源与证据边界.md",
+      "bytes": 5354,
+      "sha256": "7af72d0e8d48e879eee3d32d267ebe2a53db858f9065c178b27226443cd513f4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-08-25.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-08-25.md",
+      "bytes": 6424,
+      "sha256": "d7fab4865a10c98c72d3aee5af70e44da05b7b0334473e3270d7459372ed5933"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-08-27.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-08-27.md",
+      "bytes": 7427,
+      "sha256": "d44bbd1f33c81a4cee369bd3f2c8e4daf75248c97141c1f1bac7f6bfe0a98108"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-08-31.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-08-31.md",
+      "bytes": 7223,
+      "sha256": "7b4f510db7e4c8862217b40572fefb23befdca6eac1526f179530569b42c23c9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-06.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-06.md",
+      "bytes": 4723,
+      "sha256": "c3c5da55aed30f5fcb672ca9223b0b22cbee68e1b65ff081d01c2e4b0d491a42"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-07.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-07.md",
+      "bytes": 5147,
+      "sha256": "aa89b2d18adf2d65ae6d22b2dbd236d21c8ec5c8ac6392db3659ac017e95fc78"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-08.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-08.md",
+      "bytes": 5764,
+      "sha256": "1f8dee93bb9377d16325adbc6d132f981c408f0df940ddb9de7d966806d9320d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-10.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/2026-09-10.md",
+      "bytes": 5842,
+      "sha256": "8ea09cea242ba54b0cc3a1b337b76384b948d29c382590e46e2da27d8cb47aa4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/最新雷达.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/报告/最新雷达.md",
+      "bytes": 5842,
+      "sha256": "8ea09cea242ba54b0cc3a1b337b76384b948d29c382590e46e2da27d8cb47aa4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/自动化/README.md",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/自动化/README.md",
+      "bytes": 1205,
+      "sha256": "2ee05dd22f6b05fd29ed1e4dac076875d653fbad03a266aeda2bb6b7d2a3abc8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/AI科技/scripts/collect.py",
+      "backup": "files/30 生活/个人事务/注意力管理/信息搜集/AI科技/scripts/collect.py",
+      "bytes": 37207,
+      "sha256": "76d473fe8168a8b09a573d8e414fa2a85895abb4ec88d487c041a4ed6ccdefe1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/WPS分屏故障排查-2026-09-14/WPS进程采样.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/WPS分屏故障排查-2026-09-14/WPS进程采样.txt",
+      "bytes": 299186,
+      "sha256": "09c4ebfdc584be55ad896bd7628e844779074b0b9e6d68d9c78426b83720b6af"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/WPS分屏故障排查-2026-09-14/唤醒窗口日志.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/WPS分屏故障排查-2026-09-14/唤醒窗口日志.txt",
+      "bytes": 58772,
+      "sha256": "ee19503824effa2c1a6af53d12862f98e7f8fedbd460156e0525789607742cfe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/WPS分屏故障排查-2026-09-14/排查与处理说明.md",
+      "backup": "files/30 生活/个人事务/注意力管理/WPS分屏故障排查-2026-09-14/排查与处理说明.md",
+      "bytes": 3190,
+      "sha256": "b6400df3282c8f37805100afc712d189c364aba81aa5f69e51e6703494677b70"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/README.md",
+      "backup": "files/30 生活/个人工具/B站学习模式/README.md",
+      "bytes": 2911,
+      "sha256": "4a7b5e3b17fd194b4b70ce38a9e47b9be124590f1f03198deb6589696322e4ae"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/config.json",
+      "backup": "files/30 生活/个人工具/B站学习模式/config.json",
+      "bytes": 626,
+      "sha256": "a7f5c1ac34300983c451ba05bfa3a764837e7e97bac7ce3d1aef31da26ecc910"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/launch-bilibili-study-mode-detached.command",
+      "backup": "files/30 生活/个人工具/B站学习模式/launch-bilibili-study-mode-detached.command",
+      "bytes": 2692,
+      "sha256": "b26c117c1309cde660718707cecdb1621f89310e1a7e43b6d12fe1647197bd32"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/launch-bilibili-study-mode.command",
+      "backup": "files/30 生活/个人工具/B站学习模式/launch-bilibili-study-mode.command",
+      "bytes": 732,
+      "sha256": "9351abec3189cee9db886c042a18056bbc87b8f361e37486eadf55c61b77b9a0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/study-mode-controller.js",
+      "backup": "files/30 生活/个人工具/B站学习模式/study-mode-controller.js",
+      "bytes": 9974,
+      "sha256": "dedac66fefdd75fb7634a9235ca2e80526d10d83e2cbf47fdba22a2b085daa28"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/ublock-bilibili-study-filters.txt",
+      "backup": "files/30 生活/个人工具/B站学习模式/ublock-bilibili-study-filters.txt",
+      "bytes": 864,
+      "sha256": "b77e1cafa47b9fcd12d4edbb5e7ee47deeaa61d280443d08f5f84253d6686da4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/修复记录-2026-09-09.md",
+      "backup": "files/30 生活/个人工具/B站学习模式/修复记录-2026-09-09.md",
+      "bytes": 2424,
+      "sha256": "fcf037db72235dfe04c279f7ed586e63964e1c6dd7c40d4b0714d5b1c81845fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/content.css",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/content.css",
+      "bytes": 13006,
+      "sha256": "cec9676efca38aa4975060867a7ae79aa652e1570dd2cc84b41926dd75256560"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/content.js",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/content.js",
+      "bytes": 23570,
+      "sha256": "2968512ea021194a1fe6bd9fcf593f316d833ce2f8f381b28717bb620e8d50d1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/defaults.js",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/defaults.js",
+      "bytes": 641,
+      "sha256": "d14c67fcf798524224e388710d5b976b04d65963e22a91d7a91604e8e7e20167"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/manifest.json",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/manifest.json",
+      "bytes": 841,
+      "sha256": "cbb50e21b7794839466ec4ec8588d93eeb38ab5443ef167ed3c024400390db0f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/options.html",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/options.html",
+      "bytes": 3944,
+      "sha256": "ffc42130b7e025cf42c7812b702893178b014fcca1d256831fed551ae1cb8892"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/options.js",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/options.js",
+      "bytes": 2604,
+      "sha256": "3dd5623c947acee60963b572e104ce6b794c19f7f785bc923113331732d796b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/B站学习模式/extension/static_rules.json",
+      "backup": "files/30 生活/个人工具/B站学习模式/extension/static_rules.json",
+      "bytes": 1945,
+      "sha256": "156c0e409fa5e33a3e40cdf04a08356222b8ddeb0f37caf21253c89a7ca57f53"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/易经记录/yijing.py",
+      "backup": "files/30 生活/个人工具/易经记录/yijing.py",
+      "bytes": 18585,
+      "sha256": "b96617ef488f6ee75693002259503c458df9fbb3156418717c57798bb481152b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/README.md",
+      "backup": "files/90 文件管理/README.md",
+      "bytes": 581,
+      "sha256": "7a409ed09f07ecd4b875cfb12c093e0fe6f63a7865e557fa2e65ccefa11dc495"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/工具/backup.py",
+      "backup": "files/90 文件管理/工具/backup.py",
+      "bytes": 14819,
+      "sha256": "e8573e3a1600e8a2f8630388b2f061a21319327dff8dc4827abb96ed054cdf55"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/工具/实施归位.py",
+      "backup": "files/90 文件管理/工具/实施归位.py",
+      "bytes": 8104,
+      "sha256": "bbbfef3968ba970f291ca7cccdccb50cf706e5554b8ccd1373f0e556c1b36909"
+    }
+  ],
+  "excluded_from_git": [
+    {
+      "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.editorconfig-checker.json",
+      "reason": "凭据名称"
+    },
+    {
+      "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.hadolint.yaml",
+      "reason": "凭据名称"
+    },
+    {
+      "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.markdown-lint.yml",
+      "reason": "凭据名称"
+    },
+    {
+      "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.yamllint.yaml",
+      "reason": "凭据名称"
+    },
+    {
+      "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/Dockerfile",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.test.override.yml",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    }
+  ],
+  "note": "这里只覆盖精选文本和代码。二进制、大文件、归档与 Git 历史由 restic/iCloud 覆盖。"
+}

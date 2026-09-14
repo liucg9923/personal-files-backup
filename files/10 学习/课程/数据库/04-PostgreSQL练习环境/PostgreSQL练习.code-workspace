@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.associations": {
+      "*.sql": "sql"
+    },
+    "sqltools.connections": [
+      {
+        "name": "PostgreSQL练习库",
+        "driver": "PostgreSQL",
+        "previewLimit": 50,
+        "server": "127.0.0.1",
+        "port": 5432,
+        "database": "postgres_practice",
+        "username": "liucg",
+        "password": ""
+      }
+    ]
+  }
+}

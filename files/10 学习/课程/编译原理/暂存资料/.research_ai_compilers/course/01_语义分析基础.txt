@@ -1,0 +1,661 @@
+第 5 章 语义分析（ Semantic Analysis)
+       和符号表
+    语义分析概述
+    符号表的数据结构
+    符号表的管理
+    程序设计语言符号表的实例
+
+
+
+                                 1
+    语义分析在编译程序中的逻辑位置
+                 表处理
+
+
+
+                   中   中   目
+源    词   语   语     间   间   标   目
+程    法   法   义     代   代   代   标
+序    分   分   分     码   码   码   程
+     析   析   析     生   优   生   序
+                   成   化   成
+
+
+             错误处理
+
+
+
+                               2
+            1 语义分析概述
+          1.1 语法和语义的区别
+语法是描述一个合法定义的程序结构的规则。
+
+  语法分析是编译过程的一个逻辑阶段。语法分析的任务是在词法分析的基础上将单词序列组合成各
+  类语法短语。源程序的结构由上下文无关文法描述。
+语义是说明一个合法定义的程序的含义的规则。
+
+  语义分析是编译过程的一个逻辑阶段。语义分析的任务是对结构上正确的源程序符号进行上下文有
+  关性质的审查 , 进行类型审查。
+
+
+
+                                          3
+        1.2 语义分析的必要性
+
+ 一个语法正确的程序不能保证它是有意义的 .
+ 程序中容易出现各种语义错误：
+ – 标识符未声明
+ – 操作数的类型与操作符的类型不匹配
+ – ……
+
+
+
+
+                          4
+1.    int x=10;               符合变量声明的语法、语义
+
+2.    Main( )
+3.    { printf( “%d”,x+x );
+4.        x( );                 符合函数调用的语法、不符合语义
+5.         f = x;              符合赋值语句的语法、不符合语义
+6.    }
+7.    float f( )               符合函数声明的语法、语义
+8.    {int x=20,y;             符合变量声明的语法、语义
+9.    float x;                符合变量声明的语法、不符合语义
+10.   printf( “%d”,x );
+11. }                                             5
+  1.3 程序设计语言语义的分类
+
+ 静态语义
+ – 在编译阶段 (compile-time) 可以检查的语义
+ – 例如：标识符未声明
+ 动态语义
+ – 目标程序运行时（ run-time ）才能检查的语义
+ – 例如：除零、溢出错误
+
+
+
+
+                                  6
+        1.4 语义分析的主要任务
+
+ 在变量、常量、类型、函数等标识符的定义和使用间建立联系
+
+  - 建立符号表保存标识符相关信息
+ 在整个程序范围内检查静态语义错误
+
+   声明和使用相关的错误
+
+   类型相关的语义错误
+
+ 执行真正的翻译 : 生成更简单的中间表示形式或生成目标代码。
+
+
+
+
+                                   7
+                        1.5 语义错误检查
+       类型检查
+1 、各种条件表达式的类型是不是 boolean 型 ?
+2 、运算符的分量的类型是否相容 ?
+3 、赋值语句的左右部的类型是否相容 ?
+4 、形参和实参的类型是否相容 ?
+5 、下标表达式的类型是否为所允许的类型 ?
+6 、函数说明中的函数类型和返回值的类型是否一致 ?
+
+       一般性的语义检查
+1 、每个使用性标识符是否都有声明 ? 在同层内有无标识符被声明多次 ?
+2 、标识符是否正确使用？
+    •    V[E] 中的 V 是不是变量 , 而且是数组类型？
+    •    V.id 中的 V 是不是变量 , 而且是记录类型 ? id 是不是该记录类型中的域名 ?
+    •    y+f(…) 中的 f 是不是函数名 ? 形参个数和实参个数是否一致 ?
+    •    p(…) 语句中的 p 是不是过程名 ? 形参个数和实参个数是否一致 ?
+    •    V↑ 中的 V 是不是指针或文件变量？
+    •    子界类型中的下界和上界类型是否相容 ? 下界是否小于等于上界？                 8
+      1.6 语义分析的实现
+语义检查要与语法分析相结合
+
+  语法分析树
+              语义分析        符号表
+  TokenList
+
+
+  语义定义               判定
+
+
+
+
+                                9
+           C 语言语义分析过程
+
+
+
+
+void main( )
+                  符号表
+{ int x;          符号名     种类       类型         存储位置           ……
+                  main   funKind   void
+    float y=10;    x     varKind   int          Off
+                   y     varKind   float   Off+sizeof(int)
+    x=y+5*y;       …               …….
+                                                              10
+}
+        2 符号表的数据结构
+符号表（ symbol table ）：是一种供编译器用于保存有关源程
+序的各种信息的数据结构。符号表的每个条目中包含与一个标识
+符相关的信息，这些信息全面地反映该名字的属性及它们在编译
+过程中的特征。
+符号表的作用：
+– 收集存储标识符的属性；
+– 上下文语义的合法性检查的依据；
+– 代码生成阶段作为地址分配的依据。
+
+
+                                11
+   2.1 标识符的语义检查
+ 标识符的声明性出现： int a;
+   检查符号表同一作用区域是否重复定义 a 的语义信息
+   没有则在符号表中创建标识符 a 的语义信息，并将 a 符号表地址指针
+   存入 a 的语法树结点或 TokenList 的语义信息项中；
+ 标识符的使用性出现： a=10;
+   在符号表里查找 a 语义信息，检查是否声明了该变量
+   找到则检查语句是否合法，并将 a 在符号表中的地址指针存入 a 的语
+   法树节点或 TokenList 的语义信息项中；
+
+
+
+                                     12
+2.2 符号的内部表示
+
+     1. 值的内部表示
+     2. 类型的内部表示
+     3. 标识符的内部表示
+1. 值的内部表示
+基本类型：整型，实型
+有序类型：布尔，字符，枚举，数组下标
+  – 布尔常量： ord(false)=0, ord(true)= 1
+  – 字符常量： ord(C) = ASCⅡ(C)
+  – 枚举常量：设有枚举类型 (D,A,B), 则有
+   ord(D)=0,ord(A)=1,ord(B)=2
+
+
+
+                                       14
+            2. 类型的内部表示
+
+ 类型语义信息的作用
+ 类型的语义检查
+ 分配空间的大小
+                    2. 类型的内部表示
+                      Size      Kind           …
+
+   类型的种类 Kind 属性：
+
+标准、子界、枚举、数组、记录、
+
+ 集合、文件、指针类型等等。
+
+ Kind = ( intTy ， boolTy ， charTy ， realTy ，
+
+               enumTy ， subTy ， arrayTy ，
+
+                       structTy ， setTy ， fileTy ， pointerTy)
+   类型存储占用空间大小 size 属性：为方便起见，规定 RealSize 取 2 外 ,IntSize 、
+  BoolSize 、 CharSize 取 1 。
+ 其它属性依类型的不同而不同。
+
+                                                                16
+(1) 标准类型：
+
+                       Size       Kind
+            intPtr    IntSize    intTy
+            boolPtr   BoolSize   boolTy
+            charPtr   CharSize   charTy
+            realPtr   RealSize   realTy
+
+
+
+                       Size       Kind
+            intPtr       1       intTy
+            boolPtr      1       boolTy
+            charPtr      1       charTy
+            realPtr      2       realTy   17
+(2) 数组类型
+                   Size     Kind     Low   Up   ElemType
+             ArraySize     ArrayTy              TypePtr
+
+
+
+  其中各个域的含义如下：
+  --Size
+   Size = (Up-Low+1)*sizeof(ElemType)
+  -- Kind = arrayTy,     表示是数组类型；
+  -- Low 表示数组下标的下界，在 C 语言中 Low = 0 ；
+
+  -- Up 表示数组下标的上界；
+
+  -- ElemType   表示数组成分类型的内部表示指针。
+                                                     18
+   例： C 语言的数组
+      typedef int A[10];
+      typedef char B [5]
+[10];
+
+A 和 B 的内部表示分别为：
+
+       Size    Kind     Low       Up     ElemType
+       10     ArrayTy      0      9          IntPtr
+
+       Size    Kind     Low       Up     ElemType
+       50     ArrayTy      0      4
+
+                 Size      Kind        Low     Up     ElemType
+                 10        ArrayTy      0       9     CharPtr
+                                                           19
+ (3) 结构体与共用体类型
+             Size   Kind   FieldList
+
+
+
+ 其中各个域的含义如下：
+ Size: 结构体是所有域占用空间的和，共用体类型则是所有域中占用空
+
+ 间的最大者的值。
+ Kind = structTy 表示是结构体或共用体类型
+
+ FieldList 是域名表的表头指针。
+
+
+
+                                       20
+  域名 Field 标识符的内部表示如下：
+
+         Name   Typeptr   Off   link
+
+
+ 其中各个域的含义如下：
+Name 表示标识符的名字；
+TypePtr 是域名标识符类型的内部表示指针；
+Off 表示域名标识符相对于结构体或共用体类型分配的内存块起始地
+ 址的偏移量，对于联合类型而言，所有的域名标识符的起始偏移都是
+ 相同的，所以可以省略；
+link: 下一个域名标识符的内部表示的指针。
+
+
+                                       21
+         例：
+       typedef struct DateType
+       {int year, month, day;} datetype;
+
+   Size      Kind       FieldList
+       3     structTy
+                                         Name        Type      Off
+                                          year       intPtr        0
+                                         month       intPtr        1
+ 域名表其它表示
+                                             day     intPtr        2
+year       intPtr   0
+
+                        month   intPtr   1
+
+                                               day    intPtr   2       null22
+例：
+typedef struct
+      { int j;
+        int r[10];
+      } A;
+
+Size      Kind      FieldList
+11      structTy
+                                     Name      Type     Off
+
+                                      j        intPtr   0
+                                      r                 1
+
+
+       Size      Kind      Low   Up       ElemType
+     10          ArrayTy    0    9         IntPtr
+                                                              23
+  例： c 语言的共用体
+ typedef union {char ch; int i; float f;} datatyp
+e；
+
+ 2    structTy
+
+
+                               ch     charPtr       0
+                                i      intPtr       0
+                                f      realPtr      0
+
+
+
+
+                                                        24
+(4) 枚举类型
+            Size   Kind     ElemList
+                            FieldList
+
+
+  其中各个域的含义如下：
+ size 表示枚举类型所占空间的大小；
+ Kind = enumTy ；
+ ElemList 是指向枚举常量表表头的指针 .
+
+ 枚举常量表内部表示：
+               Name       Value
+
+       Name 表示枚举常量的名字；
+       Value 表示枚举常量所代表的整数值。
+                                        25
+          例： c 语言的枚举类型
+           enum color {red, yellow,
+        blue}
+                                       1   enumTy
+
+
+
+                                                    red    0
+例： c 语言的枚举类型                                    yellow     1
+ enum color {red=10, yellow=red+2, blue}
+                                                    blue   2
+
+                 1     enumTy
+
+
+
+                                red        10
+                             yellow        12
+                                blue       13
+                                                           26
+(5) 指针类型
+ c 语言中指针类型其定义形式为： T *
+ T 称为此指针类型的基类型。
+ 指针类型的内部表示：
+
+              Size   Kind   Type
+
+
+  其中各个域的含义如下：
+ size 表示指针类型所占空间的大小；
+ Kind = pointTy 表示是指针类型；
+ Type 是指向指针类型的基类型的内部表示的指针。
+
+                                   27
+例： c 语言的针举类型
+typedef int* T1;
+typedef float* T2;
+
+
+               1   pointTy   intPtr
+               1   pointTy   realPtr
+
+
+
+
+                                       28
+类型内部表示                 Size        Kind             …
+
+
+(1) 标准类型：
+int,real,bool,char                                       Size        Kind
+                                   TypePtr
+
+
+(2) 数组类型             ArraySize        ArrayTy Low              Up    ElemType
+
+(3) 结构体与共用体类型
+
+ Size    structTy      FieldList            Name     typePtr     off link
+
+(4) 枚举类型
+
+ Size     enumTy       enumList               Name       Value
+
+(5) 指针类型                      Size        pointTy       TypePtr
+
+                                                                            29
+             3. 标识符的内部表示
+ 标识符名字 Name          Name   Kind     Typeptr   …
+
+ 种类 Kind
+
+ 常量名、类型名、变量名、函数名、过程名。
+
+  Kind = ( consKind, typeKind, varKind,
+
+                procKind, funcKind)
+ 所属类型 Typeptr: 指向该标识符所属类型内部表示指针。
+
+ 其它属性依种类的不同而不同。
+
+                                                30
+  （ 1 ）常量标识符的内部表示
+           Name   Kind   TypePtr   Value
+
+
+
+其中各个域的含义如下：
+  Name 是常量的名字；
+  Kind = constKind ，表明该标识符是常量标识符；
+  Type = TypePtr, 其中 TypePtr 是指向具体常量的类型的内
+  部表示的指针；
+  Value = ValPtr ，其中 ValPtr 是指向具体常量值的内部表示
+  的指针。
+ 例： C 语言的常量定义：
+           #define pai 3.14
+           const int count=100
+
+
+常量标识符 pai 和 count 的内部表示为：
+
+         pai    constKind   realPtr   ↑<3.14>
+
+        count   constKind   intPtr    ↑<100>
+
+
+
+                                                32
+  (2) 变量标识符的内部表示
+
+Name   Kind   TypePtr Access   Level   Off   Value
+
+
+
+ 其中各个域的含义如下：
+Name 是变量的名字；
+
+Kind = varKind ，表明该标识符是变量标识符；
+
+Type = TypePtr, 其中 TypePtr 是指向具体变量的类型
+
+ 的内部表示的指针；
+
+                                               33
+Name   Kind   TypePtr Access   Level   Off   Value
+
+
+
+ 其中各个域的含义如下：
+Access = dir 表示变量是直接变量， Access = indir 表示变
+
+ 量是间接变量；
+Level 表示该变量声明所在主程序 / 函数 / 过程的层数；
+Off 表示该变量相对它所在主程序 / 函数 / 过程的内存块起始地址的
+
+ 偏移量；
+Value = ValPtr, 如果变量定义时说明了初值，则为初值的内部表
+
+ 示的指针，否则为空。
+                                               34
+     例：   C 语言的变量声明：
+             int    x=10;
+             float  y;
+             float* z;
+
+变量标识符 x 、 y 和 z 的内部表示为（当前层为 L ，当前偏
+移量为 off ）：
+ x    varKind intPtr        dir      L        off    ↑<10>
+ y    varKind realPtr       dir      L       Off+1   null
+ z    varKind              indir     L       Off+3   null
+
+
+                 1      pointTy    realPtr
+                                                        35
+(3) 类型标识符的内部表示
+
+            Name   Kind   TypePtr
+
+
+
+    其中各个域的含义如下：
+   Name 是类型标识符的名字；
+   Kind = typeKind, 表示标识符是类型标识符；
+   Type = TypePtr, 指向类型标识符指代的类型的内部
+    表示。
+
+                                      36
+  例：
+  C 语言的类型定义：
+        typedef int t1;
+        typedef int t2 [10];
+
+
+类型标识符 t1 和 t2 的内部表示为：
+                                            Size     Kind
+        t1     typeKind       intPtr             1   intTy
+
+              t2       typeKind
+
+   Size      Kind       Low       Up   ElemType
+   10        ArrayTy      0       9     intPtr
+                                                      37
+(4) 过程 / 函数标识符的内部表示
+
+函数定义一般需包含两部分的内容，
+
+ -- 函数头 : 定义函数的名字和形式参数的名字、类型和个数，
+以及函数返回值的类型；
+ -- 函数体 : 定义函数的语句序列，即函数的功能部分的具体体
+现。
+
+   int f ( int x, float* y)   ......" 头 "
+   {
+                                  ...... f 的函数体部分
+   }                                                38
+有函数体部分的过 / 函称为实在过 / 函，而出现在其他过 / 函定义的
+
+参数部分的过 / 函称为形式过 / 函，因为它们只是起着说明参数的性
+质的作用，并没有实际的函数体部分，只有形实参结合时，才能获得
+真正的函数体。
+
+   C 语言的函数定义：
+   int f ( int x, float* y, int inc(int *a))   ......" 头 "
+   {
+                                  ...... f 的函数体部分
+   }
+                                                             39
+过程 / 函数标识符的内部表示
+
+Name TypePtr Kind   Level   off   Param   Class   Code   Size   Forward
+
+
+
+
+    其中各个域的含义如下：
+   Name 是过 / 函标识符的名字；
+   TypePtr 表示函数返回值类型的内部表示 ( 过程情形是 NULL)
+   Kind = routKind ；
+   Level 表示过 / 函的层数；
+   Off 只对形式过 / 函有效，表示形式过 / 函在所属过 / 函内存块中的偏移。形
+    式过 / 函在内存中占 2 个字节空间，用于存入口地址；
+                                                                40
+ 过程 / 函数标识符的内部表示 ( 续 3)
+
+Name TypePtr Kind   Level   off   Param   Class   Code   Size   Forward
+
+
+
+
+   其中各个域的含义如下：
+  Param 表示过 / 函的参数表指针，参数表的结构同符号表的结构相同，参数
+信息可以填入符号表，也可以填入单独的参数表当中；
+  Class= actual 表示实在过 / 函， Class = formal 表示形式过 / 函；
+   Code 只对实在过 / 函有效，表示过 / 函定义对应生成的目标代码的起始地
+址，当目标代码生成时回填得到，形式过 / 函的 code 为 NULL ；
+
+
+                                                                41
+ 过程 / 函数标识符的内部表示 ( 续 4)
+Name TypePtr Kind   Level   off   Parm   Class   Code   Size   Forward
+
+
+
+
+    其中各个域的含义如下：
+   Size 只对实在过 / 函有效，表示过 / 函所占 AR 内存区的大小，也要当目标
+ 代码生成以后回填得到；
+   Forward 属性只对实在过 / 函有效， Forward= true 表示过 / 函是超
+ 前声明 , Forward = false 表示过 / 函不是超前声明。
+
+
+
+                                                               42
+       例： C 语言的函数定义：
+       int f(int x,float* y, int inc(int a))             ......" 头 "
+       {
+        ......f 的函数体部分
+       }
+
+Name       TypePtr      Kind    Level off       Parm     Class    Code       Size     Forward
+
+ f         intPtr    routKind     L                      actual              XXX       false
+
+
+       x             varKind          intPtr              dir          L+1          off0
+       y             varKind                             indir         L+1      off0+1
+ inc        intPtr    routKind    L+1    off0
+                                         +2
+                                                         formal
+
+
+                                                         1        pointTy            realPtr
+
+           a         varKind      intPtr           dir                                43
+标示符内部表示                 Name        Kind        Typeptr            …
+
+(1) 常量标识符的内部表示
+              Name          constKind       Typeptr     Value
+
+ (2) 变量标识符的内部表示：
+Name    varKind TypePtr Access                  Level       Off           Value
+
+(3) 类型标识符的内部表示
+                     Name           typeKind   TypePtr
+
+
+(4) 过程 / 函数标识符的内部表示
+
+Name   routKind   TypePtr
+                            Level     off   Param   Class   Code       Size   Forward
+
+                                                                              44
+设有 C 语言类型声明：
+typedef struct {char name[15]; int no;float computer;} STUDENT;
+试写出类型 STUDENT 的内部表示，其中每个 int 、 char 类型数据各占 1 个内存单元， float 类型
+数据占 2 个内存单元。
+
+
+
+
+                                                         45
+设有 C 语言类型声明：
+typedef struct {char name[15]; int no;float computer;} STUDENT;
+typedef STUDENT Grade[300];
+试写出类型 Grade 的内部表示，其中每个 int 、 char 类型数据各占 1 个内存单元， float 类型数据占 2
+个内存单元。
+
+
+
+
+                                                         46
+

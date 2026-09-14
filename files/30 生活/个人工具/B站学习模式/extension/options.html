@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bilibili Study Mode 设置</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8fafc;
+        --panel: #ffffff;
+        --text: #111827;
+        --muted: #64748b;
+        --border: #d9dee8;
+        --accent: #0f766e;
+      }
+
+      * {
+        box-sizing: border-box;
+        letter-spacing: 0;
+      }
+
+      body {
+        margin: 0;
+        min-width: 620px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        width: min(920px, calc(100vw - 32px));
+        margin: 0 auto;
+        padding: 28px 0 34px;
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 26px;
+      }
+
+      p {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      section {
+        margin-top: 18px;
+        padding: 18px;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 17px;
+      }
+
+      label {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin: 9px 0;
+        color: var(--text);
+        font-size: 14px;
+      }
+
+      textarea {
+        width: 100%;
+        min-height: 138px;
+        resize: vertical;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 10px;
+        color: var(--text);
+        font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+
+      textarea:focus {
+        border-color: var(--accent);
+        outline: 3px solid rgba(15, 118, 110, 0.16);
+      }
+
+      .actions {
+        display: flex;
+        gap: 10px;
+        margin-top: 18px;
+      }
+
+      button {
+        height: 38px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 0 14px;
+        background: #ffffff;
+        color: var(--text);
+        cursor: pointer;
+        font-weight: 700;
+      }
+
+      button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+
+      .status {
+        min-height: 22px;
+        margin-top: 10px;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .hint {
+        margin: 8px 0 0;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Bilibili Study Mode 设置</h1>
+      <p>这里决定学习入口、搜索白名单，以及视频页是否隐藏评论和弹幕。</p>
+
+      <section>
+        <h2>拦截强度</h2>
+        <label><input id="strictKeywords" type="checkbox" /> 只允许白名单关键词搜索</label>
+        <label><input id="hideComments" type="checkbox" /> 隐藏评论区</label>
+        <label><input id="hideDanmaku" type="checkbox" /> 隐藏弹幕和弹幕输入栏</label>
+        <label><input id="hideHeaderNav" type="checkbox" /> 隐藏顶部频道导航</label>
+      </section>
+
+      <section>
+        <h2>关键词白名单</h2>
+        <textarea id="allowedTerms" spellcheck="false"></textarea>
+        <p class="hint">一行一个词。开启白名单后，搜索词必须包含其中至少一个词。</p>
+      </section>
+
+      <section>
+        <h2>学习入口</h2>
+        <textarea id="quickLinks" spellcheck="false"></textarea>
+        <p class="hint">一行一个入口，格式为“标题 | 查询词或完整 URL”。</p>
+      </section>
+
+      <div class="actions">
+        <button class="primary" id="save" type="button">保存</button>
+        <button id="reset" type="button">恢复默认</button>
+      </div>
+      <div class="status" id="status"></div>
+    </main>
+
+    <script src="defaults.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

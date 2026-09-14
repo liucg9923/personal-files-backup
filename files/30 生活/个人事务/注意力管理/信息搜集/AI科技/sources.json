@@ -1,0 +1,262 @@
+{
+  "system": {
+    "name": "AI 科技雷达",
+    "user_agent": "AI-tech-radar/1.0 (personal local research; no account data)",
+    "request_timeout_seconds": 30,
+    "lookback_days": 10,
+    "report_limit": 14,
+    "alert_display_limit": 6,
+    "weekly_display_limit": 8,
+    "secondary_display_min": 2,
+    "per_source_report_limit": 1,
+    "alert_threshold": 8,
+    "weekly_threshold": 4
+  },
+  "scoring": {
+    "groups": [
+      {
+        "label": "发布与可用性",
+        "weight": 4,
+        "scope": "title",
+        "terms": [
+          "general availability", "available now", "now available", "introducing", "announcing",
+          "launching", "launched", "released", "正式发布", "正式上线", "现已开放", "推出"
+        ]
+      },
+      {
+        "label": "直接行动窗口",
+        "weight": 5,
+        "scope": "all",
+        "terms": [
+          "pricing", "price cut", "price reduction", "price increase", "deprecated", "deprecation",
+          "retired", "discontinued", "open weights", "model weights available", "license change",
+          "new license", "security incident", "vulnerability", "zero-day", "export control",
+          "effective date", "full production", "production ramp", "supply shortage", "product recall",
+          "定价", "降价", "涨价", "弃用", "停用", "开放权重", "许可证变更", "安全事件",
+          "漏洞", "零日", "出口管制", "生效日期", "全面量产", "产能爬坡", "供应短缺", "召回"
+        ]
+      },
+      {
+        "label": "算力与成本",
+        "weight": 3,
+        "scope": "title",
+        "terms": [
+          "inference", "gpu", "hbm", "datacenter", "data center", "cluster",
+          "accelerator", "chip", "semiconductor", "throughput", "latency", "quantization",
+          "compute", "token cost", "算力", "显存", "内存", "推理", "芯片", "数据中心",
+          "集群", "量化", "吞吐", "延迟", "成本"
+        ]
+      },
+      {
+        "label": "能力证据",
+        "weight": 2,
+        "scope": "title",
+        "terms": [
+          "model", "gpt", "claude", "gemini", "llama", "deepseek", "benchmark", "evaluation",
+          "evals", "reasoning", "agent", "coding", "multimodal", "context window", "long-horizon",
+          "robotics", "模型", "基准", "评测", "推理能力", "智能体", "编程", "多模态", "上下文",
+          "长任务", "机器人"
+        ]
+      },
+      {
+        "label": "规则与风险",
+        "weight": 3,
+        "scope": "all",
+        "terms": [
+          "regulation", "regulatory", "law", "policy", "export control", "security",
+          "vulnerability", "incident", "license", "licensing", "copyright", "safety framework",
+          "监管", "法规", "法律", "政策", "出口管制", "安全事件", "漏洞", "许可证", "版权", "安全框架"
+        ]
+      },
+      {
+        "label": "产业状态",
+        "weight": 4,
+        "scope": "title",
+        "terms": [
+          "earnings", "revenue", "guidance", "capex", "capital expenditure", "production",
+          "shipment", "backlog", "supply", "demand", "inventory", "产能", "出货", "订单",
+          "供应", "需求", "库存", "营收", "资本开支"
+        ]
+      },
+      {
+        "label": "开放与竞争",
+        "weight": 2,
+        "scope": "title",
+        "terms": [
+          "open source", "open-source", "open model", "state of the art", "sota", "frontier model",
+          "开源", "开放模型", "前沿模型", "最先进"
+        ]
+      }
+    ],
+    "negative_terms": [
+      "partnership", "joins", "appointment", "grant", "event", "webinar", "podcast", "award",
+      "for teachers", "community meetup", "case study", "using chatgpt", "used codex", "publishers",
+      "pc games", "best ceo", "university ai center", "合作", "加入", "任命", "资助", "活动",
+      "网络研讨会", "播客", "奖项", "客户案例", "游戏", "大学中心"
+    ],
+    "negative_weight": 3
+  },
+  "sources": [
+    {
+      "id": "openai_news",
+      "name": "OpenAI News",
+      "kind": "feed",
+      "url": "https://openai.com/news/rss.xml",
+      "home_url": "https://openai.com/news/",
+      "level": "L1",
+      "track": "前沿模型与产品",
+      "base_score": 2,
+      "stale_after_days": 14,
+      "max_items": 40,
+      "enabled": true
+    },
+    {
+      "id": "anthropic_news",
+      "name": "Anthropic Newsroom",
+      "kind": "sitemap",
+      "url": "https://www.anthropic.com/sitemap.xml",
+      "home_url": "https://www.anthropic.com/news",
+      "include_regex": "^https://www\\.anthropic\\.com/news/",
+      "level": "L1",
+      "track": "前沿模型与安全",
+      "base_score": 2,
+      "stale_after_days": 30,
+      "max_items": 24,
+      "enabled": true
+    },
+    {
+      "id": "deepmind_news",
+      "name": "Google DeepMind News",
+      "kind": "feed",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "home_url": "https://deepmind.google/blog/",
+      "level": "L1",
+      "track": "前沿模型与研究",
+      "base_score": 2,
+      "stale_after_days": 30,
+      "max_items": 40,
+      "enabled": true
+    },
+    {
+      "id": "meta_engineering",
+      "name": "Meta Engineering",
+      "kind": "feed",
+      "url": "https://engineering.fb.com/feed/",
+      "home_url": "https://engineering.fb.com/",
+      "level": "L1",
+      "track": "AI 基础设施",
+      "base_score": 2,
+      "stale_after_days": 45,
+      "max_items": 24,
+      "enabled": true
+    },
+    {
+      "id": "huggingface_blog",
+      "name": "Hugging Face Blog",
+      "kind": "feed",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "home_url": "https://huggingface.co/blog",
+      "level": "L1",
+      "track": "开放模型与工具链",
+      "base_score": 2,
+      "stale_after_days": 14,
+      "max_items": 50,
+      "enabled": true
+    },
+    {
+      "id": "nvidia_blog",
+      "name": "NVIDIA Blog",
+      "kind": "feed",
+      "url": "https://blogs.nvidia.com/feed/",
+      "home_url": "https://blogs.nvidia.com/",
+      "level": "L1",
+      "track": "算力与供给",
+      "base_score": 2,
+      "stale_after_days": 30,
+      "max_items": 24,
+      "enabled": true
+    },
+    {
+      "id": "arxiv_cs_ai",
+      "name": "arXiv cs.AI",
+      "kind": "feed",
+      "url": "https://rss.arxiv.org/rss/cs.AI",
+      "home_url": "https://arxiv.org/list/cs.AI/recent",
+      "level": "L1",
+      "track": "原始研究",
+      "base_score": 1,
+      "score_cap": 6,
+      "stale_after_days": 7,
+      "max_items": 120,
+      "enabled": true
+    },
+    {
+      "id": "import_ai",
+      "name": "Import AI",
+      "kind": "feed",
+      "url": "https://importai.substack.com/feed",
+      "home_url": "https://importai.substack.com/about",
+      "level": "L2",
+      "track": "研究与社会解释",
+      "base_score": 4,
+      "score_cap": 7,
+      "stale_after_days": 21,
+      "max_items": 20,
+      "enabled": true
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects",
+      "kind": "feed",
+      "url": "https://www.interconnects.ai/feed",
+      "home_url": "https://www.interconnects.ai/about",
+      "level": "L2",
+      "track": "前沿与开放模型解释",
+      "base_score": 4,
+      "score_cap": 7,
+      "stale_after_days": 21,
+      "max_items": 20,
+      "enabled": true
+    },
+    {
+      "id": "understanding_ai",
+      "name": "Understanding AI",
+      "kind": "feed",
+      "url": "https://www.understandingai.org/feed",
+      "home_url": "https://www.understandingai.org/about",
+      "level": "L2",
+      "track": "技术、政策与社会解释",
+      "base_score": 4,
+      "score_cap": 7,
+      "stale_after_days": 30,
+      "max_items": 20,
+      "enabled": true
+    },
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "kind": "feed",
+      "url": "https://semianalysis.com/feed/",
+      "home_url": "https://semianalysis.com/about/",
+      "level": "L2",
+      "track": "算力与供应链解释",
+      "base_score": 1,
+      "score_cap": 9,
+      "stale_after_days": 45,
+      "max_items": 15,
+      "enabled": false
+    },
+    {
+      "id": "vllm_releases",
+      "name": "vLLM Releases",
+      "kind": "feed",
+      "url": "https://github.com/vllm-project/vllm/releases.atom",
+      "home_url": "https://github.com/vllm-project/vllm/releases",
+      "level": "L1",
+      "track": "推理工具链",
+      "base_score": 2,
+      "max_items": 15,
+      "enabled": false
+    }
+  ]
+}

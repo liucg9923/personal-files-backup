@@ -1,0 +1,30 @@
+[
+  {
+    "file": "Meta-LLM-Compiler-2024.pdf",
+    "url": "https://arxiv.org/pdf/2407.02524v1",
+    "bytes": 1524275,
+    "sha256": "1ba375d7b8eadb699d957ab3bd2f1e2152a1d3cf03e25d95d33e0ae3cda08b14",
+    "downloaded": true
+  },
+  {
+    "file": "WhiteFox-2024.pdf",
+    "url": "https://arxiv.org/pdf/2310.15991v2",
+    "bytes": 3386171,
+    "sha256": "fee9ec094b09818238d4194a3a5ca98d0fefd9ae0cfd40307bb958fe37dafb97",
+    "downloaded": true
+  },
+  {
+    "file": "Alive2-PLDI2021.pdf",
+    "url": "https://users.cs.utah.edu/~regehr/alive2-pldi21.pdf",
+    "bytes": 669020,
+    "sha256": "98d2dc6471f1356ea7285eb23f581e28701e41654d32632a01d1ca8c04f38b09",
+    "downloaded": true
+  },
+  {
+    "file": "Ansor-OSDI2020.pdf",
+    "url": "https://www.usenix.org/system/files/osdi20-zheng.pdf",
+    "bytes": 1300727,
+    "sha256": "73ef4169ed3856f016195bc28a7819e7040274e0af8fb90df2e92a964ea04232",
+    "downloaded": true
+  }
+]

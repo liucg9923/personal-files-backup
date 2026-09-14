@@ -1,0 +1,22 @@
+! Bilibili Study Mode fallback filters for uBlock Origin.
+! Use these only as a backup if you prefer uBlock instead of the local extension.
+www.bilibili.com##.bili-feed4
+www.bilibili.com##.recommended-container
+www.bilibili.com###reco_list
+www.bilibili.com##.recommend-list-v1
+www.bilibili.com##.recommend-list
+www.bilibili.com##.video-page-card-small
+www.bilibili.com##.video-card-ad-small
+www.bilibili.com###comment
+www.bilibili.com##.bili-comment
+www.bilibili.com##.reply-warp
+www.bilibili.com##.reply-container
+www.bilibili.com##.bpx-player-dm-wrap
+www.bilibili.com##.bpx-player-row-dm-wrap
+www.bilibili.com##.bilibili-player-video-danmaku
+www.bilibili.com##.bilibili-player-video-sendbar
+search.bilibili.com##.search-panel
+search.bilibili.com##.search-history
+search.bilibili.com##.hot-search
+search.bilibili.com##.trending
+search.bilibili.com##.suggest-wrap

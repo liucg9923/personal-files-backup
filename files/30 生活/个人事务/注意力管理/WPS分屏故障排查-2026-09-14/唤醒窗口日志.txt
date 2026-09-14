@@ -1,0 +1,404 @@
+Timestamp               Ty Process[PID:TID]
+2026-09-14 02:49:02.974 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:02.974 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 717 -> 718
+2026-09-14 02:49:02.976 Df WindowServer[408:11f4] [com.apple.SkyLight:display] [ Display:Hotplug    ] Deferring hotplug processing; display reconfig in progress
+2026-09-14 02:49:02.982 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDidWake
+2026-09-14 02:49:02.982 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000002: Mode 31, (0 x 0) [1920 x 1080], Depth 32 BPP, active
+2026-09-14 02:49:02.982 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000003: Mode 27, (-800 x -100) [800 x 1280], Depth 32 BPP, active
+2026-09-14 02:49:02.982 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000001: Mode 30, (-1312 x 0) [1312 x 848], Depth 32 BPP, inactive
+2026-09-14 02:49:02.986 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:02.986 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 721 -> 719
+2026-09-14 02:49:02.986 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayWillReconfigure
+2026-09-14 02:49:02.986 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:02.986 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 721 -> 720
+2026-09-14 02:49:02.988 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] Full screen content controller: display characteristics have changed, windowFrame={{0, 0}, {1153, 1080}}.
+2026-09-14 02:49:02.988 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:02.988 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 721 -> 721
+2026-09-14 02:49:02.988 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayUpdateInternalState
+2026-09-14 02:49:02.989 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) displaySetChanges=1
+2026-09-14 02:49:02.989 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=261
+2026-09-14 02:49:02.989 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:02.990 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDidReconfigure2
+2026-09-14 02:49:02.990 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:02.990 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:02.990 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:02.990 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:03.006 Df WindowServer[408:11f4] [com.apple.SkyLight:display] [ Display:Hotplug    ] Deferring hotplug processing; display reconfig in progress
+2026-09-14 02:49:03.028 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayReconfigureHappened
+2026-09-14 02:49:03.028 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:03.028 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:03.028 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:03.028 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:03.028 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:03.028 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 721 -> 722
+2026-09-14 02:49:03.070 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) displaySetChanges=9
+2026-09-14 02:49:03.070 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=269
+2026-09-14 02:49:03.070 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:03.076 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:03.076 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 723 -> 723
+2026-09-14 02:49:03.076 I  wpsoffice[17933:7e58d] [com.apple.runningboard:assertion] Acquiring assertion: <RBSAssertionDescriptor| "AppNap adapter assertion" ID:(null) target:17933>
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:03.092 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:03.094 A  wpsoffice[17933:7e58d] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-09-14 02:49:03.094 A  wpsoffice[17933:7e58d] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-09-14 02:49:03.095 I  wpsoffice[17933:7e58d] [com.apple.runningboard:assertion] Acquiring assertion: <RBSAssertionDescriptor| "AppNap adapter assertion" ID:(null) target:17933>
+2026-09-14 02:49:05.051 A  wpsoffice[17933:7e58d] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-09-14 02:49:05.053 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] CopyData('AppleKeyboardLayoutOverridePasteboard' (<CFUUID 0x97df87f60> 4103A1F2-4C3A-4A2D-B216-C84F3CC063E0) gen: -1 item: 1264739405 flavor: 'AppleKeyboardLayoutOverrideFlavor')
+2026-09-14 02:49:05.053 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:cache] Rebuilding cache for 'AppleKeyboardLayoutOverridePasteboard' (<CFUUID 0x97df87f60> 4103A1F2-4C3A-4A2D-B216-C84F3CC063E0)
+2026-09-14 02:49:05.053 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:general] Will request data from daemon
+2026-09-14 02:49:05.054 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] (not-in-cache) - result: 0 generation: 1352 data (250 bytes) flags: 0
+2026-09-14 02:49:05.059 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] CopyData('AppleKeyboardLayoutOverridePasteboard' (<CFUUID 0x97df87f60> 4103A1F2-4C3A-4A2D-B216-C84F3CC063E0) gen: -1 item: 1264739405 flavor: 'AppleKeyboardLayoutOverrideFlavor')
+2026-09-14 02:49:05.059 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] (cache) - result: 0 generation: 1352 data (250 bytes) flags: 0
+2026-09-14 02:49:05.582 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.582 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 723 -> 724
+2026-09-14 02:49:05.590 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayWillReconfigure
+2026-09-14 02:49:05.590 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.590 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 728 -> 725
+2026-09-14 02:49:05.590 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.590 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 728 -> 726
+2026-09-14 02:49:05.703 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] Set a breakpoint at SLSLogBreak to catch errors/faults as they are logged.
+2026-09-14 02:49:05.703 E  wpsoffice[17933:7e58d] [com.apple.SkyLight:default] invalid display identifier <private>
+2026-09-14 02:49:05.703 E  wpsoffice[17933:7e58d] [com.apple.SkyLight:default] invalid display identifier <private>
+2026-09-14 02:49:05.704 E  wpsoffice[17933:7e58d] [com.apple.SkyLight:default] invalid display identifier <private>
+2026-09-14 02:49:05.704 E  wpsoffice[17933:7e58d] [com.apple.SkyLight:default] invalid display identifier <private>
+2026-09-14 02:49:05.704 E  wpsoffice[17933:7e58d] [com.apple.SkyLight:default] invalid display identifier <private>
+2026-09-14 02:49:05.707 E  wpsoffice[17933:7e58d] [com.apple.SkyLight:default] invalid display identifier <private>
+2026-09-14 02:49:05.707 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] Full screen content controller: display characteristics have changed, windowFrame={{0, -520}, {1537, 1600}}.
+2026-09-14 02:49:05.707 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.707 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.707 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.707 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 728 -> 727
+2026-09-14 02:49:05.707 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.707 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 728 -> 728
+2026-09-14 02:49:05.707 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.707 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 728 -> 728
+2026-09-14 02:49:05.714 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000003: Mode 55, (0 x 0) [2560 x 1600], Depth 32 BPP, active
+2026-09-14 02:49:05.714 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000001: Mode 30, (-1312 x 0) [1312 x 848], Depth 32 BPP, inactive
+2026-09-14 02:49:05.714 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000002: Mode 0, (0 x 0) [1 x 1], Depth 32 BPP, inactive
+2026-09-14 02:49:05.714 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayUpdateInternalState
+2026-09-14 02:49:05.714 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayHardwareChanged
+2026-09-14 02:49:05.715 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) displaySetChanges=3
+2026-09-14 02:49:05.715 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=3f5
+2026-09-14 02:49:05.719 I  wpsoffice[17933:7e58d] [com.apple.runningboard:assertion] Acquiring assertion: <RBSAssertionDescriptor| "AppNap adapter assertion" ID:(null) target:17933>
+2026-09-14 02:49:05.721 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] Full screen content controller: display characteristics have changed, windowFrame={{0, 0}, {1537, 1600}}.
+2026-09-14 02:49:05.722 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 729
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 730
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 731
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 732
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 733
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 734
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 735
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 736
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 737
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 738
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 739
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 740
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 741
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 742
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 743
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 744
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 745
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 746
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 747
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 748
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 749
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 750
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 751
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 752
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 753
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 754
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 755
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 756
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 757
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 758
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 759
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 760
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 761
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 762
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 763
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 764
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 765
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 766
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 767
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 768
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 769
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 770
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 771
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 772
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 773
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 774
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 775
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 776
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 777
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 778
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 779
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 780
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 781
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 782
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 783
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 784
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 785
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 786
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 787
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 788
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 789
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 790
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 791
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 792
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 793
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDidReconfigure2
+2026-09-14 02:49:05.768 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.768 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.768 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 794
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 795
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 796
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 797
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 798
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 799
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.768 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 800
+2026-09-14 02:49:05.768 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] window <NSMenuBarReplicantWindow: 0x97b5fef80> windowNumber=dbb finishing close
+2026-09-14 02:49:05.769 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] window <NSMenuBarReplicantWindow: 0x97b5ff480> windowNumber=dbc finishing close
+2026-09-14 02:49:05.769 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] window <NSMenuBarReplicantWindow: 0x97b5ff980> windowNumber=dbd finishing close
+2026-09-14 02:49:05.769 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] window <NSMenuBarReplicantWindow: 0x97b600000> windowNumber=dbe finishing close
+2026-09-14 02:49:05.782 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (9b213cf7 -> 0) for window dbe
+2026-09-14 02:49:05.783 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (c321eaf0 -> 0) for window dbd
+2026-09-14 02:49:05.783 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (302a9a83 -> 0) for window dbc
+2026-09-14 02:49:05.783 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (7d800838 -> 0) for window dbb
+2026-09-14 02:49:05.783 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.783 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 800 -> 801
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 805 -> 802
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 805 -> 803
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 805 -> 804
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.785 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 805 -> 805
+2026-09-14 02:49:05.799 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] parent <QNSWindow_kso_qt: 0x97c442d00> windowNumber=cf9 remove <NSToolbarFullScreenWindow: 0x977cb3200> windowNumber=da3 from group
+2026-09-14 02:49:05.800 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: da3 op: 0 relative: 0 related: 0
+2026-09-14 02:49:05.801 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (0 -> 136bc60f) for window 13bf
+2026-09-14 02:49:05.801 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: 13bf op: 1 relative: cf9 related: 0
+2026-09-14 02:49:05.801 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Intelligence] starting collection observation
+2026-09-14 02:49:05.801 Df wpsoffice[17933:addc3] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-09-14 02:49:05.801 Df wpsoffice[17933:addc3] [com.apple.xpc:session] [0x980599040] Session created.
+2026-09-14 02:49:05.801 Df wpsoffice[17933:addc3] [com.apple.xpc:session] [0x980599040] Session created from connection [0x97ee74c80]
+2026-09-14 02:49:05.801 Df wpsoffice[17933:addc3] [com.apple.xpc:connection] [0x97ee74c80] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-09-14 02:49:05.801 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: cf9 op: 0 relative: 0 related: 0
+2026-09-14 02:49:05.802 Df wpsoffice[17933:addc3] [com.apple.xpc:session] [0x980599040] Session activated
+2026-09-14 02:49:05.802 Df wpsoffice[17933:addc6] [com.apple.UIIntelligenceSupport:xpc] Connection established with agent PID: 994
+2026-09-14 02:49:05.804 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] window <NSToolbarFullScreenWindow: 0x977cb3200> windowNumber=da3 finishing close
+2026-09-14 02:49:05.804 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: da3 op: 0 relative: 0 related: 0
+2026-09-14 02:49:05.804 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] window <_NSFullScreenTileDividerWindow: 0x97b612080> windowNumber=1089 finishing close
+2026-09-14 02:49:05.804 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: 1089 op: 0 relative: 0 related: 0
+2026-09-14 02:49:05.847 A  wpsoffice[17933:addc6] (RunningBoardServices) didChangeInheritances
+2026-09-14 02:49:05.900 A  wpsoffice[17933:addc3] (RunningBoardServices) didChangeInheritances
+2026-09-14 02:49:05.902 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.902 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.904 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.904 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 805 -> 806
+2026-09-14 02:49:05.905 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayReconfigureHappened
+2026-09-14 02:49:05.905 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.905 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.905 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:05.905 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.905 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 808 -> 807
+2026-09-14 02:49:05.905 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) displaySetChanges=9
+2026-09-14 02:49:05.905 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=269
+2026-09-14 02:49:05.905 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:05.906 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:05.906 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 808 -> 808
+2026-09-14 02:49:05.937 I  wpsoffice[17933:7e58d] [com.apple.runningboard:assertion] Acquiring assertion: <RBSAssertionDescriptor| "AppNap adapter assertion" ID:(null) target:17933>
+2026-09-14 02:49:05.938 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (e186c076 -> 0) for window 1089
+2026-09-14 02:49:05.938 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (d95047f4 -> 0) for window da3
+2026-09-14 02:49:05.944 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: cf9 op: -1 relative: 13bf related: 0
+2026-09-14 02:49:05.944 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] order window: 13bf op: 0 relative: 0 related: 0
+2026-09-14 02:49:05.944 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Intelligence] stopping collection observation
+2026-09-14 02:49:05.944 Df wpsoffice[17933:addc6] [com.apple.xpc:connection] [0x97ee74c80] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-09-14 02:49:05.944 Df wpsoffice[17933:addc6] [com.apple.xpc:session] [0x980599040] Session canceled.
+2026-09-14 02:49:05.944 Df wpsoffice[17933:addc7] [com.apple.UIIntelligenceSupport:xpc] agent connection cancelled (details: Session manually canceled)
+2026-09-14 02:49:05.944 Df wpsoffice[17933:addc7] [com.apple.xpc:session] [0x980599040] Disposing of session
+2026-09-14 02:49:05.955 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) presentation
+2026-09-14 02:49:05.955 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=85
+2026-09-14 02:49:05.955 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:05.956 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (136bc60f -> 0) for window 13bf
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:05.964 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:05.999 A  wpsoffice[17933:addc1] (RunningBoardServices) didChangeInheritances
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:06.116 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:06.117 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:06.117 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:06.117 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:06.117 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:06.300 I  wpsoffice[17933:addc2] [com.apple.AppKit:WindowTab] Indexing 1 items
+2026-09-14 02:49:06.300 A  wpsoffice[17933:addc2] (CoreSpotlight) end-index-batch
+2026-09-14 02:49:06.301 A  wpsoffice[17933:addc2] (CoreSpotlight) index-items
+2026-09-14 02:49:06.301 Df wpsoffice[17933:addc7] [com.apple.corespotlight:index] CSInlineDonation:<private>: Skipping donation (feature flag disabled)
+2026-09-14 02:49:09.024 Df WindowServer[408:aa643] [com.apple.GameController.HID:Xbox360] [0x10000145a] isIdle for 59057.02 seconds - will disconnect if permitted
+2026-09-14 02:49:09.152 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:09.152 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 808 -> 809
+2026-09-14 02:49:09.163 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:09.163 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 810 -> 810
+2026-09-14 02:49:10.702 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.702 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 810 -> 811
+2026-09-14 02:49:10.713 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayWillReconfigure
+2026-09-14 02:49:10.713 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.713 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 815 -> 812
+2026-09-14 02:49:10.713 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.713 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 815 -> 813
+2026-09-14 02:49:10.713 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.713 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 815 -> 814
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 815 -> 815
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 815 -> 815
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayUpdateInternalState
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000002: Mode 31, (0 x 0) [1920 x 1080], Depth 32 BPP, active
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000003: Mode 27, (-800 x -100) [800 x 1280], Depth 32 BPP, active
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] updateAllDisplayInfoAsNeeded, 666: Display 0x00000001: Mode 30, (-1312 x 0) [1312 x 848], Depth 32 BPP, inactive
+2026-09-14 02:49:10.722 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayHardwareChanged
+2026-09-14 02:49:10.725 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) displaySetChanges=3
+2026-09-14 02:49:10.725 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=3f5
+2026-09-14 02:49:10.773 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:10.777 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDidReconfigure2
+2026-09-14 02:49:10.777 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.777 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.777 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.777 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.777 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.777 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.782 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (0 -> 6d13f79a) for window 13f4
+2026-09-14 02:49:10.782 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (0 -> 269cade3) for window 13f3
+2026-09-14 02:49:10.782 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (0 -> 76e22e6) for window 13f2
+2026-09-14 02:49:10.782 I  wpsoffice[17933:7e58d] [com.apple.AppKit:Window] context (0 -> c12b0b84) for window 13f1
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemCount('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1)
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 count: 1
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:entry] GetItemAtIndex('Apple CFPasteboard general' (<CFUUID 0x97d8ca300> 1E47DC20-1801-45DC-B7FD-DDDA2F38A523) gen: -1 idx: 1)
+2026-09-14 02:49:10.834 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:exit] result: 0 gen: 35 item: 1
+2026-09-14 02:49:10.954 Df WindowServer[408:11f4] [com.apple.SkyLight:default] Timed out 0.250 second wait for reply from "<private>" for synchronous notification type 115 (kCGSDisplayDidReconfigure2) (CID 0x116d9b, PID 3593)
+2026-09-14 02:49:10.968 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayReconfigureHappened
+2026-09-14 02:49:10.968 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.968 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.968 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.968 I  wpsoffice[17933:7e58d] [com.apple.HIToolbox:MBDisplays] <private>
+2026-09-14 02:49:10.968 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:10.968 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 815 -> 816
+2026-09-14 02:49:11.014 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) displaySetChanges=9
+2026-09-14 02:49:11.014 Df wpsoffice[17933:7e58d] [com.apple.AppKit:Screen] NSApplication._react(to:) reactions=269
+2026-09-14 02:49:11.014 Df wpsoffice[17933:7e58d] (kprometheus) receiveScreenChange: NSApplicationDidChangeScreenParametersNotification
+2026-09-14 02:49:11.016 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:11.016 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 818 -> 817
+2026-09-14 02:49:11.016 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: got notification kCGSDisplayDisplaySystemStateChanged
+2026-09-14 02:49:11.016 Df wpsoffice[17933:7e58d] [com.apple.SkyLight:default] [17933] CGSDisplayNotifyProc: display system state seed 818 -> 818
+2026-09-14 02:49:11.047 I  wpsoffice[17933:7e58d] [com.apple.CFPasteboard:general] Over-logging detected. Throttling logs for the rest of this generation.
+2026-09-14 02:49:11.377 E  wpsoffice[17933:addc1] [com.apple.coreanimation:Render] fence tx observer ad9f timed out after 0.600000

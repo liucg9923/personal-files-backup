@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.bilibili.com/?bsm=home"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://www\\.bilibili\\.com/?$",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.bilibili.com/?bsm=popular"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://www\\.bilibili\\.com/v/popular.*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.bilibili.com/?bsm=ranking"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://www\\.bilibili\\.com/ranking.*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.bilibili.com/?bsm=dynamic"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://t\\.bilibili\\.com/.*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.bilibili.com/?bsm=live"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://live\\.bilibili\\.com/.*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.bilibili.com/?bsm=entertainment"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://www\\.bilibili\\.com/(anime|bangumi|movie|tv|guochuang|variety|documentary|cinema|manga).*",
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]

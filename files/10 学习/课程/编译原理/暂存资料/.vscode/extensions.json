@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-vscode.cpptools",
+    "llvm-vs-code-extensions.vscode-clangd",
+    "mike-lischke.vscode-antlr4",
+    "tintinweb.graphviz-interactive-preview",
+    "ms-vscode.cmake-tools",
+    "ms-vscode.makefile-tools",
+    "tomoki1207.pdf",
+    "yzhang.markdown-all-in-one"
+  ]
+}

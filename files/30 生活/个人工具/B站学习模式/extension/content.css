@@ -1,0 +1,478 @@
+:root.bsm-active {
+  --bsm-bg: #0f172a;
+  --bsm-panel: #ffffff;
+  --bsm-text: #111827;
+  --bsm-muted: #5b6472;
+  --bsm-border: #d9dee8;
+  --bsm-accent: #0f766e;
+  --bsm-accent-2: #2563eb;
+  --bsm-warn: #b45309;
+}
+
+:root.bsm-active *,
+:root.bsm-active *::before,
+:root.bsm-active *::after {
+  letter-spacing: 0 !important;
+}
+
+:root.bsm-home body {
+  min-height: 100vh !important;
+}
+
+:root.bsm-gate-page body {
+  margin: 0 !important;
+  min-height: 100vh !important;
+  background:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.72)),
+    radial-gradient(circle at 20% 0%, rgba(20, 184, 166, 0.2), transparent 30%),
+    #0f172a !important;
+  color: var(--bsm-text) !important;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+.bsm-gate {
+  box-sizing: border-box !important;
+  width: min(920px, calc(100vw - 32px)) !important;
+  margin: 0 auto !important;
+  padding: 56px 0 40px !important;
+}
+
+.bsm-gate__brand {
+  color: #ccfbf1 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  margin-bottom: 14px !important;
+}
+
+.bsm-gate h1 {
+  color: #ffffff !important;
+  font-size: clamp(32px, 6vw, 56px) !important;
+  line-height: 1.08 !important;
+  margin: 0 0 14px !important;
+  font-weight: 800 !important;
+}
+
+.bsm-gate__sub {
+  color: #cbd5e1 !important;
+  font-size: 17px !important;
+  line-height: 1.7 !important;
+  margin: 0 0 28px !important;
+  max-width: 760px !important;
+}
+
+.bsm-gate__panel {
+  box-sizing: border-box !important;
+  background: var(--bsm-panel) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.22) !important;
+  padding: 22px !important;
+}
+
+.bsm-search-form {
+  display: grid !important;
+  grid-template-columns: 1fr auto !important;
+  gap: 10px !important;
+  margin-bottom: 18px !important;
+}
+
+.bsm-search-form input {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 44px !important;
+  border: 1px solid var(--bsm-border) !important;
+  border-radius: 6px !important;
+  padding: 0 12px !important;
+  color: var(--bsm-text) !important;
+  font-size: 16px !important;
+  outline: none !important;
+}
+
+.bsm-search-form input:focus {
+  border-color: var(--bsm-accent) !important;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18) !important;
+}
+
+.bsm-button,
+.bsm-chip,
+.bsm-settings {
+  appearance: none !important;
+  border: 1px solid transparent !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  font: inherit !important;
+  text-decoration: none !important;
+}
+
+.bsm-button {
+  height: 44px !important;
+  padding: 0 18px !important;
+  background: var(--bsm-accent) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+}
+
+.bsm-link-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)) !important;
+  gap: 10px !important;
+  margin: 16px 0 !important;
+}
+
+.bsm-chip {
+  display: flex !important;
+  min-height: 42px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 9px 12px !important;
+  background: #f8fafc !important;
+  border-color: var(--bsm-border) !important;
+  color: #0f172a !important;
+  font-size: 14px !important;
+  font-weight: 650 !important;
+  text-align: center !important;
+}
+
+.bsm-chip:hover {
+  border-color: #94a3b8 !important;
+  background: #eef6ff !important;
+}
+
+.bsm-gate__hint {
+  margin: 14px 0 0 !important;
+  color: var(--bsm-muted) !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+
+.bsm-warning {
+  display: none !important;
+  margin: 0 0 14px !important;
+  padding: 10px 12px !important;
+  border: 1px solid #f59e0b !important;
+  border-radius: 6px !important;
+  background: #fffbeb !important;
+  color: var(--bsm-warn) !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+.bsm-warning.is-visible {
+  display: block !important;
+}
+
+.bsm-settings {
+  margin-top: 10px !important;
+  padding: 8px 10px !important;
+  background: transparent !important;
+  border-color: var(--bsm-border) !important;
+  color: var(--bsm-muted) !important;
+  font-size: 13px !important;
+}
+
+.bsm-settings-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  padding: 18px !important;
+  background: rgba(15, 23, 42, 0.68) !important;
+}
+
+.bsm-settings-dialog {
+  box-sizing: border-box !important;
+  width: min(760px, calc(100vw - 28px)) !important;
+  max-height: calc(100vh - 36px) !important;
+  overflow: auto !important;
+  padding: 18px !important;
+  background: #ffffff !important;
+  border: 1px solid var(--bsm-border) !important;
+  border-radius: 8px !important;
+  color: var(--bsm-text) !important;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.3) !important;
+}
+
+.bsm-settings-dialog__head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin-bottom: 10px !important;
+}
+
+.bsm-settings-dialog h2 {
+  margin: 0 !important;
+  color: var(--bsm-text) !important;
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+}
+
+.bsm-settings-dialog__head button {
+  appearance: none !important;
+  width: 32px !important;
+  height: 32px !important;
+  border: 1px solid var(--bsm-border) !important;
+  border-radius: 6px !important;
+  background: #ffffff !important;
+  color: var(--bsm-muted) !important;
+  cursor: pointer !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+.bsm-check {
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  margin: 8px 0 !important;
+  color: var(--bsm-text) !important;
+  font-size: 14px !important;
+}
+
+.bsm-check input {
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 !important;
+}
+
+.bsm-field {
+  display: block !important;
+  margin: 14px 0 0 !important;
+}
+
+.bsm-field span {
+  display: block !important;
+  margin-bottom: 6px !important;
+  color: var(--bsm-text) !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.bsm-field textarea {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 128px !important;
+  resize: vertical !important;
+  border: 1px solid var(--bsm-border) !important;
+  border-radius: 6px !important;
+  padding: 10px !important;
+  color: var(--bsm-text) !important;
+  background: #ffffff !important;
+  font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  outline: none !important;
+}
+
+.bsm-field textarea:focus {
+  border-color: var(--bsm-accent) !important;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16) !important;
+}
+
+.bsm-settings-dialog__actions {
+  display: flex !important;
+  gap: 10px !important;
+  align-items: center !important;
+  margin-top: 14px !important;
+}
+
+.bsm-toolbar {
+  position: fixed !important;
+  right: 14px !important;
+  bottom: 14px !important;
+  z-index: 2147483647 !important;
+  display: grid !important;
+  grid-template-columns: auto auto auto !important;
+  align-items: center !important;
+  gap: 8px !important;
+  box-sizing: border-box !important;
+  max-width: calc(100vw - 28px) !important;
+  padding: 8px !important;
+  background: rgba(15, 23, 42, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 8px !important;
+  color: #ffffff !important;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.28) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+.bsm-toolbar.is-collapsed {
+  grid-template-columns: auto !important;
+  padding: 6px !important;
+}
+
+.bsm-toolbar.is-collapsed .bsm-toolbar__label,
+.bsm-toolbar.is-collapsed form {
+  display: none !important;
+}
+
+.bsm-toolbar__label {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #ccfbf1 !important;
+  white-space: nowrap !important;
+}
+
+.bsm-toolbar form {
+  display: flex !important;
+  gap: 6px !important;
+  align-items: center !important;
+}
+
+.bsm-toolbar input {
+  box-sizing: border-box !important;
+  width: min(240px, 46vw) !important;
+  height: 32px !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  border-radius: 5px !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  color: #111827 !important;
+  padding: 0 8px !important;
+  font-size: 13px !important;
+}
+
+.bsm-toolbar button {
+  appearance: none !important;
+  min-width: 32px !important;
+  height: 32px !important;
+  border: 0 !important;
+  border-radius: 5px !important;
+  background: #14b8a6 !important;
+  color: #ffffff !important;
+  cursor: pointer !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+
+.bsm-toolbar__toggle {
+  background: #2563eb !important;
+}
+
+.bsm-toolbar.is-collapsed .bsm-toolbar__toggle {
+  width: 36px !important;
+  min-width: 36px !important;
+}
+
+:root.bsm-hide-header-nav .bili-header__channel,
+:root.bsm-hide-header-nav .channel-menu,
+:root.bsm-hide-header-nav .header-channel,
+:root.bsm-hide-header-nav .international-header .primary-menu,
+:root.bsm-hide-header-nav .mini-header__content .left-entry,
+:root.bsm-hide-header-nav .bili-header .left-entry {
+  display: none !important;
+}
+
+:root.bsm-watch #reco_list,
+:root.bsm-watch .recommend-list-v1,
+:root.bsm-watch .recommend-list,
+:root.bsm-watch .video-page-card-small,
+:root.bsm-watch .video-card-ad-small,
+:root.bsm-watch .ad-report,
+:root.bsm-watch .pop-live-small-mode,
+:root.bsm-watch .slide-ad-exp,
+:root.bsm-watch .activity-m-v1,
+:root.bsm-watch .video-page-special-card-small,
+:root.bsm-watch .right-container .rec-list,
+:root.bsm-watch .right-container .rank-list,
+:root.bsm-watch .right-container .live-card,
+:root.bsm-watch .right-container .ad-floor-exp,
+:root.bsm-watch .right-container .operation-card {
+  display: none !important;
+}
+
+:root.bsm-watch.bsm-hide-comments #comment,
+:root.bsm-watch.bsm-hide-comments #commentapp,
+:root.bsm-watch.bsm-hide-comments #comment-module,
+:root.bsm-watch.bsm-hide-comments .bili-comment,
+:root.bsm-watch.bsm-hide-comments .bili-comments,
+:root.bsm-watch.bsm-hide-comments .reply-warp,
+:root.bsm-watch.bsm-hide-comments .reply-container,
+:root.bsm-watch.bsm-hide-comments .reply-list,
+:root.bsm-watch.bsm-hide-comments .reply-item,
+:root.bsm-watch.bsm-hide-comments .reply-box,
+:root.bsm-watch.bsm-hide-comments .reply-header,
+:root.bsm-watch.bsm-hide-comments .reply-notice,
+:root.bsm-watch.bsm-hide-comments .comment-container,
+:root.bsm-watch.bsm-hide-comments .comment-list,
+:root.bsm-watch.bsm-hide-comments .comment-area,
+:root.bsm-watch.bsm-hide-comments .comment-wrapper,
+:root.bsm-watch.bsm-hide-comments .comment-main,
+:root.bsm-watch.bsm-hide-comments .comment-send,
+:root.bsm-watch.bsm-hide-comments .comment-input,
+:root.bsm-watch.bsm-hide-comments .comment-m,
+:root.bsm-watch.bsm-hide-comments .m-comment,
+:root.bsm-watch.bsm-hide-comments .bb-comment,
+:root.bsm-watch.bsm-hide-comments .video-comment,
+:root.bsm-watch.bsm-hide-comments .video-comments,
+:root.bsm-watch.bsm-hide-comments .bpx-player-cmd-dm-wrap,
+:root.bsm-watch.bsm-hide-comments .comment,
+:root.bsm-watch.bsm-hide-comments bili-comments,
+:root.bsm-watch.bsm-hide-comments bili-comment,
+:root.bsm-watch.bsm-hide-comments [class*="Comment"],
+:root.bsm-watch.bsm-hide-comments [class*="comment"],
+:root.bsm-watch.bsm-hide-comments [class*="reply"],
+:root.bsm-watch.bsm-hide-comments [id*="comment"],
+:root.bsm-watch.bsm-hide-comments [id*="reply"],
+:root.bsm-watch.bsm-hide-comments .video-toolbar .toolbar-left .video-toolbar-left-item[href*="reply"] {
+  display: none !important;
+}
+
+:root.bsm-hide-danmaku .bpx-player-dm-wrap,
+:root.bsm-hide-danmaku .bpx-player-row-dm-wrap,
+:root.bsm-hide-danmaku .bilibili-player-video-danmaku,
+:root.bsm-hide-danmaku .bilibili-player-video-danmaku-root,
+:root.bsm-hide-danmaku .bilibili-player-video-sendbar,
+:root.bsm-hide-danmaku .bpx-player-sending-area,
+:root.bsm-hide-danmaku .bpx-player-sending-bar {
+  display: none !important;
+}
+
+:root.bsm-search .search-panel,
+:root.bsm-search .search-suggest,
+:root.bsm-search .suggest-wrap,
+:root.bsm-search .history,
+:root.bsm-search .search-history,
+:root.bsm-search .hot-search,
+:root.bsm-search .trending,
+:root.bsm-search .right-side,
+:root.bsm-search .recommend,
+:root.bsm-search .bili-search-panel,
+:root.bsm-search .vui_tabs--nav-side,
+:root.bsm-search .search-page__right {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  .bsm-gate {
+    padding-top: 30px !important;
+  }
+
+  .bsm-gate__panel {
+    padding: 16px !important;
+  }
+
+  .bsm-search-form {
+    grid-template-columns: 1fr !important;
+  }
+
+  .bsm-button {
+    width: 100% !important;
+  }
+
+  .bsm-toolbar {
+    left: 10px !important;
+    right: 10px !important;
+    bottom: 10px !important;
+    grid-template-columns: 1fr !important;
+  }
+
+  .bsm-toolbar form {
+    width: 100% !important;
+  }
+
+  .bsm-toolbar input {
+    width: 100% !important;
+  }
+}
