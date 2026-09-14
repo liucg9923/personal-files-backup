@@ -10,7 +10,7 @@ REPO=STATE/'restic'; KEY=STATE/'recovery-key.txt'; GIT=STATE/'github'
 REPORT=MGMT/'恢复与备份'; RESTIC='/opt/homebrew/bin/restic'; GH='/opt/homebrew/bin/gh'
 REMOTE='https://github.com/liucg9923/personal-files-backup.git'
 SKIP_DIRS={'.git','node_modules','__pycache__','site-packages','.cache','.venv','venv','research_env','venv-gns3-server','.pytest_cache','vendor','dist','build'}
-TEXT_EXT={'.md','.txt','.py','.sh','.command','.js','.mjs','.ts','.tsx','.jsx','.css','.html','.json','.yaml','.yml','.toml','.ini','.cfg','.conf','.c','.h','.cpp','.hpp','.java','.rs','.go','.sql','.csv','.tsv','.ipynb','.tex','.bib','.drawio','.xml','.svg','.puml','.mermaid','.code-workspace'}
+TEXT_EXT={'.md','.txt','.py','.sh','.command','.js','.mjs','.ts','.tsx','.jsx','.css','.html','.json','.yaml','.yml','.toml','.ini','.cfg','.conf','.c','.h','.cpp','.hpp','.java','.rs','.go','.swift','.sql','.csv','.tsv','.ipynb','.tex','.bib','.drawio','.xml','.svg','.puml','.mermaid','.code-workspace'}
 SECRET=re.compile(rb'-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----|(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-(?:proj-)?[A-Za-z0-9_-]{35,}|AKIA[0-9A-Z]{16})|["\x27]?(?:api[_-]?key|access[_-]?token|auth[_-]?token|password|secret[_-]?key)["\x27]?\s*[:=]\s*["\x27]([^"\x27\s]{12,})["\x27]',re.I)
 
 def now():return datetime.datetime.now().astimezone().isoformat(timespec='seconds')
@@ -86,6 +86,12 @@ def git_snapshot():
     q=GIT/'files'/rel;q.parent.mkdir(parents=True,exist_ok=True)
     if not q.exists() or q.read_bytes()!=b:q.write_bytes(b)
     expected.add(q);included.append({'source':str(p),'backup':'files/'+str(rel),'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()})
+ for p in [ROOT/'AGENTS.md',ROOT/'从这里开始.md',REPORT/'备份与恢复说明.md']:
+  if p.exists():
+   rel=p.relative_to(ROOT);q=GIT/'files'/rel;q.parent.mkdir(parents=True,exist_ok=True);b=p.read_bytes()
+   if SECRET.search(b):raise RuntimeError('管理文档命中凭据检查，停止提交')
+   if not q.exists() or q.read_bytes()!=b:q.write_bytes(b)
+   expected.add(q);included.append({'source':str(p),'backup':'files/'+str(rel),'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()})
  # 删除只作用于专用 Git 暂存副本；原文件和历史提交不删除。
  if (GIT/'files').exists():
   for p in (GIT/'files').rglob('*'):
@@ -130,7 +136,7 @@ def cloud_copy():
    tmp.replace(q);copied+=size
   elif q.stat().st_size!=size:raise RuntimeError('iCloud 中已有备份对象大小不一致: '+str(rel))
   manifest.append({'path':'restic/'+str(rel),'bytes':size})
- (CLOUD/'恢复说明.md').write_text('''# 本机资料备份恢复\n\n这里是版本化备份，不是工作目录。不要修改 restic 内部文件。\n\n## 电脑损坏后\n\n1. 用原 Apple 账号下载本目录全部文件，确认云朵图标消失。\n2. 从 restic 官方渠道安装 restic（Mac 可用 `brew install restic`）。\n3. 在本目录打开终端：\n\n```sh\nrestic -r ./restic -p ./恢复密钥.txt snapshots\nrestic -r ./restic -p ./恢复密钥.txt check\nrestic -r ./restic -p ./恢复密钥.txt restore latest --target ~/恢复出来的文件\n```\n\n若要恢复旧版，把 latest 换成 snapshots 列出的快照 ID。先恢复到新目录，核对后再移动。\n\nGitHub 私有仓库 personal-files-backup 可独立取回文本和代码；obsidian-vault 保存笔记。\n\n## 密钥和覆盖边界\n\n恢复密钥保存在同一个个人 iCloud 目录，以便原电脑损坏后仍能恢复。因此这套设计依靠 Apple 账号访问控制保密，不声称能抵抗 Apple 账号失窃。建议另保存一份离线副本。\n\n备份覆盖本机主要个人资料、当地下载的照片图库、课程视频、Git 历史、停止状态的 UTM/Colima 虚拟机、PostgreSQL 一致性导出及 Zotero。系统、应用安装包内部、可重装环境和缓存不是整机镜像覆盖范围。iCloud 中尚未下载的历史文件也不等于已有独立备份。\n\n没有自动删除历史快照。今后容量不足时，先检查保留策略，再手工清理。\n''')
+ (CLOUD/'恢复说明.md').write_text('''# 本机资料备份恢复\n\n这里是版本化备份，不是工作目录。不要修改 restic 内部文件。\n\n## 电脑损坏后\n\n1. 用原 Apple 账号下载本目录全部文件，确认云朵图标消失。\n2. 从 restic 官方渠道安装 restic（Mac 可用 `brew install restic`）。\n3. 在本目录打开终端：\n\n```sh\nrestic -r ./restic -p ./恢复密钥.txt snapshots\nrestic -r ./restic -p ./恢复密钥.txt check\nrestic -r ./restic -p ./恢复密钥.txt restore latest --sparse --target ~/恢复出来的文件\n```\n\n若要恢复旧版，把 latest 换成 snapshots 列出的快照 ID。先恢复到新目录，核对后再移动。--sparse 保留虚拟磁盘的稀疏存储，避免写入大量空白空间。\n\nGitHub 私有仓库 personal-files-backup 可独立取回文本和代码；obsidian-vault 保存笔记。\n\n## 密钥和覆盖边界\n\n恢复密钥保存在同一个个人 iCloud 目录，以便原电脑损坏后仍能恢复。因此这套设计依靠 Apple 账号访问控制保密，不声称能抵抗 Apple 账号失窃。建议另保存一份离线副本。\n\n备份覆盖本机主要个人资料、本机已下载的照片图库、课程视频、Git 历史、停止状态的 UTM/Colima 虚拟机、PostgreSQL 一致性导出及 Zotero。系统、应用安装包内部、可重装环境和缓存不是整机镜像覆盖范围。iCloud 中尚未下载的历史文件也不等于已有独立备份。\n\n没有自动删除历史快照。今后容量不足时，先检查保留策略，再手工清理。\n''')
  result={'time':now(),'copied_bytes':copied,'repository_files':len(manifest),'repository_bytes':sum(x['bytes'] for x in manifest),'cloud_upload_status':'pending_verification','files':manifest}
  write_json(CLOUD/'复制清单.json',result);write_json(REPORT/'iCloud备份状态.json',{k:v for k,v in result.items() if k!='files'})
  return result
@@ -141,11 +147,22 @@ def full_backup():
  except BlockingIOError:raise RuntimeError('另一个备份正在运行')
  status={'started':now(),'state':'running'};write_json(REPORT/'最近运行.json',status)
  try:
-  print('准备数据库导出',flush=True);prepare()
-  print('推送 GitHub 私有文本快照',flush=True);status['github']=git_snapshot()
-  running=run(['/usr/bin/pgrep','-f','qemu-system|com.utmapp.UTM.QEMU'],check=False).returncode==0
+  required=[ROOT,ROOT/'10 学习',ROOT/'20 科研',ROOT/'30 生活',H/'Documents/庚']
+  if any(not p.is_dir() for p in required):raise RuntimeError('关键备份来源缺失，停止以避免提交空快照')
+  if shutil.disk_usage(STATE).free<8*1024**3:raise RuntimeError('本机可用空间少于 8 GiB，停止新增快照，保留已有备份')
+  status['warnings']=[]
+  print('准备数据库导出',flush=True)
+  try:prepare()
+  except Exception as e:status['warnings'].append('数据库或依赖导出失败；本轮可能只保留旧导出：'+str(e))
+  print('推送 GitHub 私有文本快照',flush=True)
+  try:status['github']=git_snapshot()
+  except Exception as e:status['warnings'].append('GitHub 推送失败；继续进行文件快照：'+str(e))
+  running=run(['/usr/bin/pgrep','-f','qemu-system|com.utmapp.UTM|Virtualization.VirtualMachine'],check=False).returncode==0
+  if Path('/opt/homebrew/bin/colima').exists():
+   running=running or run(['/opt/homebrew/bin/colima','status'],check=False).returncode==0
   src=[p for p in sources() if p.exists()]
   if running:src=[p for p in src if 'com.utmapp.UTM' not in str(p) and p!=H/'.colima']
+  if running:status['warnings'].append('虚拟机运行中：本轮跳过 UTM/Colima 虚拟磁盘，旧快照仍保留')
   exclusions=['**/node_modules','**/__pycache__','**/.DS_Store','**/.venv*','**/venv-*','**/research_env','**/.cache','**/.pytest_cache','**/site-packages',str(REPORT/'最近运行.json')]
   config={'sources':[str(p) for p in src],'excluded_patterns':exclusions,'vm_omitted_because_running':running,'does_not_follow_symlinks':True}
   write_json(REPORT/'备份范围.json',config)
@@ -164,7 +181,7 @@ def full_backup():
   print('检查 restic 结构',flush=True);restic('check')
   print('复制已验证对象到 iCloud；等待系统上传',flush=True)
   cloud=cloud_copy();status['icloud']={k:v for k,v in cloud.items() if k!='files'}
-  status['state']='local_and_github_complete_icloud_upload_pending';status['finished']=now()
+  status['state']='degraded' if status['warnings'] else 'local_and_github_complete_icloud_upload_pending';status['finished']=now()
   write_json(REPORT/'最近运行.json',status);print(json.dumps(status,ensure_ascii=False),flush=True)
  except Exception as e:
   status.update(state='failed',error=str(e),finished=now());write_json(REPORT/'最近运行.json',status);raise

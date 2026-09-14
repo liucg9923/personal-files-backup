@@ -2749,16 +2749,64 @@
       "sha256": "7a409ed09f07ecd4b875cfb12c093e0fe6f63a7865e557fa2e65ccefa11dc495"
     },
     {
+      "source": "/Users/liucg/我的文件/90 文件管理/查看备份状态.command",
+      "backup": "files/90 文件管理/查看备份状态.command",
+      "bytes": 195,
+      "sha256": "5afb35f08062fbb7e2239bef99b559a8b3f362ed076dff8a444532e1230a44f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/现在备份.command",
+      "backup": "files/90 文件管理/现在备份.command",
+      "bytes": 198,
+      "sha256": "ba937ee142b3502b8d2ee9318df91fcc96d1a46b64c81d2072007cbe7bff3011"
+    },
+    {
       "source": "/Users/liucg/我的文件/90 文件管理/工具/backup.py",
       "backup": "files/90 文件管理/工具/backup.py",
-      "bytes": 14819,
-      "sha256": "e8573e3a1600e8a2f8630388b2f061a21319327dff8dc4827abb96ed054cdf55"
+      "bytes": 16361,
+      "sha256": "4ab26e918bb940a0f738665ae3caa7598c8b103bd3210797aade7b73e59aea1f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/工具/icloud-status.swift",
+      "backup": "files/90 文件管理/工具/icloud-status.swift",
+      "bytes": 1855,
+      "sha256": "9d6b66274be718d186e117a435ba4ce5765d789b0e3cd1a31a0b12293faf95dc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/工具/status.py",
+      "backup": "files/90 文件管理/工具/status.py",
+      "bytes": 672,
+      "sha256": "2f10b2f664065bc870c4df41fe8efe662d1b3dd27e9bd9f3b3a4c8433d65f03e"
     },
     {
       "source": "/Users/liucg/我的文件/90 文件管理/工具/实施归位.py",
       "backup": "files/90 文件管理/工具/实施归位.py",
       "bytes": 8104,
       "sha256": "bbbfef3968ba970f291ca7cccdccb50cf706e5554b8ccd1373f0e556c1b36909"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/工具/恢复迁移.py",
+      "backup": "files/90 文件管理/工具/恢复迁移.py",
+      "bytes": 1151,
+      "sha256": "8a03a7587641a3083cdd9750abebebd8c8512a6367e0e677fede484ac4856133"
+    },
+    {
+      "source": "/Users/liucg/我的文件/AGENTS.md",
+      "backup": "files/AGENTS.md",
+      "bytes": 1546,
+      "sha256": "2808f6a717ea354f20f6387720b1e78d33fafe4860de5009fbb4c5666b2ac568"
+    },
+    {
+      "source": "/Users/liucg/我的文件/从这里开始.md",
+      "backup": "files/从这里开始.md",
+      "bytes": 1225,
+      "sha256": "5231a998836fabf292a2e36c498a2020183bd8d2c381d2b4da0be382bf8cf2dd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/恢复与备份/备份与恢复说明.md",
+      "backup": "files/90 文件管理/恢复与备份/备份与恢复说明.md",
+      "bytes": 4671,
+      "sha256": "c6e914689ebfe8b4b45a431638000941926bb2b2fa1a97821ed7b1e98a942905"
     }
   ],
   "excluded_from_git": [
