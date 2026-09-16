@@ -1,0 +1,919 @@
+[
+  {
+    "from": "数据库/PPT",
+    "to": "数据库/00 上课 PPT",
+    "sha256": {
+      "新版-15-并发控制.pdf": "fe9a9bff0c1311efedc552db784056b82340dc9cc40b42897f13b538a9da5c9f",
+      "新版-07-ER模型.pdf": "9fd1fa3e1ed409e4eaee9323c15b1863d4866d14b4bf6e20d413ff9159df26f0",
+      "专题复习-01-ER图设计练习.docx": "f2762248988666c5e27f57644730df5cc637f801adfe4ede9a3a5ad798f504dd",
+      "修复版-01-数据库系统导论.pdf": "54307e65a52ebf8c613eda36545def7d697b72786220d773f3a6992e99bbe306",
+      "专题复习-04-范式与模式分解复习.docx": "54382fae2cb88ac900fa3cd431aa5f880dd73d0f7b9c6baa5abb1ae819edc3b1",
+      "旧版-16-数据库恢复-GitHub原件.pdf": "5401b704d7cb2f6e53ca96f6d560143d75fb691ad26e7e1f601df8c803a22c86",
+      "旧版-04-SQL进阶-GitHub原件.pdf": "afd6c3e3ac1daa32d8f3f42e885b821ac7101eaf58440d60e4d23def10bf55d3",
+      "修复版-13-查询优化.pdf": "1912f0ad19fd3c76e848ddc99126dc51022df007a40ad2be8d6ce9004488b7ef",
+      "模拟试题-01-数据库模拟试题-Word原版.pdf": "f060fedf824d5f54b221448fa7844de3971e59ba75f05c04c419b413c9205538",
+      "新版-01-数据库系统导论.pptx": "cd0264f96739a860f6523c4a2d9d319d6ae4a04d5dee19151be0d31fb07b0455",
+      "旧版-14-事务-GitHub原件.pdf": "1b6a326a2b5b8b98547eb4e7a59a1a991c985706e0ffe1658f441131836601e9",
+      "03-SQL基础-中文翻译.pdf": "096cbb1eb4fd631a4ac560c81108cc2a0501d3bd5d333b39db97f91b3abb2164",
+      "02-关系模型-2021版.pptx": "9b78a29bb50f91cfea16e0828603009db87cacf12bc62aaa9652c42c73a6146e",
+      "01-数据库系统导论-2021版.ppt": "0609c392ef88f0f7d40f8ce1d3ff055d851af2a4ec8bb906f81a79a871cf20ad",
+      "旧版-09-应用程序设计与开发-GitHub原件.pdf": "9241de152ee9eb4ad22bbb9d4ee4435b99aab445195b7c4885c6e076f8bda96b",
+      "新版-07-ER模型.pptx": "c743fc1be466683bcb66ffc4dfa172f8ed8957a93fc39e18c93709dbfecf363d",
+      "新版-15-并发控制.pptx": "ffa4a15ce9bd8fa8982bdd76465b1cbad7e90164d9261fd9761d0f920f640cdc",
+      "修复版-02-关系模型.pdf": "6462059b8b98c23a71e4ad8130d093b6d8680593e3afee25558fd9d4c93572e5",
+      "旧版-02-关系模型-GitHub原件.pdf": "4ed79a38b0b3091c78a6881e97e6171cd8f505f119eceb7053d8c712f8165216",
+      "新版-04-SQL进阶.pptx": "fdf7877c194d22ceba7a0248ea8dfc1b8fe29a44a96f721316a449a749fcbe5f",
+      "旧版-15-并发控制-GitHub原件.pdf": "a662ec5f8f8af46e2da818a06ed58ce76103dfa45010ea90116e600072f5e9fd",
+      "专题复习-02-SQL复习.docx": "ba01c995a4ee8f758313accead2132aeb46dd0a45471c104b0164717865756c2",
+      "修复版-06-关系代数.pdf": "037e998d3793c746689073a8c401aaa55fa4b18932ea9acad504c49c8e5357f1",
+      "旧版-03-SQL基础-GitHub原件.pdf": "fe069165a4b7b9bc95515ea380b5b6805287f125ccfadc53f7926cebce93cbb4",
+      "04-SQL进阶-中文翻译.pdf": "4cc53216a2a4d4d80a63d4f1d517b78028fe53b79499f290e709beff73894d19",
+      "旧版-17-数据库系统体系结构-GitHub原件.pdf": "fc0a1f3ec249c21c18c74d299eb0f4daa2d6aa149f91e92ef60c25354ff3558b",
+      "01-数据库系统导论-中文翻译.pdf": "8b65bb9f3ef6e55ab9a92ccb44b47f6695c82d73af2550862393f3adae669747",
+      "新版-01-数据库系统导论.pdf": "2afdec3bd817b72d4b656ffaf32a1a1395b287dbd76e21b3bfd0c6a5633db5ed",
+      "修复版-10-存储与文件结构.pdf": "26eeaf6664cacc2f9fef465dd87604446339e2fd7b679de5e720682f46e6a7c0",
+      "新版-04-SQL进阶.pdf": "74683bc9ff3e279f0034a91a83ae382b3c2fcac92f95406ee57de99bbfbda174",
+      "修复版-03-SQL基础.pdf": "d98c1f88cbcc60a2dc57af121560aeb86eaf70114041e23d71cc71a5270ce5d4",
+      "新版-02-关系模型.pptx": "d8f841c980ab0e51c2ee4cc081e15aaf3359adabe6d668885c79281081eab8c0",
+      "专题复习-01-ER图设计练习.pdf": "60b52acc41e3187f27170183de76c9b5a16a8d56c5dbd1f2d28d93f8c4be5fa0",
+      "02-关系模型-2021版.pdf": "0960ba0502e67afafa2e3d2393bcc28f0efd8f5555c112fb41ed61c7ac1ce2b8",
+      "08-关系数据库设计-中文翻译.pdf": "df453f58e26574731a6adf448876601bf4dd1e88e5c0553b7ebaa905e2ec862a",
+      "旧版-11-索引与散列-GitHub原件.pdf": "333b06e67336d7e16540a14358d83714c862aadd03b5183214c134c28d3cc45a",
+      "旧版-12-查询处理-GitHub原件.pdf": "edc29b40051d372b9019c5607b19f9c64b452120b909935553f4b13416eca86a",
+      "旧版-01-数据库系统导论-GitHub原件.pdf": "9098b07d3bd61399ef26b9fddbc82d83109f865d24463048011df7a834016a84",
+      "修复版-14-事务.pdf": "86030fe17ef4863083bceb97bd4ff371f83270ef65650cab188464d2469185ca",
+      "模拟试题-02-数据库模拟试题-讲解版.pptx": "33205f26a8130c3c0d7003cb61645f1d0a036cc154839f394eeb3b0547d519e6",
+      "修复版-12-查询处理.pdf": "9e5f72c5e858b57acf5dda185029e2c30f4850196132cbc62412846c4ab2d72f",
+      "旧版-10-存储与文件结构-GitHub原件.pdf": "19f1ba765969892bff58a916ab64113940fdcdd29926ddb525b6326f1df413bb",
+      "修复版-17-数据库系统体系结构.pdf": "cbfc301966f9ff097c4df6528947d275f12db99bdae3d3bfb3ead0884eb0d1f3",
+      "修复版-07-ER模型.pdf": "2e63014ab0cc1badcbfbddd3996ad45ac94269851bec512c46153d2f494389e4",
+      "01-数据库系统导论-2021版.pdf": "18cb41eef54a757ba23a26ce7b5501cba6fa98e8eeb5a97f3ede2efbacd2f015",
+      "修复版-15-并发控制.pdf": "df22835d87cec13f63b30ae42a78882f6836f45fdbaf94ca3ef5f52de2e1d8bb",
+      "新版-08-关系数据库设计.pdf": "ecfe0136a120385acd1e9285ec164b08f769ef47d4537d23cd5e23f5a15ea339",
+      "新版-05-SQL高级特性.pptx": "1354ca0a90f38d1342e39cfde7c017c8ee725616f826f70607355d234c42e3c1",
+      "旧版-08-关系数据库设计-GitHub原件.pdf": "708b6405010e2ff7646145a5c771a2d6393d8c9f6044bfc1806d3b309f5d93ca",
+      "新版-03-SQL基础.pptx": "4b06199e6b687e3abfb95342550b5d56664d780955a6df69274b33bbb4b83c90",
+      "专题复习-02-SQL复习.pdf": "a8a6cc5405c92ea762bcf2ca2ec9b7cb7b1b87e22a154cc1b3c4b16722f88b65",
+      "旧版-13-查询优化-GitHub原件.pdf": "73e1ad5fd2b1f0d761bf35f3d6478d7e4a8cc2ecffb6497be589bddf8d086509",
+      "新版-03-SQL基础.pdf": "4c5e71a26c95d424f79f92912e2b60635451e640d781a2a57afa33665a5c2f12",
+      "专题复习-03-关系代数复习.pdf": "235056e7055b243ef83bceaacb017c87189148b70417f33bfd690640e43200c8",
+      "新版-05-SQL高级特性.pdf": "e59e9fede7de3d3cdf11c977eed92aedcb76427930d04bf11753ca6aef75c750",
+      "02-关系模型-中文翻译.pdf": "79b3a0c12d2e702012c4f3f125930d824e3432b88e61c194c18cd0142a6a6499",
+      "修复版-09-应用程序设计与开发.pdf": "90a0012ced8c2c2b6d722b68a829fbdf319dae9440574102f65151c9ba1a9230",
+      "专题复习-03-关系代数复习.docx": "c6c911166957a07ae61aaff8bbef2571621508dec2073e3284f786777a07ca1e",
+      "修复版-04-SQL进阶.pdf": "ef4d89ebe2ed4883790ba563307e5ad03de0b2d63186bf84a03eecfd2ee5f1dd",
+      "旧版-06-关系代数-GitHub原件.pdf": "9b88978935d2b746f7f5cab62cae1b8dcb6874075929e449dc65e504abad7693",
+      "新版-02-关系模型.pdf": "e4d49c2af24b6abfae30f4971612a46835d9858632777148a4a433dd18ab812d",
+      "新版-14-事务.pptx": "46792499a93b3fa9d21fcabeacebb2258235a9ccdc69c01183534b9a24d054fd",
+      "模拟试题-02-数据库模拟试题-讲解版.pdf": "faa3e79d64aa7e15354417c875aed55e8285540c4cb8ebf0ec0ae74e93858308",
+      "新版-08-关系数据库设计.pptx": "d935e99cb55918debdd95d6a74be49b073f87d8b7f907e6488bddc3b11520854",
+      "模拟试题-01-数据库模拟试题-Word原版.doc": "11b9d32b6913a76fc12c39840bc51ef6a4defb3b8f15f521b0bfb9171a9ce847",
+      "修复版-08-关系数据库设计.pdf": "1d87bec444ee50848e801569fd01ea283938e13f65473563f5024dc4302d69e4",
+      "00-整理说明.md": "d422b61c8336788147c3d26b486ace04afca619f11786e437601f7483713efe7",
+      "07-ER模型-中文翻译.pdf": "af400fe518bab590a7f485a9a8ee0ba0308971ea4f3de3edb0b357e0b4c4e5d5",
+      "旧版-07-ER模型-GitHub原件.pdf": "a050ef3f9e7aa973ac002ec5cc32d9c1532639d0d2ee2cae51681bd154f6675f",
+      "修复版-11-索引与散列.pdf": "0e3903eec4833aaed75d4399d287781d29535ab2dabe5f70029f5efa5bc9e315",
+      "专题复习-04-范式与模式分解复习.pdf": "ae4ea3c11ee1ff1dcaa4fd5c26b2bec8b6486c848b8b961931d96481edd226fe",
+      "14-事务-中文翻译.pdf": "dbc702844a1bb5a65cd61938e6797b8764203174b545034f28d99edf30010c29",
+      "修复版-16-数据库恢复.pdf": "a776df8ae4ebd325815a948e422bfeee7938d90be97e707be90b462181a6b612",
+      "新版-14-事务.pdf": "47b2c7a77b2f37a5cf790d03af2bca000d82a466c835e6b76218f0ee35486540",
+      "修复版-05-SQL高级特性.pdf": "f36aa93ede6f96881d56e1844e10616d5b88b3257b6ac4b2ea485fcd72713c66",
+      "09-应用程序设计与开发-中文翻译.pdf": "efdbd9ebec50c3fb7d9bb034ec8e41c6dd7bd00c9ad5ce8cb82c28166617eb42",
+      "旧版-05-SQL高级特性-GitHub原件.pdf": "fdf3f9aebf3c737b58e6cf8c239b8f2bb2697f8318c074679366bb9d8370d0f0"
+    }
+  },
+  {
+    "link": "数据库/PPT",
+    "target": "数据库/00 上课 PPT"
+  },
+  {
+    "hide": "数据库/PPT",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统概念（原书第7版）-已验证完整.pdf",
+    "to": "数据库/01 主教材《数据库系统概念》第7版.pdf",
+    "sha256": {
+      ".": "ea94807b3ff2d67cdc77138cb0c58b6afd197ded64049717207bf4c4b4e02c24"
+    }
+  },
+  {
+    "link": "数据库/数据库系统概念（原书第7版）-已验证完整.pdf",
+    "target": "数据库/01 主教材《数据库系统概念》第7版.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统概念（原书第7版）-已验证完整.pdf",
+    "previous_flags": 0
+  },
+  {
+    "replace_link": "数据库/01-教材与参考书/03-中文参考-数据库系统概论-第5版.pdf",
+    "old_target": "../王珊-数据库系统概论-第5版.pdf"
+  },
+  {
+    "from": "数据库/王珊-数据库系统概论-第5版.pdf",
+    "to": "数据库/01-教材与参考书/03-中文参考-数据库系统概论-第5版.pdf",
+    "sha256": {
+      ".": "5cf78c0a4dae1fe28fa29cff1e445d9d2372ece27c2ea90503bd17b6eeee7dc0"
+    }
+  },
+  {
+    "link": "数据库/王珊-数据库系统概论-第5版.pdf",
+    "target": "数据库/01-教材与参考书/03-中文参考-数据库系统概论-第5版.pdf"
+  },
+  {
+    "hide": "数据库/王珊-数据库系统概论-第5版.pdf",
+    "previous_flags": 0
+  },
+  {
+    "replace_link": "数据库/01-教材与参考书/02-中文参考-数据库系统概论-第6版-原文件有结构异常.pdf",
+    "old_target": "../数据库系统概论(第6版) (王珊,杜小勇,陈红) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+  },
+  {
+    "from": "数据库/数据库系统概论(第6版) (王珊,杜小勇,陈红) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "to": "数据库/01-教材与参考书/02-中文参考-数据库系统概论-第6版-原文件有结构异常.pdf",
+    "sha256": {
+      ".": "1e887f12a4b40c474249deb87a5f8e72c4a467a9b54b74431998fd29bff8f33f"
+    }
+  },
+  {
+    "link": "数据库/数据库系统概论(第6版) (王珊,杜小勇,陈红) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "target": "数据库/01-教材与参考书/02-中文参考-数据库系统概论-第6版-原文件有结构异常.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统概论(第6版) (王珊,杜小勇,陈红) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统概论 (第5版) 习题解析与实验指导 (王珊, 张俊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "to": "数据库/02 习题与试卷/第5版-习题解析与实验指导.pdf",
+    "sha256": {
+      ".": "6aefb000e999b1697dd95acaded064274674d8bd607743a317720f93f4386b9b"
+    }
+  },
+  {
+    "link": "数据库/数据库系统概论 (第5版) 习题解析与实验指导 (王珊, 张俊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "target": "数据库/02 习题与试卷/第5版-习题解析与实验指导.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统概论 (第5版) 习题解析与实验指导 (王珊, 张俊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统概论学练+真题（适用于计软等信息学部） (1).pdf",
+    "to": "数据库/02 习题与试卷/数据库系统概论-学练与真题.pdf",
+    "sha256": {
+      ".": "1bc9c6b8dd28ee2de6761092f8f886e198f2e8045c4da290aa08d9308229ef42"
+    }
+  },
+  {
+    "link": "数据库/数据库系统概论学练+真题（适用于计软等信息学部） (1).pdf",
+    "target": "数据库/02 习题与试卷/数据库系统概论-学练与真题.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统概论学练+真题（适用于计软等信息学部） (1).pdf",
+    "previous_flags": 0
+  },
+  {
+    "replace_link": "数据库/03-当前练习与个人资料/数据库模拟试题-当前编辑版.doc",
+    "old_target": "../数据库模拟试题-Word版.doc"
+  },
+  {
+    "from": "数据库/数据库模拟试题-Word版.doc",
+    "to": "数据库/03-当前练习与个人资料/数据库模拟试题-当前编辑版.doc",
+    "sha256": {
+      ".": "dd5cbb54ea21607b8059c7f4ae6b44eb4b4dc45620899d2ed875d726e3b3c491"
+    }
+  },
+  {
+    "link": "数据库/数据库模拟试题-Word版.doc",
+    "target": "数据库/03-当前练习与个人资料/数据库模拟试题-当前编辑版.doc"
+  },
+  {
+    "hide": "数据库/数据库模拟试题-Word版.doc",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/uni.sql",
+    "to": "数据库/03-当前练习与个人资料/课程SQL/uni.sql",
+    "sha256": {
+      ".": "4f229210e610f9829a1a93db482d3b87fc401d8967b49b106d5c9442ab04fb50"
+    }
+  },
+  {
+    "link": "数据库/uni.sql",
+    "target": "数据库/03-当前练习与个人资料/课程SQL/uni.sql"
+  },
+  {
+    "hide": "数据库/uni.sql",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/01-教材与参考书",
+    "to": "数据库/05 参考教材",
+    "sha256": {
+      "Database System Concepts, Seventh Edition (Abraham Silberschatz etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf": "2cda5df12b8a5ed4f93e69e95c876ff7d07f49ece352c3962157572030178b05",
+      "00-教材使用说明.md": "b482f1dcf7299479218ff9cf4ada66a7a8bc33923f2a07f04a6f69561787f1ac",
+      "03-中文参考-数据库系统概论-第5版.pdf": "5cf78c0a4dae1fe28fa29cff1e445d9d2372ece27c2ea90503bd17b6eeee7dc0",
+      "02-中文参考-数据库系统概论-第6版-原文件有结构异常.pdf": "1e887f12a4b40c474249deb87a5f8e72c4a467a9b54b74431998fd29bff8f33f"
+    }
+  },
+  {
+    "link": "数据库/01-教材与参考书",
+    "target": "数据库/05 参考教材"
+  },
+  {
+    "hide": "数据库/01-教材与参考书",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch1-计算机.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch1-计算机.ppt",
+    "sha256": {
+      ".": "ff6fbf676a197f2654e3c30281515e18cc8917f68149363c77f2122d48ce115f"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch1-计算机.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch1-计算机.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch1-计算机.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch11查询处理.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch11查询处理.ppt",
+    "sha256": {
+      ".": "f3577470501616a737e92d2775f588116ba8385a24d243abceeba527bd006a64"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch11查询处理.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch11查询处理.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch11查询处理.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch13查询优化.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch13查询优化.ppt",
+    "sha256": {
+      ".": "573369bfaebeadb86ee0c333f5ba4c64abdfa89227917d60aa23634aa66c93ce"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch13查询优化.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch13查询优化.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch13查询优化.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch14.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch14.ppt",
+    "sha256": {
+      ".": "031bc5c6f5138532fe69bef9815825689580ec4ebb56bc10c1d1f819281dbeb7"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch14.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch14.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch14.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch19恢复系统.pptx",
+    "to": "数据库/00 上课 PPT/课堂补充-ch19恢复系统.pptx",
+    "sha256": {
+      ".": "c152c4afe443daa02cbb4b87dc1edb805ee955cfe8d60689ddab20cb67ede25e"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch19恢复系统.pptx",
+    "target": "数据库/00 上课 PPT/课堂补充-ch19恢复系统.pptx"
+  },
+  {
+    "hide": "数据库/数据库系统/ch19恢复系统.pptx",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch2.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch2.ppt",
+    "sha256": {
+      ".": "3255b6c589c1b1e2d2dfb20b47696a4026c8c1a3feca31024008b7b5fa10b8b1"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch2.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch2.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch2.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch3.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch3.ppt",
+    "sha256": {
+      ".": "ff4fc2b1df3419e169ed8fc87c6b6617436a6d8800be7840219a8e8cf5860ee2"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch3.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch3.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch3.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch4.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch4.ppt",
+    "sha256": {
+      ".": "d75896f7fcf840e1ded40ed54be123ab8dd9a4e2ffe1e4412826144e31d87c01"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch4.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch4.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch4.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch5.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch5.ppt",
+    "sha256": {
+      ".": "e68fb7f9e12de451c2a4fe5b75218a65dfc59b603f3264b885b0734bfc92b102"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch5.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch5.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch5.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch6.pdf",
+    "to": "数据库/00 上课 PPT/课堂补充-ch6.pdf",
+    "sha256": {
+      ".": "146a648972508770fd67bf83eca93678cd9a3d856b274f05f5770f8d1682425b"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch6.pdf",
+    "target": "数据库/00 上课 PPT/课堂补充-ch6.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统/ch6.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch7 (1).ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch7 (1).ppt",
+    "sha256": {
+      ".": "2d1378b6a65277f9d5757f56bf036d1380f7eb27127341872f1fac5774de7d46"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch7 (1).ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch7 (1).ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch7 (1).ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch8.ppt",
+    "to": "数据库/00 上课 PPT/课堂补充-ch8.ppt",
+    "sha256": {
+      ".": "4b75e409c11320cf3ce9a7e3763959f6732ec0ef4a3a0285e9e96d0eb0c1f6c4"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch8.ppt",
+    "target": "数据库/00 上课 PPT/课堂补充-ch8.ppt"
+  },
+  {
+    "hide": "数据库/数据库系统/ch8.ppt",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/ch8.pptx",
+    "to": "数据库/00 上课 PPT/课堂补充-ch8.pptx",
+    "sha256": {
+      ".": "cc2af43d6fe576aa671dad21d2bca0acb6adcfce380d9afd547764aeda99085f"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/ch8.pptx",
+    "target": "数据库/00 上课 PPT/课堂补充-ch8.pptx"
+  },
+  {
+    "hide": "数据库/数据库系统/ch8.pptx",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/并发控制.pdf",
+    "to": "数据库/00 上课 PPT/课堂补充-并发控制.pdf",
+    "sha256": {
+      ".": "786d23ea0ce24cf00ecb6c869ee77ba2a54e7152d47b91b0b4aaa50a9b884dd8"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/并发控制.pdf",
+    "target": "数据库/00 上课 PPT/课堂补充-并发控制.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统/并发控制.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/并发控制02.pdf",
+    "to": "数据库/00 上课 PPT/课堂补充-并发控制02.pdf",
+    "sha256": {
+      ".": "c978b7915eb064b768639e01e15bf92edbdedc14b39624b4b2e867572a623ed2"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/并发控制02.pdf",
+    "target": "数据库/00 上课 PPT/课堂补充-并发控制02.pdf"
+  },
+  {
+    "hide": "数据库/数据库系统/并发控制02.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/并发控制02.pptx",
+    "to": "数据库/00 上课 PPT/课堂补充-并发控制02.pptx",
+    "sha256": {
+      ".": "f754213802cf3253b9fc4182ac1ff2be2d98a9fccf6a287e58c826b151051dae"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/并发控制02.pptx",
+    "target": "数据库/00 上课 PPT/课堂补充-并发控制02.pptx"
+  },
+  {
+    "hide": "数据库/数据库系统/并发控制02.pptx",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/mysql 创建用户及授权.docx",
+    "to": "数据库/03-当前练习与个人资料/课程SQL/mysql 创建用户及授权.docx",
+    "sha256": {
+      ".": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/mysql 创建用户及授权.docx",
+    "target": "数据库/03-当前练习与个人资料/课程SQL/mysql 创建用户及授权.docx"
+  },
+  {
+    "hide": "数据库/数据库系统/mysql 创建用户及授权.docx",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/MySQL Alter Table.docx",
+    "to": "数据库/03-当前练习与个人资料/课程SQL/MySQL Alter Table.docx",
+    "sha256": {
+      ".": "a0e6fff4fb1bbcc0ca6d97d4f53e162034811933a7ea34b74dd72b535b7ad204"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/MySQL Alter Table.docx",
+    "target": "数据库/03-当前练习与个人资料/课程SQL/MySQL Alter Table.docx"
+  },
+  {
+    "hide": "数据库/数据库系统/MySQL Alter Table.docx",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/smallRelationsInsertFile.sql",
+    "to": "数据库/03-当前练习与个人资料/课程SQL/smallRelationsInsertFile.sql",
+    "sha256": {
+      ".": "fe06e2a6224fe7003ebb3f79f9b54737f0422776752a95ae041f013f298d4873"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/smallRelationsInsertFile.sql",
+    "target": "数据库/03-当前练习与个人资料/课程SQL/smallRelationsInsertFile.sql"
+  },
+  {
+    "hide": "数据库/数据库系统/smallRelationsInsertFile.sql",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统/DDL-MySQL+drop.sql",
+    "to": "数据库/03-当前练习与个人资料/课程SQL/DDL-MySQL+drop.sql",
+    "sha256": {
+      ".": "e42db6c43c06de39203d1fc987048fb259464c08707535c086232c123961f326"
+    }
+  },
+  {
+    "link": "数据库/数据库系统/DDL-MySQL+drop.sql",
+    "target": "数据库/03-当前练习与个人资料/课程SQL/DDL-MySQL+drop.sql"
+  },
+  {
+    "hide": "数据库/数据库系统/DDL-MySQL+drop.sql",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统",
+    "to": "数据库/90 归档/课程原始资料",
+    "sha256": {
+      "模拟 - 副本.doc": "11b9d32b6913a76fc12c39840bc51ef6a4defb3b8f15f521b0bfb9171a9ce847"
+    }
+  },
+  {
+    "link": "数据库/数据库系统",
+    "target": "数据库/90 归档/课程原始资料"
+  },
+  {
+    "hide": "数据库/数据库系统",
+    "previous_flags": 0
+  },
+  {
+    "from": "数据库/数据库系统.zip",
+    "to": "数据库/90 归档/数据库系统.zip",
+    "sha256": {
+      ".": "b36670d09bfb1423afc8293414775764d934fb83ef3627485bc0928ca580ee4c"
+    }
+  },
+  {
+    "link": "数据库/数据库系统.zip",
+    "target": "数据库/90 归档/数据库系统.zip"
+  },
+  {
+    "hide": "数据库/数据库系统.zip",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/27张宇基础30讲线代.pdf",
+    "to": "线性代数/00 基础教材-张宇基础30讲·线代.pdf",
+    "sha256": {
+      ".": "b58f57d5d131573da409b289be23e6421110d3c74aa5578651237e4740393283"
+    }
+  },
+  {
+    "link": "线性代数/27张宇基础30讲线代.pdf",
+    "target": "线性代数/00 基础教材-张宇基础30讲·线代.pdf"
+  },
+  {
+    "hide": "线性代数/27张宇基础30讲线代.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/27张宇《线代9讲》强化.pdf",
+    "to": "线性代数/01 强化教材-张宇线代9讲.pdf",
+    "sha256": {
+      ".": "850ddf9173dbfc1877eb36a07b54649d03e1ed26ac97b9e92ab5a3cf567c3a33"
+    }
+  },
+  {
+    "link": "线性代数/27张宇《线代9讲》强化.pdf",
+    "target": "线性代数/01 强化教材-张宇线代9讲.pdf"
+  },
+  {
+    "hide": "线性代数/27张宇《线代9讲》强化.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/02.第2 讲",
+    "to": "线性代数/02 课程视频/01 行列式",
+    "sha256": {
+      "11.第1讲九、克拉默法则11.mp4": "5d047071047cdda5f875252c2cfa6d383509668be345daf0716d10fef1557688",
+      "07.第1讲六、具体型行列式的计算07.mp4": "79938bd162af265600b909daff59b32fda6b7493c93f12221a430ba1ed460248",
+      "10.第1讲八、余子式和代数余子式的线性组合的计算10.mp4": "bf0bab0e42b8aa06274600344a94219456958595e4e03e466ff6ca250b91b5e7",
+      "01.第1讲行列式基础知识结构01.mp4": "35e51d0fc20c34e2e3ad4fdca797ef5dbe057ab76ff4344eb9ef8dc424d691de",
+      "03.第1讲二、行列式的性质03.mp4": "3d7121dd79c4cbc9cd67b010f9cd1af7c56167119d9b04a9a65c7cc50c2a0817",
+      "08.第1讲六、具体型行列式的计算08.mp4": "42a8d527cec20ec09ff43d2ff028e9ecea8eae4f80d76aaf10f151e338c2dff3",
+      "04.第1讲三、行列式的逆序数法（第二种定义）04.mp4": "f599f14add35ab60894c701ecda2fb82b21220fef67ac77b059dcc27857bacc5",
+      "05.第1讲四、行列式的展开定理（第三种定义）05.mp4": "34d6c88ccdf837655e43c37ed7c87dd5431b51fd998ddc2f5d2626097208b37f",
+      "06.第1讲五、几个重要的行列式06.mp4": "b78a4fd874addbb49579dbf323b4e2b4990dcf92d3154c08d8265c9b1028436f",
+      "02.第1讲一、行列式的本质定义（第1种定义）02.mp4": "77e41c605327a6bb20f4675699417ca2f2c5534d0ef0eee22d17b80f747acd06",
+      "09.第1讲七、抽象型行列式的计算09.mp4": "99fdb67acdb16c5aab98f6d5a9203c42febd460892914c5ae4c473e9fe97aae9"
+    }
+  },
+  {
+    "link": "线性代数/02.第2 讲",
+    "target": "线性代数/02 课程视频/01 行列式"
+  },
+  {
+    "hide": "线性代数/02.第2 讲",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/03.第2讲",
+    "to": "线性代数/02 课程视频/02 矩阵",
+    "sha256": {
+      "04.第2讲二、矩阵的定义及基本运算04.mp4": "4dd9652c395ff936744bb49724fc8428fef72d0ecce226ddc52f93c9d9f5fee1",
+      "09.第2讲六、矩阵方程09.mp4": "39fb0fe4acdbd6d9a5f2d944be590c661021e29a3e05444382ed2bd8c7be701d",
+      "05.第2讲三、矩阵的逆05.mp4": "553465f1e5cc9ed4e1c2c571736ee51912103602c57371cdc023a4ca5e0a1560",
+      "08.第2讲五、初等变换与初等矩阵08.mp4": "749652d1f619d0733eacec38055d55ff5226eef6083b43470a4c2e73dfafbcb2",
+      "02.第2讲一、矩阵的本质02.mp4": "1d32666441fc4cc7dc3186d71d7c9827454ae78a78b9354424c79cedb80440c8",
+      "07.第2讲五、初等变换与初等矩阵07.mp4": "7bfc4cd5d2f1018a56647dd5be09128e1b465db978d63c49f2e92c1a36a5fb5e",
+      "10.第2讲七、等价矩阵和矩阵的等价标准形10.mp4": "a85d54b3614b915d41b61a0f1c97bd9e8f0fd72fc442f3c0b831d1eca5c77532",
+      "06.第2讲四、伴随矩阵06.mp4": "6257b4f850defbab72456ef7ea9c96dd2be3994d447e648d3e2413780c8b6ddf",
+      "03.第2讲二、矩阵的定义及基本运算03.mp4": "2355c96d53851cab507bc81dbbc36d28d9727d2358d5195441050a2c282ab72a",
+      "01.第2讲矩阵基础知识结构01.mp4": "a330f94010a38f53deaaccfb84e946e88af39db01538d0158b9c6cea75dfe924",
+      "11.第2讲八、矩阵的秩11.mp4": "1bb4f7d973622c2a6752ebaaed83f5ac9f98745b5d9d74ec7acb96b101dcdcfe"
+    }
+  },
+  {
+    "link": "线性代数/03.第2讲",
+    "target": "线性代数/02 课程视频/02 矩阵"
+  },
+  {
+    "hide": "线性代数/03.第2讲",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/04.第3讲",
+    "to": "线性代数/02 课程视频/03 向量组",
+    "sha256": {
+      "08.第3讲四、等价矩阵和等价向量组08.mp4": "baa49280fa2f366c4edbc9b25e481c744e51b8a77ca1ac494a8d5ba84919cf41",
+      "04.第3讲二、向量与向量组的线性相关性04.mp4": "64d78a4b7e3ff8d0061a9c24489bca9001764b5f425fc236dccacdae3b1ba13e",
+      "01.第3讲向量组基础知识结构01.mp4": "fe1657171822cdd1c219c0547dbb3b38d0737c6619440d579c2debc3f2c385ce",
+      "02.第3讲一、线性代数中的一号人物——向量02.mp4": "2d7acc6597e656fc88a95de1b4fb127356d833938e792ae135db4350269b607b",
+      "03.第3讲二、向量与向量组的线性相关性03.mp4": "3a4caf762d1ef4a68e31db2c0ef176821d3ff18f2585c0b8fe23ecb6b848ab21",
+      "07.第3讲三、极大线性无关组、等价向量组、向量组的秩07.mp4": "52342b12f8693c18dc5c7e429a5cf7d4758c39aed0dfc876c28ad24cf5e2e2bf",
+      "09.第3讲五、向量空间（仅数学一）09.mp4": "ff0916f3ed78d6e41e5d850e7660dd34e180770b6c1641a242fbd0a18e05704c",
+      "05.第3讲二、向量与向量组的线性相关性05.mp4": "807f1e29e3f15d561b4deaa96ee1a6482615809b4bd0bddc6c497fdcb1091b17",
+      "06.第3讲三、极大线性无关组、等价向量组、向量组的秩06.mp4": "316bbaa10ad27e2f3d28411b79d79956bc662bccb3325709c11820133980f8b1"
+    }
+  },
+  {
+    "link": "线性代数/04.第3讲",
+    "target": "线性代数/02 课程视频/03 向量组"
+  },
+  {
+    "hide": "线性代数/04.第3讲",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/05.第4讲",
+    "to": "线性代数/02 课程视频/04 线性方程组",
+    "sha256": {
+      "04.第4讲三、非齐次线性方程组04.mp4": "3f9e12ca0c1ae5c33c07050e019ae26a8f34634f49bf858526094a259a7c4a49",
+      "05.第4讲四、两个方程组的公共解05.mp4": "4c2ce1b0eac7ea1da75ad8b873a4a45deb22efa4084883c8791e2909c27cc8ff",
+      "03.第4讲二、齐次线性方程组03.mp4": "204d435c3614bcd024ed070641cb8a66c3d3ad3ddd9ec8ed40ba59c47a1560d6",
+      "01.第4讲线性方程组基础知识结构01.mp4": "118724456d8c726fd8abe55e12ebe16bc78bcf68c78bb1938d81f2c552b9f7d7",
+      "06.第4讲五、同解方程组06.mp4": "053ffb70c5407058d263d55a561cc0ea4b27427c26b6c446a7bf4dea565472a8",
+      "02.第4讲一、线性方程组与向量组其实是一回事02.mp4": "41566037a946b15cb0c12f1268fd45ea2063675fbb5a25cbc6d70b7354838dcd"
+    }
+  },
+  {
+    "link": "线性代数/05.第4讲",
+    "target": "线性代数/02 课程视频/04 线性方程组"
+  },
+  {
+    "hide": "线性代数/05.第4讲",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/06.第5讲",
+    "to": "线性代数/02 课程视频/05 特征值与特征向量",
+    "sha256": {
+      "07.第5讲五、矩阵的相似对角化07.mp4": "cc093fae652e1b67419b82bd32f061b8a3edfe08a2e38a05058ba3f0da5fea94",
+      "06.第5讲五、矩阵的相似对角化06.mp4": "6cf6867390c2248f649e5ead1d479d5f37e943703052d2ff4087266e870370f5",
+      "01.第5讲特征值与特征向量基础知识结构01.mp4": "3bad89c14d1548db37319d2322758a7c34272858cc0743f6a23f38ec28f8fd08",
+      "02.第5讲一、特征值与特征向量的定义02.mp4": "e3ba3f754245a82f576908f22ba19b1161c0283723c1db328da269bc4c4c0104",
+      "04.第5讲三、特征值、特征向量的性质与重要结论04.mp4": "ba983300efbb06d5117f217194509f2cc69d364276f3d8c06d0b0c4a87a11fe8",
+      "08.第5讲六、实对称矩阵的相似对角化08.mp4": "707a7ee7cb0c10cee9eb1c68c31f002cbce0105fc994939f59eff1e5ecf1ac2d",
+      "03.第5讲二、矩阵的特征值与特征向量的求法03.mp4": "e86f1e0e91dce5cc0fcf4ff25a54dfe1b2f64ff2e89d71a0705cc8f36d5962e5",
+      "05.第5讲四、矩阵的相似05.mp4": "37b356bdc30d8a34454e6a1db8b81cfa45da8e6788b40cc59c73dac405e85b9f"
+    }
+  },
+  {
+    "link": "线性代数/06.第5讲",
+    "target": "线性代数/02 课程视频/05 特征值与特征向量"
+  },
+  {
+    "hide": "线性代数/06.第5讲",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/07.第6讲",
+    "to": "线性代数/02 课程视频/06 二次型",
+    "sha256": {
+      "01.第6讲二次型基础知识结构01.mp4": "8ad417fe74ed56ab99a532a3f957bee02f96bd07da68256fad397a0aed47ef8d",
+      "02.第6讲一、二次型的定义及其矩阵表达式02.mp4": "27eccfbf74506c875c5df8eca4089beec49e3e0eb9cd7e36da139858a15551e2",
+      "03.第6讲二、合同变换，二次型的合同标准形、规范形03.mp4": "c48087228154594a57a52186e977805799d7bb56271a3d5bcbbf5d623123f0ee",
+      "04.第6讲三、惯性定理04.mp4": "95a7acf82ab323c6000bf5c7c1b9e71a007462827c924cf8abdd3c6bbe2c6c2f",
+      "05.第6讲四、正定二次型及其判别05.mp4": "66998b858ebcf1d935a0c9208001f7d13d24fbee4314531a16f46a3a3afb5474"
+    }
+  },
+  {
+    "link": "线性代数/07.第6讲",
+    "target": "线性代数/02 课程视频/06 二次型"
+  },
+  {
+    "hide": "线性代数/07.第6讲",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/27张宇1000题数一【试题册】.pdf",
+    "to": "线性代数/03 习题与解析/张宇1000题-数学一-试题册.pdf",
+    "sha256": {
+      ".": "2117e0b9f9e30167136051e37c59a41187472bbac84b10296630180579d13c0c"
+    }
+  },
+  {
+    "link": "线性代数/27张宇1000题数一【试题册】.pdf",
+    "target": "线性代数/03 习题与解析/张宇1000题-数学一-试题册.pdf"
+  },
+  {
+    "hide": "线性代数/27张宇1000题数一【试题册】.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/27张宇1000题数一【解析册】.pdf",
+    "to": "线性代数/03 习题与解析/张宇1000题-数学一-解析册.pdf",
+    "sha256": {
+      ".": "169061de225f9d31d862a3f14750c3a3a4abf35f3442b89e9249f80b055365a2"
+    }
+  },
+  {
+    "link": "线性代数/27张宇1000题数一【解析册】.pdf",
+    "target": "线性代数/03 习题与解析/张宇1000题-数学一-解析册.pdf"
+  },
+  {
+    "hide": "线性代数/27张宇1000题数一【解析册】.pdf",
+    "previous_flags": 0
+  },
+  {
+    "from": "线性代数/拓展书籍",
+    "to": "线性代数/04 拓展阅读",
+    "sha256": {
+      "A Book of Abstract Algebra Second Edition (Charles C. Pinter) (z-library.sk, 1lib.sk, z-lib.sk).pdf": "cb341839d671d1417827e4d74711c6ce724b7da78a58684e8336eb750bdc5a18",
+      "Algorithmic Mathematics in Machine Learning (Bastian Bohn (Mathematician), Jochen Garcke etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf": "66bc19d48cf34ff9b14db2316aefa08fba232a4842119ace3ffc9a1c8dc989ae",
+      "代数（原书第2版） (Michael Artin) (z-library.sk, 1lib.sk, z-lib.sk).pdf": "c649c11e4acaa5caaf1953f0168423c7e9f3cc59885efe6be027b74f7396c796",
+      "LADR4eChinese.pdf": "3dab1a0e5c7632ad35d5db33e340703be6f7eb26c4fdf6306969fd636a906db3"
+    }
+  },
+  {
+    "link": "线性代数/拓展书籍",
+    "target": "线性代数/04 拓展阅读"
+  },
+  {
+    "hide": "线性代数/拓展书籍",
+    "previous_flags": 0
+  },
+  {
+    "from": "编译原理/AI与编译器小组汇报.zip",
+    "to": "编译原理/暂存资料/AI与编译器小组汇报.zip",
+    "sha256": {
+      ".": "fc0c91af09c500f72cd025012e13debb7da3834177732ea848adcd8877ed6acb"
+    }
+  },
+  {
+    "link": "编译原理/AI与编译器小组汇报.zip",
+    "target": "编译原理/暂存资料/AI与编译器小组汇报.zip"
+  },
+  {
+    "hide": "编译原理/AI与编译器小组汇报.zip",
+    "previous_flags": 0
+  },
+  {
+    "repair_link": "数据库/05 参考教材/05-课程复习-学练与真题.pdf",
+    "old_target": "../数据库系统概论学练+真题（适用于计软等信息学部） (1).pdf",
+    "target": "../02 习题与试卷/数据库系统概论-学练与真题.pdf"
+  },
+  {
+    "repair_link": "数据库/05 参考教材/04-配套练习-第5版习题解析与实验指导.pdf",
+    "old_target": "../数据库系统概论 (第5版) 习题解析与实验指导 (王珊, 张俊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "target": "../02 习题与试卷/第5版-习题解析与实验指导.pdf"
+  },
+  {
+    "repair_link": "数据库/05 参考教材/01-主教材-数据库系统概念-原书第7版.pdf",
+    "old_target": "../数据库系统概念（原书第7版）-已验证完整.pdf",
+    "target": "../01 主教材《数据库系统概念》第7版.pdf"
+  },
+  {
+    "repair_link": "数据库/王珊-数据库系统概论-第5版.pdf",
+    "old_target": "01-教材与参考书/03-中文参考-数据库系统概论-第5版.pdf",
+    "target": "05 参考教材/03-中文参考-数据库系统概论-第5版.pdf"
+  },
+  {
+    "repair_link": "数据库/数据库系统概论(第6版) (王珊,杜小勇,陈红) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "old_target": "01-教材与参考书/02-中文参考-数据库系统概论-第6版-原文件有结构异常.pdf",
+    "target": "05 参考教材/02-中文参考-数据库系统概论-第6版-原文件有结构异常.pdf"
+  },
+  {
+    "write": "数据库/00-从这里开始.md"
+  },
+  {
+    "write": "数据库/05 参考教材/00-教材使用说明.md"
+  },
+  {
+    "write": "线性代数/使用说明.md"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch1-计算机.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch1-计算机.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch1-计算机.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch11查询处理.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch11查询处理.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch11查询处理.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch13查询优化.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch13查询优化.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch13查询优化.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch14.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch14.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch14.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch19恢复系统.pptx",
+    "old_target": "../00 上课 PPT/课堂补充-ch19恢复系统.pptx",
+    "target": "../../00 上课 PPT/课堂补充-ch19恢复系统.pptx"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch2.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch2.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch2.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch3.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch3.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch3.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch4.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch4.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch4.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch5.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch5.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch5.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch6.pdf",
+    "old_target": "../00 上课 PPT/课堂补充-ch6.pdf",
+    "target": "../../00 上课 PPT/课堂补充-ch6.pdf"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch7 (1).ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch7 (1).ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch7 (1).ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch8.ppt",
+    "old_target": "../00 上课 PPT/课堂补充-ch8.ppt",
+    "target": "../../00 上课 PPT/课堂补充-ch8.ppt"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/ch8.pptx",
+    "old_target": "../00 上课 PPT/课堂补充-ch8.pptx",
+    "target": "../../00 上课 PPT/课堂补充-ch8.pptx"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/并发控制.pdf",
+    "old_target": "../00 上课 PPT/课堂补充-并发控制.pdf",
+    "target": "../../00 上课 PPT/课堂补充-并发控制.pdf"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/并发控制02.pdf",
+    "old_target": "../00 上课 PPT/课堂补充-并发控制02.pdf",
+    "target": "../../00 上课 PPT/课堂补充-并发控制02.pdf"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/并发控制02.pptx",
+    "old_target": "../00 上课 PPT/课堂补充-并发控制02.pptx",
+    "target": "../../00 上课 PPT/课堂补充-并发控制02.pptx"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/mysql 创建用户及授权.docx",
+    "old_target": "../03-当前练习与个人资料/课程SQL/mysql 创建用户及授权.docx",
+    "target": "../../03-当前练习与个人资料/课程SQL/mysql 创建用户及授权.docx"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/MySQL Alter Table.docx",
+    "old_target": "../03-当前练习与个人资料/课程SQL/MySQL Alter Table.docx",
+    "target": "../../03-当前练习与个人资料/课程SQL/MySQL Alter Table.docx"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/smallRelationsInsertFile.sql",
+    "old_target": "../03-当前练习与个人资料/课程SQL/smallRelationsInsertFile.sql",
+    "target": "../../03-当前练习与个人资料/课程SQL/smallRelationsInsertFile.sql"
+  },
+  {
+    "repair_link": "数据库/90 归档/课程原始资料/DDL-MySQL+drop.sql",
+    "old_target": "../03-当前练习与个人资料/课程SQL/DDL-MySQL+drop.sql",
+    "target": "../../03-当前练习与个人资料/课程SQL/DDL-MySQL+drop.sql"
+  }
+]

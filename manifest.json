@@ -7,16 +7,16 @@
       "sha256": "0b9bb95878d67274479342854e5ec89c8858d85812952093576c3e1bc8a19d36"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00-从这里开始.md",
-      "backup": "files/10 学习/课程/数据库/00-从这里开始.md",
-      "bytes": 3132,
-      "sha256": "a61849764225a963b3d1840d46f54dceb9091d27c3d965b2ad6850a7fef99a32"
+      "source": "/Users/liucg/我的文件/10 学习/课程/线性代数/使用说明.md",
+      "backup": "files/10 学习/课程/线性代数/使用说明.md",
+      "bytes": 672,
+      "sha256": "1d371702d114e402c77dcbbbfecb86354b6714b5ae09cb6b9f8e62d32fd28b33"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/uni.sql",
-      "backup": "files/10 学习/课程/数据库/uni.sql",
-      "bytes": 11347,
-      "sha256": "4f229210e610f9829a1a93db482d3b87fc401d8967b49b106d5c9442ab04fb50"
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00-从这里开始.md",
+      "backup": "files/10 学习/课程/数据库/00-从这里开始.md",
+      "bytes": 3552,
+      "sha256": "1f8b4d6be570375b7aec6e2c27a1cf7651b7d0c67b1d484e8095ffcf9bcf3ad4"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
@@ -79,26 +79,14 @@
       "sha256": "5633c64473d99f3d4701ca10cdba6c00995929572b7fb86c70e72bb041647b8c"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/01-教材与参考书/00-教材使用说明.md",
-      "backup": "files/10 学习/课程/数据库/01-教材与参考书/00-教材使用说明.md",
-      "bytes": 824,
-      "sha256": "b482f1dcf7299479218ff9cf4ada66a7a8bc33923f2a07f04a6f69561787f1ac"
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/05 参考教材/00-教材使用说明.md",
+      "backup": "files/10 学习/课程/数据库/05 参考教材/00-教材使用说明.md",
+      "bytes": 929,
+      "sha256": "c4af22643cf06555927112ecba0af945329f01e6b2bad6fb4bc25d330c37408f"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库系统/DDL-MySQL+drop.sql",
-      "backup": "files/10 学习/课程/数据库/数据库系统/DDL-MySQL+drop.sql",
-      "bytes": 3527,
-      "sha256": "e42db6c43c06de39203d1fc987048fb259464c08707535c086232c123961f326"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库系统/smallRelationsInsertFile.sql",
-      "backup": "files/10 学习/课程/数据库/数据库系统/smallRelationsInsertFile.sql",
-      "bytes": 9677,
-      "sha256": "fe06e2a6224fe7003ebb3f79f9b54737f0422776752a95ae041f013f298d4873"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/PPT/00-整理说明.md",
-      "backup": "files/10 学习/课程/数据库/PPT/00-整理说明.md",
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00 上课 PPT/00-整理说明.md",
+      "backup": "files/10 学习/课程/数据库/00 上课 PPT/00-整理说明.md",
       "bytes": 23055,
       "sha256": "d422b61c8336788147c3d26b486ace04afca619f11786e437601f7483713efe7"
     },
@@ -107,6 +95,24 @@
       "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/主目录实验文件/uni.sql",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/DDL-MySQL+drop.sql",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/DDL-MySQL+drop.sql",
+      "bytes": 3527,
+      "sha256": "e42db6c43c06de39203d1fc987048fb259464c08707535c086232c123961f326"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/smallRelationsInsertFile.sql",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/smallRelationsInsertFile.sql",
+      "bytes": 9677,
+      "sha256": "fe06e2a6224fe7003ebb3f79f9b54737f0422776752a95ae041f013f298d4873"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/uni.sql",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/uni.sql",
+      "bytes": 11347,
+      "sha256": "4f229210e610f9829a1a93db482d3b87fc401d8967b49b106d5c9442ab04fb50"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/README.md",
@@ -199,28 +205,10 @@
       "sha256": "c10e3e6a172f08b95af20318af7dbc781d1069d5ba6619c848c345b6e74bcf73"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/00_从这里开始.md",
-      "backup": "files/10 学习/课程/计算机网络/00_从这里开始.md",
-      "bytes": 2063,
-      "sha256": "a3aab180c56ab6ac29f1bc0fda448822befe25ae2516b52f980bc422ebc1f961"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/00_直接发给ChatGPT_网络课程学习总包.md",
-      "backup": "files/10 学习/课程/计算机网络/00_直接发给ChatGPT_网络课程学习总包.md",
-      "bytes": 20638,
-      "sha256": "8501c402fa8b4afd5e4b5b61beca38194d9deaaa844eb1f489bf4ba0a6b4299d"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/c7200_i0_log.txt",
-      "backup": "files/10 学习/课程/计算机网络/c7200_i0_log.txt",
-      "bytes": 64,
-      "sha256": "9a8cda6f0e4a3213badbd76ae2dcf397a40e1ca2d5a168392210c8dbb94b1015"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/dynamips_log.txt",
-      "backup": "files/10 学习/课程/计算机网络/dynamips_log.txt",
-      "bytes": 239,
-      "sha256": "215d38cd972925af7cae113b59893f5a9a17a5ec145a9d2c4bb579ae5458c357"
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/使用说明.md",
+      "backup": "files/10 学习/课程/计算机网络/使用说明.md",
+      "bytes": 1584,
+      "sha256": "1046c272742b5d37aa0aaeba016be3a53dfcedd23366c475a8ccd0150d14222c"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/LICENSE",
@@ -251,6 +239,12 @@
       "backup": "files/10 学习/课程/计算机网络/计网实验/Cisco-Images-for-GNS3-and-EVE-NG-main/.github/FUNDING.yml",
       "bytes": 850,
       "sha256": "6e3628c8fd88f30fe4b4854edeb9ea4b3cf825e6de3dad45d341219a52f5cc18"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03 实验与工具/AI协作与学习路线/网络课程学习总包.md",
+      "backup": "files/10 学习/课程/计算机网络/03 实验与工具/AI协作与学习路线/网络课程学习总包.md",
+      "bytes": 20638,
+      "sha256": "8501c402fa8b4afd5e4b5b61beca38194d9deaaa844eb1f489bf4ba0a6b4299d"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/LICENSE",
@@ -497,6 +491,54 @@
       "backup": "files/10 学习/课程/计算机网络/04_GitHub实验资料/02_校验清单/整理版文件校验.tsv",
       "bytes": 2276,
       "sha256": "6968ceafc272bce449fa621a0544f5d42548e0e545be8e18fcbafafe83d40035"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/压缩包与运行记录/c7200_i0_log.txt",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/压缩包与运行记录/c7200_i0_log.txt",
+      "bytes": 64,
+      "sha256": "9a8cda6f0e4a3213badbd76ae2dcf397a40e1ca2d5a168392210c8dbb94b1015"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/压缩包与运行记录/dynamips_log.txt",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/压缩包与运行记录/dynamips_log.txt",
+      "bytes": 239,
+      "sha256": "215d38cd972925af7cae113b59893f5a9a17a5ec145a9d2c4bb579ae5458c357"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/整理记录/2026-09-14/原目录索引.md",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/整理记录/2026-09-14/原目录索引.md",
+      "bytes": 2063,
+      "sha256": "a3aab180c56ab6ac29f1bc0fda448822befe25ae2516b52f980bc422ebc1f961"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/整理记录/2026-09-14/恢复说明.md",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/整理记录/2026-09-14/恢复说明.md",
+      "bytes": 1033,
+      "sha256": "3ccd66b0b378e9854ce3124d818d5ffd045502729e98e4611bef4cad300fd290"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/整理记录/2026-09-14/移动与校验.json",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/整理记录/2026-09-14/移动与校验.json",
+      "bytes": 20336,
+      "sha256": "e3077eb8767211f3cf1b722445f7f1a4ed4277a6ebd0839fc4dda839b7ea9198"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/课程资料来源与备份/00_从这里开始.md",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/课程资料来源与备份/00_从这里开始.md",
+      "bytes": 3371,
+      "sha256": "912683a905057a45faf0ada1f732f3797c8f9ed08d3c7f3a358a07587a51139b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/课程资料来源与备份/02_校验清单/原始下载文件校验.tsv",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/课程资料来源与备份/02_校验清单/原始下载文件校验.tsv",
+      "bytes": 4342,
+      "sha256": "414464b5fc6eaf8848a11e7deb53cc3fd85ece5ba5bb65e6ea709aaca1b268f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/90 归档/课程资料来源与备份/02_校验清单/整理版文件校验.tsv",
+      "backup": "files/10 学习/课程/计算机网络/90 归档/课程资料来源与备份/02_校验清单/整理版文件校验.tsv",
+      "bytes": 3219,
+      "sha256": "6080e6145280d19d213e450cfb84d028c631c953a3f77588ab70548c371bde8f"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/05_仿真平台/00_从这里开始.md",
@@ -1259,24 +1301,6 @@
       "backup": "files/10 学习/课程/计算机网络/02_实践项目/网络实验台/10_分层实验/03_Linux路由基础/实验说明.md",
       "bytes": 1015,
       "sha256": "c54844ef60e0c3f4e8c99b662873fb9341f18688d68cd28d39cede137fc5003a"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03_GitHub课程资料/00_从这里开始.md",
-      "backup": "files/10 学习/课程/计算机网络/03_GitHub课程资料/00_从这里开始.md",
-      "bytes": 3371,
-      "sha256": "912683a905057a45faf0ada1f732f3797c8f9ed08d3c7f3a358a07587a51139b"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/原始下载文件校验.tsv",
-      "backup": "files/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/原始下载文件校验.tsv",
-      "bytes": 4342,
-      "sha256": "414464b5fc6eaf8848a11e7deb53cc3fd85ece5ba5bb65e6ea709aaca1b268f9"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/整理版文件校验.tsv",
-      "backup": "files/10 学习/课程/计算机网络/03_GitHub课程资料/02_校验清单/整理版文件校验.tsv",
-      "bytes": 3219,
-      "sha256": "6080e6145280d19d213e450cfb84d028c631c953a3f77588ab70548c371bde8f"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/软件工程/学习导航.md",
@@ -2749,6 +2773,12 @@
       "sha256": "7a409ed09f07ecd4b875cfb12c093e0fe6f63a7865e557fa2e65ccefa11dc495"
     },
     {
+      "source": "/Users/liucg/我的文件/90 文件管理/实施结果.md",
+      "backup": "files/90 文件管理/实施结果.md",
+      "bytes": 3051,
+      "sha256": "dc41a7f991021d5b9b957a1b3dfb7a0be44f029b9bd8903a6bd751a429169201"
+    },
+    {
       "source": "/Users/liucg/我的文件/90 文件管理/查看备份状态.command",
       "backup": "files/90 文件管理/查看备份状态.command",
       "bytes": 195,
@@ -2759,6 +2789,42 @@
       "backup": "files/90 文件管理/现在备份.command",
       "bytes": 198,
       "sha256": "ba937ee142b3502b8d2ee9318df91fcc96d1a46b64c81d2072007cbe7bff3011"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/课程整理记录/20260914-165428/原有链接.json",
+      "backup": "files/90 文件管理/课程整理记录/20260914-165428/原有链接.json",
+      "bytes": 2132,
+      "sha256": "85149e8457d4bd502ae34f08794a64d8bbcf9d8ac70a3465b9c7b6ebf3b305f0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/课程整理记录/20260914-165428/恢复说明.md",
+      "backup": "files/90 文件管理/课程整理记录/20260914-165428/恢复说明.md",
+      "bytes": 962,
+      "sha256": "a86a1daee5513d2c6c422159237ceafa12a5fdd783dac3000d9429a0f8200c6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/课程整理记录/20260914-165428/整理结果.md",
+      "backup": "files/90 文件管理/课程整理记录/20260914-165428/整理结果.md",
+      "bytes": 1499,
+      "sha256": "085d6ba79cd4765dadcb4467d583bf917f02f3ba638fa74b4c771b2eae5d98a3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/课程整理记录/20260914-165428/移动与校验.json",
+      "backup": "files/90 文件管理/课程整理记录/20260914-165428/移动与校验.json",
+      "bytes": 42450,
+      "sha256": "35db7ad03136f32ec862a78433262a350f2ef6e0ec5dca89919897ffb94144b0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/课程整理记录/20260914-165428/修改前/数据库/00-从这里开始.md",
+      "backup": "files/90 文件管理/课程整理记录/20260914-165428/修改前/数据库/00-从这里开始.md",
+      "bytes": 3132,
+      "sha256": "a61849764225a963b3d1840d46f54dceb9091d27c3d965b2ad6850a7fef99a32"
+    },
+    {
+      "source": "/Users/liucg/我的文件/90 文件管理/课程整理记录/20260914-165428/修改前/数据库/05 参考教材/00-教材使用说明.md",
+      "backup": "files/90 文件管理/课程整理记录/20260914-165428/修改前/数据库/05 参考教材/00-教材使用说明.md",
+      "bytes": 824,
+      "sha256": "b482f1dcf7299479218ff9cf4ada66a7a8bc33923f2a07f04a6f69561787f1ac"
     },
     {
       "source": "/Users/liucg/我的文件/90 文件管理/工具/backup.py",

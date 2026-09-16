@@ -1,0 +1,395 @@
+[
+  {
+    "from": "03_GitHub课程资料/01_整理版/01_课件_按章节",
+    "to": "00 上课 PPT",
+    "sha256": {
+      "第5章_网络层_基础版.pptx": "663fe9ef0489ec9ef05dcd710af10dc4fb42b90756cd05d0142d36133bd46271",
+      "第7章_应用层_讲课版.pptx": "b0b554da88e5cc1f482519deabecdc59f8f1168137a57ea7060f15691a004b59",
+      "第4章_数据链路层_讲课版.pptx": "5603a8c57768d6a310192ea59864d9e0e0a030c932c7dd72256f5db8c0a236ef",
+      "第1章_概论_吉大课件.pptx": "ddf94d6ffebc10a25501e605a2e20c04246c80bda4442b33d5007d7264f1cdfa",
+      "第4章_数据链路层_基础版.pptx": "ed0557186a45d0a26b2d9b6bca3570b7d5325774e0a51f9fbb1faa6d3daa4425",
+      "第3章_物理层_讲课版.pptx": "79157563fbb16fa11ef29faefa9a184f728b72acdfd74679761c796f75a402b6",
+      "第2章_数据通信基础_讲课版.pptx": "9f03f5c9471ed189387324065095f3f1813abece9df75800fb402731a161ce55",
+      "第6章_传输层_20231013.pptx": "c09e72464fdf3be8508e80a7285ac67b3564e716dafb0a47c89ae5114ae802c4"
+    }
+  },
+  {
+    "link": "03_GitHub课程资料/01_整理版/01_课件_按章节",
+    "target": "00 上课 PPT"
+  },
+  {
+    "from": "01_教材资料/主线教材/计算机网络 (胡亮 徐高潮 张宗升 霍严梅 车喜龙) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "to": "01 课内教材《计算机网络》胡亮等（绿皮）.pdf",
+    "sha256": {
+      ".": "456adc90bc86e425d1d2c5b9f9801684864b87ce82a195987539b1902b8d59b3"
+    }
+  },
+  {
+    "link": "01_教材资料/主线教材/计算机网络 (胡亮 徐高潮 张宗升 霍严梅 车喜龙) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "target": "01 课内教材《计算机网络》胡亮等（绿皮）.pdf"
+  },
+  {
+    "from": "03_GitHub课程资料/01_整理版/03_试卷_按年份",
+    "to": "02 作业与试卷/历年试卷",
+    "sha256": {
+      "2022_期末试卷A_有答案.pdf": "487d4ac25a528dfc477c9e7ca7f0f6150e18677943a5c40e457a9c464b3ccc4b",
+      "2022-2023_AB组合卷.pdf": "01c1aa64cd11c8e9e6ac9194e996195b046956e510685921aade7654288ce157",
+      "2023_期末试卷B_有答案.docx": "e6967cdb96c3c80ffc31590b020719bb99825dcc4bd657975f7b6f20e7ec316c",
+      "2022_期末试卷B_有答案.pdf": "35689dd8cb70e4acb4240198133cbf291970c820c1b6ebd4bbf8542b4ed22e38",
+      "2023_期末试卷A_有答案.docx": "aea160c53a2ef642da3a734121a3491e0712354e91bc2391cc6d1a21c5de23b4",
+      "往年试题1-6_扫描件.pdf": "e80e28535e80e48218e09a52f8964e9a2f574c05a61f5f2e06e9544c850ee050"
+    }
+  },
+  {
+    "link": "03_GitHub课程资料/01_整理版/03_试卷_按年份",
+    "target": "02 作业与试卷/历年试卷"
+  },
+  {
+    "from": "03_GitHub课程资料/01_整理版/04_作业",
+    "to": "02 作业与试卷/课程作业",
+    "sha256": {
+      "作业1.doc": "e0d59eea7ce1148e224af65661ec543a60e7388384608716552e0a90b76c9e84"
+    }
+  },
+  {
+    "link": "03_GitHub课程资料/01_整理版/04_作业",
+    "target": "02 作业与试卷/课程作业"
+  },
+  {
+    "from": "03_GitHub课程资料/01_整理版/02_老师标准课件",
+    "to": "04 参考阅读/老师标准课件",
+    "sha256": {
+      "第5章_网络层_讲课版.pptx": "87b3ea2db23c16e348b5b8baf68cf7eff0677bf25c4de45e4aea7d1ba6cb7a90",
+      "第7章_应用层_讲课版.pptx": "b0b554da88e5cc1f482519deabecdc59f8f1168137a57ea7060f15691a004b59",
+      "第4章_数据链路层_讲课版.pptx": "fedbdd0707bf9a662e21631321f3509e48206032561af95467abfc2b3361a24c",
+      "第3章_物理层_讲课版.pptx": "23b30b33dca1e9ac5fb9ff4e23f8e6d95beeed9f2a7e7832c640b4b955f60903",
+      "第2章_数据通信基础_讲课版.pptx": "17dfb3e5b2c4b382063743e45e757edf498aa5ceee5ca7e8052d67be9e6a3f4b",
+      "第6章_传输层_讲课版.pptx": "bb73776ce8b3b60fbe2e7364d0290463c9a3b8dd7afb9931cccc9681767b7c16",
+      "第1章_概论_讲课版.pptx": "785a191e3d3e98a6d1317bf636f51643b67fb0ff989bdf3eb067cf99cb620cb2"
+    }
+  },
+  {
+    "link": "03_GitHub课程资料/01_整理版/02_老师标准课件",
+    "target": "04 参考阅读/老师标准课件"
+  },
+  {
+    "from": "01_教材资料",
+    "to": "04 参考阅读/教材与参考书",
+    "sha256": {
+      ".DS_Store": "6e17440eb5c81b0cd25b955654f0f7d7cd1eeccb167ec3c8292c777fb508ec22",
+      "参考教材/计算机网络_第8版_谢希仁.pdf": "75c9adba0af9696ffc5d90a14c7ee9dc86009628a5d66e7cbdef2f871b5abdc0",
+      "参考教材/自顶向下方法_第8版_库罗斯罗斯.pdf": "1fd9f5f23b8362a112a7a49c4154bfc0353f741831f9cca6a154d86736dde36d",
+      "参考教材/计算机网络_第8版_谢希仁.epub": "d5723cbd5a00d41d0d1a729cbc68db585f34f80cc1f89264fa1cef5caf84cb4f",
+      "参考教材/计算机网络_谢希仁.pdf": "9a252cbdf45778e917850a37dce040685af31755bab08d492ce766a3b68c3f4f",
+      "主线教材/深入浅出计算机网络_微课版_高军.pdf": "4ad6d8508f2fdded39bf31697df59b4c5eb7fce964c3722537cd1b1e44d25e37",
+      "主线教材/深入浅出计算机网络_微课版_高军.epub": "18e1b620b1d3249109c462258c6cd766b48437bcded19f8a571aaead2e93ff3d"
+    }
+  },
+  {
+    "link": "01_教材资料",
+    "target": "04 参考阅读/教材与参考书"
+  },
+  {
+    "hidden": "01_教材资料"
+  },
+  {
+    "from": "03_GitHub课程资料",
+    "to": "90 归档/课程资料来源与备份",
+    "sha256": {
+      ".DS_Store": "714b6ab424af0b8c644b3b7812a196b5ab4043a585080af6f4e105c0a5a66c91",
+      "00_从这里开始.md": "912683a905057a45faf0ada1f732f3797c8f9ed08d3c7f3a358a07587a51139b",
+      "00_原始仓库_JLU-CS-Courses/.DS_Store": "1871adf33818f35e7a0cad8cf4a8ad2ca3c05dbad8941047cfafbc9ed621a3a2",
+      "02_校验清单/整理版文件校验.tsv": "6080e6145280d19d213e450cfb84d028c631c953a3f77588ab70548c371bde8f",
+      "02_校验清单/原始下载文件校验.tsv": "414464b5fc6eaf8848a11e7deb53cc3fd85ece5ba5bb65e6ea709aaca1b268f9",
+      "01_整理版/01_课件_按章节.zip": "24908013e0b781cdb530dba904c6145ae92fab7f6997ea6d6c4b34bf5054b8a1",
+      "01_整理版/05_图标素材/教材常用图标_20230830.pptx": "868c08b9fed7baa58067a006358af00a032e4cbf33a3bbdbdec31fd56863beaf",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/吉大计算机网络_第4章 - 数据链路层（基础版）.pptx": "ed0557186a45d0a26b2d9b6bca3570b7d5325774e0a51f9fbb1faa6d3daa4425",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/吉大计算机网络_第4章 - 数据链路层（讲课版）.pptx": "5603a8c57768d6a310192ea59864d9e0e0a030c932c7dd72256f5db8c0a236ef",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/吉林大学计算机网络教材常用图标-20230830.pptx": "868c08b9fed7baa58067a006358af00a032e4cbf33a3bbdbdec31fd56863beaf",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/2022年吉林大学计算机科学与技术专业《计算机网络》科目期末试卷B（有答案）.docx-原创力文档.pdf": "35689dd8cb70e4acb4240198133cbf291970c820c1b6ebd4bbf8542b4ed22e38",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/2023年吉林大学计算机科学与技术专业《计算机网络》科目期末试卷B（有答案）.docx": "e6967cdb96c3c80ffc31590b020719bb99825dcc4bd657975f7b6f20e7ec316c",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/2022年吉林大学计算机科学与技术专业《计算机网络》科目期末试卷A（有答案）.docx-原创力文档.pdf": "487d4ac25a528dfc477c9e7ca7f0f6150e18677943a5c40e457a9c464b3ccc4b",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/2023年吉林大学计算机科学与技术专业《计算机网络》科目期末试卷A（有答案）.docx": "aea160c53a2ef642da3a734121a3491e0712354e91bc2391cc6d1a21c5de23b4",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/扫描件_往年试题1-6.pdf": "e80e28535e80e48218e09a52f8964e9a2f574c05a61f5f2e06e9544c850ee050",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/计算机网络_第2章 - 数据通信基础（讲课版）.pptx": "9f03f5c9471ed189387324065095f3f1813abece9df75800fb402731a161ce55",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/计算机网络_第3章 - 物理层（讲课版）.pptx": "79157563fbb16fa11ef29faefa9a184f728b72acdfd74679761c796f75a402b6",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/计算机网络-第7章-应用层（讲课版）.pptx": "b0b554da88e5cc1f482519deabecdc59f8f1168137a57ea7060f15691a004b59",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/Chapter-6-v20231013.pptx": "c09e72464fdf3be8508e80a7285ac67b3564e716dafb0a47c89ae5114ae802c4",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/计算机网络作业1.doc": "e0d59eea7ce1148e224af65661ec543a60e7388384608716552e0a90b76c9e84",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/计算机网络-第5章 网络层（基础版）.pptx": "663fe9ef0489ec9ef05dcd710af10dc4fb42b90756cd05d0142d36133bd46271",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/22-23AB 组合 2.pdf": "01c1aa64cd11c8e9e6ac9194e996195b046956e510685921aade7654288ce157",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/吉大计算机网络_第1章-v08302034.pptx": "ddf94d6ffebc10a25501e605a2e20c04246c80bda4442b33d5007d7264f1cdfa",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验7-FTP HTTP DHCP.pptx": "e64cec188196ba3e8e8bd1bc3ceab1fa5b78983e12d73847e1a1525365996c61",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验8-SMTP POP.pptx": "b7a70c005d571134bbffa713dd867e67795e279eebf6654f588e664f55b5bf24",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验6-周一上午-21210620-葛馨木.doc": "2ee29c8710d622ae99991c5f3c1fb1e7e4c7130a292a7fe6fec07ceff3d006ad",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验4-周一上午-21210620-葛馨木.doc": "31cfc06eed094cb0528918fe0cb48a5d2a39a8bb628b442a9e04dbe7f1975403",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验4_ICMP.pptx": "4bb0b582a0e6adba8c91fce4162e023dde362d858bccb06da7060ef03ba9810d",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验2-周一上午-21210620-葛馨木.doc": "0fa4ef652678dc09cd8617915817c477ed6f376dd20484401839233c11f63665",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验6-TCP.pptx": "60b39aa8964a1dfa8015e58121eb9c5089cb0fcb9a3839a6e75f9533864cfe87",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验8-周一上午-21210620-葛馨木.doc": "48f1c52e7898b27993b5a2e9ebdfbda85ee9dc661c56f2ad736cd73cc076d79d",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验7-周一上午-21210620-葛馨木.doc": "e300eae692f54ebe3db2349b6e7c662e470e00c46ca06af1cc185b5aaf245dde",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验1-以太网协议、IP初级.pptx": "abd11294f7f1ff2bb105de9be3cdce3a83504a78af4b237425adadfd3e23bb87",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验5-周一上午-21210620-葛馨木.doc": "1986f4ee804bf6d4bcc497e86c591229e179716f8e1b441802068ce03b202664",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验5-UDP DNS.pptx": "a770248aeebe98bd3474c1aacb80b84ac9c703322af0a7c863c3de244def244d",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验2-IPv4.pptx": "cd099e53432a6f94c80bd3e6dc77c14bd177c60df54430e2c7c8d7001e534b3f",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验3-周一上午-21210620-葛馨木.doc": "08d7c7ce4c4628f82b6c3b444051ed9e9ad82ea9b138772c6d6a6cb70c2b5fe3",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/实验3-ARP.pptx": "d8906bc09f2f91bb308cf7647713da755948741e700e84cdcd107419a780f693",
+      "00_原始仓库_JLU-CS-Courses/网络协议实验/3F-实验1-周一上午-21210620-葛馨木.doc": "07af6c6b49614da9d2542ed4f982d380ba2fe21cf94cad5c513376f0e5c86771",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络-第5章 网络层（讲课版）.pptx": "87b3ea2db23c16e348b5b8baf68cf7eff0677bf25c4de45e4aea7d1ba6cb7a90",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络_第2章 - 数据通信基础（讲课版）.pptx": "17dfb3e5b2c4b382063743e45e757edf498aa5ceee5ca7e8052d67be9e6a3f4b",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络_第3章 - 物理层（讲课版）.pptx": "23b30b33dca1e9ac5fb9ff4e23f8e6d95beeed9f2a7e7832c640b4b955f60903",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络-第7章-应用层（讲课版）.pptx": "b0b554da88e5cc1f482519deabecdc59f8f1168137a57ea7060f15691a004b59",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络_第1章_概论 (讲课版）.pptx": "785a191e3d3e98a6d1317bf636f51643b67fb0ff989bdf3eb067cf99cb620cb2",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络-第6章-传输层（讲课版）.pptx": "bb73776ce8b3b60fbe2e7364d0290463c9a3b8dd7afb9931cccc9681767b7c16",
+      "00_原始仓库_JLU-CS-Courses/计算机网络/老师标准课件/计算机网络_第4章（讲课版）.pptx": "fedbdd0707bf9a662e21631321f3509e48206032561af95467abfc2b3361a24c"
+    }
+  },
+  {
+    "link": "03_GitHub课程资料",
+    "target": "90 归档/课程资料来源与备份"
+  },
+  {
+    "hidden": "03_GitHub课程资料"
+  },
+  {
+    "hidden": "02_实践项目"
+  },
+  {
+    "hidden": "04_GitHub实验资料"
+  },
+  {
+    "hidden": "05_仿真平台"
+  },
+  {
+    "hidden": "06_网络管理平台"
+  },
+  {
+    "hidden": "计网实验"
+  },
+  {
+    "hidden": "network-lab"
+  },
+  {
+    "hidden": "个人文章站"
+  },
+  {
+    "link": "03 实验与工具/实践项目",
+    "target": "02_实践项目"
+  },
+  {
+    "link": "03 实验与工具/实验课件与报告范例",
+    "target": "04_GitHub实验资料"
+  },
+  {
+    "link": "03 实验与工具/仿真与抓包平台",
+    "target": "05_仿真平台"
+  },
+  {
+    "link": "03 实验与工具/网络管理平台",
+    "target": "06_网络管理平台"
+  },
+  {
+    "link": "03 实验与工具/路由器镜像与实验工程",
+    "target": "计网实验"
+  },
+  {
+    "link": "90 归档/其他项目/个人文章站",
+    "target": "个人文章站"
+  },
+  {
+    "from": "NetWork_LAB.pka",
+    "to": "03 实验与工具/补充实验材料/NetWork_LAB.pka",
+    "sha256": {
+      ".": "6d390492e22b42324eef5890d0d300e2cbe4a6ec7e8207debfb2e8c45c6319a9"
+    }
+  },
+  {
+    "link": "NetWork_LAB.pka",
+    "target": "03 实验与工具/补充实验材料/NetWork_LAB.pka"
+  },
+  {
+    "hidden": "NetWork_LAB.pka"
+  },
+  {
+    "from": "HowIWiFi PCAP",
+    "to": "03 实验与工具/补充实验材料/HowIWiFi PCAP",
+    "sha256": {
+      "HowIWiFi PCAP.pcapng": "d100974ebb5ab74e8f9bea85e0a8c64ae739d64bc10e4b98a00787e9b7bcb768"
+    }
+  },
+  {
+    "link": "HowIWiFi PCAP",
+    "target": "03 实验与工具/补充实验材料/HowIWiFi PCAP"
+  },
+  {
+    "hidden": "HowIWiFi PCAP"
+  },
+  {
+    "from": "howiwifi-pcap.zip",
+    "to": "90 归档/压缩包与运行记录/howiwifi-pcap.zip",
+    "sha256": {
+      ".": "635c419803596e7eedf6ce7dde50afe9312e7f44f870698f4aacfdab08529504"
+    }
+  },
+  {
+    "link": "howiwifi-pcap.zip",
+    "target": "90 归档/压缩包与运行记录/howiwifi-pcap.zip"
+  },
+  {
+    "hidden": "howiwifi-pcap.zip"
+  },
+  {
+    "from": "c7200_i0_log.txt",
+    "to": "90 归档/压缩包与运行记录/c7200_i0_log.txt",
+    "sha256": {
+      ".": "9a8cda6f0e4a3213badbd76ae2dcf397a40e1ca2d5a168392210c8dbb94b1015"
+    }
+  },
+  {
+    "link": "c7200_i0_log.txt",
+    "target": "90 归档/压缩包与运行记录/c7200_i0_log.txt"
+  },
+  {
+    "hidden": "c7200_i0_log.txt"
+  },
+  {
+    "from": "dynamips_log.txt",
+    "to": "90 归档/压缩包与运行记录/dynamips_log.txt",
+    "sha256": {
+      ".": "215d38cd972925af7cae113b59893f5a9a17a5ec145a9d2c4bb579ae5458c357"
+    }
+  },
+  {
+    "link": "dynamips_log.txt",
+    "target": "90 归档/压缩包与运行记录/dynamips_log.txt"
+  },
+  {
+    "hidden": "dynamips_log.txt"
+  },
+  {
+    "from": "ilt_2023010200_ppc32j",
+    "to": "90 归档/压缩包与运行记录/ilt_2023010200_ppc32j",
+    "sha256": {
+      ".": "9ce587e6b9a73e0c77cbfef61b13d0c31e48613b8c6f5f6d29fbc66eae2fb002"
+    }
+  },
+  {
+    "link": "ilt_2023010200_ppc32j",
+    "target": "90 归档/压缩包与运行记录/ilt_2023010200_ppc32j"
+  },
+  {
+    "hidden": "ilt_2023010200_ppc32j"
+  },
+  {
+    "from": "ilt_2023010200_ppc32e",
+    "to": "90 归档/压缩包与运行记录/ilt_2023010200_ppc32e",
+    "sha256": {
+      ".": "d059fc9e29aa085fa628d57a515b19e4f2216ffcbc93a21a86bc88b5aa597f6b"
+    }
+  },
+  {
+    "link": "ilt_2023010200_ppc32e",
+    "target": "90 归档/压缩包与运行记录/ilt_2023010200_ppc32e"
+  },
+  {
+    "hidden": "ilt_2023010200_ppc32e"
+  },
+  {
+    "from": "ilt_2023010200_mips64j",
+    "to": "90 归档/压缩包与运行记录/ilt_2023010200_mips64j",
+    "sha256": {
+      ".": "9ce587e6b9a73e0c77cbfef61b13d0c31e48613b8c6f5f6d29fbc66eae2fb002"
+    }
+  },
+  {
+    "link": "ilt_2023010200_mips64j",
+    "target": "90 归档/压缩包与运行记录/ilt_2023010200_mips64j"
+  },
+  {
+    "hidden": "ilt_2023010200_mips64j"
+  },
+  {
+    "from": "ilt_2023010200_mips64e",
+    "to": "90 归档/压缩包与运行记录/ilt_2023010200_mips64e",
+    "sha256": {
+      ".": "357fad2050bcc1717cd64872e1e0e50e079b951d064999ca276767704f3dd3d0"
+    }
+  },
+  {
+    "link": "ilt_2023010200_mips64e",
+    "target": "90 归档/压缩包与运行记录/ilt_2023010200_mips64e"
+  },
+  {
+    "hidden": "ilt_2023010200_mips64e"
+  },
+  {
+    "from": "图解TCPIP（第5版） (竹下隆史, 村山公保, 荒井透, 苅田幸雄) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+    "to": "04 参考阅读/补充阅读/图解TCPIP（第5版） (竹下隆史, 村山公保, 荒井透, 苅田幸雄) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+    "sha256": {
+      ".": "fcdf95e8015b8c3ebacac29f55f54f41b99e7348d7f3cb9eedc39471b8b799d4"
+    }
+  },
+  {
+    "link": "图解TCPIP（第5版） (竹下隆史, 村山公保, 荒井透, 苅田幸雄) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+    "target": "04 参考阅读/补充阅读/图解TCPIP（第5版） (竹下隆史, 村山公保, 荒井透, 苅田幸雄) (z-library.sk, 1lib.sk, z-lib.sk).epub"
+  },
+  {
+    "hidden": "图解TCPIP（第5版） (竹下隆史, 村山公保, 荒井透, 苅田幸雄) (z-library.sk, 1lib.sk, z-lib.sk).epub"
+  },
+  {
+    "from": "2027计算机网络_高清带书签版.pdf",
+    "to": "04 参考阅读/补充阅读/2027计算机网络_高清带书签版.pdf",
+    "sha256": {
+      ".": "6c7d991abbc4a93f661d2fceeacf4c1dc1658120db2dd9daadc3c27bf9d576e0"
+    }
+  },
+  {
+    "link": "2027计算机网络_高清带书签版.pdf",
+    "target": "04 参考阅读/补充阅读/2027计算机网络_高清带书签版.pdf"
+  },
+  {
+    "hidden": "2027计算机网络_高清带书签版.pdf"
+  },
+  {
+    "from": "计算机网络自顶向下方法(原书第8版) ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "to": "04 参考阅读/补充阅读/计算机网络自顶向下方法(原书第8版) ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "sha256": {
+      ".": "fef1b562abea48b141fabdee49cb9bcc7c7fecd400b416affd5811543da52592"
+    }
+  },
+  {
+    "link": "计算机网络自顶向下方法(原书第8版) ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "target": "04 参考阅读/补充阅读/计算机网络自顶向下方法(原书第8版) ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+  },
+  {
+    "hidden": "计算机网络自顶向下方法(原书第8版) ( etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf"
+  },
+  {
+    "from": "00_直接发给ChatGPT_网络课程学习总包.md",
+    "to": "03 实验与工具/AI协作与学习路线/网络课程学习总包.md",
+    "sha256": {
+      ".": "8501c402fa8b4afd5e4b5b61beca38194d9deaaa844eb1f489bf4ba0a6b4299d"
+    }
+  },
+  {
+    "link": "00_直接发给ChatGPT_网络课程学习总包.md",
+    "target": "03 实验与工具/AI协作与学习路线/网络课程学习总包.md"
+  },
+  {
+    "hidden": "00_直接发给ChatGPT_网络课程学习总包.md"
+  },
+  {
+    "from": "00_从这里开始.md",
+    "to": "90 归档/整理记录/2026-09-14/原目录索引.md",
+    "sha256": {
+      ".": "a3aab180c56ab6ac29f1bc0fda448822befe25ae2516b52f980bc422ebc1f961"
+    }
+  },
+  {
+    "link": "00_从这里开始.md",
+    "target": "使用说明.md"
+  },
+  {
+    "hidden": "00_从这里开始.md"
+  }
+]
