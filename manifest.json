@@ -1,6 +1,1794 @@
 {
   "files": [
     {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/00_阅读入口.html",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/00_阅读入口.html",
+      "bytes": 467466,
+      "sha256": "422e1e755e376923019dde71cfa432cc2f5121c63da91e98a83b8b4376234ef5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/01_价值分析与阅读建议.md",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/01_价值分析与阅读建议.md",
+      "bytes": 12226,
+      "sha256": "33c1e7801113dadb151fb80afe62b355c694e4610acea2315426dd5f05ddbfd7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/LICENSE",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/LICENSE",
+      "bytes": 1062,
+      "sha256": "4199d30ee411668c895bf8d50163b7cb0d08e0cd576a9b329a686231c0404a9a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/README.md",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/README.md",
+      "bytes": 29399,
+      "sha256": "b1032db5c5fd81d82ee4197f6fd8e8866840996c22f7c6d880b4948141e6b98a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-计算机系统结构/2025吉林大学计算机系统结构期末简答题整理.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-计算机系统结构/2025吉林大学计算机系统结构期末简答题整理.txt",
+      "bytes": 16653,
+      "sha256": "789666dd27f5467c0c7297bae6550e50cb52eeab41f1b121f59d2a2c9b4a2d71"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-计算机系统结构/吉林大学2021级计算机系统结构期末复习.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-计算机系统结构/吉林大学2021级计算机系统结构期末复习.txt",
+      "bytes": 22503,
+      "sha256": "a42443cdb62920006007aba37ae0a8d0ab68fe27606b70897c2c66df717f3d0b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.18/2.1.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.18/2.1.txt",
+      "bytes": 1393,
+      "sha256": "11e202dd7e7a4f72087a7e9cd752adfbaf6a21412fcd5960ecd6ffb2eb00e3a0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.18/2.2.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.18/2.2.txt",
+      "bytes": 2323,
+      "sha256": "711a35301d929359296230319e64f8954ee362ea51d2b9276c10397688b6c890"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.18/2.3.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.18/2.3.txt",
+      "bytes": 1338,
+      "sha256": "0821d3d3a2618497b52600f21a2bf63b9d7a00f62a6219a3ef691d07c9003f47"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.21/3.1.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.21/3.1.txt",
+      "bytes": 2099,
+      "sha256": "5c8981ce34c0d68b9e8634d98a3545b9c4d4051759402db45d2d768afe235417"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.21/3.2.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.21/3.2.txt",
+      "bytes": 2740,
+      "sha256": "477ba8277f722bea2f10f0f9f82549f6ac15cc5bcee11ca572c77fa7ddd35ae5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.21/3.3.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.21/3.3.txt",
+      "bytes": 1577,
+      "sha256": "8a34f306b99a3e314a72d7999da446614a1dea986242d455ac046e34efac4d8d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.1.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.1.txt",
+      "bytes": 2394,
+      "sha256": "114379edb0272b98b55e7f4063b3b4ca7390c81a835f50b193e0e7341640a177"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.2.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.2.txt",
+      "bytes": 2778,
+      "sha256": "6ad6c6a4d6f55f9889655b3cdb8b7809cb46cd3e4a338c8ef66fcea3286462b8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.5.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.5.txt",
+      "bytes": 1302,
+      "sha256": "11a49a108dd68b36820c2684cbef71c138be731c31dc1505ebbd7e02b9fc8d66"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.6.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-算法设计与分析/PTA_2025.5.7/1.6.txt",
+      "bytes": 1789,
+      "sha256": "26e537f1cd0de631141d01151f1b3646ccb6f5cea3a5a3eff1f3c160b129aafe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/1.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/1.txt",
+      "bytes": 13392,
+      "sha256": "e5e38344c4434caf6efffed1e72adbcc6f44cfd30a60a7afc463a6270d31059d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/10.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/10.txt",
+      "bytes": 90591,
+      "sha256": "57956b8598262d924bac0440d09ebed9f0929690c06286c5bf0c8b5ae19ec0c9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/2.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/2.txt",
+      "bytes": 2939,
+      "sha256": "7efa0fc6e8c7588d95c5955090ee3d00d6a849983356adb0c821587a0c69ab7d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/3.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/3.txt",
+      "bytes": 18040,
+      "sha256": "d79616a1df4b4e8563a63e7cabc6fbaa8ea1578d8ccc3b52c6c555afd7f15ca6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/4.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/4.txt",
+      "bytes": 25257,
+      "sha256": "5b21e7c92ded2eac8c243fa735345250965178d48f771c30e340bf2f98a440f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/5.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/5.txt",
+      "bytes": 24756,
+      "sha256": "3ecedee133ee45d5382597655daf1739acb6f36b522bad477d143b40e5798dd7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/6.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/6.txt",
+      "bytes": 27102,
+      "sha256": "d434c47b9446f2abc25be3533474389ab765cb7fe102140903f31977e055c338"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/8.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/8.txt",
+      "bytes": 49432,
+      "sha256": "3815cf143424effd8b6eb2daebc6f0afb7f164ed1f16c25c2e3a15d16a26b661"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/9.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-微机接口/9.txt",
+      "bytes": 68098,
+      "sha256": "4d516e7241b92b0139547d0e88a6178742dcfeae50cb446333901ba04d99920b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-计组logisim实验/lab.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-计组logisim实验/lab.txt",
+      "bytes": 180,
+      "sha256": "d7aafdad5b87fc24c3eeecf8161fe2a1c6c3dcd78741b14cd96224c460b320f7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-计组logisim实验/汽车尾灯/Car_Light_Control_Circuit-main (1)/Car_Light_Control_Circuit-main/LICENSE",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-计组logisim实验/汽车尾灯/Car_Light_Control_Circuit-main (1)/Car_Light_Control_Circuit-main/LICENSE",
+      "bytes": 1064,
+      "sha256": "614563c958a0296ac1b4f128c2954b4935acd1e0de3691fc31ff4ab3984ba780"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-计组logisim实验/汽车尾灯/Car_Light_Control_Circuit-main (1)/Car_Light_Control_Circuit-main/README.md",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-计组logisim实验/汽车尾灯/Car_Light_Control_Circuit-main (1)/Car_Light_Control_Circuit-main/README.md",
+      "bytes": 175,
+      "sha256": "ddfec6d745a21a1deb8904a1357dc9e450d9f8aef9a24e4f20a87091d441db17"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-Linux/59.72.63.144.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-Linux/59.72.63.144.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-Linux/课后实践作业2/readme.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-Linux/课后实践作业2/readme.txt",
+      "bytes": 1974,
+      "sha256": "50d1dd41f9667595df0237282bdb10ee89dead51a62bbc487d833ff4b2ac0585"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA 手撕AVL树A.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA 手撕AVL树A.txt",
+      "bytes": 6600,
+      "sha256": "896624ce4eb7ad0e1f92caa83ce8a12d100423559abd41181a653743179c1eff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA 手撕AVL树B.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA 手撕AVL树B.txt",
+      "bytes": 9521,
+      "sha256": "37d29f5c34d6f61609af92ec72ca1b203fb54bffc80493acfcdb6df0c7f74a99"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA排序A.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA排序A.txt",
+      "bytes": 15330,
+      "sha256": "b32ab6d1dc735ce2fd4a7c69fd220db6a3e4f0b1a3ced27596bd4421d28a2a51"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA排序B.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/PTA/PTA排序B.txt",
+      "bytes": 6871,
+      "sha256": "fa5a53bbdc8f6ed9c784fa1a040b99b0cf6fb459f9486dd229492ad29b54b973"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/mer.py",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/mer.py",
+      "bytes": 1523,
+      "sha256": "1ce11e998cd4962ac5a2aa9722f0381f890458ac8b79d3155eee2819f2a54809"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/merged.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/merged.cpp",
+      "bytes": 22816,
+      "sha256": "6d7a1cc2ac1cd20c7d2d7bba640a60fcdab64b5c1a3e42b025ae4ed0eb5f1fa6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/test1.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/test1.txt",
+      "bytes": 5809,
+      "sha256": "317d0dc130b5a2fce605e595142d912535e511dfbd338ab70b3187776c213fea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/test2.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/test2.txt",
+      "bytes": 5809,
+      "sha256": "317d0dc130b5a2fce605e595142d912535e511dfbd338ab70b3187776c213fea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/test3.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/test3.txt",
+      "bytes": 5806,
+      "sha256": "c1546fbfe7fef681b7f66f3e56a3b5b43a7b61119f2a0762dd8a7def3dadefc9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/LICENSE",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/LICENSE",
+      "bytes": 1066,
+      "sha256": "21bc4141db4a28972932b641e801e5263d0772299a769456fcec7f9e49871b68"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/README.md",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/README.md",
+      "bytes": 235,
+      "sha256": "9f39599e500e50acf27947583690d5a7cbda04805592f2b9f544e0e269abd71b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/ai.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/ai.hpp",
+      "bytes": 5445,
+      "sha256": "da74552045c2cf4027e7580ee32821eb38a6bcddc27c24ae43ac03305a981bdd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/chessboard.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/chessboard.hpp",
+      "bytes": 1335,
+      "sha256": "458ce5a813c3095ed32e3f3075f3a034d8cbfc42b3841733239a27b5cbc11e96"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/file.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/file.hpp",
+      "bytes": 604,
+      "sha256": "4d2897d2d8a2d7bbaa8f07144c0935cab269a6aa88e93cf568e49b7ff0e41bc3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/game.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/game.hpp",
+      "bytes": 4509,
+      "sha256": "ac9f3e04601fa5427cd07ad7966c311f5c0b4bbf6d93e28415dec73d7de8059e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/gamestate.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/gamestate.hpp",
+      "bytes": 1077,
+      "sha256": "4a0dfa285161d5e7304872b92da2c240c97ecfff772a38ee86a8fcea64bee626"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/main.cpp",
+      "bytes": 2978,
+      "sha256": "b2fa0e6b24c48b388d6c6e3679925896c2efcccef6b0637ca6be052a57a61f00"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/os.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/os.hpp",
+      "bytes": 532,
+      "sha256": "7ea88f4d53c3b765bebb36d837faf50483faed0d4b174ec39ceced9987366079"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/pos.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/pos.hpp",
+      "bytes": 1003,
+      "sha256": "53c2e9eb9eba4c0939ee02dcf28542a93e54769a54f4ec42ec7bbaa4a39f58c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/scanner.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/scanner.hpp",
+      "bytes": 1150,
+      "sha256": "c47b75acee5a40a6134d99d9a641ab0ef00243c07c99929df95859196c6fde61"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/ui.hpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/source/ui.hpp",
+      "bytes": 4790,
+      "sha256": "04c22b48b1999dd43b95c1396c9fcd92c101d74f16fb64420bc6551aec07ff3e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/thesis/thesis.tex",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx旧/Introduction-to-computing-Ataxx-master/Introduction-to-computing-Ataxx-master/thesis/thesis.tex",
+      "bytes": 9414,
+      "sha256": "1f0773b3489036bd8dadca5d94b55c5f0f36e2bc6da0740731beeb318996b2db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx0.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx0.cpp",
+      "bytes": 4620,
+      "sha256": "e09d5743fc44c17e1a6ed06a0320cc7660fef66ecf0be53e09ed5a16f3f51d09"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx1.1.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx1.1.cpp",
+      "bytes": 5809,
+      "sha256": "317d0dc130b5a2fce605e595142d912535e511dfbd338ab70b3187776c213fea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx3.12.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx3.12.cpp",
+      "bytes": 10810,
+      "sha256": "656bc830ef741849155a274e1fbaa536750e84e4fc2192a8de5baa40c19a7c9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx3.13.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx3.13.cpp",
+      "bytes": 14780,
+      "sha256": "851215fc85973262b1dd91fdd2b980c2582d4a6c45d0854a26d89e92fa388f3f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx3.14.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx3.14.cpp",
+      "bytes": 12949,
+      "sha256": "a4197e4bea367c4efc2c940b067358a83b532d6e544ad76e0acf3eefc54e0eec"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx5.0.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/Ataxx5.0.cpp",
+      "bytes": 9953,
+      "sha256": "babc57da45dce7d16f19430a2c66e0cc77f7ec8ee460d3499929853ec6eb40cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx0.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx0.cpp",
+      "bytes": 4620,
+      "sha256": "e09d5743fc44c17e1a6ed06a0320cc7660fef66ecf0be53e09ed5a16f3f51d09"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx1.1.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx1.1.cpp",
+      "bytes": 5809,
+      "sha256": "317d0dc130b5a2fce605e595142d912535e511dfbd338ab70b3187776c213fea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx3.12.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx3.12.cpp",
+      "bytes": 10810,
+      "sha256": "656bc830ef741849155a274e1fbaa536750e84e4fc2192a8de5baa40c19a7c9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx3.13.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx3.13.cpp",
+      "bytes": 14780,
+      "sha256": "851215fc85973262b1dd91fdd2b980c2582d4a6c45d0854a26d89e92fa388f3f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx3.14.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx3.14.cpp",
+      "bytes": 12949,
+      "sha256": "a4197e4bea367c4efc2c940b067358a83b532d6e544ad76e0acf3eefc54e0eec"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx4.0.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/Ataxx4.0.cpp",
+      "bytes": 13380,
+      "sha256": "11222e42660420f506e97de55a3fd3378afeda48f14cab72441793bfb426aa13"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/查重操作.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-数据结构实践/botzone_Ataxx新/moss/查重操作.txt",
+      "bytes": 87,
+      "sha256": "ad971bd6808f52bbce7afd106ed64ac403b5f6cd863c920e47bc72adc3d5dc57"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-硬件设计/4.1Tomasulo（20分）/test/新建文本文档.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-硬件设计/4.1Tomasulo（20分）/test/新建文本文档.txt",
+      "bytes": 4136,
+      "sha256": "c8da40432a2deebbde3c8cc1eca0231cde3b441f9bf65cd9dd6108d876d54d59"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-硬件设计/5.2Cache一致性目录协议/Cache目录5.2.html",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-硬件设计/5.2Cache一致性目录协议/Cache目录5.2.html",
+      "bytes": 23630,
+      "sha256": "b7b4d5dfcc0a4966f2216ab5dbfd7750b44db621e1e4254444bc15847963a26d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-硬件设计/5.1Cache一致性监听协议/cache监听5.1.html",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-硬件设计/5.1Cache一致性监听协议/cache监听5.1.html",
+      "bytes": 23236,
+      "sha256": "36d8ae220b8aa183ecd68d3c1ba0dea8017d385cb8c145aaae7140698ea132d3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ClassView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ClassView.cpp",
+      "bytes": 8942,
+      "sha256": "438acad540f4a0bc548f951de9ee76aecb2054795c745c8da1179de8408435c3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ClassView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ClassView.h",
+      "bytes": 1235,
+      "sha256": "9e439c0a2fa75d1ddfd794c73a14cc66d769148635afe4157bac235ba2dc8764"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/FileView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/FileView.cpp",
+      "bytes": 6665,
+      "sha256": "ad205d9c0b76e76d5c10b0aa2a55d2560068f56a27ac8fa44bd14063537f088b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/FileView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/FileView.h",
+      "bytes": 1098,
+      "sha256": "435b03a30567ed985e63a3382f5797f5fbee7139101cbfde6f9e5bfce78bf79e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4.cpp",
+      "bytes": 5569,
+      "sha256": "d5ca88dbef26d833634e6518f863124723b4e0c3da13945e605e211ebcd4798d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4.h",
+      "bytes": 716,
+      "sha256": "acf21bb4aa2ce699ddcb23cc3f811c73f9d207e16213361114723d072efbd365"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4Doc.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4Doc.cpp",
+      "bytes": 2764,
+      "sha256": "49a133906ba029b826b08e2c9d6c600ade845708cf20d6e359cd99c42b7cee6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4Doc.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4Doc.h",
+      "bytes": 910,
+      "sha256": "527fceb63ed7a86d31d9d30b64abb0a3d329c324f2fa7ed503124fa0c50bfa25"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4View.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4View.cpp",
+      "bytes": 9998,
+      "sha256": "5669c6d7a8e8e635b4200f0940dbc5be7a1e432d07c23011cc3ee39108065ef5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4View.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MFCApplication4View.h",
+      "bytes": 2179,
+      "sha256": "743544322dc225e599007205b0a483acf782086a08a3f7cacc1b41c769f46eea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MainFrm.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MainFrm.cpp",
+      "bytes": 12661,
+      "sha256": "22110d482e649e97fb9cf99d794d2ff4e90cf0842feefbb40000fb9b2ea7d513"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MainFrm.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/MainFrm.h",
+      "bytes": 1473,
+      "sha256": "1ed024e139a22e0dc103d685866ac2b32cd3b808a753d271cb00d4bcde8312c2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/OutputWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/OutputWnd.cpp",
+      "bytes": 5041,
+      "sha256": "18015370b8684f7a295d886c1bd9fdd91d0194b92d37987f8f7f6bff8677247f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/OutputWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/OutputWnd.h",
+      "bytes": 991,
+      "sha256": "d90a94cf7926fe4a7977ec442e3d35cb54ea4dc96aedabf02feb8dc55bc4838e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/PropertiesWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/PropertiesWnd.cpp",
+      "bytes": 8891,
+      "sha256": "7195c87b60e90c230d67377c54bdc6272b22b4ff5a6e4d4288190c53b44cef90"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/PropertiesWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/PropertiesWnd.h",
+      "bytes": 1401,
+      "sha256": "27a71e6d621bbb1b97455247f159601e91f128b66fb6ac78985527846c4d6251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/Resource.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/Resource.h",
+      "bytes": 3028,
+      "sha256": "5fe11fe96c8d001bf83082336cf831e95c9619aead154473ec6a8a1d0b9988df"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ViewTree.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ViewTree.cpp",
+      "bytes": 913,
+      "sha256": "7a66d79895a7c546a24e003d87acc4705227cbf8146b7512aeda8c66c72dd01c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ViewTree.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/ViewTree.h",
+      "bytes": 369,
+      "sha256": "980fe598e7a5155b2e6dc58f49633df39639c23875923d62eb3d6b7b4a6af939"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/framework.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/framework.h",
+      "bytes": 1510,
+      "sha256": "224dcc023f3e604745464ec6954f62c8b1b10e51b54f3a348626d6bd7f1ac41d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/pch.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/pch.cpp",
+      "bytes": 153,
+      "sha256": "47a856417f6f257915a7d2b0d564f206a9e2bb51e99e21bb505bcb490a6ee32a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/pch.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/pch.h",
+      "bytes": 531,
+      "sha256": "28cf06ac9820de642b02d4b6c7b763ceedeeb271fb7590c658d08999ef94bd10"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/targetver.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验四/MFCApplication4/targetver.h",
+      "bytes": 287,
+      "sha256": "e4e9b11d3d619b1d7588550504dbce40ebaee963441bb2b4bdb9f5c192e829f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ClassView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ClassView.cpp",
+      "bytes": 8942,
+      "sha256": "d62678bde2f7ef8a9c5acb19eede41a7b79b15ba2a5a8ba0369a91ca7fc2819d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ClassView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ClassView.h",
+      "bytes": 1235,
+      "sha256": "9e439c0a2fa75d1ddfd794c73a14cc66d769148635afe4157bac235ba2dc8764"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/FileView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/FileView.cpp",
+      "bytes": 6665,
+      "sha256": "418134aba94179acdd736146e712d3034097ff6c5076520c6065e39343de1a0e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/FileView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/FileView.h",
+      "bytes": 1098,
+      "sha256": "435b03a30567ed985e63a3382f5797f5fbee7139101cbfde6f9e5bfce78bf79e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3.cpp",
+      "bytes": 5569,
+      "sha256": "fef0eb8834eabfd043d87b7178f7fce736d4c07fdfff34cd2a334659b912dae7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3.h",
+      "bytes": 716,
+      "sha256": "09ec18e1f2226f053e893e0177f39ae2c1ae6f2ee794b5f8206e7c12cc95c541"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3Doc.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3Doc.cpp",
+      "bytes": 2764,
+      "sha256": "99d48554235dbafe4a5746706bd7caf75d3eed385cdcdf10c6373686874c3b03"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3Doc.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3Doc.h",
+      "bytes": 910,
+      "sha256": "fee4f29db6636e74216e1828088827b0ea79db660fb2d2f2cb376232a75436a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3View.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3View.cpp",
+      "bytes": 11821,
+      "sha256": "786639de629db699b5afe96c84c151247b508f65af437c76089b2aba1eec3f09"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3View.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MFCApplication3View.h",
+      "bytes": 2202,
+      "sha256": "6fda285f017f6733e737b695b8ac3748e552e784e5e7f5b1821f725ca19204c9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MainFrm.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MainFrm.cpp",
+      "bytes": 12661,
+      "sha256": "6547bd1853e01473a332b672294c324859996119f87f5d49d2dcb6080fcd9cba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MainFrm.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/MainFrm.h",
+      "bytes": 1473,
+      "sha256": "1ed024e139a22e0dc103d685866ac2b32cd3b808a753d271cb00d4bcde8312c2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/OutputWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/OutputWnd.cpp",
+      "bytes": 5041,
+      "sha256": "18015370b8684f7a295d886c1bd9fdd91d0194b92d37987f8f7f6bff8677247f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/OutputWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/OutputWnd.h",
+      "bytes": 991,
+      "sha256": "d90a94cf7926fe4a7977ec442e3d35cb54ea4dc96aedabf02feb8dc55bc4838e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/PropertiesWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/PropertiesWnd.cpp",
+      "bytes": 8891,
+      "sha256": "5dbaffd05906660f37706d44978aab4816c6d2b92ebbcd490fbb2ca66d191899"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/PropertiesWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/PropertiesWnd.h",
+      "bytes": 1401,
+      "sha256": "27a71e6d621bbb1b97455247f159601e91f128b66fb6ac78985527846c4d6251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ViewTree.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ViewTree.cpp",
+      "bytes": 913,
+      "sha256": "7a66d79895a7c546a24e003d87acc4705227cbf8146b7512aeda8c66c72dd01c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ViewTree.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/ViewTree.h",
+      "bytes": 369,
+      "sha256": "980fe598e7a5155b2e6dc58f49633df39639c23875923d62eb3d6b7b4a6af939"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/framework.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/framework.h",
+      "bytes": 1510,
+      "sha256": "224dcc023f3e604745464ec6954f62c8b1b10e51b54f3a348626d6bd7f1ac41d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/pch.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/pch.cpp",
+      "bytes": 153,
+      "sha256": "47a856417f6f257915a7d2b0d564f206a9e2bb51e99e21bb505bcb490a6ee32a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/pch.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/pch.h",
+      "bytes": 531,
+      "sha256": "28cf06ac9820de642b02d4b6c7b763ceedeeb271fb7590c658d08999ef94bd10"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/resource.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/resource.h",
+      "bytes": 4243,
+      "sha256": "9642f6e63645ecd4ba9287a9d2b2b136ea63c55558859259e7ae4c5718f24802"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/targetver.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验五/MFCApplication3/targetver.h",
+      "bytes": 287,
+      "sha256": "e4e9b11d3d619b1d7588550504dbce40ebaee963441bb2b4bdb9f5c192e829f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ClassView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ClassView.cpp",
+      "bytes": 8932,
+      "sha256": "5f0fcb02d9d1d6edda0ddd1bc347a6170809a55bb060c069859e2c1c4d6907d3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ClassView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ClassView.h",
+      "bytes": 1235,
+      "sha256": "9e439c0a2fa75d1ddfd794c73a14cc66d769148635afe4157bac235ba2dc8764"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/FileView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/FileView.cpp",
+      "bytes": 6655,
+      "sha256": "04ad11f3ff260262e027a455c24c64410c0e5b74cdad30d00163a215a1d7a871"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/FileView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/FileView.h",
+      "bytes": 1098,
+      "sha256": "435b03a30567ed985e63a3382f5797f5fbee7139101cbfde6f9e5bfce78bf79e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/MainFrm.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/MainFrm.cpp",
+      "bytes": 12651,
+      "sha256": "9e5cd9294053160139017cbf4c734067212c523a032193b8b361b87ff0f42990"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/MainFrm.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/MainFrm.h",
+      "bytes": 1473,
+      "sha256": "1ed024e139a22e0dc103d685866ac2b32cd3b808a753d271cb00d4bcde8312c2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/OutputWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/OutputWnd.cpp",
+      "bytes": 5041,
+      "sha256": "18015370b8684f7a295d886c1bd9fdd91d0194b92d37987f8f7f6bff8677247f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/OutputWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/OutputWnd.h",
+      "bytes": 991,
+      "sha256": "d90a94cf7926fe4a7977ec442e3d35cb54ea4dc96aedabf02feb8dc55bc4838e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/PropertiesWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/PropertiesWnd.cpp",
+      "bytes": 8881,
+      "sha256": "09e09298968c14c16831e0ddc7641563f9bbd8195c5a1494cc4219bb6517c053"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/PropertiesWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/PropertiesWnd.h",
+      "bytes": 1401,
+      "sha256": "27a71e6d621bbb1b97455247f159601e91f128b66fb6ac78985527846c4d6251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2.cpp",
+      "bytes": 6315,
+      "sha256": "d7047af013436dd64bf2504802026fe75adc3cac04a3a684697077a56fc44ca4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2.h",
+      "bytes": 646,
+      "sha256": "0b1a49a3c4de7a7f3401148f5a81748e2a6eac4e0a61111379b8d7f15244ad9d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2Doc.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2Doc.cpp",
+      "bytes": 2544,
+      "sha256": "c6fbafc52f53d144dfbe350ece19dda23ff1806163c412552a753cb8cffa2146"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2Doc.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2Doc.h",
+      "bytes": 850,
+      "sha256": "5ad6483210231e308b87808d85d48bf169b0372c4aef849f539605a2cdb9a36f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2View.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2View.cpp",
+      "bytes": 4337,
+      "sha256": "dba58df728f3b0d8c809f8394ff19eb6ce242a1fdb647bac42a0c0ccd4139e20"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2View.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/TEST2View.h",
+      "bytes": 1407,
+      "sha256": "6be889b977f7e4805addcd576290e33298aa191480bec695a5de4dbfcd17b8ac"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ViewTree.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ViewTree.cpp",
+      "bytes": 913,
+      "sha256": "7a66d79895a7c546a24e003d87acc4705227cbf8146b7512aeda8c66c72dd01c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ViewTree.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/ViewTree.h",
+      "bytes": 369,
+      "sha256": "980fe598e7a5155b2e6dc58f49633df39639c23875923d62eb3d6b7b4a6af939"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/framework.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/framework.h",
+      "bytes": 1510,
+      "sha256": "224dcc023f3e604745464ec6954f62c8b1b10e51b54f3a348626d6bd7f1ac41d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/pch.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/pch.cpp",
+      "bytes": 153,
+      "sha256": "47a856417f6f257915a7d2b0d564f206a9e2bb51e99e21bb505bcb490a6ee32a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/pch.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/pch.h",
+      "bytes": 531,
+      "sha256": "28cf06ac9820de642b02d4b6c7b763ceedeeb271fb7590c658d08999ef94bd10"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/resource.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/resource.h",
+      "bytes": 4047,
+      "sha256": "fb0ad6cabd7cf75ee6bc6a8f29849e7f79a0a0179a9f1cc6c7c93a3ed3c2740b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/targetver.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验二/TEST2/targetver.h",
+      "bytes": 287,
+      "sha256": "e4e9b11d3d619b1d7588550504dbce40ebaee963441bb2b4bdb9f5c192e829f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ClassView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ClassView.cpp",
+      "bytes": 8932,
+      "sha256": "571b2fe1e2e7e25550b0f6adb554f77618924cfcd9ec8d09624b25bbe86431bb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ClassView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ClassView.h",
+      "bytes": 1235,
+      "sha256": "9e439c0a2fa75d1ddfd794c73a14cc66d769148635afe4157bac235ba2dc8764"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/FileView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/FileView.cpp",
+      "bytes": 6655,
+      "sha256": "27ffd032cd6cc6dbbafc8dbb73f4714b3ba33ff56cdf713c7d27b94d2ca0b9e5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/FileView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/FileView.h",
+      "bytes": 1098,
+      "sha256": "435b03a30567ed985e63a3382f5797f5fbee7139101cbfde6f9e5bfce78bf79e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/MainFrm.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/MainFrm.cpp",
+      "bytes": 12651,
+      "sha256": "24bdf4bd8b51e4799d5969046d0e21f94b029256597c5358ea384ca363221249"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/MainFrm.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/MainFrm.h",
+      "bytes": 1473,
+      "sha256": "1ed024e139a22e0dc103d685866ac2b32cd3b808a753d271cb00d4bcde8312c2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/OutputWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/OutputWnd.cpp",
+      "bytes": 5041,
+      "sha256": "18015370b8684f7a295d886c1bd9fdd91d0194b92d37987f8f7f6bff8677247f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/OutputWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/OutputWnd.h",
+      "bytes": 991,
+      "sha256": "d90a94cf7926fe4a7977ec442e3d35cb54ea4dc96aedabf02feb8dc55bc4838e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/PropertiesWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/PropertiesWnd.cpp",
+      "bytes": 8881,
+      "sha256": "41baaf711828cf64e2cbba00356a42c56d1bfdb7d66b0a79add97c0dc2bd150d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/PropertiesWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/PropertiesWnd.h",
+      "bytes": 1401,
+      "sha256": "27a71e6d621bbb1b97455247f159601e91f128b66fb6ac78985527846c4d6251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/Resource.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/Resource.h",
+      "bytes": 3008,
+      "sha256": "fcb64a20f42c0234945d3b34df70962895b59afe224f8dc36769340f27ef3759"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1.cpp",
+      "bytes": 5319,
+      "sha256": "a57a819427b79d3ed39b33ba4506a8e93f00fe887af302750ba6ad61a4b633bb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1.h",
+      "bytes": 646,
+      "sha256": "ab9252b6b7229762f55b172c5ecbcb9c54a1eb000b79907aa036a65ed5856c7b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1Doc.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1Doc.cpp",
+      "bytes": 2544,
+      "sha256": "5c60e2593937ce1eae887df4c199e84622350ebc8c6b3cdfc12a4386dce43517"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1Doc.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1Doc.h",
+      "bytes": 850,
+      "sha256": "fabaf045f550ca1d259292f189e32964b0ee074db1356edd71efa990a1eb8acc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1View.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1View.cpp",
+      "bytes": 5196,
+      "sha256": "8357a4e922ea7b8ed1862eeff586d3038c28e5eb4228f534ce87d98a9bbc29c4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1View.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/TEST1View.h",
+      "bytes": 1448,
+      "sha256": "81346580f8f542a7760307eab85a1bd6ecea5ddde30f90070ce5347670342fb9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ViewTree.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ViewTree.cpp",
+      "bytes": 913,
+      "sha256": "7a66d79895a7c546a24e003d87acc4705227cbf8146b7512aeda8c66c72dd01c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ViewTree.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/ViewTree.h",
+      "bytes": 369,
+      "sha256": "980fe598e7a5155b2e6dc58f49633df39639c23875923d62eb3d6b7b4a6af939"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/framework.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/framework.h",
+      "bytes": 1510,
+      "sha256": "224dcc023f3e604745464ec6954f62c8b1b10e51b54f3a348626d6bd7f1ac41d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/pch.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/pch.cpp",
+      "bytes": 153,
+      "sha256": "47a856417f6f257915a7d2b0d564f206a9e2bb51e99e21bb505bcb490a6ee32a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/pch.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/pch.h",
+      "bytes": 531,
+      "sha256": "28cf06ac9820de642b02d4b6c7b763ceedeeb271fb7590c658d08999ef94bd10"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/targetver.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验一/TEST1/targetver.h",
+      "bytes": 287,
+      "sha256": "e4e9b11d3d619b1d7588550504dbce40ebaee963441bb2b4bdb9f5c192e829f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/Cube.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/Cube.cpp",
+      "bytes": 2569,
+      "sha256": "7da4db45e691b36ca0e0656ec12a7e5ced4b5cd3250729ff403cce81d9e01ee5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/Cube.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/Cube.h",
+      "bytes": 819,
+      "sha256": "72210918dbd226c9d6fbec30d465d41aa92f4085ea3581649343e0157645191f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/POINT3.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/POINT3.cpp",
+      "bytes": 2719,
+      "sha256": "c1c1db980be581f0a83421948969a02144efd4d114d86760b1dcf82a7cfc5a5f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/POINT3.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/_H_CPP/POINT3.h",
+      "bytes": 620,
+      "sha256": "ca2b1314b265a3d030c88f64f9f792ebdc64c789c15c588ee80f7b99b02abbc6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ClassView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ClassView.cpp",
+      "bytes": 8942,
+      "sha256": "d62678bde2f7ef8a9c5acb19eede41a7b79b15ba2a5a8ba0369a91ca7fc2819d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ClassView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ClassView.h",
+      "bytes": 1235,
+      "sha256": "9e439c0a2fa75d1ddfd794c73a14cc66d769148635afe4157bac235ba2dc8764"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/Cube.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/Cube.cpp",
+      "bytes": 3025,
+      "sha256": "6d9795e904e219a4622ee018bf3e13851889861e554539f98a1868d95990e30e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/Cube.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/Cube.h",
+      "bytes": 868,
+      "sha256": "21a65974313ccdb8bedeb6f1f3188d2bddf43fc249994422b3365de96a1e389e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/FileView.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/FileView.cpp",
+      "bytes": 6665,
+      "sha256": "418134aba94179acdd736146e712d3034097ff6c5076520c6065e39343de1a0e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/FileView.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/FileView.h",
+      "bytes": 1098,
+      "sha256": "435b03a30567ed985e63a3382f5797f5fbee7139101cbfde6f9e5bfce78bf79e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3.cpp",
+      "bytes": 5569,
+      "sha256": "fef0eb8834eabfd043d87b7178f7fce736d4c07fdfff34cd2a334659b912dae7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3.h",
+      "bytes": 716,
+      "sha256": "09ec18e1f2226f053e893e0177f39ae2c1ae6f2ee794b5f8206e7c12cc95c541"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3Doc.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3Doc.cpp",
+      "bytes": 2764,
+      "sha256": "99d48554235dbafe4a5746706bd7caf75d3eed385cdcdf10c6373686874c3b03"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3Doc.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3Doc.h",
+      "bytes": 910,
+      "sha256": "fee4f29db6636e74216e1828088827b0ea79db660fb2d2f2cb376232a75436a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3View.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3View.cpp",
+      "bytes": 5488,
+      "sha256": "db904471c52fb6628f5e682ff56219a55ce78cdc51c6a7969b14a5621e36f100"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3View.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MFCApplication3View.h",
+      "bytes": 1965,
+      "sha256": "fbe7d20606e361a60f6a107d01e4cb3f771c27d98164b58677b92874a868e947"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MainFrm.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MainFrm.cpp",
+      "bytes": 12661,
+      "sha256": "6547bd1853e01473a332b672294c324859996119f87f5d49d2dcb6080fcd9cba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MainFrm.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/MainFrm.h",
+      "bytes": 1473,
+      "sha256": "1ed024e139a22e0dc103d685866ac2b32cd3b808a753d271cb00d4bcde8312c2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/OutputWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/OutputWnd.cpp",
+      "bytes": 5041,
+      "sha256": "18015370b8684f7a295d886c1bd9fdd91d0194b92d37987f8f7f6bff8677247f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/OutputWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/OutputWnd.h",
+      "bytes": 991,
+      "sha256": "d90a94cf7926fe4a7977ec442e3d35cb54ea4dc96aedabf02feb8dc55bc4838e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/POINT3.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/POINT3.cpp",
+      "bytes": 3152,
+      "sha256": "e1c3dd7b07b2fda85ef01aac50978c0e760c65165117c7124123233dffa11a83"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/POINT3.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/POINT3.h",
+      "bytes": 820,
+      "sha256": "ab772229243981fbeaecf97c6c5495a853f709f3c8c9a871b688a46699b13a28"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/PropertiesWnd.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/PropertiesWnd.cpp",
+      "bytes": 8891,
+      "sha256": "5dbaffd05906660f37706d44978aab4816c6d2b92ebbcd490fbb2ca66d191899"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/PropertiesWnd.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/PropertiesWnd.h",
+      "bytes": 1401,
+      "sha256": "27a71e6d621bbb1b97455247f159601e91f128b66fb6ac78985527846c4d6251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ViewTree.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ViewTree.cpp",
+      "bytes": 913,
+      "sha256": "7a66d79895a7c546a24e003d87acc4705227cbf8146b7512aeda8c66c72dd01c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ViewTree.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/ViewTree.h",
+      "bytes": 369,
+      "sha256": "980fe598e7a5155b2e6dc58f49633df39639c23875923d62eb3d6b7b4a6af939"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/framework.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/framework.h",
+      "bytes": 1510,
+      "sha256": "224dcc023f3e604745464ec6954f62c8b1b10e51b54f3a348626d6bd7f1ac41d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/pch.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/pch.cpp",
+      "bytes": 153,
+      "sha256": "47a856417f6f257915a7d2b0d564f206a9e2bb51e99e21bb505bcb490a6ee32a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/pch.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/pch.h",
+      "bytes": 531,
+      "sha256": "28cf06ac9820de642b02d4b6c7b763ceedeeb271fb7590c658d08999ef94bd10"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/resource.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/resource.h",
+      "bytes": 4425,
+      "sha256": "277234e6a4fbf43f9646d2cf3604928b19cef546d43bc55831ec4560ac46e767"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/targetver.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-计算机图形学/实验三/MFCApplication3/targetver.h",
+      "bytes": 287,
+      "sha256": "e4e9b11d3d619b1d7588550504dbce40ebaee963441bb2b4bdb9f5c192e829f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验一（二）/clone.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验一（二）/clone.txt",
+      "bytes": 2586,
+      "sha256": "15f90d6711385313ec69365de8d495ce09a16c21482978012febac8e0259bf6c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验一（二）/clone_shared.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验一（二）/clone_shared.txt",
+      "bytes": 3030,
+      "sha256": "5c4b3dcf4599a4c5cbe46b12b798ea3b05431f54e5f8b94a59f9d7794b5bf158"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验一（二）/fork_pipe.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验一（二）/fork_pipe.txt",
+      "bytes": 1938,
+      "sha256": "7fadc425d32568f8db7afa9169b0d013497e053edebd0fc7c320fbc0958adf88"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验三/1.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验三/1.txt",
+      "bytes": 5214,
+      "sha256": "9454c507abdf7ebb7c463686ad74ddd08f2cefb3f57d078404c250bb98469c74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验三/2.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大二下-操作系统/实验三/2.txt",
+      "bytes": 7322,
+      "sha256": "a8f46d7b9f32b8f5f49929e8c3ebff4956bf272f001413b268996490e5930b01"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/setenv.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/setenv.txt",
+      "bytes": 319,
+      "sha256": "8b04aa06751801b1a992617e12becd2306deaf91e6b1d405427e6bb6b4da1ad2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验箱配置.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验箱配置.txt",
+      "bytes": 652,
+      "sha256": "f67ce65cfb5b85eb96f98e38a4fe2ef4e846b072f09f38b02c86ad761e90fa89"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp201/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp201/Makefile",
+      "bytes": 95,
+      "sha256": "e3a91f6ed1b223622702cbb63cd29a32810e606bc8fd40f4e5cc6135656f4c64"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp201/exp201.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp201/exp201.c",
+      "bytes": 539,
+      "sha256": "c1cd7dd58887be6fa5e169fe989eaab222f5f777e27f1783c4acb2b872b023fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp203/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp203/Makefile",
+      "bytes": 139,
+      "sha256": "a88f59087258e90b865cb7288b6db494f56a9610f4f66cd85d01c8a15b0daf6a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp203/exp203.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp203/exp203.c",
+      "bytes": 264,
+      "sha256": "d4519cfbb29c99ba914cb7552825c79d4b09a5043f7bf4f1098c3748e5405b0f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp203/func.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp203/func.h",
+      "bytes": 38,
+      "sha256": "173efdd6c94cff5425125098e3169fd84ee27135ebb7a6631a8935f13ac8fc8f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp202/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp202/Makefile",
+      "bytes": 139,
+      "sha256": "8d86eae928a9cbbe4397734d63b361ae41fa11169f3c1e4dfd9b6c0fe6d29021"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp202/exp202.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp202/exp202.c",
+      "bytes": 475,
+      "sha256": "83295aea2bad5c4dd7ed403daa6e8d4b36e7606b67de20044c22059646925b34"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp202/func.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验2 GNU ARM内嵌汇编实验/实验2 GNU ARM内嵌汇编实验/exp202/func.h",
+      "bytes": 57,
+      "sha256": "41154583d41134f7090bb3ff6cfd752366bdb78789b701f8a8be2783169f90b8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/Makefile",
+      "bytes": 67091,
+      "sha256": "b91393db8b4a4da86499c87cd9a9ea31371640eda42a1459ff21499e1c644995"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/button.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/button.cpp",
+      "bytes": 525,
+      "sha256": "4d13eace7d6edd01cef2b6ec03e62aab474511e7147200aab775ac108b885fbf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/button.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/button.h",
+      "bytes": 243,
+      "sha256": "968ed89b1d9b164d0a14fea4746aec9507dbb3784e98ab7c5d0390cb3ff00abe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/calculator.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/calculator.cpp",
+      "bytes": 11700,
+      "sha256": "7f3fcbd1b1ef2d65f930112486090a177a74632cac3e8ab5173e60bb6b9251ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/calculator.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/calculator.h",
+      "bytes": 1307,
+      "sha256": "cc085ebc76b98b3bcfb5512860256347b93dfbf9073835820088f6b427953d3f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp303/main.cpp",
+      "bytes": 190,
+      "sha256": "477899586b0de20d03e64ae212ca454624e250529cae95e4c71ba4a659c961dd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/Makefile",
+      "bytes": 43338,
+      "sha256": "dc92f885e35e6210e811cf694223bcf7325c2cb204ffd70947c3018f3bc07ab5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/dialog.cpp",
+      "bytes": 2603,
+      "sha256": "d5d610ce031bb71d61937d9b3fdb73c83093d27b11fefd866775edc535e0ffee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/dialog.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/dialog.h",
+      "bytes": 863,
+      "sha256": "e9a373df7e722bcc4b66be080e21add3f0cdad0888f3f356508ec58829a9f37e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/main.cpp",
+      "bytes": 161,
+      "sha256": "173b40a6e21aa298794583b4440ae8047951c9a1b47b69102c5e926cfcecc789"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/moc_dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp302/moc_dialog.cpp",
+      "bytes": 2493,
+      "sha256": "2ffcc814e2b309d976a95239c7bfc24ae64250de1a7392fb486bbc46b8058afb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/Makefile",
+      "bytes": 55166,
+      "sha256": "a96b14af976d15f3b0919a943aea256d3e780245c782c60c47b6fee5994526fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/dialog.cpp",
+      "bytes": 561,
+      "sha256": "eca761572ec6250cb21804cef9b52b5136b1e55227ce1c80ceed070244bd5575"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/dialog.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/dialog.h",
+      "bytes": 152,
+      "sha256": "7ee72886d66a65e53837679cc3033b21690f7990366c65b858cf70d03c1b1a68"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/main.cpp",
+      "bytes": 177,
+      "sha256": "54efa45bb16bacce324dde24f5527844a0d1153cab5a62d4a9b3751577b046d9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/moc_dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/moc_dialog.cpp",
+      "bytes": 2493,
+      "sha256": "2ffcc814e2b309d976a95239c7bfc24ae64250de1a7392fb486bbc46b8058afb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/moc_wigglywidget.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/moc_wigglywidget.cpp",
+      "bytes": 3339,
+      "sha256": "b7acf1045ee5adbb8dd3da7340516ce8591653d6e2546a0c3f11b4cfd12ba737"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/wigglywidget.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/wigglywidget.cpp",
+      "bytes": 1233,
+      "sha256": "27c95efb9c4f03a3d6a60c48d80b15d90348db5ded7e7461f3b373e26210d5f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/wigglywidget.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/wigglywidget.h",
+      "bytes": 435,
+      "sha256": "172813998d31ddea4724c9cdd117b5ef845e6645f4a6c7aa55f8346e2ad27c85"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_dialog.cpp",
+      "bytes": 1709,
+      "sha256": "6cacde0e52a028147b9926c3cab10b09bc6a6be20efca6467d9c75d4aa134660"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_wigglywidget.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_wigglywidget.cpp",
+      "bytes": 2091,
+      "sha256": "f262146ea8cf5ebedee5ecae2289ef1e346f5a9febea8637085e0676fd0ef2f6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp301/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp301/Makefile",
+      "bytes": 19832,
+      "sha256": "03ee6b0f934192d79d8ba186c9405aec0eb5edc04b4ad444689590598f497bdd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp301/hello.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验_修改/实验3 QT界面编程实验/exp301/hello.cpp",
+      "bytes": 215,
+      "sha256": "7cd2269531a1acc6b7d78bc172e9f1c446700d85225f3087d3f4d938af5e73f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4012/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4012/Makefile",
+      "bytes": 242,
+      "sha256": "7001255939cf1671d4c59441e32342b3c1bf2e07c8794d2bd3bc2108cf02a56c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4012/pthread.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4012/pthread.c",
+      "bytes": 2749,
+      "sha256": "b533158a25b962c39228dfb47487379db45c1ec80a2641963f70c899a28669cd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/Makefile",
+      "bytes": 37710,
+      "sha256": "42a37f9f814b7f7566931c7c17db37424c8f53ad90eefc8eb1089aba14d10394"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/main.cpp",
+      "bytes": 185,
+      "sha256": "81e47fde76ad41d9cd2f9f9894971c3124658d175f75f2a37018520ad1cc052b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/mainwindow.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/mainwindow.cpp",
+      "bytes": 9735,
+      "sha256": "c15b3be3fd3dff00df2740815d90ca7cab839d55b8432bf4cd1d9abd447dbc3a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/mainwindow.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp402/mainwindow.h",
+      "bytes": 1403,
+      "sha256": "f97e85b07c6d06c435f9e7bf6ad879d8e60d0817553e784d53fea089e31169f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/Makefile",
+      "bytes": 55594,
+      "sha256": "deab76de84f112d90faa5b46c0910dc3a9de65d77ff0b11ec5406960446684ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/main.cpp",
+      "bytes": 174,
+      "sha256": "9662a79bc2229fa4f66467f320f8245ad36afd7c2dde9932bc559e4ad36a8b6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/mainwindow.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/mainwindow.cpp",
+      "bytes": 231,
+      "sha256": "2a1183a0fe3b9111a9d23a5fd9b23807a8fe73635f1dd951f8f1e045bd0dfc6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/mainwindow.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/mainwindow.h",
+      "bytes": 203,
+      "sha256": "42d1a176c97dc33c477afff1c1ca5fcde56cc6e6a44a2510809fa5443fa30c63"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/trafficlight.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/trafficlight.cpp",
+      "bytes": 9273,
+      "sha256": "c61b50b81169d9bf4e8834b3354b9d9c62dbe9bdee3a72ab47e9119273faa2e8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/trafficlight.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp403/trafficlight.h",
+      "bytes": 410,
+      "sha256": "6695e72aa00d34cd28ffcdcc65b9d47821c3697862d9cdb0405c97dcfc2e5bb5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/Makefile",
+      "bytes": 37344,
+      "sha256": "7f2b5beb277d318a3a11474257c4b954b53da4550bfe1ced3ebe68b8ed0ade57"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/analogclock.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/analogclock.cpp",
+      "bytes": 1675,
+      "sha256": "ecefb0a277114c1dc4e0fd0a1ed5dfc0331a5153272257d65a0ce5b88325d83f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/analogclock.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/analogclock.h",
+      "bytes": 226,
+      "sha256": "720f5817ecb89c7fd77a68fea9b91ec91fd9cb4c179ac89740cd0b45bfd320a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验修改/exp4011/main.cpp",
+      "bytes": 185,
+      "sha256": "14fd6ae5ec77b21225d918a5759e8254ecb10a845ac1c77d7504e08474d00999"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/Makefile",
+      "bytes": 37710,
+      "sha256": "42a37f9f814b7f7566931c7c17db37424c8f53ad90eefc8eb1089aba14d10394"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/main.cpp",
+      "bytes": 185,
+      "sha256": "81e47fde76ad41d9cd2f9f9894971c3124658d175f75f2a37018520ad1cc052b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/mainwindow.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/mainwindow.cpp",
+      "bytes": 9735,
+      "sha256": "c15b3be3fd3dff00df2740815d90ca7cab839d55b8432bf4cd1d9abd447dbc3a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/mainwindow.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp402/mainwindow.h",
+      "bytes": 1403,
+      "sha256": "f97e85b07c6d06c435f9e7bf6ad879d8e60d0817553e784d53fea089e31169f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/Makefile",
+      "bytes": 55594,
+      "sha256": "deab76de84f112d90faa5b46c0910dc3a9de65d77ff0b11ec5406960446684ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/main.cpp",
+      "bytes": 174,
+      "sha256": "9662a79bc2229fa4f66467f320f8245ad36afd7c2dde9932bc559e4ad36a8b6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/mainwindow.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/mainwindow.cpp",
+      "bytes": 231,
+      "sha256": "2a1183a0fe3b9111a9d23a5fd9b23807a8fe73635f1dd951f8f1e045bd0dfc6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/mainwindow.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/mainwindow.h",
+      "bytes": 203,
+      "sha256": "42d1a176c97dc33c477afff1c1ca5fcde56cc6e6a44a2510809fa5443fa30c63"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/trafficlight.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/trafficlight.cpp",
+      "bytes": 9273,
+      "sha256": "c61b50b81169d9bf4e8834b3354b9d9c62dbe9bdee3a72ab47e9119273faa2e8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/trafficlight.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp403/trafficlight.h",
+      "bytes": 410,
+      "sha256": "6695e72aa00d34cd28ffcdcc65b9d47821c3697862d9cdb0405c97dcfc2e5bb5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/Makefile",
+      "bytes": 37344,
+      "sha256": "7f2b5beb277d318a3a11474257c4b954b53da4550bfe1ced3ebe68b8ed0ade57"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/analogclock.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/analogclock.cpp",
+      "bytes": 1675,
+      "sha256": "ecefb0a277114c1dc4e0fd0a1ed5dfc0331a5153272257d65a0ce5b88325d83f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/analogclock.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/analogclock.h",
+      "bytes": 226,
+      "sha256": "720f5817ecb89c7fd77a68fea9b91ec91fd9cb4c179ac89740cd0b45bfd320a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验4 QT网络、线程编程实验/实验4 QT网络、线程编程实验/exp401/main.cpp",
+      "bytes": 185,
+      "sha256": "14fd6ae5ec77b21225d918a5759e8254ecb10a845ac1c77d7504e08474d00999"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp101/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp101/Makefile",
+      "bytes": 112,
+      "sha256": "203bcea40e006ed7d44aa75ae054181ab3a09a38b0c5cd0678b3320d56c68b55"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp101/main.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp101/main.c",
+      "bytes": 190,
+      "sha256": "f035af5b17fa1fa82b97a4c65b1695c88139577e5a0618bdc479e91a817e1c7c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp103/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp103/Makefile",
+      "bytes": 122,
+      "sha256": "d404be10942f205121b39d8caa9a45815c4f59c168139552598f72c7ed703098"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp103/exp103.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp103/exp103.c",
+      "bytes": 228,
+      "sha256": "fae7e8043cebaf8ea7a4922b05337c9293f8e9d13895d3648b1c64adf0aea176"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp103/func.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp103/func.h",
+      "bytes": 149,
+      "sha256": "d6275adeb7a55c8ace90ddfe3d1e6b323a8ee2df338aa3023b9df617b3c63025"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp102/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp102/Makefile",
+      "bytes": 124,
+      "sha256": "976c0e535ed1a4723df9d11bd08c4cf03f03ee7f4009921faabf3b7f7158c7ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp102/func.c",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验1 GNU ARM汇编实验/实验1 GNU ARM汇编实验/exp102/func.c",
+      "bytes": 141,
+      "sha256": "f879e923706d95ccd6424650ec748d8ac2e5854b2fbf4e3a669ee20142baab21"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/Makefile",
+      "bytes": 67091,
+      "sha256": "b91393db8b4a4da86499c87cd9a9ea31371640eda42a1459ff21499e1c644995"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/button.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/button.cpp",
+      "bytes": 525,
+      "sha256": "4d13eace7d6edd01cef2b6ec03e62aab474511e7147200aab775ac108b885fbf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/button.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/button.h",
+      "bytes": 243,
+      "sha256": "968ed89b1d9b164d0a14fea4746aec9507dbb3784e98ab7c5d0390cb3ff00abe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/calculator.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/calculator.cpp",
+      "bytes": 11700,
+      "sha256": "7f3fcbd1b1ef2d65f930112486090a177a74632cac3e8ab5173e60bb6b9251ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/calculator.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/calculator.h",
+      "bytes": 1307,
+      "sha256": "cc085ebc76b98b3bcfb5512860256347b93dfbf9073835820088f6b427953d3f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp303/main.cpp",
+      "bytes": 190,
+      "sha256": "477899586b0de20d03e64ae212ca454624e250529cae95e4c71ba4a659c961dd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/Makefile",
+      "bytes": 43338,
+      "sha256": "dc92f885e35e6210e811cf694223bcf7325c2cb204ffd70947c3018f3bc07ab5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/dialog.cpp",
+      "bytes": 2603,
+      "sha256": "d5d610ce031bb71d61937d9b3fdb73c83093d27b11fefd866775edc535e0ffee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/dialog.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/dialog.h",
+      "bytes": 863,
+      "sha256": "e9a373df7e722bcc4b66be080e21add3f0cdad0888f3f356508ec58829a9f37e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/main.cpp",
+      "bytes": 161,
+      "sha256": "173b40a6e21aa298794583b4440ae8047951c9a1b47b69102c5e926cfcecc789"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/moc_dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp302/moc_dialog.cpp",
+      "bytes": 2493,
+      "sha256": "2ffcc814e2b309d976a95239c7bfc24ae64250de1a7392fb486bbc46b8058afb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/Makefile",
+      "bytes": 55166,
+      "sha256": "a96b14af976d15f3b0919a943aea256d3e780245c782c60c47b6fee5994526fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/dialog.cpp",
+      "bytes": 561,
+      "sha256": "eca761572ec6250cb21804cef9b52b5136b1e55227ce1c80ceed070244bd5575"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/dialog.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/dialog.h",
+      "bytes": 152,
+      "sha256": "7ee72886d66a65e53837679cc3033b21690f7990366c65b858cf70d03c1b1a68"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/main.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/main.cpp",
+      "bytes": 177,
+      "sha256": "54efa45bb16bacce324dde24f5527844a0d1153cab5a62d4a9b3751577b046d9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/moc_dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/moc_dialog.cpp",
+      "bytes": 2493,
+      "sha256": "2ffcc814e2b309d976a95239c7bfc24ae64250de1a7392fb486bbc46b8058afb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/moc_wigglywidget.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/moc_wigglywidget.cpp",
+      "bytes": 3339,
+      "sha256": "b7acf1045ee5adbb8dd3da7340516ce8591653d6e2546a0c3f11b4cfd12ba737"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/wigglywidget.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/wigglywidget.cpp",
+      "bytes": 1233,
+      "sha256": "27c95efb9c4f03a3d6a60c48d80b15d90348db5ded7e7461f3b373e26210d5f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/wigglywidget.h",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/wigglywidget.h",
+      "bytes": 435,
+      "sha256": "172813998d31ddea4724c9cdd117b5ef845e6645f4a6c7aa55f8346e2ad27c85"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_dialog.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_dialog.cpp",
+      "bytes": 1709,
+      "sha256": "6cacde0e52a028147b9926c3cab10b09bc6a6be20efca6467d9c75d4aa134660"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_wigglywidget.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp3021/.moc/release-shared/moc_wigglywidget.cpp",
+      "bytes": 2091,
+      "sha256": "f262146ea8cf5ebedee5ecae2289ef1e346f5a9febea8637085e0676fd0ef2f6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp301/Makefile",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp301/Makefile",
+      "bytes": 19832,
+      "sha256": "03ee6b0f934192d79d8ba186c9405aec0eb5edc04b4ad444689590598f497bdd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp301/hello.cpp",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2025-大三上-嵌入式系统/嵌入式2023/实验3 QT界面编程实验/实验3 QT界面编程实验/exp301/hello.cpp",
+      "bytes": 215,
+      "sha256": "7cd2269531a1acc6b7d78bc172e9f1c446700d85225f3087d3f4d938af5e73f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-数据结构/2024大二上数据结构PTA/README.txt",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/原始仓库/2024-大二上-数据结构/2024大二上数据结构PTA/README.txt",
+      "bytes": 165,
+      "sha256": "d05cd8a7c5e09fdc3729e25a2f019075c6a4ac5cfacaa4ba2cac3462c9ad60e2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/GitHub文件树.json",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/GitHub文件树.json",
+      "bytes": 353148,
+      "sha256": "1a946f14c4693850f13065e5812adf11647caf90e84617df1fc05c269cfb3c10"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/下载与校验.json",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/下载与校验.json",
+      "bytes": 284010,
+      "sha256": "1f6de4f77f39c564cb86621dd23a4f97befd8dec5f116d2fdd97d44af6f4e966"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/保存说明.md",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/保存说明.md",
+      "bytes": 1858,
+      "sha256": "81001777e097e027ab67b966120ecfa40e09cfef203354e9be21164edc21a7a8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/内容抽查.json",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/内容抽查.json",
+      "bytes": 10860,
+      "sha256": "7464127bf20eb462c4508de3e931f59c5fefb2f50e63a45ef0daae8369ccae2e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/外部链接清单.json",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/外部链接清单.json",
+      "bytes": 1768,
+      "sha256": "c1865b18a575b3723e361a949d481266fbfa95f5a316227d7194f563575efc24"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/生成阅读入口.mjs",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/生成阅读入口.mjs",
+      "bytes": 17107,
+      "sha256": "cbb06282cccab073c60999872028ea225b44ac92f1e0e60ba7dca9d547edea87"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/阅读入口检查.json",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/阅读入口检查.json",
+      "bytes": 294,
+      "sha256": "ecc1c22e6c172880235b6618ace2be436fcdeead7fdbbb77691fcb0f547018bd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/页面脚本检查.js",
+      "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/90_来源与校验/页面脚本检查.js",
+      "bytes": 1334,
+      "sha256": "e60868e4405d24ed55ac833fa17efbced2abada33466238bc7918bd6e3daa1bf"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/学业安排/吉林大学2024级计科培养方案核查_2026-09-14/核查报告.md",
       "backup": "files/10 学习/学业安排/吉林大学2024级计科培养方案核查_2026-09-14/核查报告.md",
       "bytes": 5852,
@@ -2247,8 +4035,8 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/README.md",
       "backup": "files/20 科研/升学与科研规划/保研信息分析/README.md",
-      "bytes": 2081,
-      "sha256": "b28aaecb116126bf3be3ddde34593d5c1b84bd0d8a00ba9efa6123a9954f12a7"
+      "bytes": 3937,
+      "sha256": "ab788a7a0a95dff88ee5c585c063a653b545e927ff85abf6aa829219fc625638"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/04_外校申请与备考/信息源与检索入口.md",
@@ -2269,6 +4057,18 @@
       "sha256": "92d1cab3afa0d09852dbf7f8986148b6bf547f02dd1aaa213d9aa7034c2ea2ac"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/2026-09-17选课核查来源与变更.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/2026-09-17选课核查来源与变更.md",
+      "bytes": 2616,
+      "sha256": "c6c9761763d214ca834881569229feb4ad26c46fb38e52062d9b8b203cba206a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/实时排课冲突复核_2026-09-17.py",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/实时排课冲突复核_2026-09-17.py",
+      "bytes": 4846,
+      "sha256": "4d46b6797a08ce663ef823bb5f5926544b7b5e4a08bafc3ab6b130efb0fc5c1b"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/文件清单与整理记录_2026-07-23.md",
       "backup": "files/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/文件清单与整理记录_2026-07-23.md",
       "bytes": 2344,
@@ -2281,6 +4081,30 @@
       "sha256": "fa4f3440db631c1b005630206ad5d79ad8b062b6b65e5c56420b7eb3a434a900"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/课表与计绩复核_2026-09-17.py",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/90_来源与更新记录/课表与计绩复核_2026-09-17.py",
+      "bytes": 6453,
+      "sha256": "62fcfa7a3e3b7fee3a497f5da3fc2fa6c44180e6a27e53c7c2b77be5f282c1fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/01_个人材料/课表与学业进度/2026-09-17/实时选课与候选教学班.json",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/01_个人材料/课表与学业进度/2026-09-17/实时选课与候选教学班.json",
+      "bytes": 23528,
+      "sha256": "f3d400a304bcd965d40a193811be66773a7de115de0d979a4dd2b9ebbc73b28d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/01_个人材料/课表与学业进度/2026-09-17/来源说明.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/01_个人材料/课表与学业进度/2026-09-17/来源说明.md",
+      "bytes": 1094,
+      "sha256": "ee1810202409917fb6ce7a347b541b2b2cf12130652f6e13144e49bb4253eccb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/01_个人材料/课表与学业进度/2026-09-17/退微机方案复核.json",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/01_个人材料/课表与学业进度/2026-09-17/退微机方案复核.json",
+      "bytes": 9597,
+      "sha256": "83597b30e9466e0422ff838a86bfbb835f3caf4cea5a1d9271b644aa9996ce0c"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级个人培养方案与推免课程核查_2026-09-14.md",
       "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级个人培养方案与推免课程核查_2026-09-14.md",
       "bytes": 10179,
@@ -2291,6 +4115,24 @@
       "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2024级剩余课程分学期安排_课表复核版_2026-09-14.md",
       "bytes": 9644,
       "sha256": "9888bf15e8e5a43e7c288e8f5b7ff2fe58211b2071c2834d409066b91f19b8fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2026秋排课方案_不保留微机实验_2026-09-17.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2026秋排课方案_不保留微机实验_2026-09-17.md",
+      "bytes": 8407,
+      "sha256": "dadbe89c9a600f8e2110c10ed2ffb7a2275001484428ec4319c125356b8028e6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2026秋无冲突排课方案_实时核查_2026-09-17.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2026秋无冲突排课方案_实时核查_2026-09-17.md",
+      "bytes": 15303,
+      "sha256": "07dccbb037bf9935b59c985724e19697fd1e501f9d0adb4426c5ac86a4fb6d46"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2026秋选课与学业完成核查_2026-09-17.md",
+      "backup": "files/20 科研/升学与科研规划/保研信息分析/00_总览与行动/2026秋选课与学业完成核查_2026-09-17.md",
+      "bytes": 36174,
+      "sha256": "33e6ba3eb50a431d9acc5f8bd86224082497d0c50e476dfb10c99add9fd7cdbe"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/00_总览与行动/下一步任务清单.md",

@@ -1,0 +1,6 @@
+
+const search=document.querySelector('#search');
+function filter(){const q=search.value.trim().toLowerCase(), all=document.querySelector('input[name=mode]:checked').value==='all';let total=0,groups=0;document.querySelectorAll('.course').forEach(group=>{let n=0;group.querySelectorAll('li').forEach(li=>{const yes=(!q||li.dataset.name.includes(q))&&(all||li.dataset.usual==='1');li.hidden=!yes;if(yes)n++});group.hidden=n===0;group.open=Boolean(q)&&n>0;total+=n;if(n)groups++;});document.querySelector('#match-count').textContent='显示 '+total+' 个文件 · '+groups+' 个课程目录';document.querySelector('#no-results').hidden=total!==0;}
+search.addEventListener('input',filter);document.querySelectorAll('input[name=mode]').forEach(r=>r.addEventListener('change',filter));document.querySelector('#clear').addEventListener('click',()=>{search.value='';filter();search.focus()});
+function reveal(){const id=decodeURIComponent(location.hash.slice(1));if(!id)return;const target=document.getElementById(id);if(!target)return;let cur=target.parentElement;while(cur){if(cur.tagName==='DETAILS')cur.open=true;cur=cur.parentElement;}if(id==='analysis')document.querySelector('#report-detail').open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}
+window.addEventListener('hashchange',reveal);filter();reveal();
