@@ -1,0 +1,10 @@
+{
+  "observed_at_server_local_time": "2026-09-19T14:31:15.425463",
+  "physical_gpu_index": 5,
+  "gpu_name": "NVIDIA GeForce RTX 4090 D",
+  "used_memory_MiB": 18,
+  "total_memory_MiB": 24564,
+  "gpu_utilization_percent": 0,
+  "compute_processes": [],
+  "trial_tmux_session_exists": false
+}

@@ -1,0 +1,16 @@
+{
+  "pra201_5fold_200ep_amp/fold_0/best_model.pt": "dff660861216257878115700a81067ada0e231c1b56a7570365b9e378124d2bb",
+  "pra201_5fold_200ep_amp/fold_1/best_model.pt": "e7ff266263d63425813776a04097fcb13d0d9bfa9640f68deec1ed7d54bd0fa2",
+  "pra201_5fold_200ep_amp/fold_2/best_model.pt": "1edca04dbe078455fbac2321cafccfb9b4e32655e5ae462fea18ba8fa3b1a90e",
+  "pra201_5fold_200ep_amp/fold_3/best_model.pt": "27119fd42af21ba6e25b49941e3d6df7dadd036a15a0d1828c4d084aacfa758f",
+  "pra201_5fold_200ep_amp/fold_4/best_model.pt": "6ea5d5620ce497a248fda56277fa4700f432e8a834d7fd878fdbe571b9de0b95",
+  "pra310_5fold_200ep_amp/fold_0/best_model.pt": "e0d5d621f1c7289792c1b9a5a69a5addc7e7751f3822efcf87462343c6d34a6d",
+  "pra310_5fold_200ep_amp/fold_1/best_model.pt": "f511ec544b085dca3a9785a4f8997583525fe86654dcfccdf3a3d14bf1b5bcff",
+  "pra310_5fold_200ep_amp/fold_2/best_model.pt": "1efc09a8e1493673e15e40d45ddf6d7a164d2e5d2bc93549bddfaca64ebfab5c",
+  "pra310_5fold_200ep_amp/fold_3/best_model.pt": "bbfa5bdccd81d67c5b09c4c02e84aa08fe6e793b94df7b888093c2ee7ad51c8d",
+  "pra310_5fold_200ep_amp/fold_4/best_model.pt": "f2f813ac35238a27dcd98b54f165ac0e5e4fc0462007c629289ab160dff84ec2",
+  "pretrain_all310_100ep/complex.pt": "28677d0aac1602105576846798bbf524b31411a1e7cdd52a9c2f66efacc7a341",
+  "pretrain_all310_100ep/pretrained_codebooks.pt": "514a1d36239c45f716326d3efaf05d5fb449428ae275d8f3fb911698cec711a3",
+  "pretrain_all310_100ep/protein.pt": "48d2eef197cf5509bb57c7143b90bba5427c7f483979a6d0ae8765cf8d893d1f",
+  "pretrain_all310_100ep/rna.pt": "078170ef2c812f7171e449a61638372245c3626deb202281a3e1def7ec6eba0e"
+}

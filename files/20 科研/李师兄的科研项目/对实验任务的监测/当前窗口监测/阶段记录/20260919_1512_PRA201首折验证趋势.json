@@ -1,0 +1,664 @@
+{
+  "checked_utc": "2026-09-19T07:12:55.660475+00:00",
+  "fresh_remote_verification": true,
+  "risks": [],
+  "run_id": "20260919_seed42_pre100_down200",
+  "observation": {
+    "remote_checked_utc": "2026-09-19T07:12:56.448765+00:00",
+    "status": {
+      "run_id": "20260919_seed42_pre100_down200",
+      "started": "2026-09-19T14:41:38.180393+08:00",
+      "state": "training",
+      "seed": 42,
+      "physical_gpu_index": 5,
+      "gpu_uuid": "GPU-031bd983-defc-3932-da25-068f698b4480",
+      "pretrain_epochs_per_stage": 100,
+      "downstream_epochs_per_fold": 200,
+      "downstream_patience": 201,
+      "datasets": [
+        "PRA201",
+        "PRA310"
+      ],
+      "initialization": "fresh_seed42_not_optimizer_resume",
+      "steps": [
+        {
+          "name": "pretrain_all310_100ep",
+          "command": [
+            "/data/lizongming/miniconda3/envs/dassl/bin/python",
+            "-B",
+            "pretrain_codebooks.py",
+            "--seed",
+            "42",
+            "--device",
+            "cuda:0",
+            "--epochs",
+            "100",
+            "--batch-size",
+            "2",
+            "--out-dir",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep"
+          ],
+          "started": "2026-09-19T14:41:38.307753+08:00",
+          "sampled_peak_process_mib": 2194,
+          "pid": 1213871,
+          "other_gpu_processes": [],
+          "progress": {
+            "stage": "complex",
+            "epoch": 100,
+            "loss": 1.6012511349493457,
+            "active_codes": 106,
+            "perplexity": 17.89746856689453
+          },
+          "returncode": 0,
+          "finished": "2026-09-19T15:05:32.489636+08:00",
+          "seconds": 1434.18
+        },
+        {
+          "name": "pra201_5fold_200ep_amp",
+          "command": [
+            "/data/lizongming/miniconda3/envs/dassl/bin/python",
+            "-B",
+            "train.py",
+            "--dataset",
+            "PRA201",
+            "--seed",
+            "42",
+            "--pretrained",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+            "--epochs",
+            "200",
+            "--patience",
+            "201",
+            "--batch-size",
+            "8",
+            "--eval-batch-size",
+            "8",
+            "--num-workers",
+            "2",
+            "--gpu",
+            "0",
+            "--out-dir",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp"
+          ],
+          "started": "2026-09-19T15:05:32.634079+08:00",
+          "sampled_peak_process_mib": 10432,
+          "pid": 1230921,
+          "other_gpu_processes": [],
+          "progress": {
+            "fold": 0,
+            "epoch": 90,
+            "latest_logged_metrics": "ep 090 train RMSE=0.7521 PCC=0.8954 | val RMSE=1.8785 MAE=1.4606 PCC=0.2951 SCC=0.1828"
+          }
+        }
+      ],
+      "input_verification": {
+        "original_files": 345,
+        "delivered_files": 42,
+        "passed": true
+      },
+      "updated": "2026-09-19T15:12:47.324683+08:00",
+      "active_step": "pra201_5fold_200ep_amp"
+    },
+    "training_process": {
+      "pid": 1230921,
+      "exists": true,
+      "matches_run": true
+    },
+    "gpu": {
+      "returncode": 0,
+      "stdout": "5, GPU-031bd983-defc-3932-da25-068f698b4480, NVIDIA GeForce RTX 4090 D, 10455, 24564, 77",
+      "stderr": ""
+    },
+    "gpu_processes": {
+      "returncode": 0,
+      "stdout": "1230921, 10432",
+      "stderr": ""
+    },
+    "disk": {
+      "free_bytes": 21205283770368,
+      "total_bytes": 31873301192704
+    },
+    "logs": {
+      "pretrain_all310_100ep": {
+        "bytes": 162188,
+        "mtime": 1789801522.2757175,
+        "tail": "codes\": 85, \"usage_fraction\": 0.33203125, \"perplexity\": 16.47876739501953, \"tokens\": 60293, \"dead_codes_reset\": 53, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 79, \"distance_loss\": 1.6094237889012983, \"distance_targets\": 1878.0258064516129, \"distance_accuracy\": 0.6777074371614764, \"loss\": 1.60950508194585, \"reconstruction_loss\": 1.6094237889012983, \"vq_loss\": 0.0008128966769060842, \"quantization_mse\": 0.0006503173411117806, \"active_codes\": 110, \"usage_fraction\": 0.4296875, \"perplexity\": 23.822391510009766, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 80, \"distance_loss\": 1.6091802439382, \"distance_targets\": 1870.1806451612904, \"distance_accuracy\": 0.6782411707985786, \"loss\": 1.6092530685086404, \"reconstruction_loss\": 1.6091802439382, \"vq_loss\": 0.0007282518484111454, \"quantization_mse\": 0.0005826014784097131, \"active_codes\": 102, \"usage_fraction\": 0.3984375, \"perplexity\": 16.273218154907227, \"tokens\": 60293, \"dead_codes_reset\": 56, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 81, \"distance_loss\": 1.6079628590614565, \"distance_targets\": 1830.651612903226, \"distance_accuracy\": 0.6780868203409256, \"loss\": 1.6080333221343255, \"reconstruction_loss\": 1.6079628590614565, \"vq_loss\": 0.0007047172169193565, \"quantization_mse\": 0.0005637737734603786, \"active_codes\": 95, \"usage_fraction\": 0.37109375, \"perplexity\": 19.18048667907715, \"tokens\": 60293, \"dead_codes_reset\": 33, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 82, \"distance_loss\": 1.6127337786459153, \"distance_targets\": 1916.4516129032259, \"distance_accuracy\": 0.6774981976516785, \"loss\": 1.612806757034794, \"reconstruction_loss\": 1.6127337786459153, \"vq_loss\": 0.0007298033402842139, \"quantization_mse\": 0.0005838426715326345, \"active_codes\": 83, \"usage_fraction\": 0.32421875, \"perplexity\": 19.892980575561523, \"tokens\": 60293, \"dead_codes_reset\": 59, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 83, \"distance_loss\": 1.6590129087048193, \"distance_targets\": 1841.6451612903227, \"distance_accuracy\": 0.6646742932258114, \"loss\": 1.6590884950853164, \"reconstruction_loss\": 1.6590129087048193, \"vq_loss\": 0.0007558522344146284, \"quantization_mse\": 0.000604681788583196, \"active_codes\": 113, \"usage_fraction\": 0.44140625, \"perplexity\": 22.71233367919922, \"tokens\": 60293, \"dead_codes_reset\": 59, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 84, \"distance_loss\": 1.6088257731929902, \"distance_targets\": 1847.3032258064516, \"distance_accuracy\": 0.6801752264461209, \"loss\": 1.6088927349736613, \"reconstruction_loss\": 1.6088257731929902, \"vq_loss\": 0.0006696265709075716, \"quantization_mse\": 0.0005357012575146772, \"active_codes\": 94, \"usage_fraction\": 0.3671875, \"perplexity\": 18.6146297454834, \"tokens\": 60293, \"dead_codes_reset\": 45, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 85, \"distance_loss\": 1.6333954949532785, \"distance_targets\": 1834.7806451612903, \"distance_accuracy\": 0.6711540065465434, \"loss\": 1.6334711859303137, \"reconstruction_loss\": 1.6333954949532785, \"vq_loss\": 0.0007569167353663473, \"quantization_mse\": 0.0006055333880677578, \"active_codes\": 102, \"usage_fraction\": 0.3984375, \"perplexity\": 24.055068969726562, \"tokens\": 60293, \"dead_codes_reset\": 34, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 86, \"distance_loss\": 1.5911663305374883, \"distance_targets\": 1834.8516129032257, \"distance_accuracy\": 0.6829651826812375, \"loss\": 1.5912387424899685, \"reconstruction_loss\": 1.5911663305374883, \"vq_loss\": 0.0007240850395793396, \"quantization_mse\": 0.0005792680308185218, \"active_codes\": 84, \"usage_fraction\": 0.328125, \"perplexity\": 11.723691940307617, \"tokens\": 60293, \"dead_codes_reset\": 64, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 87, \"distance_loss\": 1.6255927570404545, \"distance_targets\": 1856.0967741935483, \"distance_accuracy\": 0.6736767136281536, \"loss\": 1.6256652420566928, \"reconstruction_loss\": 1.6255927570404545, \"vq_loss\": 0.000724823088310058, \"quantization_mse\": 0.0005798584700847466, \"active_codes\": 111, \"usage_fraction\": 0.43359375, \"perplexity\": 22.637685775756836, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 88, \"distance_loss\": 1.576297870374495, \"distance_targets\": 1848.5290322580645, \"distance_accuracy\": 0.6855543926838905, \"loss\": 1.5763763854580541, \"reconstruction_loss\": 1.576297870374495, \"vq_loss\": 0.0007851436692890861, \"quantization_mse\": 0.0006281149357692489, \"active_codes\": 109, \"usage_fraction\": 0.42578125, \"perplexity\": 17.745136260986328, \"tokens\": 60293, \"dead_codes_reset\": 47, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 89, \"distance_loss\": 1.6020069849106573, \"distance_targets\": 1821.2516129032258, \"distance_accuracy\": 0.6797165063119703, \"loss\": 1.6020870520222572, \"reconstruction_loss\": 1.6020069849106573, \"vq_loss\": 0.0008006873942400899, \"quantization_mse\": 0.0006405499163872352, \"active_codes\": 115, \"usage_fraction\": 0.44921875, \"perplexity\": 16.727272033691406, \"tokens\": 60293, \"dead_codes_reset\": 28, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 90, \"distance_loss\": 1.622062176273715, \"distance_targets\": 1883.651612903226, \"distance_accuracy\": 0.6742890962669926, \"loss\": 1.622146257662004, \"reconstruction_loss\": 1.622062176273715, \"vq_loss\": 0.0008408199971346485, \"quantization_mse\": 0.0006726559985714453, \"active_codes\": 92, \"usage_fraction\": 0.359375, \"perplexity\": 17.59221076965332, \"tokens\": 60293, \"dead_codes_reset\": 53, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 91, \"distance_loss\": 1.5489716060699956, \"distance_targets\": 1853.3354838709677, \"distance_accuracy\": 0.692983591364276, \"loss\": 1.5490490551917784, \"reconstruction_loss\": 1.5489716060699956, \"vq_loss\": 0.0007745009965278328, \"quantization_mse\": 0.0006196007964336463, \"active_codes\": 92, \"usage_fraction\": 0.359375, \"perplexity\": 14.451204299926758, \"tokens\": 60293, \"dead_codes_reset\": 55, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 92, \"distance_loss\": 1.5910458918540709, \"distance_targets\": 1866.374193548387, \"distance_accuracy\": 0.6825441224921134, \"loss\": 1.591124926843951, \"reconstruction_loss\": 1.5910458918540709, \"vq_loss\": 0.0007903838073909883, \"quantization_mse\": 0.0006323070475651372, \"active_codes\": 107, \"usage_fraction\": 0.41796875, \"perplexity\": 21.684890747070312, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 93, \"distance_loss\": 1.6078835471983879, \"distance_targets\": 1891.0645161290322, \"distance_accuracy\": 0.6786381558064492, \"loss\": 1.6079531973408114, \"reconstruction_loss\": 1.6078835471983879, \"vq_loss\": 0.0006964685875103779, \"quantization_mse\": 0.0005571748702711757, \"active_codes\": 99, \"usage_fraction\": 0.38671875, \"perplexity\": 15.865777969360352, \"tokens\": 60293, \"dead_codes_reset\": 40, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 94, \"distance_loss\": 1.630016682609435, \"distance_targets\": 1887.6774193548388, \"distance_accuracy\": 0.6731487477979352, \"loss\": 1.6300998756962437, \"reconstruction_loss\": 1.630016682609435, \"vq_loss\": 0.0008318888141788663, \"quantization_mse\": 0.0006655110482824966, \"active_codes\": 107, \"usage_fraction\": 0.41796875, \"perplexity\": 17.36432647705078, \"tokens\": 60293, \"dead_codes_reset\": 46, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 95, \"distance_loss\": 1.604568281096797, \"distance_targets\": 1855.6580645161291, \"distance_accuracy\": 0.6782195831498792, \"loss\": 1.6046423039128703, \"reconstruction_loss\": 1.604568281096797, \"vq_loss\": 0.0007402363218246929, \"quantization_mse\": 0.0005921890572344343, \"active_codes\": 92, \"usage_fraction\": 0.359375, \"perplexity\": 18.25669288635254, \"tokens\": 60293, \"dead_codes_reset\": 60, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 96, \"distance_loss\": 1.6360118189165669, \"distance_targets\": 1876.1354838709678, \"distance_accuracy\": 0.6721942874693101, \"loss\": 1.6360839178485256, \"reconstruction_loss\": 1.6360118189165669, \"vq_loss\": 0.0007209297569070552, \"quantization_mse\": 0.000576743803967181, \"active_codes\": 105, \"usage_fraction\": 0.41015625, \"perplexity\": 21.54227638244629, \"tokens\": 60293, \"dead_codes_reset\": 39, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 97, \"distance_loss\": 1.644934255846085, \"distance_targets\": 1843.8903225806453, \"distance_accuracy\": 0.6702506734478858, \"loss\": 1.645018369536246, \"reconstruction_loss\": 1.644934255846085, \"vq_loss\": 0.0008411340201423773, \"quantization_mse\": 0.0006729072155130486, \"active_codes\": 102, \"usage_fraction\": 0.3984375, \"perplexity\": 19.654386520385742, \"tokens\": 60293, \"dead_codes_reset\": 51, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 98, \"distance_loss\": 1.603129615322236, \"distance_targets\": 1850.225806451613, \"distance_accuracy\": 0.6802472517375023, \"loss\": 1.6032093290359744, \"reconstruction_loss\": 1.603129615322236, \"vq_loss\": 0.0007970976515582973, \"quantization_mse\": 0.0006376781205143479, \"active_codes\": 116, \"usage_fraction\": 0.453125, \"perplexity\": 17.045692443847656, \"tokens\": 60293, \"dead_codes_reset\": 39, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 99, \"distance_loss\": 1.6144792945154252, \"distance_targets\": 1841.6129032258063, \"distance_accuracy\": 0.6772241213629323, \"loss\": 1.6145588178788461, \"reconstruction_loss\": 1.6144792945154252, \"vq_loss\": 0.0007952367907555233, \"quantization_mse\": 0.0006361894325480886, \"active_codes\": 99, \"usage_fraction\": 0.38671875, \"perplexity\": 20.558616638183594, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 100, \"distance_loss\": 1.6011754747359983, \"distance_targets\": 1841.032258064516, \"distance_accuracy\": 0.6798601439883633, \"loss\": 1.6012511349493457, \"reconstruction_loss\": 1.6011754747359983, \"vq_loss\": 0.0007566139454983416, \"quantization_mse\": 0.0006052911536948334, \"active_codes\": 106, \"usage_fraction\": 0.4140625, \"perplexity\": 17.89746856689453, \"tokens\": 60293, \"dead_codes_reset\": 0, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\nSaved to /data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep\n"
+      },
+      "pra201_5fold_200ep_amp": {
+        "bytes": 2077,
+        "mtime": 1789801956.6320572,
+        "tail": "Loading frozen encoder initialization + learned codebooks; fine-tuning encoders, freezing codebooks.\n\nFOLD 0: train=172 val=29 test=29 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\n  breakdown: protein_encoder=811,728 | rna_encoder=748,176 | joint_input_projection=32,896 | modality_embed_and_norm=512 | joint_pair=11,488 | joint_ga=592,400 | affinity_head=41,217\n  joint latent: Protein=[hP,0], RNA=[0,hR], 256D -> 128D -> Joint GA\nep 001 train RMSE=9.0621 PCC=-0.0366 | val RMSE=7.7144 MAE=7.4764 PCC=-0.1371 SCC=-0.0685 *BEST*\nep 002 train RMSE=7.7947 PCC=0.0495 | val RMSE=6.4378 MAE=6.1460 PCC=-0.1206 SCC=0.0384 *BEST*\nep 003 train RMSE=6.2134 PCC=0.0381 | val RMSE=4.4066 MAE=3.9602 PCC=-0.0355 SCC=0.2928 *BEST*\nep 005 train RMSE=1.7947 PCC=0.2038 | val RMSE=1.9211 MAE=1.6228 PCC=0.1422 SCC=0.2092 *BEST*\nep 006 train RMSE=1.5354 PCC=0.3720 | val RMSE=1.9420 MAE=1.5813 PCC=0.1952 SCC=0.2018 *BEST*\nep 007 train RMSE=1.6298 PCC=0.3272 | val RMSE=1.9015 MAE=1.5261 PCC=0.2544 SCC=0.2170 *BEST*\nep 008 train RMSE=1.5169 PCC=0.4117 | val RMSE=2.0017 MAE=1.5983 PCC=0.2788 SCC=0.2301 *BEST*\nep 009 train RMSE=1.3568 PCC=0.5363 | val RMSE=1.8453 MAE=1.5444 PCC=0.3903 SCC=0.3192 *BEST*\nep 010 train RMSE=1.3649 PCC=0.5790 | val RMSE=1.8095 MAE=1.4773 PCC=0.3033 SCC=0.2569\nep 020 train RMSE=1.0175 PCC=0.7839 | val RMSE=1.9704 MAE=1.5497 PCC=0.2421 SCC=0.1621\nep 030 train RMSE=0.9139 PCC=0.8401 | val RMSE=1.9669 MAE=1.5522 PCC=0.2420 SCC=0.1261\nep 040 train RMSE=0.8464 PCC=0.8616 | val RMSE=1.8822 MAE=1.4692 PCC=0.3020 SCC=0.1616\nep 050 train RMSE=0.7774 PCC=0.8796 | val RMSE=1.9666 MAE=1.5205 PCC=0.2703 SCC=0.1618\nep 060 train RMSE=0.7570 PCC=0.8895 | val RMSE=1.8834 MAE=1.4477 PCC=0.2993 SCC=0.2003\nep 070 train RMSE=0.7975 PCC=0.8881 | val RMSE=1.9428 MAE=1.4890 PCC=0.2911 SCC=0.1778\nep 080 train RMSE=0.7334 PCC=0.9000 | val RMSE=1.9349 MAE=1.4810 PCC=0.2907 SCC=0.1776\nep 090 train RMSE=0.7521 PCC=0.8954 | val RMSE=1.8785 MAE=1.4606 PCC=0.2951 SCC=0.1828\n"
+      }
+    },
+    "pretrain": {
+      "protein": {
+        "count": 100,
+        "first": {
+          "stage": "protein",
+          "epoch": 1,
+          "angle_loss": 0.33841695756681506,
+          "type_loss": 2.9531853583551224,
+          "angle_targets": 255.96129032258065,
+          "type_targets": 52.44516129032258,
+          "loss": 3.291663920494818,
+          "reconstruction_loss": 3.2916023115957938,
+          "vq_loss": 0.0006161348561891505,
+          "quantization_mse": 0.0004929078863032402,
+          "active_codes": 256,
+          "usage_fraction": 1.0,
+          "perplexity": 211.56076049804688,
+          "tokens": 53311,
+          "dead_codes_reset": 0,
+          "structures_seen": 310,
+          "batches": 155,
+          "statistics_timing": "assignments_during_epoch_before_any_reset"
+        },
+        "recent": [
+          {
+            "stage": "protein",
+            "epoch": 96,
+            "angle_loss": 0.32125197975866254,
+            "type_loss": 2.8965298114284392,
+            "angle_targets": 253.6,
+            "type_targets": 51.645161290322584,
+            "loss": 3.2179062212667158,
+            "reconstruction_loss": 3.217781788303006,
+            "vq_loss": 0.0012443300036172713,
+            "quantization_mse": 0.000995463998086991,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 163.90469360351562,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 97,
+            "angle_loss": 0.3211051771717687,
+            "type_loss": 2.88290008729504,
+            "angle_targets": 251.92903225806452,
+            "type_targets": 51.561290322580646,
+            "loss": 3.2041306511048346,
+            "reconstruction_loss": 3.2040052752340995,
+            "vq_loss": 0.001253877403665214,
+            "quantization_mse": 0.0010031019232325977,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 164.3990020751953,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 98,
+            "angle_loss": 0.3209778503064186,
+            "type_loss": 2.885488957743491,
+            "angle_targets": 260.94193548387096,
+            "type_targets": 53.18709677419355,
+            "loss": 3.2065954223755866,
+            "reconstruction_loss": 3.2064668070885443,
+            "vq_loss": 0.0012862006217361458,
+            "quantization_mse": 0.0010289604914554907,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 161.29466247558594,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 99,
+            "angle_loss": 0.31972183085257005,
+            "type_loss": 2.8844485805880637,
+            "angle_targets": 252.7741935483871,
+            "type_targets": 51.60645161290323,
+            "loss": 3.2042948968948854,
+            "reconstruction_loss": 3.2041704054801694,
+            "vq_loss": 0.0012449677154842405,
+            "quantization_mse": 0.000995974171335899,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 159.7901153564453,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 100,
+            "angle_loss": 0.3215755158855069,
+            "type_loss": 2.8956075760626026,
+            "angle_targets": 254.43225806451613,
+            "type_targets": 51.75483870967742,
+            "loss": 3.21730775525493,
+            "reconstruction_loss": 3.2171830977163007,
+            "vq_loss": 0.0012465113214397382,
+            "quantization_mse": 0.0009972090558749774,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 158.77630615234375,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          }
+        ],
+        "all_finite": true,
+        "all_structures_310": true
+      },
+      "rna": {
+        "count": 100,
+        "first": {
+          "stage": "rna",
+          "epoch": 1,
+          "angle_loss": 0.25273230289739945,
+          "type_loss": 1.4857376844652237,
+          "angle_targets": 48.670967741935485,
+          "type_targets": 7.064516129032258,
+          "loss": 1.7385160000093522,
+          "reconstruction_loss": 1.738469982916309,
+          "vq_loss": 0.0004601182728712898,
+          "quantization_mse": 0.0003680946161752687,
+          "active_codes": 256,
+          "usage_fraction": 1.0,
+          "perplexity": 169.45742797851562,
+          "tokens": 6982,
+          "dead_codes_reset": 0,
+          "structures_seen": 310,
+          "batches": 155,
+          "statistics_timing": "assignments_during_epoch_before_any_reset"
+        },
+        "recent": [
+          {
+            "stage": "rna",
+            "epoch": 96,
+            "angle_loss": 0.21336173194070016,
+            "type_loss": 1.3867061814954205,
+            "angle_targets": 50.24516129032258,
+            "type_targets": 7.354838709677419,
+            "loss": 1.6001333913495464,
+            "reconstruction_loss": 1.600067913147711,
+            "vq_loss": 0.0006547619892855085,
+            "quantization_mse": 0.0005238095904895736,
+            "active_codes": 250,
+            "usage_fraction": 0.9765625,
+            "perplexity": 92.99183654785156,
+            "tokens": 6982,
+            "dead_codes_reset": 1,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 97,
+            "angle_loss": 0.225363576796747,
+            "type_loss": 1.3879406782888597,
+            "angle_targets": 48.16129032258065,
+            "type_targets": 7.019354838709678,
+            "loss": 1.613349369264418,
+            "reconstruction_loss": 1.6133042566237912,
+            "vq_loss": 0.0004511015070038998,
+            "quantization_mse": 0.0003608812058847698,
+            "active_codes": 251,
+            "usage_fraction": 0.98046875,
+            "perplexity": 92.36095428466797,
+            "tokens": 6982,
+            "dead_codes_reset": 1,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 98,
+            "angle_loss": 0.2168211388251474,
+            "type_loss": 1.3864241561582011,
+            "angle_targets": 48.41290322580645,
+            "type_targets": 7.064516129032258,
+            "loss": 1.6032940003179734,
+            "reconstruction_loss": 1.603245295247724,
+            "vq_loss": 0.00048702542609985796,
+            "quantization_mse": 0.0003896203425322329,
+            "active_codes": 248,
+            "usage_fraction": 0.96875,
+            "perplexity": 92.99751281738281,
+            "tokens": 6982,
+            "dead_codes_reset": 1,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 99,
+            "angle_loss": 0.22719317475153553,
+            "type_loss": 1.3850924184245448,
+            "angle_targets": 50.251612903225805,
+            "type_targets": 7.348387096774194,
+            "loss": 1.612338972860767,
+            "reconstruction_loss": 1.6122855963245515,
+            "vq_loss": 0.0005337575150112952,
+            "quantization_mse": 0.0004270060116522795,
+            "active_codes": 251,
+            "usage_fraction": 0.98046875,
+            "perplexity": 89.67850494384766,
+            "tokens": 6982,
+            "dead_codes_reset": 2,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 100,
+            "angle_loss": 0.21495711875538673,
+            "type_loss": 1.382559133345081,
+            "angle_targets": 47.78064516129032,
+            "type_targets": 6.941935483870968,
+            "loss": 1.597562479203747,
+            "reconstruction_loss": 1.5975162467648907,
+            "vq_loss": 0.00046231861492889304,
+            "quantization_mse": 0.0003698548913234845,
+            "active_codes": 252,
+            "usage_fraction": 0.984375,
+            "perplexity": 101.3524169921875,
+            "tokens": 6982,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          }
+        ],
+        "all_finite": true,
+        "all_structures_310": true
+      },
+      "complex": {
+        "count": 100,
+        "first": {
+          "stage": "complex",
+          "epoch": 1,
+          "distance_loss": 1.826051918537386,
+          "distance_targets": 1864.909677419355,
+          "distance_accuracy": 0.6792507142549561,
+          "loss": 1.8260909795761109,
+          "reconstruction_loss": 1.826051918537386,
+          "vq_loss": 0.0003905742396337671,
+          "quantization_mse": 0.00031245939143475203,
+          "active_codes": 256,
+          "usage_fraction": 1.0,
+          "perplexity": 103.39661407470703,
+          "tokens": 60293,
+          "dead_codes_reset": 0,
+          "structures_seen": 310,
+          "batches": 155,
+          "statistics_timing": "assignments_during_epoch_before_any_reset"
+        },
+        "recent": [
+          {
+            "stage": "complex",
+            "epoch": 96,
+            "distance_loss": 1.6360118189165669,
+            "distance_targets": 1876.1354838709678,
+            "distance_accuracy": 0.6721942874693101,
+            "loss": 1.6360839178485256,
+            "reconstruction_loss": 1.6360118189165669,
+            "vq_loss": 0.0007209297569070552,
+            "quantization_mse": 0.000576743803967181,
+            "active_codes": 105,
+            "usage_fraction": 0.41015625,
+            "perplexity": 21.54227638244629,
+            "tokens": 60293,
+            "dead_codes_reset": 39,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 97,
+            "distance_loss": 1.644934255846085,
+            "distance_targets": 1843.8903225806453,
+            "distance_accuracy": 0.6702506734478858,
+            "loss": 1.645018369536246,
+            "reconstruction_loss": 1.644934255846085,
+            "vq_loss": 0.0008411340201423773,
+            "quantization_mse": 0.0006729072155130486,
+            "active_codes": 102,
+            "usage_fraction": 0.3984375,
+            "perplexity": 19.654386520385742,
+            "tokens": 60293,
+            "dead_codes_reset": 51,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 98,
+            "distance_loss": 1.603129615322236,
+            "distance_targets": 1850.225806451613,
+            "distance_accuracy": 0.6802472517375023,
+            "loss": 1.6032093290359744,
+            "reconstruction_loss": 1.603129615322236,
+            "vq_loss": 0.0007970976515582973,
+            "quantization_mse": 0.0006376781205143479,
+            "active_codes": 116,
+            "usage_fraction": 0.453125,
+            "perplexity": 17.045692443847656,
+            "tokens": 60293,
+            "dead_codes_reset": 39,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 99,
+            "distance_loss": 1.6144792945154252,
+            "distance_targets": 1841.6129032258063,
+            "distance_accuracy": 0.6772241213629323,
+            "loss": 1.6145588178788461,
+            "reconstruction_loss": 1.6144792945154252,
+            "vq_loss": 0.0007952367907555233,
+            "quantization_mse": 0.0006361894325480886,
+            "active_codes": 99,
+            "usage_fraction": 0.38671875,
+            "perplexity": 20.558616638183594,
+            "tokens": 60293,
+            "dead_codes_reset": 52,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 100,
+            "distance_loss": 1.6011754747359983,
+            "distance_targets": 1841.032258064516,
+            "distance_accuracy": 0.6798601439883633,
+            "loss": 1.6012511349493457,
+            "reconstruction_loss": 1.6011754747359983,
+            "vq_loss": 0.0007566139454983416,
+            "quantization_mse": 0.0006052911536948334,
+            "active_codes": 106,
+            "usage_fraction": 0.4140625,
+            "perplexity": 17.89746856689453,
+            "tokens": 60293,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          }
+        ],
+        "all_finite": true,
+        "all_structures_310": true
+      }
+    },
+    "downstream": {
+      "pra201_5fold_200ep_amp": {
+        "folds": {},
+        "summary": null,
+        "protocol": {
+          "train_args": {
+            "dataset": "PRA201",
+            "csv": null,
+            "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+            "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp",
+            "gpu": 0,
+            "epochs": 200,
+            "patience": 201,
+            "batch_size": 8,
+            "eval_batch_size": 8,
+            "num_workers": 2,
+            "lr": 0.0001,
+            "weight_decay": 3e-06,
+            "seed": 42,
+            "amp": true,
+            "node_feat_dim": 128,
+            "pair_feat_dim": 64,
+            "joint_pair_feat_dim": 32,
+            "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+            "codebook_size": 256,
+            "vq_normalize": true,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "max_train_batches": null,
+            "threads": 4,
+            "branch_layers": 2,
+            "joint_layers": 2,
+            "cutoff": 15.0,
+            "knn": 15,
+            "mask_ratio": 0.15,
+            "mlp_hidden": 128,
+            "dropout": 0.1
+          },
+          "selection": "best validation PCC",
+          "note": "When no test rows exist, reported evaluation reuses selection validation; not an independent test.",
+          "smoke_test": false
+        }
+      }
+    },
+    "audit": null,
+    "read_errors": [],
+    "split_evidence": {
+      "PRA201": {
+        "0": {
+          "counts": {
+            "train": 172,
+            "val": 29
+          },
+          "validation_structure_overlap_with_pretraining": 29
+        },
+        "1": {
+          "counts": {
+            "train": 153,
+            "val": 48
+          },
+          "validation_structure_overlap_with_pretraining": 48
+        },
+        "2": {
+          "counts": {
+            "val": 39,
+            "train": 162
+          },
+          "validation_structure_overlap_with_pretraining": 39
+        },
+        "3": {
+          "counts": {
+            "train": 156,
+            "val": 45
+          },
+          "validation_structure_overlap_with_pretraining": 45
+        },
+        "4": {
+          "counts": {
+            "train": 161,
+            "val": 40
+          },
+          "validation_structure_overlap_with_pretraining": 40
+        }
+      },
+      "PRA310": {
+        "0": {
+          "counts": {
+            "train": 256,
+            "val": 54
+          },
+          "validation_structure_overlap_with_pretraining": 54
+        },
+        "1": {
+          "counts": {
+            "train": 243,
+            "val": 67
+          },
+          "validation_structure_overlap_with_pretraining": 67
+        },
+        "2": {
+          "counts": {
+            "val": 56,
+            "train": 254
+          },
+          "validation_structure_overlap_with_pretraining": 56
+        },
+        "3": {
+          "counts": {
+            "train": 238,
+            "val": 72
+          },
+          "validation_structure_overlap_with_pretraining": 72
+        },
+        "4": {
+          "counts": {
+            "train": 249,
+            "val": 61
+          },
+          "validation_structure_overlap_with_pretraining": 61
+        }
+      }
+    },
+    "pretraining_uses_affinity_labels": false,
+    "train_py_sha256": "bc3ad287ee614790fed48fcc543fae5353542ecde86d88cea9764873cea29126"
+  },
+  "reviewed_train_code_matches_remote": true,
+  "state": "training",
+  "active_step": "pra201_5fold_200ep_amp",
+  "progress": {
+    "fold": 0,
+    "epoch": 90,
+    "latest_logged_metrics": "ep 090 train RMSE=0.7521 PCC=0.8954 | val RMSE=1.8785 MAE=1.4606 PCC=0.2951 SCC=0.1828"
+  },
+  "status_age_seconds": 9.1,
+  "progress_signature": [
+    "20260919_seed42_pre100_down200",
+    "training",
+    "pra201_5fold_200ep_amp",
+    1230921,
+    {
+      "fold": 0,
+      "epoch": 90,
+      "latest_logged_metrics": "ep 090 train RMSE=0.7521 PCC=0.8954 | val RMSE=1.8785 MAE=1.4606 PCC=0.2951 SCC=0.1828"
+    },
+    2077
+  ],
+  "progress_unchanged_since": "2026-09-19T07:12:55.660475+00:00",
+  "executor_local_sync_verification": null,
+  "completion_candidate": false
+}

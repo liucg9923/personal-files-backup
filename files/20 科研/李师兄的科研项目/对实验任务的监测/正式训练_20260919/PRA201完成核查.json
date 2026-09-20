@@ -1,0 +1,240 @@
+{
+  "checked_server_time": "2026-09-19T16:43:03.606597+08:00",
+  "record_written_utc": "2026-09-19T08:45:16.747532+00:00",
+  "run_id": "20260919_seed42_pre100_down200",
+  "dataset": "PRA201",
+  "step": {
+    "name": "pra201_5fold_200ep_amp",
+    "command": [
+      "/data/lizongming/miniconda3/envs/dassl/bin/python",
+      "-B",
+      "train.py",
+      "--dataset",
+      "PRA201",
+      "--seed",
+      "42",
+      "--pretrained",
+      "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+      "--epochs",
+      "200",
+      "--patience",
+      "201",
+      "--batch-size",
+      "8",
+      "--eval-batch-size",
+      "8",
+      "--num-workers",
+      "2",
+      "--gpu",
+      "0",
+      "--out-dir",
+      "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp"
+    ],
+    "started": "2026-09-19T15:05:32.634079+08:00",
+    "sampled_peak_process_mib": 15700,
+    "pid": 1230921,
+    "other_gpu_processes": [],
+    "progress": {
+      "fold": 4,
+      "epoch": 200,
+      "latest_logged_metrics": "ep 200 train RMSE=0.6123 PCC=0.9310 | val RMSE=1.4183 MAE=1.0787 PCC=0.6452 SCC=0.6566"
+    },
+    "returncode": 0,
+    "finished": "2026-09-19T16:20:59.127453+08:00",
+    "seconds": 4526.49
+  },
+  "fold_checks": [
+    {
+      "fold": 0,
+      "epochs": 200,
+      "best_val_pcc_epoch": 9,
+      "best_val_pcc": 0.3902505500931238,
+      "last_val_pcc": 0.285830964927195,
+      "last_train_pcc": 0.9160625519543976,
+      "reported_metrics": {
+        "n": 29,
+        "rmse": 1.8453027891124976,
+        "mae": 1.544409472366859,
+        "pcc": 0.3902505500931238,
+        "scc": 0.31921182266009845,
+        "loss": 3.3459028005599976
+      },
+      "all_losses_finite": true
+    },
+    {
+      "fold": 1,
+      "epochs": 200,
+      "best_val_pcc_epoch": 37,
+      "best_val_pcc": 0.5884709812709321,
+      "last_val_pcc": 0.5444636005771305,
+      "last_train_pcc": 0.9186157105502394,
+      "reported_metrics": {
+        "n": 48,
+        "rmse": 1.4262562537856667,
+        "mae": 1.113822986682256,
+        "pcc": 0.5884709812709321,
+        "scc": 0.5235988602824108,
+        "loss": 2.0342069069544473
+      },
+      "all_losses_finite": true
+    },
+    {
+      "fold": 2,
+      "epochs": 200,
+      "best_val_pcc_epoch": 33,
+      "best_val_pcc": 0.6547201947268625,
+      "last_val_pcc": 0.5799019811491773,
+      "last_train_pcc": 0.9474940661570026,
+      "reported_metrics": {
+        "n": 39,
+        "rmse": 1.0858106541381614,
+        "mae": 0.817815743959867,
+        "pcc": 0.6547201947268625,
+        "scc": 0.6958194149205384,
+        "loss": 1.1561789810657501
+      },
+      "all_losses_finite": true
+    },
+    {
+      "fold": 3,
+      "epochs": 200,
+      "best_val_pcc_epoch": 18,
+      "best_val_pcc": 0.38722503590305396,
+      "last_val_pcc": 0.36022166672598915,
+      "last_train_pcc": 0.9030980804205242,
+      "reported_metrics": {
+        "n": 45,
+        "rmse": 1.50096477588813,
+        "mae": 1.1968667030334472,
+        "pcc": 0.38722503590305396,
+        "scc": 0.3882244426068404,
+        "loss": 2.3843114972114563
+      },
+      "all_losses_finite": true
+    },
+    {
+      "fold": 4,
+      "epochs": 200,
+      "best_val_pcc_epoch": 16,
+      "best_val_pcc": 0.6568284481272576,
+      "last_val_pcc": 0.6451694095785051,
+      "last_train_pcc": 0.9309535262459192,
+      "reported_metrics": {
+        "n": 40,
+        "rmse": 1.673238048261923,
+        "mae": 1.372699236869812,
+        "pcc": 0.6568284481272576,
+        "scc": 0.6723434208666011,
+        "loss": 2.7997255325317383
+      },
+      "all_losses_finite": true
+    }
+  ],
+  "summary": {
+    "pcc": {
+      "mean": 0.5354990420242459,
+      "std": 0.12232975082464387,
+      "values": [
+        0.3902505500931238,
+        0.5884709812709321,
+        0.6547201947268625,
+        0.38722503590305396,
+        0.6568284481272576
+      ]
+    },
+    "scc": {
+      "mean": 0.5198395922672978,
+      "std": 0.1495422999503654,
+      "values": [
+        0.31921182266009845,
+        0.5235988602824108,
+        0.6958194149205384,
+        0.3882244426068404,
+        0.6723434208666011
+      ]
+    },
+    "rmse": {
+      "mean": 1.5063145042372759,
+      "std": 0.25535777170055096,
+      "values": [
+        1.8453027891124976,
+        1.4262562537856667,
+        1.0858106541381614,
+        1.50096477588813,
+        1.673238048261923
+      ]
+    },
+    "mae": {
+      "mean": 1.2091228285824482,
+      "std": 0.24557193724198506,
+      "values": [
+        1.544409472366859,
+        1.113822986682256,
+        0.817815743959867,
+        1.1968667030334472,
+        1.372699236869812
+      ]
+    },
+    "oof_concatenated": {
+      "n": 201,
+      "rmse": 1.5057778868626408,
+      "mae": 1.1886227024135305,
+      "pcc": 0.5181129027490378,
+      "scc": 0.5346464567884217
+    }
+  },
+  "previous_smoke": {
+    "pcc": {
+      "mean": 0.4615775662256273,
+      "std": 0.10782247806024926,
+      "values": [
+        0.3749165444110724,
+        0.46684632892932487,
+        0.5595124299834988,
+        0.3103683842316713,
+        0.5962441435725692
+      ]
+    },
+    "scc": {
+      "mean": 0.463295173584964,
+      "std": 0.14761547830234037,
+      "values": [
+        0.30890503990929785,
+        0.4046307116914371,
+        0.6513464297397803,
+        0.324142703430827,
+        0.6274509831534778
+      ]
+    },
+    "rmse": {
+      "mean": 1.6855256118710031,
+      "std": 0.27312374988516386,
+      "values": [
+        1.8053363423035815,
+        2.0555842282392187,
+        1.2152368944775194,
+        1.68841884655071,
+        1.6630517477839866
+      ]
+    },
+    "mae": {
+      "mean": 1.3911226345791494,
+      "std": 0.22118132227522186,
+      "values": [
+        1.4878793091609561,
+        1.695891926685969,
+        1.020653052207751,
+        1.4237075911627874,
+        1.3274812936782836
+      ]
+    }
+  },
+  "previously_agreed_reference_target": {
+    "pcc": 0.569,
+    "scc": 0.587,
+    "rmse": 1.339,
+    "mae": 1.059
+  },
+  "target_source_note": "Previously verified CoPRA target from the task record; paper protocol not rechecked at this monitoring step.",
+  "model_tensor_and_download_hash_final_audit": "Pending completion of PRA310 and final audit"
+}

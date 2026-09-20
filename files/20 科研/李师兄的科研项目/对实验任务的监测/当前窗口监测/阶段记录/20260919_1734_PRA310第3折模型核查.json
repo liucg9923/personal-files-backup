@@ -1,0 +1,62 @@
+{
+  "checked_utc": "2026-09-19T09:34:50.986430+00:00",
+  "run_id": "20260919_seed42_pre100_down200",
+  "dataset": "PRA310",
+  "fold": 2,
+  "checkpoint_bytes": 9406921,
+  "checkpoint_best_epoch": 27,
+  "checkpoint_best_val_pcc": 0.6120137997491547,
+  "history_epochs": 200,
+  "epochs_contiguous_1_to_200": true,
+  "history_best_epoch": 27,
+  "selection_matches": true,
+  "model_all_finite": true,
+  "codebook_keys": [
+    "protein_vq.codebook",
+    "rna_vq.codebook",
+    "complex_vq.codebook"
+  ],
+  "codebooks_frozen_equal": {
+    "protein_vq.codebook": true,
+    "rna_vq.codebook": true,
+    "complex_vq.codebook": true
+  },
+  "all_three_codebooks_equal": true,
+  "saved_metrics": {
+    "n": 56,
+    "rmse": 1.1363701344066568,
+    "mae": 0.9081283722605024,
+    "pcc": 0.6120137997491547,
+    "scc": 0.6444953348263451,
+    "loss": 1.2913370898791723
+  },
+  "history_selected_metrics": {
+    "n": 56,
+    "rmse": 1.1363701344066568,
+    "mae": 0.9081283722605024,
+    "pcc": 0.6120137997491547,
+    "scc": 0.6444953348263451,
+    "loss": 1.2913370898791723
+  },
+  "saved_metrics_match_selected": true,
+  "last_epoch_metrics": {
+    "epoch": 200,
+    "train": {
+      "n": 254,
+      "rmse": 0.6858819077945886,
+      "mae": 0.5256104563164898,
+      "pcc": 0.9256633010391957,
+      "scc": 0.9202863102844344,
+      "loss": 0.46835029823705554
+    },
+    "val": {
+      "n": 56,
+      "rmse": 1.2669988405832067,
+      "mae": 0.9813236934798104,
+      "pcc": 0.5126857134740905,
+      "scc": 0.540791394910387,
+      "loss": 1.6052860702787126
+    },
+    "lr": 1e-06
+  }
+}

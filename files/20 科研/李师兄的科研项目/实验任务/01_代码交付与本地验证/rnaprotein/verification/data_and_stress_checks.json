@@ -1,0 +1,52 @@
+{
+  "structures_checked": 310,
+  "all_float_features_finite": true,
+  "protein_nodes_range": [
+    14,
+    254
+  ],
+  "rna_nodes_range": [
+    1,
+    126
+  ],
+  "stress_samples": [
+    {
+      "index": 0,
+      "pdb": "6DCC",
+      "protein": 220,
+      "rna": 36,
+      "dna_nodes": 0
+    },
+    {
+      "index": 16,
+      "pdb": "3V7E",
+      "protein": 81,
+      "rna": 126,
+      "dna_nodes": 0
+    },
+    {
+      "index": 164,
+      "pdb": "4NKU",
+      "protein": 254,
+      "rna": 2,
+      "dna_nodes": 0
+    }
+  ],
+  "stages": {
+    "protein": {
+      "loss_finite": true,
+      "reconstruction_codebook_gradient_l1": 1.3370435237884521,
+      "encoder_gradient_absent": true
+    },
+    "rna": {
+      "loss_finite": true,
+      "reconstruction_codebook_gradient_l1": 1.456721305847168,
+      "encoder_gradient_absent": true
+    },
+    "complex": {
+      "loss_finite": true,
+      "reconstruction_codebook_gradient_l1": 2.1707046031951904,
+      "encoder_gradient_absent": true
+    }
+  }
+}

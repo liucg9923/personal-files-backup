@@ -1,0 +1,412 @@
+{
+  "checked_date": "2026-09-19",
+  "target": "2027年推免，2028年入学直博",
+  "limitations": [
+    "2026年招生目录是历史年度招生资格和研究方向证据，不是2028直博名额。",
+    "当前官方博导主页不是空余名额或接收承诺。",
+    "目录与导师库专业显示可能不同，以报考当年正式招生目录为准。",
+    "联系邮箱来自公开官方导师信息；未发送邮件。"
+  ],
+  "sources": [
+    {
+      "url": "http://tutor.hfcas.ac.cn/tutor/index",
+      "read_only_public_api": "http://tutor.hfcas.ac.cn/kxd/api/tutorWeb/queryTutorInfo",
+      "request": "POST JSON tutorId"
+    },
+    {
+      "url": "https://yzb2.ustc.edu.cn/zs/2026",
+      "read_only_public_api": "https://yzb2.ustc.edu.cn/api/enrollment",
+      "request": {
+        "year": "2026",
+        "collegeId": "3",
+        "enrollMode": [
+          "11 普通招考",
+          "23 硕博连读"
+        ]
+      }
+    }
+  ],
+  "teachers": [
+    {
+      "tutorId": 685,
+      "tutorName": "李海",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": "研究员",
+      "officeName": "健康与医学技术研究所",
+      "mailbox": "hli@cmpt.ac.cn",
+      "majorList": [
+        {
+          "majorsChineseName": "控制科学与工程",
+          "majorsNumber": "081100",
+          "majorsType": "博士专业"
+        },
+        {
+          "majorsChineseName": "电子信息",
+          "majorsNumber": "085400",
+          "majorsType": "硕士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=685",
+      "catalog_2026": [
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "生物学(071000)",
+          "mode": "普通招考",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "普通招考",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "电子信息(085400)",
+          "mode": "普通招考",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "生物与医药(086000)",
+          "mode": "普通招考",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "生物学(071000)",
+          "mode": "硕博连读",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "硕博连读",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "电子信息(085400)",
+          "mode": "硕博连读",
+          "expertid": 5268
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "李海",
+          "majorName": "生物与医药(086000)",
+          "mode": "硕博连读",
+          "expertid": 5268
+        }
+      ],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    },
+    {
+      "tutorId": 543,
+      "tutorName": "杨先军",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": "研究员",
+      "officeName": "智能机械研究所",
+      "mailbox": "xjyang@iim.ac.cn",
+      "majorList": [
+        {
+          "majorsChineseName": "计算机科学与技术",
+          "majorsNumber": "081203",
+          "majorsType": "博士专业"
+        },
+        {
+          "majorsChineseName": "控制科学与工程",
+          "majorsNumber": "081100",
+          "majorsType": "博士专业"
+        },
+        {
+          "majorsChineseName": "电子信息",
+          "majorsNumber": "085400",
+          "majorsType": "硕士专业"
+        },
+        {
+          "majorsChineseName": "生物与医药",
+          "majorsNumber": "086000",
+          "majorsType": "硕士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=543",
+      "catalog_2026": [
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "生物学(071000)",
+          "mode": "普通招考",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "普通招考",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "电子信息(085400)",
+          "mode": "普通招考",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "生物与医药(086000)",
+          "mode": "普通招考",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "生物学(071000)",
+          "mode": "硕博连读",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "硕博连读",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "电子信息(085400)",
+          "mode": "硕博连读",
+          "expertid": 5377
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "杨先军",
+          "majorName": "生物与医药(086000)",
+          "mode": "硕博连读",
+          "expertid": 5377
+        }
+      ],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    },
+    {
+      "tutorId": 538,
+      "tutorName": "崔超远",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": "研究员",
+      "officeName": "智能机械研究所",
+      "mailbox": "CYCUI@IIM.AC.CN",
+      "majorList": [
+        {
+          "majorsChineseName": "计算机科学与技术",
+          "majorsNumber": "081203",
+          "majorsType": "博士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=538",
+      "catalog_2026": [
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "崔超远",
+          "majorName": "计算机科学与技术(081200)",
+          "mode": "普通招考",
+          "expertid": 5362
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "崔超远",
+          "majorName": "电子信息(085400)",
+          "mode": "普通招考",
+          "expertid": 5362
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "崔超远",
+          "majorName": "计算机科学与技术(081200)",
+          "mode": "硕博连读",
+          "expertid": 5362
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "崔超远",
+          "majorName": "电子信息(085400)",
+          "mode": "硕博连读",
+          "expertid": 5362
+        }
+      ],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    },
+    {
+      "tutorId": 506,
+      "tutorName": "谢成军",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": "研究员",
+      "officeName": "智能机械研究所",
+      "mailbox": "CJXIE@IIM.AC.CN",
+      "majorList": [
+        {
+          "majorsChineseName": "计算机科学与技术",
+          "majorsNumber": "081203",
+          "majorsType": "博士专业"
+        },
+        {
+          "majorsChineseName": "控制科学与工程",
+          "majorsNumber": "081100",
+          "majorsType": "博士专业"
+        },
+        {
+          "majorsChineseName": "电子信息",
+          "majorsNumber": "085400",
+          "majorsType": "硕士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=506",
+      "catalog_2026": [
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "谢成军",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "普通招考",
+          "expertid": 6727
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "谢成军",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "硕博连读",
+          "expertid": 6727
+        }
+      ],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    },
+    {
+      "tutorId": 535,
+      "tutorName": "宋博",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": "研究员",
+      "officeName": "智能机械研究所",
+      "mailbox": "songbo@iim.ac.cn",
+      "majorList": [
+        {
+          "majorsChineseName": "控制科学与工程",
+          "majorsNumber": "081100",
+          "majorsType": "博士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=535",
+      "catalog_2026": [
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "宋博",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "普通招考",
+          "expertid": 100285
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "宋博",
+          "majorName": "计算机科学与技术(081200)",
+          "mode": "普通招考",
+          "expertid": 100285
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "宋博",
+          "majorName": "控制科学与工程(081100)",
+          "mode": "硕博连读",
+          "expertid": 100285
+        },
+        {
+          "collegeName": "研究生院科学岛分院（合肥物质院）(168)",
+          "collegeCode": "168",
+          "tutorName": "宋博",
+          "majorName": "计算机科学与技术(081200)",
+          "mode": "硕博连读",
+          "expertid": 100285
+        }
+      ],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    },
+    {
+      "tutorId": 457,
+      "tutorName": "丁增辉",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": "研究员",
+      "officeName": "智能机械研究所",
+      "mailbox": "dingzenghui@iim.ac.cn",
+      "majorList": [
+        {
+          "majorsChineseName": "控制科学与工程",
+          "majorsNumber": "081100",
+          "majorsType": "博士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=457",
+      "catalog_2026": [],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    },
+    {
+      "tutorId": 929,
+      "tutorName": "石建涛",
+      "tutorTypeName": "博士生导师",
+      "jobTitle": null,
+      "officeName": "健康与医学技术研究所",
+      "mailbox": "jtshi@cmpt.ac.cn",
+      "majorList": [
+        {
+          "majorsChineseName": "生物学",
+          "majorsNumber": "071011",
+          "majorsType": "博士专业"
+        },
+        {
+          "majorsChineseName": "计算机科学与技术",
+          "majorsNumber": "081203",
+          "majorsType": "博士专业"
+        }
+      ],
+      "profile_url": "http://tutor.hfcas.ac.cn/tutor/tutor-info?id=929",
+      "catalog_2026": [],
+      "current_profile_specific_recruitment_plan": [],
+      "intake_2028_direct_phd_vacancy": "未确认；未联系导师"
+    }
+  ]
+}

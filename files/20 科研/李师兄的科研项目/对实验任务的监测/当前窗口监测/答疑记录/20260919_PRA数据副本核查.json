@@ -1,0 +1,49 @@
+{
+  "checked_utc": "2026-09-19T08:28:51.926861+00:00",
+  "datasets": {
+    "PRA201": {
+      "path": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "bytes": 65933,
+      "sample_count": 201,
+      "columns": [
+        "PDB",
+        "Protein chains",
+        "RNA chains",
+        "Kd(mol)",
+        "T(k)",
+        "pH",
+        "△G(kcal/mol)",
+        "Protein sequences",
+        "RNA sequences",
+        "fold_0",
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4"
+      ]
+    },
+    "PRA310": {
+      "path": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA310.csv",
+      "sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+      "bytes": 123577,
+      "sample_count": 310,
+      "columns": [
+        "PDB",
+        "Protein chains",
+        "RNA chains",
+        "Kd(mol)",
+        "T(k)",
+        "pH",
+        "△G(kcal/mol)",
+        "Protein sequences",
+        "RNA sequences",
+        "fold_0",
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4"
+      ]
+    }
+  }
+}

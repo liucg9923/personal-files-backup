@@ -1,0 +1,238 @@
+{
+  "checked_utc": "2026-09-19T10:21:34.624414+00:00",
+  "run_id": "20260919_seed42_pre100_down200",
+  "executor_sync_verification": {
+    "checked_utc": "2026-09-19T10:19:32.981775+00:00",
+    "files": 55,
+    "all_sha256_match": true
+  },
+  "local_files_checked": 55,
+  "all_local_files_match_manifest": true,
+  "remote_manifest_sha256_matches_local": true,
+  "local_audit_matches_remote_reviewed": true,
+  "files": [
+    {
+      "file": "pretrain_all310_100ep/complex.pt",
+      "matches": true
+    },
+    {
+      "file": "pretrain_all310_100ep/config.json",
+      "matches": true
+    },
+    {
+      "file": "pretrain_all310_100ep/data_manifest.json",
+      "matches": true
+    },
+    {
+      "file": "pretrain_all310_100ep/history.jsonl",
+      "matches": true
+    },
+    {
+      "file": "pretrain_all310_100ep/pretrained_codebooks.pt",
+      "matches": true
+    },
+    {
+      "file": "pretrain_all310_100ep/protein.pt",
+      "matches": true
+    },
+    {
+      "file": "pretrain_all310_100ep/rna.pt",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_0/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_0/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_0/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_0/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_1/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_1/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_1/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_1/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_2/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_2/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_2/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_2/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_3/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_3/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_3/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_3/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_4/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_4/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_4/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_4/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/fold_metrics.csv",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/oof_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/run_protocol.json",
+      "matches": true
+    },
+    {
+      "file": "pra201_5fold_200ep_amp/summary.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_0/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_0/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_0/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_0/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_1/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_1/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_1/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_1/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_2/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_2/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_2/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_2/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_3/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_3/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_3/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_3/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_4/best_model.pt",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_4/history.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_4/test_metrics.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_4/test_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/fold_metrics.csv",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/oof_predictions.npz",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/run_protocol.json",
+      "matches": true
+    },
+    {
+      "file": "pra310_5fold_200ep_amp/summary.json",
+      "matches": true
+    }
+  ],
+  "report_path": "/Users/liucg/我的文件/20 科研/李师兄的科研项目/实验任务/03_正式训练_20260919_预训练100轮_下游200轮/正式训练结果报告.md",
+  "report_sha256": "e0e066722c02bcc2000f973ee41c80947590e13b52ed9469d0f3dfed567256ea",
+  "report_review": "Metric table, epoch counts, codebook freezing, file verification and evaluation limitations agree with inspected evidence."
+}

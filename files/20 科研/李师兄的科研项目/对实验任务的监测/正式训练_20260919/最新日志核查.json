@@ -1,0 +1,18 @@
+{
+  "checked_server_time": "2026-09-19T18:19:33.522813+08:00",
+  "written_utc": "2026-09-19T10:29:38.529680+00:00",
+  "state": "complete",
+  "all_checks_passed": true,
+  "pretrain_epochs": 300,
+  "downstream_epochs": 2000,
+  "folds_completed": 10,
+  "tmux_session_alive": false,
+  "last_training_pid_alive": false,
+  "gpu_snapshot": "5, NVIDIA GeForce RTX 4090 D, 18 MiB, 24564 MiB, 0 %",
+  "error_matches": [],
+  "result_files_sha256_match": 55,
+  "checkpoint_files": 14,
+  "decision": "训练、同步、冻结、指标复算、PDF视觉检查和压缩包校验全部通过；本轮续办已暂停。",
+  "automation_status": "PAUSED",
+  "archival_complete": true
+}

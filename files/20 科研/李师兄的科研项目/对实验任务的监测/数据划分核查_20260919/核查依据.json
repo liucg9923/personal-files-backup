@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "fold-data-check",
+      "title": "本轮使用的数据与五折划分是否一致",
+      "queries": [
+        {
+          "id": "archived-fold-check",
+          "source": {
+            "label": "正式训练数据及归档核查",
+            "files": [
+              {
+                "label": "PRA201.csv"
+              },
+              {
+                "label": "PRA310.csv"
+              },
+              {
+                "label": "source_baseline.json"
+              },
+              {
+                "label": "source_after_training.json"
+              },
+              {
+                "label": "test_predictions.npz"
+              }
+            ],
+            "caveats": [
+              "本次SSH两次连接超时。结果来自与训练前后服务器哈希匹配的本地副本，不能证明服务器此刻没有改动。",
+              "没有逐条回查实验标签的原始论文或验证跨折序列同源性。"
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "文件与预测核对",
+                "detail": "两份CSV及310份结构特征匹配正式训练前后哈希；十折预测ID等于各折val，标签与CSV一致。"
+              },
+              {
+                "kind": "validation",
+                "title": "五折角色检查",
+                "detail": "PRA201有201个唯一ID，PRA310有310个唯一ID；每个样本恰好一次val、四次train，test标记为零。"
+              }
+            ]
+          },
+          "columns": [
+            "dataset",
+            "fold",
+            "train",
+            "val",
+            "test"
+          ],
+          "rows": [
+            {
+              "dataset": "PRA201",
+              "fold": 0,
+              "train": 172,
+              "val": 29,
+              "test": 0
+            },
+            {
+              "dataset": "PRA201",
+              "fold": 1,
+              "train": 153,
+              "val": 48,
+              "test": 0
+            },
+            {
+              "dataset": "PRA201",
+              "fold": 2,
+              "train": 162,
+              "val": 39,
+              "test": 0
+            },
+            {
+              "dataset": "PRA201",
+              "fold": 3,
+              "train": 156,
+              "val": 45,
+              "test": 0
+            },
+            {
+              "dataset": "PRA201",
+              "fold": 4,
+              "train": 161,
+              "val": 40,
+              "test": 0
+            },
+            {
+              "dataset": "PRA310",
+              "fold": 0,
+              "train": 256,
+              "val": 54,
+              "test": 0
+            },
+            {
+              "dataset": "PRA310",
+              "fold": 1,
+              "train": 243,
+              "val": 67,
+              "test": 0
+            },
+            {
+              "dataset": "PRA310",
+              "fold": 2,
+              "train": 254,
+              "val": 56,
+              "test": 0
+            },
+            {
+              "dataset": "PRA310",
+              "fold": 3,
+              "train": 238,
+              "val": 72,
+              "test": 0
+            },
+            {
+              "dataset": "PRA310",
+              "fold": 4,
+              "train": 249,
+              "val": 61,
+              "test": 0
+            }
+          ],
+          "methods": [
+            {
+              "language": "python",
+              "code": "counts=[dict(collections.Counter(r[f'fold_{k}'].strip().lower() for r in rows)) for k in range(5)]\nsample_roles=dict(collections.Counter(sum(r[f'fold_{k}'].strip().lower()=='val' for k in range(5)) for r in rows))"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

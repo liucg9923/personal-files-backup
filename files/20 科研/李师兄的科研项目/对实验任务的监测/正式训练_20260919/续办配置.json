@@ -1,0 +1,11 @@
+{
+  "automation_id": "100-200",
+  "name": "科研正式训练100-200轮续办",
+  "kind": "heartbeat",
+  "status": "PAUSED",
+  "interval_minutes": 10,
+  "thread_id": "01a0b2d4-bc68-7652-b961-e2d11c79839b",
+  "created_local_time": "2026-09-18T23:44:41.223691-07:00",
+  "completed_utc": "2026-09-19T10:31:03.936271+00:00",
+  "reason": "本轮规定训练、同步、审计、报告和归档已完成。"
+}

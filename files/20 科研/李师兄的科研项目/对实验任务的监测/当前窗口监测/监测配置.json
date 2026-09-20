@@ -1,0 +1,17 @@
+{
+  "automation_id": "automation-2",
+  "name": "科研监测与答疑",
+  "kind": "heartbeat",
+  "status": "PAUSED",
+  "interval_minutes": 5,
+  "monitor_thread_id": "01a0b2cb-d436-7f72-b83f-bad23afcb0fe",
+  "target_thread_id": "01a0b2d4-bc68-7652-b961-e2d11c79839b",
+  "target_host_id": "local",
+  "run_id": "20260919_seed42_pre100_down200",
+  "created_utc": "2026-09-19T06:58:51.254294+00:00",
+  "read_only_remote": true,
+  "executor_automation_id": "100-200",
+  "records_directory": "/Users/liucg/我的文件/20 科研/李师兄的科研项目/对实验任务的监测/当前窗口监测",
+  "completed_utc": "2026-09-19T10:24:24.058046+00:00",
+  "pause_reason": "Training, server audit, full local file verification and final report review completed."
+}

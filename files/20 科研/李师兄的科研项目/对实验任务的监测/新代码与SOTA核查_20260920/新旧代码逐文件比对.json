@@ -1,0 +1,117 @@
+{
+  "rna_modules.py": {
+    "status": "same",
+    "new_sha256": "2d5ddf71a99280e48869ab5de821c75533dd7568e25ebbf08440a6f14a9bf326",
+    "old_sha256": "2d5ddf71a99280e48869ab5de821c75533dd7568e25ebbf08440a6f14a9bf326"
+  },
+  "config.py": {
+    "status": "same",
+    "new_sha256": "c522d2804cfe144e8841e7184770ab58969c47ace59d577fcf39c000aec1108b",
+    "old_sha256": "c522d2804cfe144e8841e7184770ab58969c47ace59d577fcf39c000aec1108b"
+  },
+  "geo_attention.py": {
+    "status": "same",
+    "new_sha256": "6d4d707a35a25d0a45a885c70c1a3d7fbafbeaf09f3fa1f4be40affe04f5c4d6",
+    "old_sha256": "6d4d707a35a25d0a45a885c70c1a3d7fbafbeaf09f3fa1f4be40affe04f5c4d6"
+  },
+  "joint_modules.py": {
+    "status": "same",
+    "new_sha256": "6cc672c20501c8c2785ca2c2e89ec9d11ba39109a08f785b845b6069f9791625",
+    "old_sha256": "6cc672c20501c8c2785ca2c2e89ec9d11ba39109a08f785b845b6069f9791625"
+  },
+  "vq_models.py": {
+    "status": "same",
+    "new_sha256": "9939390c80e07dfd8a8c258a179ae301a9b9a742c05fbcb7e1ab517f6f76c0f9",
+    "old_sha256": "9939390c80e07dfd8a8c258a179ae301a9b9a742c05fbcb7e1ab517f6f76c0f9"
+  },
+  "preprocess.py": {
+    "status": "same",
+    "new_sha256": "70fb912168e367a494e556f18995e634be6ae3029786a0c6abb30e0c7ed0f94a",
+    "old_sha256": "70fb912168e367a494e556f18995e634be6ae3029786a0c6abb30e0c7ed0f94a"
+  },
+  "test_pretrain.py": {
+    "status": "same",
+    "new_sha256": "a75ec80a0ecef032ab9946325ae115ea78b27946125d42dbcd3ccc13e0646a65",
+    "old_sha256": "a75ec80a0ecef032ab9946325ae115ea78b27946125d42dbcd3ccc13e0646a65"
+  },
+  "constants.py": {
+    "status": "same",
+    "new_sha256": "59645ae65d21b81e8d9587f4665f94eeb37be9fcf7d80f0c77b34f45dcc089b4",
+    "old_sha256": "59645ae65d21b81e8d9587f4665f94eeb37be9fcf7d80f0c77b34f45dcc089b4"
+  },
+  "vq.py": {
+    "status": "same",
+    "new_sha256": "d3040987a04ef78535797436578034175563249e744e2d76e003ae7274789ed5",
+    "old_sha256": "d3040987a04ef78535797436578034175563249e744e2d76e003ae7274789ed5"
+  },
+  "__init__.py": {
+    "status": "same",
+    "new_sha256": "8ce6ea8deb49ee1fc945e5c5dd47720d75172ca233b0ad9b38e0de403c02fc5e",
+    "old_sha256": "8ce6ea8deb49ee1fc945e5c5dd47720d75172ca233b0ad9b38e0de403c02fc5e"
+  },
+  "encoders.py": {
+    "status": "same",
+    "new_sha256": "60fe6b69b10a5d4972d8cba486cc774b1dc0e18d5cb377a8e5307a600d780859",
+    "old_sha256": "60fe6b69b10a5d4972d8cba486cc774b1dc0e18d5cb377a8e5307a600d780859"
+  },
+  "pretrain_joint.py": {
+    "status": "added",
+    "new_sha256": "4a07936c722fcd782d3ddf565dc0bf4301f3a45ace5b4535e3ab5e3f7668295b",
+    "old_sha256": null
+  },
+  "inspect_features.py": {
+    "status": "same",
+    "new_sha256": "1b7915e5a523f3e972d7da21dd17c9df647b1754a70fe9ab49509910e4684c46",
+    "old_sha256": "1b7915e5a523f3e972d7da21dd17c9df647b1754a70fe9ab49509910e4684c46"
+  },
+  "model.py": {
+    "status": "same",
+    "new_sha256": "ce11731cc0183e158e3a85d6d0753d310696a393a62031496cc7a85a32dffa18",
+    "old_sha256": "ce11731cc0183e158e3a85d6d0753d310696a393a62031496cc7a85a32dffa18"
+  },
+  "protein_modules.py": {
+    "status": "same",
+    "new_sha256": "e7c48064ea45e1260c5956a09b62ade62040d429be2fe6eea5aa22f675a053cc",
+    "old_sha256": "e7c48064ea45e1260c5956a09b62ade62040d429be2fe6eea5aa22f675a053cc"
+  },
+  "dataset.py": {
+    "status": "same",
+    "new_sha256": "38b8a8adeed41afad4d261ba6599afbda8bd4c3b40f7db67b6cea9fea8ae35e2",
+    "old_sha256": "38b8a8adeed41afad4d261ba6599afbda8bd4c3b40f7db67b6cea9fea8ae35e2"
+  },
+  "pretrain_io.py": {
+    "status": "changed",
+    "new_sha256": "c296279bc93627ef75c9c0d448242135404ab07e8285fcc3dafe17ef3553dc10",
+    "old_sha256": "d0d8bfddb536fe42afe4bca3a948a41045b817cc940f632c8ea1f07c3c148b46"
+  },
+  "check_setup.py": {
+    "status": "same",
+    "new_sha256": "6700f9fe74c0e774d91404ff388c7d617c92531b834926aaa1880994fa6582e8",
+    "old_sha256": "6700f9fe74c0e774d91404ff388c7d617c92531b834926aaa1880994fa6582e8"
+  },
+  "geometry.py": {
+    "status": "same",
+    "new_sha256": "47a816250da72e8d6c4c5906c8f37a8ec741b180c8aecb11ef36af815f420aa3",
+    "old_sha256": "47a816250da72e8d6c4c5906c8f37a8ec741b180c8aecb11ef36af815f420aa3"
+  },
+  "train.py": {
+    "status": "changed",
+    "new_sha256": "09eb6515b20c59241a76bab9d80212364fc66a71e8fd9ed330da5010df3ef65a",
+    "old_sha256": "bc3ad287ee614790fed48fcc543fae5353542ecde86d88cea9764873cea29126"
+  },
+  "layers.py": {
+    "status": "same",
+    "new_sha256": "a3e2f212e0446f4b46380184651717b00ffa3bef7437ae489b1b4865976d44ff",
+    "old_sha256": "a3e2f212e0446f4b46380184651717b00ffa3bef7437ae489b1b4865976d44ff"
+  },
+  "pretrain_tasks.py": {
+    "status": "same",
+    "new_sha256": "27fced17766c2b3850c8e09e4561a438843974a651509d7256d2be2edb8b0d81",
+    "old_sha256": "27fced17766c2b3850c8e09e4561a438843974a651509d7256d2be2edb8b0d81"
+  },
+  "pretrain_codebooks.py": {
+    "status": "same",
+    "new_sha256": "a864fad90b38492b0625cb0ea57b00c7e49a1deb1163535a8e253f535376759e",
+    "old_sha256": "a864fad90b38492b0625cb0ea57b00c7e49a1deb1163535a8e253f535376759e"
+  }
+}

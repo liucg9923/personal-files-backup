@@ -1,0 +1,52 @@
+{
+  "baseline_utc": "2026-09-19T06:57:12.394360+00:00",
+  "last_reported_stage": "complete:server_audit_local_sync_reviewed",
+  "last_reported_risk_ids": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+  ],
+  "last_reported_runtime_risk_codes": [],
+  "last_reported_connection_state": "verified",
+  "final_report_delivered": true,
+  "thread_cursor": "6071ba45-56dd-4cea-af09-6bcffaaf7210:22",
+  "note": "完整训练、服务器审核、55文件本地独立哈希核验及最终报告审阅完成，最终结果已反馈，automation-2已暂停。",
+  "last_reported_utc": "2026-09-19T10:24:24.058046+00:00",
+  "last_reported_completed_stages": [
+    "pretrain:protein",
+    "pretrain:rna",
+    "pretrain:complex",
+    "downstream:PRA201",
+    "downstream:PRA310",
+    "server:audit",
+    "local:sync_verified",
+    "final:report_reviewed"
+  ],
+  "last_reported_completed_folds": {
+    "PRA201": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "PRA310": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "last_checked_utc": "2026-09-19T10:21:54.658297+00:00",
+  "last_check_outcome": "complete_monitor_paused",
+  "last_reported_risk_details": {
+    "R4": "PRA310:fold_0:complete_best_ep53_last_ep200_observation_unchanged",
+    "R5": "planned_test_optimum:definitions_pending:diagnostic_only",
+    "R6": "discussion_only:all_A_teacher_test_labels_to_selection:pending_label_scope"
+  },
+  "last_check_note": "无未处理的运行故障；科研解释边界保留。未修改100-200执行续办。"
+}

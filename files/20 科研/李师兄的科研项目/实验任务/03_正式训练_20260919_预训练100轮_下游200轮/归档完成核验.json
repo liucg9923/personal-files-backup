@@ -1,0 +1,25 @@
+{
+  "completed_utc": "2026-09-19T10:31:03.936271+00:00",
+  "training_run": "20260919_seed42_pre100_down200",
+  "server_checks_passed": true,
+  "local_result_sha256_files": 55,
+  "local_prediction_metrics_recomputed": true,
+  "pretrain_epochs": 300,
+  "downstream_epochs": 2000,
+  "checkpoint_files": 14,
+  "pdf_pages_visually_verified": 6,
+  "archives": {
+    "正式训练报告与证据.zip": {
+      "files": 82,
+      "bytes": 2627839,
+      "zip_crc_passed": true
+    },
+    "正式训练模型权重.zip": {
+      "files": 16,
+      "bytes": 121467531,
+      "zip_crc_passed": true
+    }
+  },
+  "automation_id": "100-200",
+  "automation_status": "PAUSED"
+}

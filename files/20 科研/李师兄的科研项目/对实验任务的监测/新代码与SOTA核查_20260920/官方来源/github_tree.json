@@ -1,0 +1,657 @@
+{
+  "sha": "948debf7914db48faf16f7bcdce280601dd25415",
+  "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/948debf7914db48faf16f7bcdce280601dd25415",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69444df98b220747e9a94b65db76d1d2b68979c8",
+      "size": 3245,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/69444df98b220747e9a94b65db76d1d2b68979c8"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ab917cb68377f81f45b379c7b05361358bbac8",
+      "size": 1065,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/47ab917cb68377f81f45b379c7b05361358bbac8"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ed05abbc9f1eb537fdefc3af53e6ace24214b19",
+      "size": 6093,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/7ed05abbc9f1eb537fdefc3af53e6ace24214b19"
+    },
+    {
+      "path": "assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cbfc2878be646c6fa6de862cb2dcbaf74fad876e",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/cbfc2878be646c6fa6de862cb2dcbaf74fad876e"
+    },
+    {
+      "path": "assets/model_overview.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "126982c6dd51525348ff278e64af60e7666552bd",
+      "size": 4491019,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/126982c6dd51525348ff278e64af60e7666552bd"
+    },
+    {
+      "path": "assets/results_on_PRA.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af7648d45dd240c4abcd7464f97a040efedc3889",
+      "size": 397712,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/af7648d45dd240c4abcd7464f97a040efedc3889"
+    },
+    {
+      "path": "config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f2874677b72ddcaf1bd1bbc263586235e43e70d6",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/f2874677b72ddcaf1bd1bbc263586235e43e70d6"
+    },
+    {
+      "path": "config/datasets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4dd5451a9a200f7ada8f507496f5cda210757725",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/4dd5451a9a200f7ada8f507496f5cda210757725"
+    },
+    {
+      "path": "config/datasets/PRA201.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "302bdc35bd14bcb88957e578139e0eb54ee01ffa",
+      "size": 526,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/302bdc35bd14bcb88957e578139e0eb54ee01ffa"
+    },
+    {
+      "path": "config/datasets/PRA310.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4e319bca95bc7ab3590233c63bbc18cda58ad1d",
+      "size": 526,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/e4e319bca95bc7ab3590233c63bbc18cda58ad1d"
+    },
+    {
+      "path": "config/datasets/PRI30k.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3c414be15e03aa2a093b03dbd5477ba0290efb8",
+      "size": 552,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/c3c414be15e03aa2a093b03dbd5477ba0290efb8"
+    },
+    {
+      "path": "config/datasets/blindtest.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70d755e8f394abcc1f0b846fc512988959f2f6bb",
+      "size": 564,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/70d755e8f394abcc1f0b846fc512988959f2f6bb"
+    },
+    {
+      "path": "config/datasets/mCSM.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4194343c4be8102ea26135dec9f9711de3a67a41",
+      "size": 566,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4194343c4be8102ea26135dec9f9711de3a67a41"
+    },
+    {
+      "path": "config/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c5a380c3ed78405b3f9a4a690939d2934dac90f",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/6c5a380c3ed78405b3f9a4a690939d2934dac90f"
+    },
+    {
+      "path": "config/models/copra.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a9559c5ef1db4502c9c433c90b363ac2cf98b0f",
+      "size": 756,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/9a9559c5ef1db4502c9c433c90b363ac2cf98b0f"
+    },
+    {
+      "path": "config/models/esm2_rinalmo_seq.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb4ce0e26e0748ba290b134a0609c7fcb37f4361",
+      "size": 720,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/eb4ce0e26e0748ba290b134a0609c7fcb37f4361"
+    },
+    {
+      "path": "config/runs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "014ba7367de6f96b944988e4cda3cba7fd0b5b61",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/014ba7367de6f96b944988e4cda3cba7fd0b5b61"
+    },
+    {
+      "path": "config/runs/finetune_sequence.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4024e9be3345d00d877841bfab8ebe9e2ca54f4a",
+      "size": 223,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4024e9be3345d00d877841bfab8ebe9e2ca54f4a"
+    },
+    {
+      "path": "config/runs/finetune_struct.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85b60a14e2a87a5f688f8c1d3d558f4866d02ad7",
+      "size": 173,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/85b60a14e2a87a5f688f8c1d3d558f4866d02ad7"
+    },
+    {
+      "path": "config/runs/pretune_struct.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ce882b5721fe3aadf8fde7c6f321f79bb00ae7d",
+      "size": 339,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/3ce882b5721fe3aadf8fde7c6f321f79bb00ae7d"
+    },
+    {
+      "path": "config/runs/test_basic.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b002e800f816bad65693ebe487f1bf206afa3db",
+      "size": 360,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4b002e800f816bad65693ebe487f1bf206afa3db"
+    },
+    {
+      "path": "config/runs/zero_shot_blindtest.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84d15db62855403b6b57c2585e79e32cd64218c4",
+      "size": 213,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/84d15db62855403b6b57c2585e79e32cd64218c4"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3b3da8c56bac93b5bd7860f38e0787e260af2cf",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/a3b3da8c56bac93b5bd7860f38e0787e260af2cf"
+    },
+    {
+      "path": "data/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c1761f33e2388c2fc58f94a37eded2e4004396d",
+      "size": 204,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/0c1761f33e2388c2fc58f94a37eded2e4004396d"
+    },
+    {
+      "path": "data/complex.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "650e4733d344483654d0964f1a63bc83dc665336",
+      "size": 6583,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/650e4733d344483654d0964f1a63bc83dc665336"
+    },
+    {
+      "path": "data/pri30k_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf2bee2b8efd5b1cf96bfbf6bdd161637ff83cfc",
+      "size": 11542,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/cf2bee2b8efd5b1cf96bfbf6bdd161637ff83cfc"
+    },
+    {
+      "path": "data/protein",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c92ca0c066b720001f3256a5b8c4beac02e5d625",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/c92ca0c066b720001f3256a5b8c4beac02e5d625"
+    },
+    {
+      "path": "data/protein/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7ece43ff1d07f722e71f2196edd46c330b992fb",
+      "size": 84,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/c7ece43ff1d07f722e71f2196edd46c330b992fb"
+    },
+    {
+      "path": "data/protein/atom_convert.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66d18c17af9365b334659d05ec8ae546439e9e44",
+      "size": 20523,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/66d18c17af9365b334659d05ec8ae546439e9e44"
+    },
+    {
+      "path": "data/protein/proteins.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d73c8a37adddf65d80652b000f4ba4f26725b7",
+      "size": 21897,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/41d73c8a37adddf65d80652b000f4ba4f26725b7"
+    },
+    {
+      "path": "data/protein/residue_constants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a03c2eed49f85e76b5f8a4c3d4854c54b4c70898",
+      "size": 35810,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/a03c2eed49f85e76b5f8a4c3d4854c54b4c70898"
+    },
+    {
+      "path": "data/register.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "415b55c9e822d4b72378f659b992d92e480ffd9e",
+      "size": 1409,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/415b55c9e822d4b72378f659b992d92e480ffd9e"
+    },
+    {
+      "path": "data/rna",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9c21eef12bd2f27fd73e469611f158053999ae91",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/9c21eef12bd2f27fd73e469611f158053999ae91"
+    },
+    {
+      "path": "data/rna/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5421ae7ddfe8a65e5af5ee3fe6b0b074a9ac034f",
+      "size": 135,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/5421ae7ddfe8a65e5af5ee3fe6b0b074a9ac034f"
+    },
+    {
+      "path": "data/rna/base_constants.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7352849b5e896e993242425d15b28aa7f4e26e43",
+      "size": 1152,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/7352849b5e896e993242425d15b28aa7f4e26e43"
+    },
+    {
+      "path": "data/rna/data_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3aae6b96e1c13d40883862682d4d0db0208d2cce",
+      "size": 19418,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/3aae6b96e1c13d40883862682d4d0db0208d2cce"
+    },
+    {
+      "path": "data/rna/featurizer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14857568335e8e1761ab6b2a94b97e74987d867e",
+      "size": 22349,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/14857568335e8e1761ab6b2a94b97e74987d867e"
+    },
+    {
+      "path": "data/rna/rnas.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b255b4c8fd81254def0fdead2c7fbd34584f0903",
+      "size": 2518,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/b255b4c8fd81254def0fdead2c7fbd34584f0903"
+    },
+    {
+      "path": "data/rna/sec_struct_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2efd21457196e07be8887a5dd9040a53cea73ee8",
+      "size": 6687,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/2efd21457196e07be8887a5dd9040a53cea73ee8"
+    },
+    {
+      "path": "data/sequence_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a1f53d20becef622718191a818df5a12f64aa38",
+      "size": 9384,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/9a1f53d20becef622718191a818df5a12f64aa38"
+    },
+    {
+      "path": "data/structure_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88648975ef624873159c0f43c63d87d2f861b493",
+      "size": 15308,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/88648975ef624873159c0f43c63d87d2f861b493"
+    },
+    {
+      "path": "data/transforms",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "631fcb850eb7bfaec67862a53179074a17a42d75",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/631fcb850eb7bfaec67862a53179074a17a42d75"
+    },
+    {
+      "path": "data/transforms/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66213cda6d186142c2f157466303e0209793a355",
+      "size": 472,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/66213cda6d186142c2f157466303e0209793a355"
+    },
+    {
+      "path": "data/transforms/_base.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4d0bd170c53c9675bcfe72dccb217d8225b1dac",
+      "size": 2495,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/b4d0bd170c53c9675bcfe72dccb217d8225b1dac"
+    },
+    {
+      "path": "data/transforms/corrupt_chi.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08bcba276b9362db2c4f2ea2f4fb508834b0def6",
+      "size": 3437,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/08bcba276b9362db2c4f2ea2f4fb508834b0def6"
+    },
+    {
+      "path": "data/transforms/geometric.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b553ec4b6c3d60479ea56fe8297579858a30647",
+      "size": 549,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/2b553ec4b6c3d60479ea56fe8297579858a30647"
+    },
+    {
+      "path": "data/transforms/mask.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6123381bdc4e1d5bb765e9fbe9765b22794a68cd",
+      "size": 3577,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/6123381bdc4e1d5bb765e9fbe9765b22794a68cd"
+    },
+    {
+      "path": "data/transforms/noise.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a34cec11d53eb7782c6a3fc5ef5d980641c5ff9",
+      "size": 1309,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/5a34cec11d53eb7782c6a3fc5ef5d980641c5ff9"
+    },
+    {
+      "path": "data/transforms/patch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8547d2a74b6b7482f84b5e73c4268e99d207b40",
+      "size": 10570,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/c8547d2a74b6b7482f84b5e73c4268e99d207b40"
+    },
+    {
+      "path": "data/transforms/select_atom.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "885da6055b95eca9207ec7282754ce684b288ce6",
+      "size": 3901,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/885da6055b95eca9207ec7282754ce684b288ce6"
+    },
+    {
+      "path": "data/transforms/select_chain.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26aff8281552cc51b3b9190cf56551dfa794717e",
+      "size": 1209,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/26aff8281552cc51b3b9190cf56551dfa794717e"
+    },
+    {
+      "path": "environment.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "717cdd755cac8b95437d9df13b2b678ff1fdc7e2",
+      "size": 742,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/717cdd755cac8b95437d9df13b2b678ff1fdc7e2"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b9340643b8a715590424e803fd2f51701aab2881",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/b9340643b8a715590424e803fd2f51701aab2881"
+    },
+    {
+      "path": "models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91ae7e62e61872ec52334d23c2feb89b22ce6240",
+      "size": 129,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/91ae7e62e61872ec52334d23c2feb89b22ce6240"
+    },
+    {
+      "path": "models/components",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8916ac80ea1d787d5efec8dae8c814487b9ca501",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/8916ac80ea1d787d5efec8dae8c814487b9ca501"
+    },
+    {
+      "path": "models/components/attention.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c23e49e7c2fc613edcfdf1ece7c89cd4ebc3696",
+      "size": 10402,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/5c23e49e7c2fc613edcfdf1ece7c89cd4ebc3696"
+    },
+    {
+      "path": "models/components/coformer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16e33045f74a408086a1fc461096c509925dbb42",
+      "size": 5417,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/16e33045f74a408086a1fc461096c509925dbb42"
+    },
+    {
+      "path": "models/components/loss.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fd4fe31e3c24f95e9359fdb6c8ebf760fc2c649",
+      "size": 651,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/8fd4fe31e3c24f95e9359fdb6c8ebf760fc2c649"
+    },
+    {
+      "path": "models/components/rope.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c1ff0e6062dc8a015a01aa91320eae08b698843",
+      "size": 1501,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4c1ff0e6062dc8a015a01aa91320eae08b698843"
+    },
+    {
+      "path": "models/components/valina_attn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "345e2ec4d67e72be133c9ab10fd378a308696e84",
+      "size": 9255,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/345e2ec4d67e72be133c9ab10fd378a308696e84"
+    },
+    {
+      "path": "models/components/valina_transformer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a540f11c225c9c8e3b27a556b90c512d5e36b336",
+      "size": 5868,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/a540f11c225c9c8e3b27a556b90c512d5e36b336"
+    },
+    {
+      "path": "models/encoders",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4a49b197fb9e269f619019fd005799a294b4a0cf",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/4a49b197fb9e269f619019fd005799a294b4a0cf"
+    },
+    {
+      "path": "models/encoders/attn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8cb0db970f7dc02c3434bc9be7a830721ef2101",
+      "size": 8685,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/b8cb0db970f7dc02c3434bc9be7a830721ef2101"
+    },
+    {
+      "path": "models/encoders/layers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "057cb6be82faf6a2342fd05103c314c1c8cd5879",
+      "size": 5127,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/057cb6be82faf6a2342fd05103c314c1c8cd5879"
+    },
+    {
+      "path": "models/encoders/pair.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b87e9a1da92e1d957b16b8d13875a456b81a87a",
+      "size": 3751,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4b87e9a1da92e1d957b16b8d13875a456b81a87a"
+    },
+    {
+      "path": "models/encoders/single.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37221e80825068ea89fd5fd435233830dcf6d587",
+      "size": 1942,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/37221e80825068ea89fd5fd435233830dcf6d587"
+    },
+    {
+      "path": "models/esm_rinalmo_seq.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd57ff3f81e80ce2ea991d7f9d4b0cc8db12a0fa",
+      "size": 9943,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/cd57ff3f81e80ce2ea991d7f9d4b0cc8db12a0fa"
+    },
+    {
+      "path": "models/ipa.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c642f100af98124b199bd1e197be4bce32003d7",
+      "size": 9630,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4c642f100af98124b199bd1e197be4bce32003d7"
+    },
+    {
+      "path": "models/lora_tune.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc3dbfc4bd103dfaadd2099339c150cbf653ac8f",
+      "size": 1501,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/dc3dbfc4bd103dfaadd2099339c150cbf653ac8f"
+    },
+    {
+      "path": "models/model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21583ce9cd8384a855b92378d56ef09697118d78",
+      "size": 21361,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/21583ce9cd8384a855b92378d56ef09697118d78"
+    },
+    {
+      "path": "models/register.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "392abe7d67bdb01aaa8e3328d21382d64efff2da",
+      "size": 1328,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/392abe7d67bdb01aaa8e3328d21382d64efff2da"
+    },
+    {
+      "path": "pl_modules",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "acfdf0b76407b5a270b5282e650185726dc8b407",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/acfdf0b76407b5a270b5282e650185726dc8b407"
+    },
+    {
+      "path": "pl_modules/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ef861ad02b647a781978f2c661a26f9d9ff94a1",
+      "size": 110,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/5ef861ad02b647a781978f2c661a26f9d9ff94a1"
+    },
+    {
+      "path": "pl_modules/data_module.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c955cc448b2d73c88e4fbf4cf7d60b999d53ed2",
+      "size": 5087,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/4c955cc448b2d73c88e4fbf4cf7d60b999d53ed2"
+    },
+    {
+      "path": "pl_modules/ddg_module.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f2832c20647542a51fbba5b317533f095d7a646",
+      "size": 15579,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/1f2832c20647542a51fbba5b317533f095d7a646"
+    },
+    {
+      "path": "pl_modules/model_module.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd4439066551d333d198406f44cdc3ea1948dfc0",
+      "size": 10119,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/fd4439066551d333d198406f44cdc3ea1948dfc0"
+    },
+    {
+      "path": "pl_modules/pretune_module.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90ee2c08e20be9f8b3824a5d4f87cb4eedb89b70",
+      "size": 12403,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/90ee2c08e20be9f8b3824a5d4f87cb4eedb89b70"
+    },
+    {
+      "path": "run.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "725abd808580bca5e0ec51d3efc3c0378a325770",
+      "size": 7285,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/725abd808580bca5e0ec51d3efc3c0378a325770"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ddeffd083b086b01a48975c599df8ae360c7979d",
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/trees/ddeffd083b086b01a48975c599df8ae360c7979d"
+    },
+    {
+      "path": "utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e06a56831e737e45396f430440929a82a8ec89e",
+      "size": 68,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/7e06a56831e737e45396f430440929a82a8ec89e"
+    },
+    {
+      "path": "utils/common.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98d42a6f6aba380b1e1a8f2ed140ddbf94959432",
+      "size": 1479,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/98d42a6f6aba380b1e1a8f2ed140ddbf94959432"
+    },
+    {
+      "path": "utils/geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b1475aa7812905125f2a864f11579152f18e5fa",
+      "size": 16369,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/5b1475aa7812905125f2a864f11579152f18e5fa"
+    },
+    {
+      "path": "utils/metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b6569cb6f6f0e3ccf5745a3b29f4d54070d3fc4",
+      "size": 7793,
+      "url": "https://api.github.com/repos/hanrthu/CoPRA/git/blobs/8b6569cb6f6f0e3ccf5745a3b29f4d54070d3fc4"
+    }
+  ],
+  "truncated": false
+}

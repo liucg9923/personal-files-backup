@@ -1,0 +1,85 @@
+{
+  "run_id": "20260919_seed42_pre100_down200",
+  "dataset": "PRA310",
+  "fold": 4,
+  "checkpoint_bytes": 9406921,
+  "checkpoint_best_epoch": 29,
+  "checkpoint_best_val_pcc": 0.6294441515080877,
+  "history_epochs": 200,
+  "epochs_contiguous_1_to_200": true,
+  "history_best_epoch": 29,
+  "selection_matches": true,
+  "model_all_finite": true,
+  "codebook_keys": [
+    "protein_vq.codebook",
+    "rna_vq.codebook",
+    "complex_vq.codebook"
+  ],
+  "codebooks_frozen_equal": {
+    "protein_vq.codebook": true,
+    "rna_vq.codebook": true,
+    "complex_vq.codebook": true
+  },
+  "all_three_codebooks_equal": true,
+  "saved_metrics": {
+    "n": 61,
+    "rmse": 1.4213802049474729,
+    "mae": 1.085702395829998,
+    "pcc": 0.6294441515080877,
+    "scc": 0.621583742605332,
+    "loss": 2.0876160971820354
+  },
+  "history_selected_metrics": {
+    "n": 61,
+    "rmse": 1.4213802049474729,
+    "mae": 1.085702395829998,
+    "pcc": 0.6294441515080877,
+    "scc": 0.621583742605332,
+    "loss": 2.0876160971820354
+  },
+  "saved_metrics_match_selected": true,
+  "last_epoch_metrics": {
+    "epoch": 200,
+    "train": {
+      "n": 249,
+      "rmse": 0.7092080714716872,
+      "mae": 0.5481269905366093,
+      "pcc": 0.9178272103568896,
+      "scc": 0.9131511366834394,
+      "loss": 0.4892258959157516
+    },
+    "val": {
+      "n": 61,
+      "rmse": 1.4541175153677444,
+      "mae": 1.1321342343189678,
+      "pcc": 0.5918524805935849,
+      "scc": 0.5814316312769389,
+      "loss": 2.182892620563507
+    },
+    "lr": 1e-06
+  },
+  "checked_utc": "2026-09-19T10:20:05.952958+00:00",
+  "fivefold_recalculation": {
+    "pcc": {
+      "mean": 0.49960498317084634,
+      "std_ddof0": 0.10376591620906857,
+      "matches_summary": true
+    },
+    "scc": {
+      "mean": 0.48413884285672976,
+      "std_ddof0": 0.12733323855867137,
+      "matches_summary": true
+    },
+    "rmse": {
+      "mean": 1.5235616419091231,
+      "std_ddof0": 0.2584978209849259,
+      "matches_summary": true
+    },
+    "mae": {
+      "mean": 1.2239487162002332,
+      "std_ddof0": 0.22639639515765073,
+      "matches_summary": true
+    }
+  },
+  "fivefold_all_match": true
+}

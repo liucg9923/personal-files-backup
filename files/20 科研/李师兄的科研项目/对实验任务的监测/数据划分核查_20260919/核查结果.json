@@ -1,0 +1,235 @@
+{
+  "checked_utc": "2026-09-19T13:58:32.200408+00:00",
+  "live_remote_check": {
+    "verified": false,
+    "attempts": 2,
+    "reason": "SSH connection to lige timed out on both attempts"
+  },
+  "scope": "Archived CSV files and structure tensors matched to formal-run hashes; not current remote filesystem state",
+  "datasets": {
+    "PRA201": {
+      "rows": 201,
+      "columns": [
+        "PDB",
+        "Protein chains",
+        "RNA chains",
+        "Kd(mol)",
+        "T(k)",
+        "pH",
+        "△G(kcal/mol)",
+        "Protein sequences",
+        "RNA sequences",
+        "fold_0",
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4"
+      ],
+      "sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "hash_matches_formal_run_before_and_after": true,
+      "duplicate_pdbs": [],
+      "malformed_rows": [],
+      "labels_finite": true,
+      "label_range": [
+        -12.98,
+        -5.557
+      ],
+      "empty_cells_by_column": {
+        "PDB": 0,
+        "Protein chains": 0,
+        "RNA chains": 0,
+        "Kd(mol)": 0,
+        "T(k)": 0,
+        "pH": 0,
+        "△G(kcal/mol)": 0,
+        "Protein sequences": 0,
+        "RNA sequences": 0,
+        "fold_0": 0,
+        "fold_1": 0,
+        "fold_2": 0,
+        "fold_3": 0,
+        "fold_4": 0
+      },
+      "fold_counts": [
+        {
+          "train": 172,
+          "val": 29
+        },
+        {
+          "train": 153,
+          "val": 48
+        },
+        {
+          "val": 39,
+          "train": 162
+        },
+        {
+          "train": 156,
+          "val": 45
+        },
+        {
+          "train": 161,
+          "val": 40
+        }
+      ],
+      "validation_occurrences_per_sample": {
+        "1": 201
+      },
+      "prediction_alignment": [
+        {
+          "fold": 0,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 1,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 2,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 3,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 4,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        }
+      ],
+      "example": {
+        "PDB": "6DCC",
+        "△G(kcal/mol)": "-10.166",
+        "fold_0": "train",
+        "fold_1": "train",
+        "fold_2": "val",
+        "fold_3": "train",
+        "fold_4": "train"
+      }
+    },
+    "PRA310": {
+      "rows": 310,
+      "columns": [
+        "PDB",
+        "Protein chains",
+        "RNA chains",
+        "Kd(mol)",
+        "T(k)",
+        "pH",
+        "△G(kcal/mol)",
+        "Protein sequences",
+        "RNA sequences",
+        "fold_0",
+        "fold_1",
+        "fold_2",
+        "fold_3",
+        "fold_4"
+      ],
+      "sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+      "hash_matches_formal_run_before_and_after": true,
+      "duplicate_pdbs": [],
+      "malformed_rows": [],
+      "labels_finite": true,
+      "label_range": [
+        -12.984,
+        -5.516
+      ],
+      "empty_cells_by_column": {
+        "PDB": 0,
+        "Protein chains": 0,
+        "RNA chains": 0,
+        "Kd(mol)": 0,
+        "T(k)": 0,
+        "pH": 0,
+        "△G(kcal/mol)": 0,
+        "Protein sequences": 0,
+        "RNA sequences": 0,
+        "fold_0": 0,
+        "fold_1": 0,
+        "fold_2": 0,
+        "fold_3": 0,
+        "fold_4": 0
+      },
+      "fold_counts": [
+        {
+          "train": 256,
+          "val": 54
+        },
+        {
+          "train": 243,
+          "val": 67
+        },
+        {
+          "val": 56,
+          "train": 254
+        },
+        {
+          "train": 238,
+          "val": 72
+        },
+        {
+          "train": 249,
+          "val": 61
+        }
+      ],
+      "validation_occurrences_per_sample": {
+        "1": 310
+      },
+      "prediction_alignment": [
+        {
+          "fold": 0,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 1,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 2,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 3,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        },
+        {
+          "fold": 4,
+          "eval_ids_match_val_in_order": true,
+          "eval_y_matches_csv_float32": true
+        }
+      ],
+      "example": {
+        "PDB": "6DCC",
+        "△G(kcal/mol)": "-10.166",
+        "fold_0": "train",
+        "fold_1": "train",
+        "fold_2": "val",
+        "fold_3": "train",
+        "fold_4": "train"
+      }
+    }
+  },
+  "features": {
+    "checked_files": 310,
+    "missing": [],
+    "hash_mismatches": []
+  },
+  "cross_dataset": {
+    "PRA201_ids_subset_of_PRA310": true,
+    "matching_labels_for_201_shared_ids": true
+  },
+  "not_checked": [
+    "Scientific correctness of each experimentally measured affinity against original papers",
+    "Homology or sequence-similarity leakage between folds",
+    "Current remote files after the archived formal-run verification"
+  ]
+}

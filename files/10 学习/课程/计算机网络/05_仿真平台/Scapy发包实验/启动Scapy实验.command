@@ -55,8 +55,7 @@ ssh vm 'docker image inspect netlab/scapy:2.7.0 >/dev/null'
 
 echo "[4/5] 清理上次异常关机留下的实验容器"
 if ! curl -fsS "$CONTROLLER/v3/version" >/dev/null 2>&1; then
-  launchctl kickstart "gui/$(id -u)/local.netlab.gns3server"
-  sleep 3
+  "$ROOT/../启动脚本/启动GNS3本地服务.sh"
 fi
 
 PASSWORD=$(awk -F ' *= *' '/^default_admin_password *=/ {print $2}' "$CONFIG")

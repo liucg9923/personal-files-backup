@@ -1,0 +1,11 @@
+epochs: 140
+patience: 150
+output_dir: './outputs/esm2rinalmo_650M/scratch/PRA310'
+gpus:
+  - 7
+
+ckpt: null
+
+run_name: 'esm2rinalmo_scratch_patch256'
+wandb: False
+num_folds: 5

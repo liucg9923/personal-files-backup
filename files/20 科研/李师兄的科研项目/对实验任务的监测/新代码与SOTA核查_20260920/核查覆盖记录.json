@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "artifact": {
+    "identity": "新代码与SOTA只读审查",
+    "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+    "view": "三组实验、源码变化及截图主张"
+  },
+  "categories": [
+    {
+      "id": "question-coverage",
+      "label": "问题覆盖",
+      "applicable": true,
+      "assessment": "已核实目录、数值和代码差异；具体bug指代未确定。"
+    },
+    {
+      "id": "clarity",
+      "label": "说明清晰度",
+      "applicable": true,
+      "assessment": "新旧冻结策略和入口说明冲突，续训说明不完整。"
+    },
+    {
+      "id": "sources",
+      "label": "来源与置信依据",
+      "applicable": true,
+      "assessment": "三组结果有保存预测；具体bug缺少指认或可归因补丁。"
+    },
+    {
+      "id": "values",
+      "label": "数值计算",
+      "applicable": true,
+      "assessment": "三组结果均独立复算一致。"
+    },
+    {
+      "id": "lineage",
+      "label": "来源追溯",
+      "applicable": true,
+      "assessment": "有120文件快照；没有逐模型重跑推理或运行时源码完整存档。"
+    },
+    {
+      "id": "consistency",
+      "label": "跨资料一致性",
+      "applicable": true,
+      "assessment": "日志数字与汇总一致；新旧文档冲突。"
+    },
+    {
+      "id": "data",
+      "label": "数据质量",
+      "applicable": true,
+      "assessment": "预测ID、标签及有限值通过，未复核生物学原始文献。"
+    },
+    {
+      "id": "conclusions",
+      "label": "结论支持",
+      "applicable": true,
+      "assessment": "SOTA表述需收窄；具体旧bug仍未定位。"
+    },
+    {
+      "id": "visual",
+      "label": "视觉和交互",
+      "applicable": false,
+      "assessment": "代码和数值审查，无交互界面。",
+      "reason": "代码和数值审查，无交互界面。"
+    },
+    {
+      "id": "within-chart",
+      "label": "图内一致性",
+      "applicable": false,
+      "assessment": "未审查科学图表，截图仅作日志定位。",
+      "reason": "未审查科学图表，截图仅作日志定位。"
+    }
+  ],
+  "units": [
+    {
+      "id": "screenshot-pra201",
+      "label": "screenshot-pra201",
+      "kind": "component",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "sources": {
+          "checks": [
+            {
+              "id": "check-screenshot-pra201",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "values": {
+          "checks": [
+            {
+              "id": "check-screenshot-pra201",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "data": {
+          "checks": [
+            {
+              "id": "check-screenshot-pra201",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "screenshot-pra201-lineage",
+      "label": "screenshot-pra201模型到保存预测",
+      "kind": "component",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "lineage": {
+          "checks": [
+            {
+              "id": "check-screenshot-pra201-lineage",
+              "state": "unverified",
+              "evidence": [
+                "快照清单.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "final-pra201",
+      "label": "final-pra201",
+      "kind": "component",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "sources": {
+          "checks": [
+            {
+              "id": "check-final-pra201",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "values": {
+          "checks": [
+            {
+              "id": "check-final-pra201",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "data": {
+          "checks": [
+            {
+              "id": "check-final-pra201",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "final-pra201-lineage",
+      "label": "final-pra201模型到保存预测",
+      "kind": "component",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "lineage": {
+          "checks": [
+            {
+              "id": "check-final-pra201-lineage",
+              "state": "unverified",
+              "evidence": [
+                "快照清单.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "final-pra310",
+      "label": "final-pra310",
+      "kind": "component",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "sources": {
+          "checks": [
+            {
+              "id": "check-final-pra310",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "values": {
+          "checks": [
+            {
+              "id": "check-final-pra310",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "data": {
+          "checks": [
+            {
+              "id": "check-final-pra310",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "final-pra310-lineage",
+      "label": "final-pra310模型到保存预测",
+      "kind": "component",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "lineage": {
+          "checks": [
+            {
+              "id": "check-final-pra310-lineage",
+              "state": "unverified",
+              "evidence": [
+                "快照清单.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "bug",
+      "label": "具体pretrain错误",
+      "kind": "claim",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "sources": {
+          "checks": [
+            {
+              "id": "check-bug",
+              "state": "unverified",
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "conclusions": {
+          "checks": [
+            {
+              "id": "check-bug",
+              "state": "unverified",
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        },
+        "question-coverage": {
+          "checks": [
+            {
+              "id": "check-bug",
+              "state": "unverified",
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "sota",
+      "label": "全面超越CoPRA/SOTA",
+      "kind": "claim",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "conclusions": {
+          "checks": [
+            {
+              "id": "check-sota",
+              "state": "failed",
+              "evidence": [
+                "指标与划分独立复算.json",
+                "官方来源/来源链接.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": [
+            {
+              "id": "finding-sota",
+              "status": "open",
+              "checkIds": [
+                "check-sota"
+              ],
+              "evidence": [
+                "指标与划分独立复算.json",
+                "官方来源/来源链接.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "docs",
+      "label": "新旧训练与续训文档",
+      "kind": "comparison",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "clarity": {
+          "checks": [
+            {
+              "id": "check-docs",
+              "state": "failed",
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": [
+            {
+              "id": "finding-docs",
+              "status": "open",
+              "checkIds": [
+                "check-docs"
+              ],
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ]
+        },
+        "consistency": {
+          "checks": [
+            {
+              "id": "check-docs",
+              "state": "failed",
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": [
+            {
+              "id": "finding-docs",
+              "status": "open",
+              "checkIds": [
+                "check-docs"
+              ],
+              "evidence": [
+                "预训练代码复核.md"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "logs",
+      "label": "日志与结果汇总一致",
+      "kind": "comparison",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "consistency": {
+          "checks": [
+            {
+              "id": "check-logs",
+              "state": "passed",
+              "evidence": [
+                "服务器只读快照/runs",
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "path-question",
+      "label": "新代码目录是否存在",
+      "kind": "question",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "question-coverage": {
+          "checks": [
+            {
+              "id": "check-path-question",
+              "state": "passed",
+              "evidence": [
+                "快照清单.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    },
+    {
+      "id": "scores-question",
+      "label": "截图数值是否可核对",
+      "kind": "question",
+      "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842",
+      "categories": {
+        "question-coverage": {
+          "checks": [
+            {
+              "id": "check-scores-question",
+              "state": "passed",
+              "evidence": [
+                "指标与划分独立复算.json"
+              ],
+              "revision": "4fde16777bbb0af606eb8a53ab23352f28fa10d770b1eeffedc47905cba54842"
+            }
+          ],
+          "findings": []
+        }
+      }
+    }
+  ]
+}

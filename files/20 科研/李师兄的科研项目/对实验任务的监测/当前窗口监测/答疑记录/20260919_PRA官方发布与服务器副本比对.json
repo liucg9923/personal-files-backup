@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-09-19T08:29:31.259539+00:00",
+  "official_url": "https://huggingface.co/datasets/Jesse7/CoPRA_data/resolve/main/PRA310.zip",
+  "archive_size": 91270496,
+  "files": {
+    "PRA201": {
+      "archive_member": "PRA310/splits/PRA201.csv",
+      "sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "matches_server_bytes": true,
+      "bytes": 65933
+    },
+    "PRA310": {
+      "archive_member": "PRA310/splits/PRA310.csv",
+      "sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+      "matches_server_bytes": true,
+      "bytes": 123577
+    }
+  },
+  "note": "Only ZIP central directory and two CSV members fetched; remote server read-only.",
+  "downloaded_bytes": 165358
+}

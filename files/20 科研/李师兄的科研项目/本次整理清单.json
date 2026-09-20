@@ -1,0 +1,712 @@
+{
+  "time": "2026-09-18T23:39:13.050554-07:00",
+  "original_location": "/Users/liucg/Downloads/个人/科研相关/rnaprotein_vq_restore_20260918",
+  "operation": "Copied experiment artifacts; original location retained. Environment and private keys excluded.",
+  "files": [
+    {
+      "path": "实验任务/01_代码交付与本地验证/changes_from_original.patch",
+      "bytes": 95062,
+      "sha256": "6de16aa02af43132f2bd11bcbf041a5cc9422e30f05b6e340502a0a1cb02a9f8"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/delivery_manifest.json",
+      "bytes": 6949,
+      "sha256": "b3fab2dabcb5000693c47479139550ed26362214bc4f5006b132b831563952c9"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/real_finetune.log",
+      "bytes": 1297,
+      "sha256": "9cb30e3f7c566a1853fcf257cbe27d1f0877ef6bd389342828ec20986d6ad401"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/real_smoke.log",
+      "bytes": 3353,
+      "sha256": "8bb03280d6a9a696db2de40aec5e9917fd9caea426809fdc8345c4b78d0382d2"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/CHANGE_REPORT.md",
+      "bytes": 3384,
+      "sha256": "8b97a3df8e5af0513686e1573b77cf9248d6155cf6a1e240104abcb3c156e866"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/PRETRAIN_GUIDE.md",
+      "bytes": 11281,
+      "sha256": "bbb74d20b39de215296d478d450857f73842f46385d1bbb1027f5fcc772f2f74"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/README.md",
+      "bytes": 2852,
+      "sha256": "8fba1774ab5f067d5f06cff8d51741a0c753c94a6219bed8f9a418c1d9229ea3"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/VERIFICATION.md",
+      "bytes": 4327,
+      "sha256": "3951f0ff6075d6d959763d0c5178ee10ac864afacf42c8a2d00108e270a70814"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/VQ_DESIGN.md",
+      "bytes": 687,
+      "sha256": "7240164c65fa7b3e23c45430f98d1cdc9194ae31ecc02f59e82367c0fb9efad2"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/VQ_PIPELINE_FINAL.md",
+      "bytes": 761,
+      "sha256": "ff067902fe43a6380b8072424916ef15fac4f37712c31deb81095b7612bd9580"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/VQ_README.md",
+      "bytes": 492,
+      "sha256": "323a8dd39d9d6764814e7dee762fbb8689ef7a4719f039b08524ba84a55235b5"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/__init__.py",
+      "bytes": 60,
+      "sha256": "8ce6ea8deb49ee1fc945e5c5dd47720d75172ca233b0ad9b38e0de403c02fc5e"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/check_setup.py",
+      "bytes": 1584,
+      "sha256": "6700f9fe74c0e774d91404ff388c7d617c92531b834926aaa1880994fa6582e8"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/config.py",
+      "bytes": 510,
+      "sha256": "c522d2804cfe144e8841e7184770ab58969c47ace59d577fcf39c000aec1108b"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/constants.py",
+      "bytes": 5468,
+      "sha256": "59645ae65d21b81e8d9587f4665f94eeb37be9fcf7d80f0c77b34f45dcc089b4"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/dataset.py",
+      "bytes": 3389,
+      "sha256": "38b8a8adeed41afad4d261ba6599afbda8bd4c3b40f7db67b6cea9fea8ae35e2"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/encoders.py",
+      "bytes": 1520,
+      "sha256": "60fe6b69b10a5d4972d8cba486cc774b1dc0e18d5cb377a8e5307a600d780859"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/geo_attention.py",
+      "bytes": 6590,
+      "sha256": "6d4d707a35a25d0a45a885c70c1a3d7fbafbeaf09f3fa1f4be40affe04f5c4d6"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/geometry.py",
+      "bytes": 4479,
+      "sha256": "47a816250da72e8d6c4c5906c8f37a8ec741b180c8aecb11ef36af815f420aa3"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/inspect_features.py",
+      "bytes": 530,
+      "sha256": "1b7915e5a523f3e972d7da21dd17c9df647b1754a70fe9ab49509910e4684c46"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/joint_modules.py",
+      "bytes": 2884,
+      "sha256": "6cc672c20501c8c2785ca2c2e89ec9d11ba39109a08f785b845b6069f9791625"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/layers.py",
+      "bytes": 1662,
+      "sha256": "a3e2f212e0446f4b46380184651717b00ffa3bef7437ae489b1b4865976d44ff"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/model.py",
+      "bytes": 8399,
+      "sha256": "ce11731cc0183e158e3a85d6d0753d310696a393a62031496cc7a85a32dffa18"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/preprocess.py",
+      "bytes": 14509,
+      "sha256": "70fb912168e367a494e556f18995e634be6ae3029786a0c6abb30e0c7ed0f94a"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/pretrain/train_complex_vq.py",
+      "bytes": 298,
+      "sha256": "ebae084df2c546f83f60524a9926ffec1862cf788538514104c9ddadb8f35cd2"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/pretrain/train_protein_vq.py",
+      "bytes": 298,
+      "sha256": "52bddd196f28b742fed72ee80fea6fd933cd0195d3bebc7aad2b7f796979e956"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/pretrain/train_rna_vq.py",
+      "bytes": 290,
+      "sha256": "bbeb46c16039b2d3daa01fa5d20b3a99406e9090673a6e61f1f784723a249297"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/pretrain_codebooks.py",
+      "bytes": 12612,
+      "sha256": "a864fad90b38492b0625cb0ea57b00c7e49a1deb1163535a8e253f535376759e"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/pretrain_io.py",
+      "bytes": 1804,
+      "sha256": "d0d8bfddb536fe42afe4bca3a948a41045b817cc940f632c8ea1f07c3c148b46"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/pretrain_tasks.py",
+      "bytes": 10213,
+      "sha256": "27fced17766c2b3850c8e09e4561a438843974a651509d7256d2be2edb8b0d81"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/protein_modules.py",
+      "bytes": 4847,
+      "sha256": "e7c48064ea45e1260c5956a09b62ade62040d429be2fe6eea5aa22f675a053cc"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/requirements-tested.txt",
+      "bytes": 245,
+      "sha256": "811cb6741aef53270ec85c109641261f0afc3066837da47d880c21c2b402a8d4"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/requirements.txt",
+      "bytes": 35,
+      "sha256": "b28e2859b3cdee4b0cc534b4f3ecd047ac53f30d3a91b39bdda04212854c606e"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/rna_modules.py",
+      "bytes": 4483,
+      "sha256": "2d5ddf71a99280e48869ab5de821c75533dd7568e25ebbf08440a6f14a9bf326"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/run_pra201.sh",
+      "bytes": 167,
+      "sha256": "97d3a6655ed5ed193bc1c6393d7dfcfaea16dd5c8fb52ac96a2298d2bd5581e4"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/run_pra310.sh",
+      "bytes": 167,
+      "sha256": "804bf3a0f238737e40e897a6f1ca9bb17ee4a3bf59745afde561d5f2425a0382"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/run_prepare.sh",
+      "bytes": 146,
+      "sha256": "7e9d805ac05980b7726c4ec6f6871e3ecf963d4579e7c2393a4d6d751e329163"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/run_pretrain.sh",
+      "bytes": 105,
+      "sha256": "a1cf2e31deb3bd0b06b366a17273950bf966c0d7359edd31837264b56dbb49ac"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/test_pretrain.py",
+      "bytes": 16275,
+      "sha256": "a75ec80a0ecef032ab9946325ae115ea78b27946125d42dbcd3ccc13e0646a65"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/train.py",
+      "bytes": 11180,
+      "sha256": "bc3ad287ee614790fed48fcc543fae5353542ecde86d88cea9764873cea29126"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/verification/data_and_stress_checks.json",
+      "bytes": 998,
+      "sha256": "fc412a0adaa18b1e7d973c0333bdf0ea8536efaead8b8524999bb6c5735db0b6"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/verification/pytest.txt",
+      "bytes": 100,
+      "sha256": "9aaf632f8b6c24d8dc64232963a071bbfa966e8377b21dd8f16bbc088572fc49"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/verification/real_checkpoint_comparison.json",
+      "bytes": 356,
+      "sha256": "0e368751c85140f1306808581a0af1c4aa467957b1d8be16dba68a20e59c4e14"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/verification/real_pretrain_history.jsonl",
+      "bytes": 3198,
+      "sha256": "50df8849e7710b784e764a762b4f1c04efa89cbd48c3f1b7dddccc7b5cc4f513"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/vq.py",
+      "bytes": 4123,
+      "sha256": "d3040987a04ef78535797436578034175563249e744e2d76e003ae7274789ed5"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein/vq_models.py",
+      "bytes": 798,
+      "sha256": "9939390c80e07dfd8a8c258a179ae301a9b9a742c05fbcb7e1ab517f6f76c0f9"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/rnaprotein_vq_pretrain_verified.zip",
+      "bytes": 61981,
+      "sha256": "e121d4dbac547b4d07a34e87a4810e1e32f2c7c48f79b474681b8ea52d2e20ba"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/tests_final.log",
+      "bytes": 100,
+      "sha256": "9aaf632f8b6c24d8dc64232963a071bbfa966e8377b21dd8f16bbc088572fc49"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/tests_initial.log",
+      "bytes": 110,
+      "sha256": "bfefb34fd892c80080ed1fbbffe451a2deddfe2636f015a70254b3964c1e402d"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/data_and_stress_checks.json",
+      "bytes": 998,
+      "sha256": "fc412a0adaa18b1e7d973c0333bdf0ea8536efaead8b8524999bb6c5735db0b6"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_checkpoint_comparison.json",
+      "bytes": 356,
+      "sha256": "0e368751c85140f1306808581a0af1c4aa467957b1d8be16dba68a20e59c4e14"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/fold_0/best_model.pt",
+      "bytes": 9406729,
+      "sha256": "b7433ec09a4bfc75f0a4c0dee4c69c5409e1d0a4603b074b9e01b5aee8ae0b15"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/fold_0/history.json",
+      "bytes": 431,
+      "sha256": "8425b7e0bf24ab83f86494d3653b3e83625bd67655dfb5fda04efaa779bd2b49"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/fold_0/test_metrics.json",
+      "bytes": 160,
+      "sha256": "578515abd8c232e0c6b0e4d194eceb90b7ceda42a1dfef2dc9b9f1adc16bd112"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/fold_0/test_predictions.npz",
+      "bytes": 1453,
+      "sha256": "6a0f0d08e5bc9928fc9896b50ef429d7174edeba2d7184dcdd70d5b0319c7982"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/fold_metrics.csv",
+      "bytes": 196,
+      "sha256": "23f72349225b920016a1b688af2cb179fb8761d5a8a0f8e03f86c8abed2a1df8"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/oof_predictions.npz",
+      "bytes": 2157,
+      "sha256": "ff599c3232af24ec5ec129562f1560f28e78d2912fde1fd724829d5004df9dae"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/run_protocol.json",
+      "bytes": 1905,
+      "sha256": "5974ad7dd774e55c4bd24482f1c98f762c3dfbd44a1d7fe2b49dfe7d5ae71dd6"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_finetune/summary.json",
+      "bytes": 2677,
+      "sha256": "ffb2a1fc34150476151450f87d1c1894e91b036f5841ef13d6e35d1d18ecd9a6"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_smoke/complex.pt",
+      "bytes": 9687089,
+      "sha256": "c9cbebec1040efb789055698feb7b0e3f4867cd2510ff81413a33986a667ba09"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_smoke/config.json",
+      "bytes": 1711,
+      "sha256": "d8970f92e92bb7e97226b6f56335b722782ffa93e95fdf9368fd1712472c0a86"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_smoke/history.jsonl",
+      "bytes": 3198,
+      "sha256": "50df8849e7710b784e764a762b4f1c04efa89cbd48c3f1b7dddccc7b5cc4f513"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_smoke/pretrained_codebooks.pt",
+      "bytes": 9690522,
+      "sha256": "54c48b395dfa44bce35743cd4d5afd0b18f10be64265f849892a2c87c7e00a05"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_smoke/protein.pt",
+      "bytes": 9687089,
+      "sha256": "b6f282656ce205ae8903948b56c38db76adcfdcb75ae85644daf3bae6549dc9f"
+    },
+    {
+      "path": "实验任务/01_代码交付与本地验证/本地验证产物/real_smoke/rna.pt",
+      "bytes": 9675069,
+      "sha256": "5a27a143c1bc77882d8c54e9c7eb38dd83c3499645e433c272d693837b9770e6"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/初测报告.md",
+      "bytes": 5956,
+      "sha256": "ebd804c3237c6c67318892cac779c5072d28bd3d80fbe837a327630e69f74401"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/服务器GPU初测证据-种子42.zip",
+      "bytes": 184809,
+      "sha256": "bf7c292e3a03b4e13892d0633f6becfdc948cc7af17cc156d1046bee4e010337"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/audit_trial.py",
+      "bytes": 3641,
+      "sha256": "cbbc32f18e473e39230cd469337da121e7688cd4ac8b25de96feb36d9dce0147"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/build_report.py",
+      "bytes": 6583,
+      "sha256": "fa31b6b23e1920ed4bb9de22daf99edfa601c7ae22e4a4da69a769bd7342e2e5"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/collect_evidence.py",
+      "bytes": 2672,
+      "sha256": "c769ab51156480702fc8ecdf73be5c570fc76d4aa9c3b7ed0cc9a6d63e692b64"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/delivered_files.json",
+      "bytes": 3816,
+      "sha256": "7263056e4cbb7d6aa5e0c5bc892b01d4550afaea6f85bf15e02f9eabe493b5e7"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_after_trial.json",
+      "bytes": 288,
+      "sha256": "0dd140265fc302d858b1660cc07c40d5f2641d0ebb14c818f3c7ed86fa0c9de9"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/fold_0/history.json",
+      "bytes": 890,
+      "sha256": "497b0c62db383891e87cd2dfffc0b1e52906f654b5691ffb89a86258ddcffc75"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/fold_0/test_metrics.json",
+      "bytes": 160,
+      "sha256": "0d971deac2706ac533b9fbb7a28afb8171d9fe6505708f16a3f496c558414646"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/fold_0/test_predictions.npz",
+      "bytes": 1395,
+      "sha256": "ce27c3d3d65d45f9b8b5e6a2978c1a1435dece134b6a82b1a71d82c30eff7d29"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/fold_metrics.csv",
+      "bytes": 196,
+      "sha256": "c4c6a6d8d757430c2ee51cd39e21b401f7e45331619a066142460b45264bdbbb"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/oof_predictions.npz",
+      "bytes": 2157,
+      "sha256": "6cfbd2e042f177828fe9987605e8d9ac5bc600ec005a0552b042a2f4d6c524ce"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/run_protocol.json",
+      "bytes": 2118,
+      "sha256": "6cd94340a7d8548f08ac01b5710562a46e419e8d463211f64d3c95f40ab0b4ae"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke/summary.json",
+      "bytes": 2892,
+      "sha256": "509294ad737d82fb848875da23d7c03b296c6f69f3d4b8cefd97de7437c8bfb0"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_downstream_amp_smoke.log",
+      "bytes": 1082,
+      "sha256": "3ed98da317e20686df5e2ff48eaa5240ba0922c4be79df2158a7883f6c5c85d6"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_environment.log",
+      "bytes": 198,
+      "sha256": "3d04c25b949c7088b8687ef4da6c36b079607ac73a2442c02449afbdbf59ba03"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_pretrain_smoke/config.json",
+      "bytes": 1816,
+      "sha256": "80670bca0b1bfcf0ff50c1e44b7a9d48217ed0d3df450e664a32eefd75e5a554"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_pretrain_smoke/data_manifest.json",
+      "bytes": 470,
+      "sha256": "a12869c3e5424eade895170bc9b976f0dcbac3ba8fdef2006121b18db7f0e0b0"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_pretrain_smoke/history.jsonl",
+      "bytes": 3126,
+      "sha256": "78c2e76bac098a9978880d3f84be6c3b700afe0a029c12d9ee01c66ee925fc0c"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_pretrain_smoke.log",
+      "bytes": 3733,
+      "sha256": "c0474614ea3fcac27f1728e96feadbda71c3c43b0731ca7fb10b3f9c0899962f"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_smoke_status.json",
+      "bytes": 2526,
+      "sha256": "5d58d59b3deffebb7e84eab0714329d0729bf2296ab7e396679665d3f5dc6b36"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/gpu_trial_audit.json",
+      "bytes": 19989,
+      "sha256": "1817d5d5b6fccdc892db17f1c4649b84215e6008774416e7d630280127909d1d"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/initial_trial_status.json",
+      "bytes": 3008,
+      "sha256": "70282438aa671415bed142b86e1d18ab43bfa54207592f9e0b2f79f9c74581c1"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_0/history.json",
+      "bytes": 4479,
+      "sha256": "edc2df76bc43cd0f0a8ad50823682e74fa0662e46e92b26cc4b46295b861854c"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_0/test_metrics.json",
+      "bytes": 161,
+      "sha256": "717570d3309f0b898e87698458afdc53131b012d216efbd0a7dbda9eed6559e1"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_0/test_predictions.npz",
+      "bytes": 1395,
+      "sha256": "a769a949a18a26c1a2bfadda3831e93eb092ac5d9775b25701f4887ae33f16c0"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_1/history.json",
+      "bytes": 4480,
+      "sha256": "88920c415f718dd8f3681275172550ae08ab4569788cbb3974075f54a25ba513"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_1/test_metrics.json",
+      "bytes": 159,
+      "sha256": "bf995984312fb259290f5bcbb782c84bb3187d169ace875d1a4f6b71499d7c61"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_1/test_predictions.npz",
+      "bytes": 1718,
+      "sha256": "83ffb031b82e6806cda86dde68837de567a1a683bed0f27536eff9096491f907"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_2/history.json",
+      "bytes": 4468,
+      "sha256": "5498b3e624d7166fc1382b7f81073eb2d642f6ba57b5c825fc2e1de2d97330c6"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_2/test_metrics.json",
+      "bytes": 159,
+      "sha256": "51962e01bd2b10ff65ccd9fb5e985d16e3c3471841b24c7a3cf4e926fabd8bc8"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_2/test_predictions.npz",
+      "bytes": 1565,
+      "sha256": "123becc652968f93c4771ebecb05c3831d0a6d75e3815c9aaaa3627b0d90d518"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_3/history.json",
+      "bytes": 4480,
+      "sha256": "5b191c8909ebc21842319ada8c21fa5604bf94436f36b275f6a10c468c59985c"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_3/test_metrics.json",
+      "bytes": 155,
+      "sha256": "c43d0c0a4fc0f5cf3a509d4a5a2810b30c242cecd4c62ea56fcce6602db5ac3a"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_3/test_predictions.npz",
+      "bytes": 1667,
+      "sha256": "fc69422706195f8e6afaa7e3701eba82a2c62b70035039a47e4b2b275d9512f0"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_4/history.json",
+      "bytes": 4464,
+      "sha256": "b890533cabd014c5e8cf89f2458127b3785072c04aa65f73c4815e43986abc47"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_4/test_metrics.json",
+      "bytes": 159,
+      "sha256": "4d58f8e75c6690ce84047195b03ad43f3dd28ab48bad1ea4655b7d3c9c2c635d"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_4/test_predictions.npz",
+      "bytes": 1582,
+      "sha256": "ded34b111a8eb337cd04b553068668b12e65d9dcf24819f1fc8924b8e9ec9cce"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/fold_metrics.csv",
+      "bytes": 698,
+      "sha256": "0c58ea93068b75a02e7721009b2ccba2a32fa57e3fabe2a5011196155a2567f9"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/oof_predictions.npz",
+      "bytes": 8177,
+      "sha256": "7021e018732124375d681db92ee0ee79a595ec4935bed6d40abb0538aa71a612"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/run_protocol.json",
+      "bytes": 6442,
+      "sha256": "3c10c98710d95c34344fb0d0ba0471148a2b37c0bfdc4811e67fb8357d15f7b5"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp/summary.json",
+      "bytes": 8312,
+      "sha256": "43c302dad21ef7c13306168672c72182d89ae8bf204d163857897fd3e2624080"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra201_5fold_10ep_amp.log",
+      "bytes": 6055,
+      "sha256": "e1c1af4f1959a8ddaf2e7d44b7218d6ed2b15e6f62f188ebdd315526f1543e7c"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_0/history.json",
+      "bytes": 4488,
+      "sha256": "9add02dbeab2ceb4342055f7d74d0d4354ff4fa4b1ce0d88bf39dc282b57ea75"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_0/test_metrics.json",
+      "bytes": 161,
+      "sha256": "abd56d2e2c91468eed2dfabbe2f708427707f0f5b51b892eb2074cb718e6d21a"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_0/test_predictions.npz",
+      "bytes": 1820,
+      "sha256": "16846a90008f8167b53c86e60ff23cbc9b6a3a7bf6a6b60afb09fc739e238ecd"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_1/history.json",
+      "bytes": 4472,
+      "sha256": "91cff22985f7abea2c94470ac83533e60c45e3562651b38841fc55d247ebd9ec"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_1/test_metrics.json",
+      "bytes": 160,
+      "sha256": "990179b96483d20fc2c3c37f6ebadcb1ccd6dfe3e84f797e3204e814e4095534"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_1/test_predictions.npz",
+      "bytes": 2041,
+      "sha256": "edb143f7febce44708c238b3c07037f194b82f6c07b415160f280c93f7311eb8"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_2/history.json",
+      "bytes": 4475,
+      "sha256": "fa8902cda605cd919858d11294703b919dcb278dc52df7ef8143171cf938b4c0"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_2/test_metrics.json",
+      "bytes": 159,
+      "sha256": "95391b7535533a1e5951acd659e6644d7bc2f6d7e82f32873f5006cc71f3700e"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_2/test_predictions.npz",
+      "bytes": 1854,
+      "sha256": "4f8fc2692a68781772983ccde188067e4acc44dfaa9cf2564b86cb7c50704edc"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_3/history.json",
+      "bytes": 4472,
+      "sha256": "c309abef8d2a47b37e238bcc38a7cbdeabeda620d52316b2cf9c5d47d5c622ed"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_3/test_metrics.json",
+      "bytes": 161,
+      "sha256": "1b2342d7da619727a9e7f6c88dd76fc49212b922b3b13f4b15c00073bd882266"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_3/test_predictions.npz",
+      "bytes": 2126,
+      "sha256": "8b1f1876b6f20e273b264342011deb46614669f3735c54f70fe63bdfd0fb58cc"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_4/history.json",
+      "bytes": 4466,
+      "sha256": "63d034e87cd11b54c97e02185be944536656ecfe7b102c18b0db62a1356f469d"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_4/test_metrics.json",
+      "bytes": 158,
+      "sha256": "f925488e624fcf118cb9dccf6690349f825fe85bd437c90d19b51e508c629c82"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_4/test_predictions.npz",
+      "bytes": 1939,
+      "sha256": "886e98ec886a813021b324322452446971a28cdc899da984c6c7502b769f5dfc"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/fold_metrics.csv",
+      "bytes": 705,
+      "sha256": "76ab48e5bf57721b67a2a0a0546aad805daf7bf7e5c2a8158c4caba5f92791a6"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/oof_predictions.npz",
+      "bytes": 12200,
+      "sha256": "c006860222f99c2053dfe61f2abe0d18880bfbda6c9fe2c3b45b7176001cc49b"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/run_protocol.json",
+      "bytes": 6442,
+      "sha256": "07beafd2240148203e6c914943c1ce6079fa371bc682aa45cf88bdc7efce08ad"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp/summary.json",
+      "bytes": 8318,
+      "sha256": "7d9c544f218a57c04a80f3e1a460ccb85d71d50e5900cf477b9496fb26c335d1"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pra310_5fold_10ep_amp.log",
+      "bytes": 5858,
+      "sha256": "b802be3ca4ef66890a102a9d9fc0237563add390c363a0cc71f17efd6702a3c5"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pretrain_all310_5ep/config.json",
+      "bytes": 6078,
+      "sha256": "af13691d4ea0779202bcf5177fa220443b356930634e0c48f527227ab7842256"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pretrain_all310_5ep/data_manifest.json",
+      "bytes": 24182,
+      "sha256": "9a8d4cdae64f186d1fa3e1e9c772cb25637af4dfb13ce4bf21cd08e532f25c65"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pretrain_all310_5ep/history.jsonl",
+      "bytes": 8069,
+      "sha256": "ed314e83bc7a0423f8ebd6336e836b6fc35ca8b7238612c3222e48d33c669409"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/pretrain_all310_5ep.log",
+      "bytes": 8683,
+      "sha256": "883502a6b60e441630a8402d45792417103bdf10711453c75125cb9039a9f982"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/run_gpu_smoke.py",
+      "bytes": 2442,
+      "sha256": "e9f684b899a0fac4c9ccd71ae384839526cd9237e4b193674a1e0b28e75d84fd"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/run_initial_trial.py",
+      "bytes": 2783,
+      "sha256": "648856c4e6dc98049e30e74f6c66d77a048d9aa744d830000a8162d856092598"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/source_after_completion.json",
+      "bytes": 38526,
+      "sha256": "9988424f8643ac5e721cacc4c153f767d2def45fb9ef492207fd82fedddc6888"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/source_after_setup.json",
+      "bytes": 38527,
+      "sha256": "0ec302fe5f7ebc6b42f32f646f439d46acc1a9ea8134e76fba66afe3599e6b8d"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/source_after_trial.json",
+      "bytes": 38526,
+      "sha256": "9988424f8643ac5e721cacc4c153f767d2def45fb9ef492207fd82fedddc6888"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/source_baseline.json",
+      "bytes": 38527,
+      "sha256": "0ec302fe5f7ebc6b42f32f646f439d46acc1a9ea8134e76fba66afe3599e6b8d"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/source_during_final_trial.json",
+      "bytes": 38526,
+      "sha256": "9988424f8643ac5e721cacc4c153f767d2def45fb9ef492207fd82fedddc6888"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/source_integrity.json",
+      "bytes": 100,
+      "sha256": "6fc8beaa9e33c5df472b2bc1cee27f30af74cc6e3eafb9c5c9bfc02dde20f5d1"
+    },
+    {
+      "path": "实验任务/02_GPU初测_预训练5轮_下游10轮/详细证据/服务器GPU初测记录-种子42.md",
+      "bytes": 5956,
+      "sha256": "ebd804c3237c6c67318892cac779c5072d28bd3d80fbe837a327630e69f74401"
+    }
+  ]
+}

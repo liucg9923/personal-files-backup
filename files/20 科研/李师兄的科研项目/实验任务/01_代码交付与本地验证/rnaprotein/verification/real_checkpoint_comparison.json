@@ -1,0 +1,14 @@
+{
+  "codebooks_bitwise_equal": {
+    "protein_vq.codebook": true,
+    "rna_vq.codebook": true,
+    "complex_vq.codebook": true
+  },
+  "changed_tensor_counts": {
+    "protein_encoder": 57,
+    "rna_encoder": 57,
+    "joint_ga": 40,
+    "joint_input_projection": 2
+  },
+  "scope": "PRA201 fold 0; 2 training batches; 29 validation samples; smoke test only"
+}

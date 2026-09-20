@@ -1,0 +1,45 @@
+{
+  "run_id": "20260919_seed42_pre100_down200",
+  "remote_host": "lige",
+  "remote_hostname": "jlu4090d",
+  "remote_code": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919",
+  "remote_run": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200",
+  "gpu_index": 5,
+  "gpu_uuid": "GPU-031bd983-defc-3932-da25-068f698b4480",
+  "seed": 42,
+  "pretrain": {
+    "samples": 310,
+    "stages": [
+      "protein",
+      "rna",
+      "complex"
+    ],
+    "epochs_each": 100,
+    "batch_size": 2,
+    "initialization": "fixed_random_backbone"
+  },
+  "downstream": {
+    "datasets": [
+      "PRA201",
+      "PRA310"
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "epochs_each": 200,
+    "patience": 201,
+    "batch_size": 8,
+    "amp": true,
+    "lr": 0.0001
+  },
+  "resume_optimizer": false,
+  "code_changed": false,
+  "expected_wall_clock_hours": [
+    3,
+    5
+  ]
+}

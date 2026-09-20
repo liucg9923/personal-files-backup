@@ -1,0 +1,2898 @@
+{
+  "checked_utc": "2026-09-19T10:21:54.658297+00:00",
+  "fresh_remote_verification": true,
+  "risks": [],
+  "run_id": "20260919_seed42_pre100_down200",
+  "observation": {
+    "remote_checked_utc": "2026-09-19T10:21:55.133946+00:00",
+    "status": {
+      "run_id": "20260919_seed42_pre100_down200",
+      "started": "2026-09-19T14:41:38.180393+08:00",
+      "state": "complete",
+      "seed": 42,
+      "physical_gpu_index": 5,
+      "gpu_uuid": "GPU-031bd983-defc-3932-da25-068f698b4480",
+      "pretrain_epochs_per_stage": 100,
+      "downstream_epochs_per_fold": 200,
+      "downstream_patience": 201,
+      "datasets": [
+        "PRA201",
+        "PRA310"
+      ],
+      "initialization": "fresh_seed42_not_optimizer_resume",
+      "steps": [
+        {
+          "name": "pretrain_all310_100ep",
+          "command": [
+            "/data/lizongming/miniconda3/envs/dassl/bin/python",
+            "-B",
+            "pretrain_codebooks.py",
+            "--seed",
+            "42",
+            "--device",
+            "cuda:0",
+            "--epochs",
+            "100",
+            "--batch-size",
+            "2",
+            "--out-dir",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep"
+          ],
+          "started": "2026-09-19T14:41:38.307753+08:00",
+          "sampled_peak_process_mib": 2194,
+          "pid": 1213871,
+          "other_gpu_processes": [],
+          "progress": {
+            "stage": "complex",
+            "epoch": 100,
+            "loss": 1.6012511349493457,
+            "active_codes": 106,
+            "perplexity": 17.89746856689453
+          },
+          "returncode": 0,
+          "finished": "2026-09-19T15:05:32.489636+08:00",
+          "seconds": 1434.18
+        },
+        {
+          "name": "pra201_5fold_200ep_amp",
+          "command": [
+            "/data/lizongming/miniconda3/envs/dassl/bin/python",
+            "-B",
+            "train.py",
+            "--dataset",
+            "PRA201",
+            "--seed",
+            "42",
+            "--pretrained",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+            "--epochs",
+            "200",
+            "--patience",
+            "201",
+            "--batch-size",
+            "8",
+            "--eval-batch-size",
+            "8",
+            "--num-workers",
+            "2",
+            "--gpu",
+            "0",
+            "--out-dir",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp"
+          ],
+          "started": "2026-09-19T15:05:32.634079+08:00",
+          "sampled_peak_process_mib": 15700,
+          "pid": 1230921,
+          "other_gpu_processes": [],
+          "progress": {
+            "fold": 4,
+            "epoch": 200,
+            "latest_logged_metrics": "ep 200 train RMSE=0.6123 PCC=0.9310 | val RMSE=1.4183 MAE=1.0787 PCC=0.6452 SCC=0.6566"
+          },
+          "returncode": 0,
+          "finished": "2026-09-19T16:20:59.127453+08:00",
+          "seconds": 4526.49
+        },
+        {
+          "name": "pra310_5fold_200ep_amp",
+          "command": [
+            "/data/lizongming/miniconda3/envs/dassl/bin/python",
+            "-B",
+            "train.py",
+            "--dataset",
+            "PRA310",
+            "--seed",
+            "42",
+            "--pretrained",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+            "--epochs",
+            "200",
+            "--patience",
+            "201",
+            "--batch-size",
+            "8",
+            "--eval-batch-size",
+            "8",
+            "--num-workers",
+            "2",
+            "--gpu",
+            "0",
+            "--out-dir",
+            "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra310_5fold_200ep_amp"
+          ],
+          "started": "2026-09-19T16:20:59.223870+08:00",
+          "sampled_peak_process_mib": 16518,
+          "pid": 1348981,
+          "other_gpu_processes": [],
+          "progress": {
+            "fold": 4,
+            "epoch": 200,
+            "latest_logged_metrics": "ep 200 train RMSE=0.7092 PCC=0.9178 | val RMSE=1.4541 MAE=1.1321 PCC=0.5919 SCC=0.5814"
+          },
+          "returncode": 0,
+          "finished": "2026-09-19T18:14:51.864939+08:00",
+          "seconds": 6832.64
+        }
+      ],
+      "input_verification": {
+        "original_files": 345,
+        "delivered_files": 42,
+        "passed": true
+      },
+      "updated": "2026-09-19T18:14:54.615497+08:00",
+      "active_step": "pra310_5fold_200ep_amp",
+      "training_finished": "2026-09-19T18:14:51.867189+08:00",
+      "result": "passed",
+      "finished": "2026-09-19T18:14:54.615458+08:00"
+    },
+    "training_process": {
+      "pid": 1348981,
+      "exists": false,
+      "matches_run": false
+    },
+    "gpu": {
+      "returncode": 0,
+      "stdout": "5, GPU-031bd983-defc-3932-da25-068f698b4480, NVIDIA GeForce RTX 4090 D, 18, 24564, 0",
+      "stderr": ""
+    },
+    "gpu_processes": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "disk": {
+      "free_bytes": 21204297908224,
+      "total_bytes": 31873301192704
+    },
+    "logs": {
+      "pretrain_all310_100ep": {
+        "bytes": 162188,
+        "mtime": 1789801522.2757175,
+        "tail": "codes\": 85, \"usage_fraction\": 0.33203125, \"perplexity\": 16.47876739501953, \"tokens\": 60293, \"dead_codes_reset\": 53, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 79, \"distance_loss\": 1.6094237889012983, \"distance_targets\": 1878.0258064516129, \"distance_accuracy\": 0.6777074371614764, \"loss\": 1.60950508194585, \"reconstruction_loss\": 1.6094237889012983, \"vq_loss\": 0.0008128966769060842, \"quantization_mse\": 0.0006503173411117806, \"active_codes\": 110, \"usage_fraction\": 0.4296875, \"perplexity\": 23.822391510009766, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 80, \"distance_loss\": 1.6091802439382, \"distance_targets\": 1870.1806451612904, \"distance_accuracy\": 0.6782411707985786, \"loss\": 1.6092530685086404, \"reconstruction_loss\": 1.6091802439382, \"vq_loss\": 0.0007282518484111454, \"quantization_mse\": 0.0005826014784097131, \"active_codes\": 102, \"usage_fraction\": 0.3984375, \"perplexity\": 16.273218154907227, \"tokens\": 60293, \"dead_codes_reset\": 56, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 81, \"distance_loss\": 1.6079628590614565, \"distance_targets\": 1830.651612903226, \"distance_accuracy\": 0.6780868203409256, \"loss\": 1.6080333221343255, \"reconstruction_loss\": 1.6079628590614565, \"vq_loss\": 0.0007047172169193565, \"quantization_mse\": 0.0005637737734603786, \"active_codes\": 95, \"usage_fraction\": 0.37109375, \"perplexity\": 19.18048667907715, \"tokens\": 60293, \"dead_codes_reset\": 33, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 82, \"distance_loss\": 1.6127337786459153, \"distance_targets\": 1916.4516129032259, \"distance_accuracy\": 0.6774981976516785, \"loss\": 1.612806757034794, \"reconstruction_loss\": 1.6127337786459153, \"vq_loss\": 0.0007298033402842139, \"quantization_mse\": 0.0005838426715326345, \"active_codes\": 83, \"usage_fraction\": 0.32421875, \"perplexity\": 19.892980575561523, \"tokens\": 60293, \"dead_codes_reset\": 59, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 83, \"distance_loss\": 1.6590129087048193, \"distance_targets\": 1841.6451612903227, \"distance_accuracy\": 0.6646742932258114, \"loss\": 1.6590884950853164, \"reconstruction_loss\": 1.6590129087048193, \"vq_loss\": 0.0007558522344146284, \"quantization_mse\": 0.000604681788583196, \"active_codes\": 113, \"usage_fraction\": 0.44140625, \"perplexity\": 22.71233367919922, \"tokens\": 60293, \"dead_codes_reset\": 59, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 84, \"distance_loss\": 1.6088257731929902, \"distance_targets\": 1847.3032258064516, \"distance_accuracy\": 0.6801752264461209, \"loss\": 1.6088927349736613, \"reconstruction_loss\": 1.6088257731929902, \"vq_loss\": 0.0006696265709075716, \"quantization_mse\": 0.0005357012575146772, \"active_codes\": 94, \"usage_fraction\": 0.3671875, \"perplexity\": 18.6146297454834, \"tokens\": 60293, \"dead_codes_reset\": 45, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 85, \"distance_loss\": 1.6333954949532785, \"distance_targets\": 1834.7806451612903, \"distance_accuracy\": 0.6711540065465434, \"loss\": 1.6334711859303137, \"reconstruction_loss\": 1.6333954949532785, \"vq_loss\": 0.0007569167353663473, \"quantization_mse\": 0.0006055333880677578, \"active_codes\": 102, \"usage_fraction\": 0.3984375, \"perplexity\": 24.055068969726562, \"tokens\": 60293, \"dead_codes_reset\": 34, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 86, \"distance_loss\": 1.5911663305374883, \"distance_targets\": 1834.8516129032257, \"distance_accuracy\": 0.6829651826812375, \"loss\": 1.5912387424899685, \"reconstruction_loss\": 1.5911663305374883, \"vq_loss\": 0.0007240850395793396, \"quantization_mse\": 0.0005792680308185218, \"active_codes\": 84, \"usage_fraction\": 0.328125, \"perplexity\": 11.723691940307617, \"tokens\": 60293, \"dead_codes_reset\": 64, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 87, \"distance_loss\": 1.6255927570404545, \"distance_targets\": 1856.0967741935483, \"distance_accuracy\": 0.6736767136281536, \"loss\": 1.6256652420566928, \"reconstruction_loss\": 1.6255927570404545, \"vq_loss\": 0.000724823088310058, \"quantization_mse\": 0.0005798584700847466, \"active_codes\": 111, \"usage_fraction\": 0.43359375, \"perplexity\": 22.637685775756836, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 88, \"distance_loss\": 1.576297870374495, \"distance_targets\": 1848.5290322580645, \"distance_accuracy\": 0.6855543926838905, \"loss\": 1.5763763854580541, \"reconstruction_loss\": 1.576297870374495, \"vq_loss\": 0.0007851436692890861, \"quantization_mse\": 0.0006281149357692489, \"active_codes\": 109, \"usage_fraction\": 0.42578125, \"perplexity\": 17.745136260986328, \"tokens\": 60293, \"dead_codes_reset\": 47, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 89, \"distance_loss\": 1.6020069849106573, \"distance_targets\": 1821.2516129032258, \"distance_accuracy\": 0.6797165063119703, \"loss\": 1.6020870520222572, \"reconstruction_loss\": 1.6020069849106573, \"vq_loss\": 0.0008006873942400899, \"quantization_mse\": 0.0006405499163872352, \"active_codes\": 115, \"usage_fraction\": 0.44921875, \"perplexity\": 16.727272033691406, \"tokens\": 60293, \"dead_codes_reset\": 28, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 90, \"distance_loss\": 1.622062176273715, \"distance_targets\": 1883.651612903226, \"distance_accuracy\": 0.6742890962669926, \"loss\": 1.622146257662004, \"reconstruction_loss\": 1.622062176273715, \"vq_loss\": 0.0008408199971346485, \"quantization_mse\": 0.0006726559985714453, \"active_codes\": 92, \"usage_fraction\": 0.359375, \"perplexity\": 17.59221076965332, \"tokens\": 60293, \"dead_codes_reset\": 53, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 91, \"distance_loss\": 1.5489716060699956, \"distance_targets\": 1853.3354838709677, \"distance_accuracy\": 0.692983591364276, \"loss\": 1.5490490551917784, \"reconstruction_loss\": 1.5489716060699956, \"vq_loss\": 0.0007745009965278328, \"quantization_mse\": 0.0006196007964336463, \"active_codes\": 92, \"usage_fraction\": 0.359375, \"perplexity\": 14.451204299926758, \"tokens\": 60293, \"dead_codes_reset\": 55, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 92, \"distance_loss\": 1.5910458918540709, \"distance_targets\": 1866.374193548387, \"distance_accuracy\": 0.6825441224921134, \"loss\": 1.591124926843951, \"reconstruction_loss\": 1.5910458918540709, \"vq_loss\": 0.0007903838073909883, \"quantization_mse\": 0.0006323070475651372, \"active_codes\": 107, \"usage_fraction\": 0.41796875, \"perplexity\": 21.684890747070312, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 93, \"distance_loss\": 1.6078835471983879, \"distance_targets\": 1891.0645161290322, \"distance_accuracy\": 0.6786381558064492, \"loss\": 1.6079531973408114, \"reconstruction_loss\": 1.6078835471983879, \"vq_loss\": 0.0006964685875103779, \"quantization_mse\": 0.0005571748702711757, \"active_codes\": 99, \"usage_fraction\": 0.38671875, \"perplexity\": 15.865777969360352, \"tokens\": 60293, \"dead_codes_reset\": 40, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 94, \"distance_loss\": 1.630016682609435, \"distance_targets\": 1887.6774193548388, \"distance_accuracy\": 0.6731487477979352, \"loss\": 1.6300998756962437, \"reconstruction_loss\": 1.630016682609435, \"vq_loss\": 0.0008318888141788663, \"quantization_mse\": 0.0006655110482824966, \"active_codes\": 107, \"usage_fraction\": 0.41796875, \"perplexity\": 17.36432647705078, \"tokens\": 60293, \"dead_codes_reset\": 46, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 95, \"distance_loss\": 1.604568281096797, \"distance_targets\": 1855.6580645161291, \"distance_accuracy\": 0.6782195831498792, \"loss\": 1.6046423039128703, \"reconstruction_loss\": 1.604568281096797, \"vq_loss\": 0.0007402363218246929, \"quantization_mse\": 0.0005921890572344343, \"active_codes\": 92, \"usage_fraction\": 0.359375, \"perplexity\": 18.25669288635254, \"tokens\": 60293, \"dead_codes_reset\": 60, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 96, \"distance_loss\": 1.6360118189165669, \"distance_targets\": 1876.1354838709678, \"distance_accuracy\": 0.6721942874693101, \"loss\": 1.6360839178485256, \"reconstruction_loss\": 1.6360118189165669, \"vq_loss\": 0.0007209297569070552, \"quantization_mse\": 0.000576743803967181, \"active_codes\": 105, \"usage_fraction\": 0.41015625, \"perplexity\": 21.54227638244629, \"tokens\": 60293, \"dead_codes_reset\": 39, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 97, \"distance_loss\": 1.644934255846085, \"distance_targets\": 1843.8903225806453, \"distance_accuracy\": 0.6702506734478858, \"loss\": 1.645018369536246, \"reconstruction_loss\": 1.644934255846085, \"vq_loss\": 0.0008411340201423773, \"quantization_mse\": 0.0006729072155130486, \"active_codes\": 102, \"usage_fraction\": 0.3984375, \"perplexity\": 19.654386520385742, \"tokens\": 60293, \"dead_codes_reset\": 51, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 98, \"distance_loss\": 1.603129615322236, \"distance_targets\": 1850.225806451613, \"distance_accuracy\": 0.6802472517375023, \"loss\": 1.6032093290359744, \"reconstruction_loss\": 1.603129615322236, \"vq_loss\": 0.0007970976515582973, \"quantization_mse\": 0.0006376781205143479, \"active_codes\": 116, \"usage_fraction\": 0.453125, \"perplexity\": 17.045692443847656, \"tokens\": 60293, \"dead_codes_reset\": 39, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 99, \"distance_loss\": 1.6144792945154252, \"distance_targets\": 1841.6129032258063, \"distance_accuracy\": 0.6772241213629323, \"loss\": 1.6145588178788461, \"reconstruction_loss\": 1.6144792945154252, \"vq_loss\": 0.0007952367907555233, \"quantization_mse\": 0.0006361894325480886, \"active_codes\": 99, \"usage_fraction\": 0.38671875, \"perplexity\": 20.558616638183594, \"tokens\": 60293, \"dead_codes_reset\": 52, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\n{\"stage\": \"complex\", \"epoch\": 100, \"distance_loss\": 1.6011754747359983, \"distance_targets\": 1841.032258064516, \"distance_accuracy\": 0.6798601439883633, \"loss\": 1.6012511349493457, \"reconstruction_loss\": 1.6011754747359983, \"vq_loss\": 0.0007566139454983416, \"quantization_mse\": 0.0006052911536948334, \"active_codes\": 106, \"usage_fraction\": 0.4140625, \"perplexity\": 17.89746856689453, \"tokens\": 60293, \"dead_codes_reset\": 0, \"structures_seen\": 310, \"batches\": 155, \"statistics_timing\": \"assignments_during_epoch_before_any_reset\"}\nSaved to /data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep\n"
+      },
+      "pra201_5fold_200ep_amp": {
+        "bytes": 15961,
+        "mtime": 1789806053.2939107,
+        "tail": "RMSE=1.7649 PCC=0.2317 | val RMSE=1.9268 MAE=1.5394 PCC=0.4250 SCC=0.3905 *BEST*\nep 009 train RMSE=1.6503 PCC=0.3661 | val RMSE=2.2024 MAE=1.8463 PCC=0.4772 SCC=0.4254 *BEST*\nep 010 train RMSE=1.5347 PCC=0.4750 | val RMSE=1.6274 MAE=1.2490 PCC=0.4501 SCC=0.4196\nep 011 train RMSE=1.5665 PCC=0.4434 | val RMSE=2.1596 MAE=1.7923 PCC=0.5140 SCC=0.4813 *BEST*\nep 015 train RMSE=1.3059 PCC=0.6246 | val RMSE=1.9386 MAE=1.5772 PCC=0.5187 SCC=0.4981 *BEST*\nep 020 train RMSE=1.1684 PCC=0.7274 | val RMSE=1.4900 MAE=1.1333 PCC=0.5291 SCC=0.5036 *BEST*\nep 021 train RMSE=1.0712 PCC=0.7703 | val RMSE=1.4964 MAE=1.1775 PCC=0.5504 SCC=0.4998 *BEST*\nep 023 train RMSE=1.2365 PCC=0.7147 | val RMSE=1.7397 MAE=1.3869 PCC=0.5545 SCC=0.5246 *BEST*\nep 028 train RMSE=0.8511 PCC=0.8677 | val RMSE=1.5464 MAE=1.2414 PCC=0.5739 SCC=0.5124 *BEST*\nep 030 train RMSE=0.8907 PCC=0.8623 | val RMSE=1.2825 MAE=1.0058 PCC=0.5251 SCC=0.5242\nep 037 train RMSE=0.9393 PCC=0.8612 | val RMSE=1.4263 MAE=1.1138 PCC=0.5885 SCC=0.5236 *BEST*\nep 040 train RMSE=0.8555 PCC=0.8736 | val RMSE=1.4194 MAE=1.0937 PCC=0.5441 SCC=0.5159\nep 050 train RMSE=0.7362 PCC=0.8992 | val RMSE=1.4929 MAE=1.1547 PCC=0.5535 SCC=0.5399\nep 060 train RMSE=0.7869 PCC=0.9011 | val RMSE=1.5043 MAE=1.1781 PCC=0.5395 SCC=0.5137\nep 070 train RMSE=0.7427 PCC=0.9061 | val RMSE=1.4882 MAE=1.1648 PCC=0.5457 SCC=0.5208\nep 080 train RMSE=0.6972 PCC=0.9142 | val RMSE=1.3748 MAE=1.0631 PCC=0.5592 SCC=0.5433\nep 090 train RMSE=0.7184 PCC=0.9146 | val RMSE=1.3340 MAE=1.0246 PCC=0.5390 SCC=0.5367\nep 100 train RMSE=0.7145 PCC=0.9102 | val RMSE=1.3362 MAE=1.0175 PCC=0.5407 SCC=0.5492\nep 110 train RMSE=0.6281 PCC=0.9310 | val RMSE=1.3981 MAE=1.0646 PCC=0.5315 SCC=0.5441\nep 120 train RMSE=0.6361 PCC=0.9271 | val RMSE=1.4126 MAE=1.0844 PCC=0.5450 SCC=0.5441\nep 130 train RMSE=0.6783 PCC=0.9194 | val RMSE=1.4235 MAE=1.0909 PCC=0.5451 SCC=0.5452\nep 140 train RMSE=0.6907 PCC=0.9251 | val RMSE=1.3905 MAE=1.0647 PCC=0.5406 SCC=0.5395\nep 150 train RMSE=0.6837 PCC=0.9205 | val RMSE=1.3852 MAE=1.0588 PCC=0.5381 SCC=0.5476\nep 160 train RMSE=0.6428 PCC=0.9307 | val RMSE=1.4262 MAE=1.0944 PCC=0.5417 SCC=0.5484\nep 170 train RMSE=0.6493 PCC=0.9330 | val RMSE=1.4119 MAE=1.0817 PCC=0.5401 SCC=0.5407\nep 180 train RMSE=0.7327 PCC=0.9173 | val RMSE=1.3827 MAE=1.0565 PCC=0.5380 SCC=0.5399\nep 190 train RMSE=0.6989 PCC=0.9200 | val RMSE=1.3992 MAE=1.0713 PCC=0.5436 SCC=0.5449\nep 200 train RMSE=0.6939 PCC=0.9186 | val RMSE=1.4085 MAE=1.0793 PCC=0.5445 SCC=0.5409\nEVAL(best epoch 37) PCC=0.5885 SCC=0.5236 RMSE=1.4263 MAE=1.1138\n\nFOLD 2: train=162 val=39 test=39 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=9.0267 PCC=0.0436 | val RMSE=8.1854 MAE=8.1052 PCC=0.0127 SCC=0.3246 *BEST*\nep 003 train RMSE=6.4006 PCC=0.1690 | val RMSE=4.9991 MAE=4.8684 PCC=0.1226 SCC=0.3716 *BEST*\nep 005 train RMSE=2.1320 PCC=0.0474 | val RMSE=1.2294 MAE=0.9626 PCC=0.3902 SCC=0.5307 *BEST*\nep 006 train RMSE=1.7873 PCC=0.2764 | val RMSE=1.0743 MAE=0.8122 PCC=0.4365 SCC=0.5361 *BEST*\nep 007 train RMSE=1.8751 PCC=0.2597 | val RMSE=0.9978 MAE=0.7583 PCC=0.5246 SCC=0.6384 *BEST*\nep 008 train RMSE=1.7044 PCC=0.3616 | val RMSE=1.2427 MAE=1.0375 PCC=0.5894 SCC=0.6814 *BEST*\nep 010 train RMSE=1.5456 PCC=0.5129 | val RMSE=0.9247 MAE=0.7219 PCC=0.5921 SCC=0.6808 *BEST*\nep 012 train RMSE=1.5381 PCC=0.5330 | val RMSE=0.8878 MAE=0.6837 PCC=0.6349 SCC=0.7035 *BEST*\nep 019 train RMSE=1.2003 PCC=0.7337 | val RMSE=0.9053 MAE=0.7073 PCC=0.6361 SCC=0.7258 *BEST*\nep 020 train RMSE=1.2303 PCC=0.7176 | val RMSE=0.9047 MAE=0.6916 PCC=0.6239 SCC=0.6665\nep 026 train RMSE=0.9512 PCC=0.8427 | val RMSE=1.3148 MAE=1.0972 PCC=0.6431 SCC=0.6623 *BEST*\nep 030 train RMSE=0.8934 PCC=0.8635 | val RMSE=0.9523 MAE=0.7184 PCC=0.5783 SCC=0.6366\nep 033 train RMSE=0.9077 PCC=0.8634 | val RMSE=1.0858 MAE=0.8178 PCC=0.6547 SCC=0.6958 *BEST*\nep 040 train RMSE=0.8283 PCC=0.8882 | val RMSE=0.9831 MAE=0.7744 PCC=0.5820 SCC=0.6504\nep 050 train RMSE=0.8916 PCC=0.8775 | val RMSE=0.9804 MAE=0.7656 PCC=0.5783 SCC=0.6388\nep 060 train RMSE=0.7685 PCC=0.9081 | val RMSE=0.9255 MAE=0.7168 PCC=0.6083 SCC=0.6649\nep 070 train RMSE=0.7178 PCC=0.9187 | val RMSE=0.9480 MAE=0.7122 PCC=0.5710 SCC=0.6225\nep 080 train RMSE=0.7785 PCC=0.9020 | val RMSE=0.9883 MAE=0.7545 PCC=0.5464 SCC=0.6105\nep 090 train RMSE=0.6864 PCC=0.9309 | val RMSE=0.9557 MAE=0.7263 PCC=0.5726 SCC=0.6361\nep 100 train RMSE=0.7147 PCC=0.9240 | val RMSE=0.9458 MAE=0.7081 PCC=0.5704 SCC=0.6235\nep 110 train RMSE=0.6622 PCC=0.9345 | val RMSE=0.9545 MAE=0.7181 PCC=0.5689 SCC=0.6223\nep 120 train RMSE=0.6910 PCC=0.9263 | val RMSE=0.9516 MAE=0.7167 PCC=0.5706 SCC=0.6271\nep 130 train RMSE=0.7072 PCC=0.9271 | val RMSE=0.9537 MAE=0.7177 PCC=0.5698 SCC=0.6279\nep 140 train RMSE=0.6265 PCC=0.9401 | val RMSE=0.9502 MAE=0.7149 PCC=0.5714 SCC=0.6335\nep 150 train RMSE=0.6294 PCC=0.9373 | val RMSE=0.9493 MAE=0.7157 PCC=0.5750 SCC=0.6312\nep 160 train RMSE=0.6886 PCC=0.9252 | val RMSE=0.9461 MAE=0.7137 PCC=0.5768 SCC=0.6304\nep 170 train RMSE=0.7008 PCC=0.9235 | val RMSE=0.9445 MAE=0.7135 PCC=0.5758 SCC=0.6300\nep 180 train RMSE=0.7242 PCC=0.9208 | val RMSE=0.9452 MAE=0.7149 PCC=0.5761 SCC=0.6364\nep 190 train RMSE=0.6899 PCC=0.9263 | val RMSE=0.9432 MAE=0.7123 PCC=0.5775 SCC=0.6375\nep 200 train RMSE=0.5881 PCC=0.9475 | val RMSE=0.9406 MAE=0.7107 PCC=0.5799 SCC=0.6377\nEVAL(best epoch 33) PCC=0.6547 SCC=0.6958 RMSE=1.0858 MAE=0.8178\n\nFOLD 3: train=156 val=45 test=45 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=9.0315 PCC=0.0437 | val RMSE=8.3471 MAE=8.1958 PCC=-0.1574 SCC=-0.1298 *BEST*\nep 002 train RMSE=7.8826 PCC=-0.0071 | val RMSE=7.2266 MAE=7.0488 PCC=-0.1323 SCC=-0.1109 *BEST*\nep 003 train RMSE=6.5556 PCC=0.0701 | val RMSE=5.5382 MAE=5.3000 PCC=-0.0540 SCC=-0.0517 *BEST*\nep 004 train RMSE=4.1184 PCC=0.1898 | val RMSE=2.5913 MAE=2.1394 PCC=-0.0264 SCC=-0.0514 *BEST*\nep 005 train RMSE=2.0034 PCC=0.0295 | val RMSE=1.7443 MAE=1.4996 PCC=0.0914 SCC=0.0908 *BEST*\nep 006 train RMSE=1.7513 PCC=0.2366 | val RMSE=1.6348 MAE=1.3812 PCC=0.1456 SCC=0.1156 *BEST*\nep 007 train RMSE=1.7319 PCC=0.2739 | val RMSE=1.5588 MAE=1.3198 PCC=0.2459 SCC=0.2068 *BEST*\nep 008 train RMSE=1.5942 PCC=0.4107 | val RMSE=1.5356 MAE=1.2883 PCC=0.2905 SCC=0.2497 *BEST*\nep 009 train RMSE=1.5427 PCC=0.4701 | val RMSE=1.5168 MAE=1.2566 PCC=0.2910 SCC=0.2692 *BEST*\nep 010 train RMSE=1.5088 PCC=0.4579 | val RMSE=1.6280 MAE=1.3832 PCC=0.3395 SCC=0.3265 *BEST*\nep 012 train RMSE=1.3450 PCC=0.6194 | val RMSE=1.5685 MAE=1.3465 PCC=0.3702 SCC=0.3809 *BEST*\nep 018 train RMSE=1.1250 PCC=0.7537 | val RMSE=1.5010 MAE=1.1969 PCC=0.3872 SCC=0.3882 *BEST*\nep 020 train RMSE=1.1044 PCC=0.7506 | val RMSE=1.5413 MAE=1.2247 PCC=0.3633 SCC=0.3849\nep 030 train RMSE=0.9094 PCC=0.8555 | val RMSE=1.5319 MAE=1.2144 PCC=0.3581 SCC=0.3611\nep 040 train RMSE=0.8381 PCC=0.8808 | val RMSE=1.5087 MAE=1.2088 PCC=0.3688 SCC=0.3476\nep 050 train RMSE=0.7494 PCC=0.8957 | val RMSE=1.5487 MAE=1.2542 PCC=0.3541 SCC=0.3323\nep 060 train RMSE=0.8453 PCC=0.8790 | val RMSE=1.5623 MAE=1.2850 PCC=0.3426 SCC=0.3466\nep 070 train RMSE=0.7432 PCC=0.9053 | val RMSE=1.5429 MAE=1.2451 PCC=0.3455 SCC=0.3331\nep 080 train RMSE=0.7282 PCC=0.9056 | val RMSE=1.5106 MAE=1.1988 PCC=0.3686 SCC=0.3616\nep 090 train RMSE=0.7316 PCC=0.9094 | val RMSE=1.5125 MAE=1.1944 PCC=0.3721 SCC=0.3650\nep 100 train RMSE=0.7103 PCC=0.9228 | val RMSE=1.5231 MAE=1.1987 PCC=0.3653 SCC=0.3644\nep 110 train RMSE=0.5725 PCC=0.9437 | val RMSE=1.5208 MAE=1.2091 PCC=0.3596 SCC=0.3628\nep 120 train RMSE=0.6483 PCC=0.9289 | val RMSE=1.5199 MAE=1.2206 PCC=0.3605 SCC=0.3682\nep 130 train RMSE=0.7312 PCC=0.9138 | val RMSE=1.5208 MAE=1.2183 PCC=0.3597 SCC=0.3705\nep 140 train RMSE=0.7060 PCC=0.9188 | val RMSE=1.5210 MAE=1.2079 PCC=0.3603 SCC=0.3636\nep 150 train RMSE=0.7108 PCC=0.9122 | val RMSE=1.5220 MAE=1.2110 PCC=0.3590 SCC=0.3673\nep 160 train RMSE=0.6595 PCC=0.9314 | val RMSE=1.5244 MAE=1.2254 PCC=0.3581 SCC=0.3703\nep 170 train RMSE=0.6779 PCC=0.9188 | val RMSE=1.5213 MAE=1.2167 PCC=0.3604 SCC=0.3727\nep 180 train RMSE=0.7599 PCC=0.9016 | val RMSE=1.5227 MAE=1.2052 PCC=0.3609 SCC=0.3756\nep 190 train RMSE=0.7040 PCC=0.9180 | val RMSE=1.5218 MAE=1.2163 PCC=0.3599 SCC=0.3745\nep 200 train RMSE=0.7451 PCC=0.9031 | val RMSE=1.5217 MAE=1.2143 PCC=0.3602 SCC=0.3729\nEVAL(best epoch 18) PCC=0.3872 SCC=0.3882 RMSE=1.5010 MAE=1.1969\n\nFOLD 4: train=161 val=40 test=40 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=9.0346 PCC=0.0889 | val RMSE=8.1829 MAE=7.9793 PCC=0.2155 SCC=0.4170 *BEST*\nep 003 train RMSE=6.3792 PCC=0.1607 | val RMSE=4.9237 MAE=4.5872 PCC=0.2489 SCC=0.3427 *BEST*\nep 004 train RMSE=3.7968 PCC=-0.1011 | val RMSE=1.8673 MAE=1.4294 PCC=0.3534 SCC=0.3983 *BEST*\nep 005 train RMSE=2.0023 PCC=-0.0818 | val RMSE=1.9633 MAE=1.5347 PCC=0.4350 SCC=0.4779 *BEST*\nep 006 train RMSE=1.9350 PCC=0.0326 | val RMSE=1.6487 MAE=1.2596 PCC=0.4823 SCC=0.5220 *BEST*\nep 007 train RMSE=1.6266 PCC=0.3462 | val RMSE=1.5705 MAE=1.2411 PCC=0.5647 SCC=0.6136 *BEST*\nep 010 train RMSE=1.5436 PCC=0.4075 | val RMSE=1.5717 MAE=1.2445 PCC=0.5795 SCC=0.6213 *BEST*\nep 011 train RMSE=1.6041 PCC=0.3601 | val RMSE=1.5458 MAE=1.2244 PCC=0.6086 SCC=0.6481 *BEST*\nep 014 train RMSE=1.2226 PCC=0.6477 | val RMSE=1.5362 MAE=1.2386 PCC=0.6307 SCC=0.6550 *BEST*\nep 015 train RMSE=1.0730 PCC=0.7281 | val RMSE=1.4369 MAE=1.1168 PCC=0.6373 SCC=0.6464 *BEST*\nep 016 train RMSE=1.2796 PCC=0.6332 | val RMSE=1.6732 MAE=1.3727 PCC=0.6568 SCC=0.6723 *BEST*\nep 020 train RMSE=1.1742 PCC=0.7317 | val RMSE=1.4046 MAE=1.0686 PCC=0.6447 SCC=0.6735\nep 030 train RMSE=0.7929 PCC=0.8777 | val RMSE=1.4192 MAE=1.0703 PCC=0.6407 SCC=0.6489\nep 040 train RMSE=0.7705 PCC=0.8977 | val RMSE=1.4097 MAE=1.0839 PCC=0.6433 SCC=0.6647\nep 050 train RMSE=0.8399 PCC=0.8620 | val RMSE=1.4698 MAE=1.1384 PCC=0.6372 SCC=0.6343\nep 060 train RMSE=0.7404 PCC=0.9012 | val RMSE=1.4051 MAE=1.0560 PCC=0.6432 SCC=0.6461\nep 070 train RMSE=0.7247 PCC=0.9089 | val RMSE=1.3933 MAE=1.0489 PCC=0.6527 SCC=0.6700\nep 080 train RMSE=0.7464 PCC=0.8931 | val RMSE=1.4216 MAE=1.0732 PCC=0.6454 SCC=0.6489\nep 090 train RMSE=0.7108 PCC=0.9067 | val RMSE=1.4165 MAE=1.0816 PCC=0.6480 SCC=0.6554\nep 100 train RMSE=0.7003 PCC=0.9162 | val RMSE=1.4237 MAE=1.0857 PCC=0.6454 SCC=0.6557\nep 110 train RMSE=0.6653 PCC=0.9186 | val RMSE=1.4252 MAE=1.0854 PCC=0.6441 SCC=0.6573\nep 120 train RMSE=0.7424 PCC=0.8906 | val RMSE=1.4307 MAE=1.0893 PCC=0.6436 SCC=0.6564\nep 130 train RMSE=0.7022 PCC=0.9057 | val RMSE=1.4200 MAE=1.0812 PCC=0.6452 SCC=0.6557\nep 140 train RMSE=0.6424 PCC=0.9246 | val RMSE=1.4151 MAE=1.0747 PCC=0.6460 SCC=0.6557\nep 150 train RMSE=0.6746 PCC=0.9127 | val RMSE=1.4111 MAE=1.0700 PCC=0.6450 SCC=0.6555\nep 160 train RMSE=0.7273 PCC=0.9103 | val RMSE=1.4178 MAE=1.0792 PCC=0.6446 SCC=0.6568\nep 170 train RMSE=0.6898 PCC=0.9151 | val RMSE=1.4242 MAE=1.0861 PCC=0.6433 SCC=0.6555\nep 180 train RMSE=0.7222 PCC=0.9045 | val RMSE=1.4196 MAE=1.0790 PCC=0.6443 SCC=0.6559\nep 190 train RMSE=0.7096 PCC=0.9030 | val RMSE=1.4193 MAE=1.0791 PCC=0.6451 SCC=0.6528\nep 200 train RMSE=0.6123 PCC=0.9310 | val RMSE=1.4183 MAE=1.0787 PCC=0.6452 SCC=0.6566\nEVAL(best epoch 16) PCC=0.6568 SCC=0.6723 RMSE=1.6732 MAE=1.3727\n\n5-FOLD SUMMARY\nPCC : 0.5355 ± 0.1223 [0.3903, 0.5885, 0.6547, 0.3872, 0.6568]\nSCC : 0.5198 ± 0.1495 [0.3192, 0.5236, 0.6958, 0.3882, 0.6723]\nRMSE: 1.5063 ± 0.2554 [1.8453, 1.4263, 1.0858, 1.501, 1.6732]\nMAE : 1.2091 ± 0.2456 [1.5444, 1.1138, 0.8178, 1.1969, 1.3727]\nOOF: {'n': 201, 'rmse': 1.5057778868626408, 'mae': 1.1886227024135305, 'pcc': 0.5181129027490378, 'scc': 0.5346464567884217}\nsaved: /data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp\n"
+      },
+      "pra310_5fold_200ep_amp": {
+        "bytes": 16031,
+        "mtime": 1789812888.4638863,
+        "tail": "sed for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=9.0261 PCC=-0.0435 | val RMSE=8.0168 MAE=7.8810 PCC=-0.0078 SCC=0.2936 *BEST*\nep 002 train RMSE=7.1046 PCC=0.0931 | val RMSE=5.4375 MAE=5.2392 PCC=0.1295 SCC=0.3711 *BEST*\nep 004 train RMSE=2.0001 PCC=0.1723 | val RMSE=1.4767 MAE=1.1552 PCC=0.2667 SCC=0.2793 *BEST*\nep 005 train RMSE=1.8262 PCC=0.2855 | val RMSE=1.4683 MAE=1.1519 PCC=0.2827 SCC=0.2759 *BEST*\nep 006 train RMSE=1.7681 PCC=0.3275 | val RMSE=1.4769 MAE=1.1834 PCC=0.2844 SCC=0.2903 *BEST*\nep 007 train RMSE=1.7591 PCC=0.3550 | val RMSE=1.5044 MAE=1.1925 PCC=0.3202 SCC=0.2445 *BEST*\nep 010 train RMSE=1.5924 PCC=0.4762 | val RMSE=1.5607 MAE=1.2653 PCC=0.3407 SCC=0.3151 *BEST*\nep 013 train RMSE=1.4179 PCC=0.6180 | val RMSE=1.4402 MAE=1.1425 PCC=0.3639 SCC=0.3193 *BEST*\nep 015 train RMSE=1.3378 PCC=0.6774 | val RMSE=1.4628 MAE=1.1905 PCC=0.3893 SCC=0.3352 *BEST*\nep 017 train RMSE=1.2400 PCC=0.7357 | val RMSE=1.3762 MAE=1.1109 PCC=0.4346 SCC=0.4069 *BEST*\nep 020 train RMSE=1.0691 PCC=0.8090 | val RMSE=1.4390 MAE=1.1633 PCC=0.3929 SCC=0.3277\nep 026 train RMSE=0.9615 PCC=0.8513 | val RMSE=1.5034 MAE=1.2154 PCC=0.4438 SCC=0.4093 *BEST*\nep 030 train RMSE=0.9552 PCC=0.8588 | val RMSE=1.4368 MAE=1.1456 PCC=0.3704 SCC=0.3230\nep 031 train RMSE=0.8963 PCC=0.8678 | val RMSE=1.4507 MAE=1.1619 PCC=0.4614 SCC=0.4124 *BEST*\nep 040 train RMSE=1.0224 PCC=0.8374 | val RMSE=1.4106 MAE=1.1311 PCC=0.3901 SCC=0.3521\nep 050 train RMSE=0.7848 PCC=0.9082 | val RMSE=1.4820 MAE=1.1718 PCC=0.4156 SCC=0.3831\nep 060 train RMSE=0.8356 PCC=0.8894 | val RMSE=1.4018 MAE=1.1303 PCC=0.4306 SCC=0.4096\nep 070 train RMSE=0.7605 PCC=0.9140 | val RMSE=1.4124 MAE=1.1250 PCC=0.4368 SCC=0.3961\nep 080 train RMSE=0.7507 PCC=0.9216 | val RMSE=1.3821 MAE=1.1087 PCC=0.4324 SCC=0.4070\nep 090 train RMSE=0.7433 PCC=0.9185 | val RMSE=1.3899 MAE=1.1141 PCC=0.4376 SCC=0.3959\nep 100 train RMSE=0.7221 PCC=0.9193 | val RMSE=1.3960 MAE=1.1125 PCC=0.4373 SCC=0.4116\nep 110 train RMSE=0.6829 PCC=0.9305 | val RMSE=1.3767 MAE=1.1012 PCC=0.4357 SCC=0.4076\nep 120 train RMSE=0.6513 PCC=0.9354 | val RMSE=1.3794 MAE=1.1057 PCC=0.4366 SCC=0.4087\nep 130 train RMSE=0.7091 PCC=0.9257 | val RMSE=1.4055 MAE=1.1132 PCC=0.4325 SCC=0.3977\nep 140 train RMSE=0.6952 PCC=0.9278 | val RMSE=1.3838 MAE=1.1097 PCC=0.4353 SCC=0.3995\nep 150 train RMSE=0.6264 PCC=0.9394 | val RMSE=1.3857 MAE=1.1115 PCC=0.4338 SCC=0.3971\nep 160 train RMSE=0.7024 PCC=0.9249 | val RMSE=1.4025 MAE=1.1147 PCC=0.4317 SCC=0.3960\nep 170 train RMSE=0.6801 PCC=0.9312 | val RMSE=1.3947 MAE=1.1155 PCC=0.4305 SCC=0.3967\nep 180 train RMSE=0.7483 PCC=0.9218 | val RMSE=1.3937 MAE=1.1154 PCC=0.4312 SCC=0.4001\nep 190 train RMSE=0.6956 PCC=0.9272 | val RMSE=1.3869 MAE=1.1131 PCC=0.4304 SCC=0.4021\nep 200 train RMSE=0.6834 PCC=0.9317 | val RMSE=1.3849 MAE=1.1105 PCC=0.4304 SCC=0.4026\nEVAL(best epoch 31) PCC=0.4614 SCC=0.4124 RMSE=1.4507 MAE=1.1619\n\nFOLD 2: train=254 val=56 test=56 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=8.9655 PCC=-0.0052 | val RMSE=7.9495 MAE=7.8215 PCC=0.0530 SCC=0.2183 *BEST*\nep 002 train RMSE=6.9609 PCC=-0.0055 | val RMSE=5.1201 MAE=4.9271 PCC=0.2266 SCC=0.3571 *BEST*\nep 003 train RMSE=3.3052 PCC=0.0261 | val RMSE=1.3539 MAE=1.0515 PCC=0.3191 SCC=0.4460 *BEST*\nep 004 train RMSE=1.9402 PCC=0.1830 | val RMSE=1.3046 MAE=1.0101 PCC=0.4148 SCC=0.4973 *BEST*\nep 005 train RMSE=1.9554 PCC=0.2191 | val RMSE=1.2644 MAE=0.9715 PCC=0.4614 SCC=0.5367 *BEST*\nep 006 train RMSE=1.7980 PCC=0.3200 | val RMSE=1.2555 MAE=0.9612 PCC=0.4715 SCC=0.5597 *BEST*\nep 007 train RMSE=1.6281 PCC=0.4400 | val RMSE=1.2352 MAE=0.9554 PCC=0.5054 SCC=0.5846 *BEST*\nep 010 train RMSE=1.4473 PCC=0.5878 | val RMSE=1.4910 MAE=1.2164 PCC=0.5017 SCC=0.5457\nep 011 train RMSE=1.4940 PCC=0.5787 | val RMSE=2.0173 MAE=1.7450 PCC=0.5180 SCC=0.5225 *BEST*\nep 012 train RMSE=1.3791 PCC=0.6308 | val RMSE=1.3842 MAE=1.0867 PCC=0.5486 SCC=0.5838 *BEST*\nep 013 train RMSE=1.2925 PCC=0.6949 | val RMSE=1.2265 MAE=0.9633 PCC=0.6033 SCC=0.6425 *BEST*\nep 019 train RMSE=1.0325 PCC=0.8154 | val RMSE=1.2673 MAE=0.9820 PCC=0.6096 SCC=0.6482 *BEST*\nep 020 train RMSE=1.0153 PCC=0.8253 | val RMSE=1.2670 MAE=1.0202 PCC=0.5640 SCC=0.6273\nep 027 train RMSE=0.8889 PCC=0.8785 | val RMSE=1.1364 MAE=0.9081 PCC=0.6120 SCC=0.6445 *BEST*\nep 030 train RMSE=0.8952 PCC=0.8735 | val RMSE=1.4403 MAE=1.1333 PCC=0.5551 SCC=0.5871\nep 040 train RMSE=1.0635 PCC=0.8447 | val RMSE=1.3894 MAE=1.0866 PCC=0.5650 SCC=0.5896\nep 050 train RMSE=0.8084 PCC=0.8950 | val RMSE=1.2011 MAE=0.9540 PCC=0.5438 SCC=0.5664\nep 060 train RMSE=0.7186 PCC=0.9202 | val RMSE=1.2230 MAE=0.9661 PCC=0.5249 SCC=0.5466\nep 070 train RMSE=0.7220 PCC=0.9186 | val RMSE=1.3441 MAE=1.0533 PCC=0.5011 SCC=0.4934\nep 080 train RMSE=0.6553 PCC=0.9372 | val RMSE=1.2425 MAE=0.9830 PCC=0.4976 SCC=0.5291\nep 090 train RMSE=0.7113 PCC=0.9250 | val RMSE=1.2851 MAE=1.0081 PCC=0.4904 SCC=0.5176\nep 100 train RMSE=0.6905 PCC=0.9257 | val RMSE=1.3248 MAE=1.0337 PCC=0.5034 SCC=0.5373\nep 110 train RMSE=0.6901 PCC=0.9310 | val RMSE=1.2452 MAE=0.9747 PCC=0.5135 SCC=0.5392\nep 120 train RMSE=0.6813 PCC=0.9316 | val RMSE=1.2543 MAE=0.9763 PCC=0.5144 SCC=0.5358\nep 130 train RMSE=0.6288 PCC=0.9386 | val RMSE=1.2731 MAE=0.9863 PCC=0.5129 SCC=0.5386\nep 140 train RMSE=0.6449 PCC=0.9410 | val RMSE=1.2590 MAE=0.9785 PCC=0.5118 SCC=0.5342\nep 150 train RMSE=0.6897 PCC=0.9319 | val RMSE=1.2465 MAE=0.9747 PCC=0.5101 SCC=0.5328\nep 160 train RMSE=0.6797 PCC=0.9283 | val RMSE=1.2582 MAE=0.9762 PCC=0.5120 SCC=0.5310\nep 170 train RMSE=0.6938 PCC=0.9304 | val RMSE=1.2627 MAE=0.9783 PCC=0.5144 SCC=0.5315\nep 180 train RMSE=0.6681 PCC=0.9350 | val RMSE=1.2531 MAE=0.9723 PCC=0.5183 SCC=0.5397\nep 190 train RMSE=0.6814 PCC=0.9302 | val RMSE=1.2422 MAE=0.9692 PCC=0.5161 SCC=0.5404\nep 200 train RMSE=0.6859 PCC=0.9257 | val RMSE=1.2670 MAE=0.9813 PCC=0.5127 SCC=0.5408\nEVAL(best epoch 27) PCC=0.6120 SCC=0.6445 RMSE=1.1364 MAE=0.9081\n\nFOLD 3: train=238 val=72 test=72 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=8.9495 PCC=0.0290 | val RMSE=8.3347 MAE=8.1451 PCC=-0.0699 SCC=-0.0619 *BEST*\nep 002 train RMSE=7.0992 PCC=0.0051 | val RMSE=5.8554 MAE=5.5862 PCC=0.0907 SCC=0.1916 *BEST*\nep 003 train RMSE=3.8012 PCC=-0.0357 | val RMSE=1.8798 MAE=1.6168 PCC=0.1269 SCC=0.1781 *BEST*\nep 004 train RMSE=1.8428 PCC=0.2165 | val RMSE=1.8826 MAE=1.6343 PCC=0.2929 SCC=0.3416 *BEST*\nep 005 train RMSE=1.8442 PCC=0.1818 | val RMSE=2.0402 MAE=1.7610 PCC=0.3895 SCC=0.3739 *BEST*\nep 007 train RMSE=1.6185 PCC=0.3950 | val RMSE=1.8866 MAE=1.6373 PCC=0.4105 SCC=0.3939 *BEST*\nep 008 train RMSE=1.6585 PCC=0.3651 | val RMSE=1.7326 MAE=1.4958 PCC=0.4297 SCC=0.4248 *BEST*\nep 010 train RMSE=1.5911 PCC=0.4321 | val RMSE=1.6102 MAE=1.3191 PCC=0.4267 SCC=0.4220\nep 020 train RMSE=1.1098 PCC=0.7724 | val RMSE=1.8818 MAE=1.5988 PCC=0.3532 SCC=0.3472\nep 030 train RMSE=0.8276 PCC=0.8836 | val RMSE=1.7212 MAE=1.4354 PCC=0.3828 SCC=0.3793\nep 040 train RMSE=0.8667 PCC=0.8723 | val RMSE=1.7193 MAE=1.4434 PCC=0.3643 SCC=0.3447\nep 050 train RMSE=0.7753 PCC=0.9020 | val RMSE=1.6639 MAE=1.4019 PCC=0.3727 SCC=0.3652\nep 060 train RMSE=0.7320 PCC=0.9133 | val RMSE=1.6544 MAE=1.3991 PCC=0.3812 SCC=0.3810\nep 070 train RMSE=0.7457 PCC=0.9043 | val RMSE=1.6682 MAE=1.4012 PCC=0.3766 SCC=0.3731\nep 080 train RMSE=0.7046 PCC=0.9243 | val RMSE=1.6991 MAE=1.4314 PCC=0.3648 SCC=0.3581\nep 090 train RMSE=0.6998 PCC=0.9191 | val RMSE=1.6864 MAE=1.4215 PCC=0.3622 SCC=0.3546\nep 100 train RMSE=0.7182 PCC=0.9135 | val RMSE=1.6854 MAE=1.4178 PCC=0.3718 SCC=0.3689\nep 110 train RMSE=0.7162 PCC=0.9108 | val RMSE=1.6825 MAE=1.4180 PCC=0.3666 SCC=0.3637\nep 120 train RMSE=0.7471 PCC=0.9074 | val RMSE=1.6778 MAE=1.4130 PCC=0.3701 SCC=0.3690\nep 130 train RMSE=0.7320 PCC=0.9153 | val RMSE=1.6776 MAE=1.4127 PCC=0.3695 SCC=0.3638\nep 140 train RMSE=0.6492 PCC=0.9260 | val RMSE=1.6844 MAE=1.4178 PCC=0.3699 SCC=0.3625\nep 150 train RMSE=0.6921 PCC=0.9186 | val RMSE=1.6909 MAE=1.4241 PCC=0.3667 SCC=0.3566\nep 160 train RMSE=0.7786 PCC=0.9015 | val RMSE=1.6712 MAE=1.4090 PCC=0.3684 SCC=0.3633\nep 170 train RMSE=0.7790 PCC=0.9007 | val RMSE=1.6828 MAE=1.4163 PCC=0.3686 SCC=0.3658\nep 180 train RMSE=0.7714 PCC=0.9028 | val RMSE=1.6894 MAE=1.4238 PCC=0.3622 SCC=0.3537\nep 190 train RMSE=0.6860 PCC=0.9201 | val RMSE=1.6944 MAE=1.4267 PCC=0.3648 SCC=0.3570\nep 200 train RMSE=0.7340 PCC=0.9172 | val RMSE=1.6980 MAE=1.4303 PCC=0.3612 SCC=0.3504\nEVAL(best epoch 8) PCC=0.4297 SCC=0.4248 RMSE=1.7326 MAE=1.4958\n\nFOLD 4: train=249 val=61 test=61 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\nep 001 train RMSE=8.9950 PCC=-0.1205 | val RMSE=8.0232 MAE=7.8176 PCC=-0.0592 SCC=-0.0072 *BEST*\nep 002 train RMSE=6.9799 PCC=0.0483 | val RMSE=5.3230 MAE=5.0124 PCC=0.1027 SCC=0.1446 *BEST*\nep 003 train RMSE=3.2778 PCC=0.1055 | val RMSE=1.7277 MAE=1.4345 PCC=0.3285 SCC=0.3113 *BEST*\nep 004 train RMSE=1.8804 PCC=0.1777 | val RMSE=1.5999 MAE=1.3093 PCC=0.5271 SCC=0.5153 *BEST*\nep 007 train RMSE=1.6155 PCC=0.3857 | val RMSE=1.8489 MAE=1.4480 PCC=0.6089 SCC=0.6144 *BEST*\nep 010 train RMSE=1.5686 PCC=0.4575 | val RMSE=1.4448 MAE=1.1504 PCC=0.6038 SCC=0.6320\nep 015 train RMSE=1.2168 PCC=0.7106 | val RMSE=1.6033 MAE=1.2562 PCC=0.6096 SCC=0.5859 *BEST*\nep 020 train RMSE=1.2268 PCC=0.7161 | val RMSE=1.5746 MAE=1.2664 PCC=0.5762 SCC=0.5879\nep 021 train RMSE=1.0499 PCC=0.7948 | val RMSE=1.5587 MAE=1.2152 PCC=0.6141 SCC=0.6328 *BEST*\nep 029 train RMSE=1.0086 PCC=0.8218 | val RMSE=1.4214 MAE=1.0857 PCC=0.6294 SCC=0.6216 *BEST*\nep 030 train RMSE=0.8568 PCC=0.8638 | val RMSE=1.5806 MAE=1.2047 PCC=0.5898 SCC=0.5649\nep 040 train RMSE=0.8686 PCC=0.8745 | val RMSE=1.4953 MAE=1.2146 PCC=0.5987 SCC=0.6000\nep 050 train RMSE=0.8750 PCC=0.8703 | val RMSE=1.4776 MAE=1.1862 PCC=0.5864 SCC=0.5859\nep 060 train RMSE=0.7739 PCC=0.8999 | val RMSE=1.5020 MAE=1.1840 PCC=0.5991 SCC=0.5865\nep 070 train RMSE=0.7695 PCC=0.8988 | val RMSE=1.4521 MAE=1.1272 PCC=0.5944 SCC=0.5817\nep 080 train RMSE=0.6815 PCC=0.9260 | val RMSE=1.4678 MAE=1.1787 PCC=0.6054 SCC=0.6027\nep 090 train RMSE=0.7114 PCC=0.9142 | val RMSE=1.4521 MAE=1.1438 PCC=0.5944 SCC=0.5917\nep 100 train RMSE=0.6909 PCC=0.9224 | val RMSE=1.4538 MAE=1.1275 PCC=0.5910 SCC=0.5836\nep 110 train RMSE=0.6581 PCC=0.9280 | val RMSE=1.4887 MAE=1.1857 PCC=0.5777 SCC=0.5700\nep 120 train RMSE=0.6891 PCC=0.9233 | val RMSE=1.4650 MAE=1.1553 PCC=0.5884 SCC=0.5793\nep 130 train RMSE=0.6325 PCC=0.9366 | val RMSE=1.4564 MAE=1.1389 PCC=0.5902 SCC=0.5871\nep 140 train RMSE=0.6656 PCC=0.9291 | val RMSE=1.4617 MAE=1.1525 PCC=0.5912 SCC=0.5829\nep 150 train RMSE=0.7276 PCC=0.9187 | val RMSE=1.4666 MAE=1.1604 PCC=0.5905 SCC=0.5846\nep 160 train RMSE=0.7103 PCC=0.9197 | val RMSE=1.4606 MAE=1.1471 PCC=0.5894 SCC=0.5854\nep 170 train RMSE=0.6933 PCC=0.9272 | val RMSE=1.4568 MAE=1.1402 PCC=0.5915 SCC=0.5871\nep 180 train RMSE=0.6942 PCC=0.9213 | val RMSE=1.4576 MAE=1.1420 PCC=0.5913 SCC=0.5863\nep 190 train RMSE=0.6897 PCC=0.9197 | val RMSE=1.4638 MAE=1.1527 PCC=0.5904 SCC=0.5797\nep 200 train RMSE=0.7092 PCC=0.9178 | val RMSE=1.4541 MAE=1.1321 PCC=0.5919 SCC=0.5814\nEVAL(best epoch 29) PCC=0.6294 SCC=0.6216 RMSE=1.4214 MAE=1.0857\n\n5-FOLD SUMMARY\nPCC : 0.4996 ± 0.1038 [0.3655, 0.4614, 0.612, 0.4297, 0.6294]\nSCC : 0.4841 ± 0.1273 [0.3174, 0.4124, 0.6445, 0.4248, 0.6216]\nRMSE: 1.5236 ± 0.2585 [1.8768, 1.4507, 1.1364, 1.7326, 1.4214]\nMAE : 1.2239 ± 0.2264 [1.4682, 1.1619, 0.9081, 1.4958, 1.0857]\nOOF: {'n': 310, 'rmse': 1.5480406237885906, 'mae': 1.2319708854921403, 'pcc': 0.4372950433485446, 'scc': 0.4417718802548342}\nsaved: /data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra310_5fold_200ep_amp\n"
+      },
+      "audit": {
+        "bytes": 145,
+        "mtime": 1789812894.2550142,
+        "tail": "{\n  \"audit\": \"passed\",\n  \"pretrain_stage_epochs\": 300,\n  \"downstream_fold_epochs\": 2000,\n  \"original_files_checked\": 345,\n  \"result_files\": 55\n}\n"
+      }
+    },
+    "pretrain": {
+      "protein": {
+        "count": 100,
+        "first": {
+          "stage": "protein",
+          "epoch": 1,
+          "angle_loss": 0.33841695756681506,
+          "type_loss": 2.9531853583551224,
+          "angle_targets": 255.96129032258065,
+          "type_targets": 52.44516129032258,
+          "loss": 3.291663920494818,
+          "reconstruction_loss": 3.2916023115957938,
+          "vq_loss": 0.0006161348561891505,
+          "quantization_mse": 0.0004929078863032402,
+          "active_codes": 256,
+          "usage_fraction": 1.0,
+          "perplexity": 211.56076049804688,
+          "tokens": 53311,
+          "dead_codes_reset": 0,
+          "structures_seen": 310,
+          "batches": 155,
+          "statistics_timing": "assignments_during_epoch_before_any_reset"
+        },
+        "recent": [
+          {
+            "stage": "protein",
+            "epoch": 96,
+            "angle_loss": 0.32125197975866254,
+            "type_loss": 2.8965298114284392,
+            "angle_targets": 253.6,
+            "type_targets": 51.645161290322584,
+            "loss": 3.2179062212667158,
+            "reconstruction_loss": 3.217781788303006,
+            "vq_loss": 0.0012443300036172713,
+            "quantization_mse": 0.000995463998086991,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 163.90469360351562,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 97,
+            "angle_loss": 0.3211051771717687,
+            "type_loss": 2.88290008729504,
+            "angle_targets": 251.92903225806452,
+            "type_targets": 51.561290322580646,
+            "loss": 3.2041306511048346,
+            "reconstruction_loss": 3.2040052752340995,
+            "vq_loss": 0.001253877403665214,
+            "quantization_mse": 0.0010031019232325977,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 164.3990020751953,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 98,
+            "angle_loss": 0.3209778503064186,
+            "type_loss": 2.885488957743491,
+            "angle_targets": 260.94193548387096,
+            "type_targets": 53.18709677419355,
+            "loss": 3.2065954223755866,
+            "reconstruction_loss": 3.2064668070885443,
+            "vq_loss": 0.0012862006217361458,
+            "quantization_mse": 0.0010289604914554907,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 161.29466247558594,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 99,
+            "angle_loss": 0.31972183085257005,
+            "type_loss": 2.8844485805880637,
+            "angle_targets": 252.7741935483871,
+            "type_targets": 51.60645161290323,
+            "loss": 3.2042948968948854,
+            "reconstruction_loss": 3.2041704054801694,
+            "vq_loss": 0.0012449677154842405,
+            "quantization_mse": 0.000995974171335899,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 159.7901153564453,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "protein",
+            "epoch": 100,
+            "angle_loss": 0.3215755158855069,
+            "type_loss": 2.8956075760626026,
+            "angle_targets": 254.43225806451613,
+            "type_targets": 51.75483870967742,
+            "loss": 3.21730775525493,
+            "reconstruction_loss": 3.2171830977163007,
+            "vq_loss": 0.0012465113214397382,
+            "quantization_mse": 0.0009972090558749774,
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 158.77630615234375,
+            "tokens": 53311,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          }
+        ],
+        "all_finite": true,
+        "all_structures_310": true
+      },
+      "rna": {
+        "count": 100,
+        "first": {
+          "stage": "rna",
+          "epoch": 1,
+          "angle_loss": 0.25273230289739945,
+          "type_loss": 1.4857376844652237,
+          "angle_targets": 48.670967741935485,
+          "type_targets": 7.064516129032258,
+          "loss": 1.7385160000093522,
+          "reconstruction_loss": 1.738469982916309,
+          "vq_loss": 0.0004601182728712898,
+          "quantization_mse": 0.0003680946161752687,
+          "active_codes": 256,
+          "usage_fraction": 1.0,
+          "perplexity": 169.45742797851562,
+          "tokens": 6982,
+          "dead_codes_reset": 0,
+          "structures_seen": 310,
+          "batches": 155,
+          "statistics_timing": "assignments_during_epoch_before_any_reset"
+        },
+        "recent": [
+          {
+            "stage": "rna",
+            "epoch": 96,
+            "angle_loss": 0.21336173194070016,
+            "type_loss": 1.3867061814954205,
+            "angle_targets": 50.24516129032258,
+            "type_targets": 7.354838709677419,
+            "loss": 1.6001333913495464,
+            "reconstruction_loss": 1.600067913147711,
+            "vq_loss": 0.0006547619892855085,
+            "quantization_mse": 0.0005238095904895736,
+            "active_codes": 250,
+            "usage_fraction": 0.9765625,
+            "perplexity": 92.99183654785156,
+            "tokens": 6982,
+            "dead_codes_reset": 1,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 97,
+            "angle_loss": 0.225363576796747,
+            "type_loss": 1.3879406782888597,
+            "angle_targets": 48.16129032258065,
+            "type_targets": 7.019354838709678,
+            "loss": 1.613349369264418,
+            "reconstruction_loss": 1.6133042566237912,
+            "vq_loss": 0.0004511015070038998,
+            "quantization_mse": 0.0003608812058847698,
+            "active_codes": 251,
+            "usage_fraction": 0.98046875,
+            "perplexity": 92.36095428466797,
+            "tokens": 6982,
+            "dead_codes_reset": 1,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 98,
+            "angle_loss": 0.2168211388251474,
+            "type_loss": 1.3864241561582011,
+            "angle_targets": 48.41290322580645,
+            "type_targets": 7.064516129032258,
+            "loss": 1.6032940003179734,
+            "reconstruction_loss": 1.603245295247724,
+            "vq_loss": 0.00048702542609985796,
+            "quantization_mse": 0.0003896203425322329,
+            "active_codes": 248,
+            "usage_fraction": 0.96875,
+            "perplexity": 92.99751281738281,
+            "tokens": 6982,
+            "dead_codes_reset": 1,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 99,
+            "angle_loss": 0.22719317475153553,
+            "type_loss": 1.3850924184245448,
+            "angle_targets": 50.251612903225805,
+            "type_targets": 7.348387096774194,
+            "loss": 1.612338972860767,
+            "reconstruction_loss": 1.6122855963245515,
+            "vq_loss": 0.0005337575150112952,
+            "quantization_mse": 0.0004270060116522795,
+            "active_codes": 251,
+            "usage_fraction": 0.98046875,
+            "perplexity": 89.67850494384766,
+            "tokens": 6982,
+            "dead_codes_reset": 2,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "rna",
+            "epoch": 100,
+            "angle_loss": 0.21495711875538673,
+            "type_loss": 1.382559133345081,
+            "angle_targets": 47.78064516129032,
+            "type_targets": 6.941935483870968,
+            "loss": 1.597562479203747,
+            "reconstruction_loss": 1.5975162467648907,
+            "vq_loss": 0.00046231861492889304,
+            "quantization_mse": 0.0003698548913234845,
+            "active_codes": 252,
+            "usage_fraction": 0.984375,
+            "perplexity": 101.3524169921875,
+            "tokens": 6982,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          }
+        ],
+        "all_finite": true,
+        "all_structures_310": true
+      },
+      "complex": {
+        "count": 100,
+        "first": {
+          "stage": "complex",
+          "epoch": 1,
+          "distance_loss": 1.826051918537386,
+          "distance_targets": 1864.909677419355,
+          "distance_accuracy": 0.6792507142549561,
+          "loss": 1.8260909795761109,
+          "reconstruction_loss": 1.826051918537386,
+          "vq_loss": 0.0003905742396337671,
+          "quantization_mse": 0.00031245939143475203,
+          "active_codes": 256,
+          "usage_fraction": 1.0,
+          "perplexity": 103.39661407470703,
+          "tokens": 60293,
+          "dead_codes_reset": 0,
+          "structures_seen": 310,
+          "batches": 155,
+          "statistics_timing": "assignments_during_epoch_before_any_reset"
+        },
+        "recent": [
+          {
+            "stage": "complex",
+            "epoch": 96,
+            "distance_loss": 1.6360118189165669,
+            "distance_targets": 1876.1354838709678,
+            "distance_accuracy": 0.6721942874693101,
+            "loss": 1.6360839178485256,
+            "reconstruction_loss": 1.6360118189165669,
+            "vq_loss": 0.0007209297569070552,
+            "quantization_mse": 0.000576743803967181,
+            "active_codes": 105,
+            "usage_fraction": 0.41015625,
+            "perplexity": 21.54227638244629,
+            "tokens": 60293,
+            "dead_codes_reset": 39,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 97,
+            "distance_loss": 1.644934255846085,
+            "distance_targets": 1843.8903225806453,
+            "distance_accuracy": 0.6702506734478858,
+            "loss": 1.645018369536246,
+            "reconstruction_loss": 1.644934255846085,
+            "vq_loss": 0.0008411340201423773,
+            "quantization_mse": 0.0006729072155130486,
+            "active_codes": 102,
+            "usage_fraction": 0.3984375,
+            "perplexity": 19.654386520385742,
+            "tokens": 60293,
+            "dead_codes_reset": 51,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 98,
+            "distance_loss": 1.603129615322236,
+            "distance_targets": 1850.225806451613,
+            "distance_accuracy": 0.6802472517375023,
+            "loss": 1.6032093290359744,
+            "reconstruction_loss": 1.603129615322236,
+            "vq_loss": 0.0007970976515582973,
+            "quantization_mse": 0.0006376781205143479,
+            "active_codes": 116,
+            "usage_fraction": 0.453125,
+            "perplexity": 17.045692443847656,
+            "tokens": 60293,
+            "dead_codes_reset": 39,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 99,
+            "distance_loss": 1.6144792945154252,
+            "distance_targets": 1841.6129032258063,
+            "distance_accuracy": 0.6772241213629323,
+            "loss": 1.6145588178788461,
+            "reconstruction_loss": 1.6144792945154252,
+            "vq_loss": 0.0007952367907555233,
+            "quantization_mse": 0.0006361894325480886,
+            "active_codes": 99,
+            "usage_fraction": 0.38671875,
+            "perplexity": 20.558616638183594,
+            "tokens": 60293,
+            "dead_codes_reset": 52,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          },
+          {
+            "stage": "complex",
+            "epoch": 100,
+            "distance_loss": 1.6011754747359983,
+            "distance_targets": 1841.032258064516,
+            "distance_accuracy": 0.6798601439883633,
+            "loss": 1.6012511349493457,
+            "reconstruction_loss": 1.6011754747359983,
+            "vq_loss": 0.0007566139454983416,
+            "quantization_mse": 0.0006052911536948334,
+            "active_codes": 106,
+            "usage_fraction": 0.4140625,
+            "perplexity": 17.89746856689453,
+            "tokens": 60293,
+            "dead_codes_reset": 0,
+            "structures_seen": 310,
+            "batches": 155,
+            "statistics_timing": "assignments_during_epoch_before_any_reset"
+          }
+        ],
+        "all_finite": true,
+        "all_structures_310": true
+      }
+    },
+    "downstream": {
+      "pra201_5fold_200ep_amp": {
+        "folds": {
+          "0": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 172,
+                  "rmse": 0.6662643096291305,
+                  "mae": 0.5091053691021231,
+                  "pcc": 0.9202711231016244,
+                  "scc": 0.9174454351125184,
+                  "loss": 0.43505751206116244
+                },
+                "val": {
+                  "n": 29,
+                  "rmse": 1.9116803555026973,
+                  "mae": 1.470572257864064,
+                  "pcc": 0.28564371926987997,
+                  "scc": 0.19507389162561573,
+                  "loss": 3.636754333972931
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 172,
+                  "rmse": 0.7115094032350665,
+                  "mae": 0.561779451924701,
+                  "pcc": 0.9067414361816977,
+                  "scc": 0.9047620732222634,
+                  "loss": 0.4950524734502489
+                },
+                "val": {
+                  "n": 29,
+                  "rmse": 1.9070229035370632,
+                  "mae": 1.4686864820019951,
+                  "pcc": 0.28559028662057157,
+                  "scc": 0.19507389162561573,
+                  "loss": 3.622292399406433
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 172,
+                  "rmse": 0.7556695541523578,
+                  "mae": 0.5919518942056701,
+                  "pcc": 0.8851210685135193,
+                  "scc": 0.8729064492603776,
+                  "loss": 0.5609169541434809
+                },
+                "val": {
+                  "n": 29,
+                  "rmse": 1.903020732208458,
+                  "mae": 1.4672048009675125,
+                  "pcc": 0.28599220007591997,
+                  "scc": 0.19507389162561573,
+                  "loss": 3.608308434486389
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 172,
+                  "rmse": 0.6915149126018543,
+                  "mae": 0.5508486309716868,
+                  "pcc": 0.9136424910944501,
+                  "scc": 0.9007623010893351,
+                  "loss": 0.492794586176222
+                },
+                "val": {
+                  "n": 29,
+                  "rmse": 1.902281787859035,
+                  "mae": 1.466261913036478,
+                  "pcc": 0.28621930385663263,
+                  "scc": 0.19507389162561573,
+                  "loss": 3.6056209802627563
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 172,
+                  "rmse": 0.6737852829863223,
+                  "mae": 0.5289009809494019,
+                  "pcc": 0.9160625519543976,
+                  "scc": 0.9084428276245139,
+                  "loss": 0.4460337290709669
+                },
+                "val": {
+                  "n": 29,
+                  "rmse": 1.898452109125359,
+                  "mae": 1.4638049849148453,
+                  "pcc": 0.285830964927195,
+                  "scc": 0.19507389162561573,
+                  "loss": 3.5917690992355347
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 29,
+              "rmse": 1.8453027891124976,
+              "mae": 1.544409472366859,
+              "pcc": 0.3902505500931238,
+              "scc": 0.31921182266009845,
+              "loss": 3.3459028005599976
+            }
+          },
+          "1": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 153,
+                  "rmse": 0.6523192053984939,
+                  "mae": 0.5344320029215096,
+                  "pcc": 0.9298985939896217,
+                  "scc": 0.9348857703145989,
+                  "loss": 0.47349745184183123
+                },
+                "val": {
+                  "n": 48,
+                  "rmse": 1.3864474316363875,
+                  "mae": 1.0598080058892567,
+                  "pcc": 0.5401749830471275,
+                  "scc": 0.5428292259255237,
+                  "loss": 1.9222364723682404
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 153,
+                  "rmse": 0.6640825430955135,
+                  "mae": 0.5184724065992568,
+                  "pcc": 0.9216080354285595,
+                  "scc": 0.905489761157907,
+                  "loss": 0.4960263852030039
+                },
+                "val": {
+                  "n": 48,
+                  "rmse": 1.395712495807376,
+                  "mae": 1.0668067038059235,
+                  "pcc": 0.5410841763377604,
+                  "scc": 0.5423259603028786,
+                  "loss": 1.9480133752028148
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 153,
+                  "rmse": 0.7192790633560165,
+                  "mae": 0.5616572417464911,
+                  "pcc": 0.9096864006057966,
+                  "scc": 0.9028640931631332,
+                  "loss": 0.498051431030035
+                },
+                "val": {
+                  "n": 48,
+                  "rmse": 1.3929087023960027,
+                  "mae": 1.0662370423475902,
+                  "pcc": 0.5420811720569485,
+                  "scc": 0.5437520356095972,
+                  "loss": 1.9401946167151134
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 153,
+                  "rmse": 0.6861072908415348,
+                  "mae": 0.5196282474044102,
+                  "pcc": 0.9226543584719726,
+                  "scc": 0.9225033737347019,
+                  "loss": 0.5319706156849862
+                },
+                "val": {
+                  "n": 48,
+                  "rmse": 1.3976888194586308,
+                  "mae": 1.0705501933892567,
+                  "pcc": 0.5429318572928171,
+                  "scc": 0.5404407773314516,
+                  "loss": 1.9535340170065563
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 153,
+                  "rmse": 0.693945113860009,
+                  "mae": 0.5390384306315503,
+                  "pcc": 0.9186157105502394,
+                  "scc": 0.9028265606089242,
+                  "loss": 0.47847288101911545
+                },
+                "val": {
+                  "n": 48,
+                  "rmse": 1.408485657676802,
+                  "mae": 1.0792578756809235,
+                  "pcc": 0.5444636005771305,
+                  "scc": 0.540904403381018,
+                  "loss": 1.9838318626085918
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 48,
+              "rmse": 1.4262562537856667,
+              "mae": 1.113822986682256,
+              "pcc": 0.5884709812709321,
+              "scc": 0.5235988602824108,
+              "loss": 2.0342069069544473
+            }
+          },
+          "2": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 162,
+                  "rmse": 0.7085492308154171,
+                  "mae": 0.558328331252675,
+                  "pcc": 0.9210993634384378,
+                  "scc": 0.921313823806001,
+                  "loss": 0.494706368517308
+                },
+                "val": {
+                  "n": 39,
+                  "rmse": 0.9434699264078096,
+                  "mae": 0.7109198814783341,
+                  "pcc": 0.5794092253012523,
+                  "scc": 0.6383237169754024,
+                  "loss": 0.8807479977607727
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 162,
+                  "rmse": 0.6551965878170253,
+                  "mae": 0.5422279717009745,
+                  "pcc": 0.9362126295490889,
+                  "scc": 0.9420468931526902,
+                  "loss": 0.42289933420362924
+                },
+                "val": {
+                  "n": 39,
+                  "rmse": 0.9430972384925401,
+                  "mae": 0.7105192404526931,
+                  "pcc": 0.5791141953251339,
+                  "scc": 0.6381901926286428,
+                  "loss": 0.8802215933799744
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 162,
+                  "rmse": 0.6252690742271294,
+                  "mae": 0.48632078111907584,
+                  "pcc": 0.9443873661286446,
+                  "scc": 0.9452440497706099,
+                  "loss": 0.37856860884598326
+                },
+                "val": {
+                  "n": 39,
+                  "rmse": 0.9435910555518505,
+                  "mae": 0.7115208430167956,
+                  "pcc": 0.5796857552348614,
+                  "scc": 0.6377303130472095,
+                  "loss": 0.8809475064277649
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 162,
+                  "rmse": 0.6073733977954268,
+                  "mae": 0.46819733101644634,
+                  "pcc": 0.9427392494948781,
+                  "scc": 0.9416112066535014,
+                  "loss": 0.36732106655836105
+                },
+                "val": {
+                  "n": 39,
+                  "rmse": 0.9417109004230654,
+                  "mae": 0.7105192404526931,
+                  "pcc": 0.579591126482766,
+                  "scc": 0.6377992618383912,
+                  "loss": 0.8779401898384094
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 162,
+                  "rmse": 0.5881424111314127,
+                  "mae": 0.47396333423661596,
+                  "pcc": 0.9474940661570026,
+                  "scc": 0.9463545647349079,
+                  "loss": 0.3745913278488886
+                },
+                "val": {
+                  "n": 39,
+                  "rmse": 0.9405788364728196,
+                  "mae": 0.7107195609655136,
+                  "pcc": 0.5799019811491773,
+                  "scc": 0.6376980318944442,
+                  "loss": 0.8761350035667419
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 39,
+              "rmse": 1.0858106541381614,
+              "mae": 0.817815743959867,
+              "pcc": 0.6547201947268625,
+              "scc": 0.6958194149205384,
+              "loss": 1.1561789810657501
+            }
+          },
+          "3": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 156,
+                  "rmse": 0.6968992581146515,
+                  "mae": 0.5752559839150845,
+                  "pcc": 0.92125246193723,
+                  "scc": 0.9071107777927249,
+                  "loss": 0.49357014447450637
+                },
+                "val": {
+                  "n": 45,
+                  "rmse": 1.5227508064274204,
+                  "mae": 1.2038653161790636,
+                  "pcc": 0.36128582188384145,
+                  "scc": 0.37285455464146167,
+                  "loss": 2.431212147076925
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 156,
+                  "rmse": 0.7069702487206143,
+                  "mae": 0.5638112991284101,
+                  "pcc": 0.9202114680263562,
+                  "scc": 0.9121883371936254,
+                  "loss": 0.5105099700391292
+                },
+                "val": {
+                  "n": 45,
+                  "rmse": 1.522436346440019,
+                  "mae": 1.2074729177686903,
+                  "pcc": 0.36013539586517135,
+                  "scc": 0.37359994810299674,
+                  "loss": 2.4309865832328796
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 156,
+                  "rmse": 0.6879148047452877,
+                  "mae": 0.5466263874983176,
+                  "pcc": 0.9218883380626056,
+                  "scc": 0.9005261627263733,
+                  "loss": 0.4642424497753382
+                },
+                "val": {
+                  "n": 45,
+                  "rmse": 1.5225066636197675,
+                  "mae": 1.2072993066575792,
+                  "pcc": 0.3602976458716341,
+                  "scc": 0.37288749814337374,
+                  "loss": 2.4311873515446982
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 156,
+                  "rmse": 0.6970031670412086,
+                  "mae": 0.5433849952159784,
+                  "pcc": 0.9178633497613757,
+                  "scc": 0.9066147091223367,
+                  "loss": 0.4916294924914837
+                },
+                "val": {
+                  "n": 45,
+                  "rmse": 1.5221556686663213,
+                  "mae": 1.2091222233242458,
+                  "pcc": 0.3604061796102534,
+                  "scc": 0.37288749814337374,
+                  "loss": 2.4307472705841064
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 156,
+                  "rmse": 0.7451377061796692,
+                  "mae": 0.5763160968438173,
+                  "pcc": 0.9030980804205242,
+                  "scc": 0.8973415310705934,
+                  "loss": 0.5481951147317886
+                },
+                "val": {
+                  "n": 45,
+                  "rmse": 1.5217371955977845,
+                  "mae": 1.2143277592129178,
+                  "pcc": 0.36022166672598915,
+                  "scc": 0.37288749814337374,
+                  "loss": 2.4292859633763633
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 45,
+              "rmse": 1.50096477588813,
+              "mae": 1.1968667030334472,
+              "pcc": 0.38722503590305396,
+              "scc": 0.3882244426068404,
+              "loss": 2.3843114972114563
+            }
+          },
+          "4": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 161,
+                  "rmse": 0.7502753937468605,
+                  "mae": 0.5871987727858266,
+                  "pcc": 0.893771645881704,
+                  "scc": 0.8739992868562292,
+                  "loss": 0.545856020280293
+                },
+                "val": {
+                  "n": 40,
+                  "rmse": 1.4098008823527084,
+                  "mae": 1.0681984663009643,
+                  "pcc": 0.6457774730324221,
+                  "scc": 0.6554393214511248,
+                  "loss": 1.987538480758667
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 161,
+                  "rmse": 0.7044992220023542,
+                  "mae": 0.5555527847005713,
+                  "pcc": 0.9153282657278534,
+                  "scc": 0.9033726718264641,
+                  "loss": 0.544554028660059
+                },
+                "val": {
+                  "n": 40,
+                  "rmse": 1.4122020523499774,
+                  "mae": 1.0707070589065553,
+                  "pcc": 0.6458073015278909,
+                  "scc": 0.6554393214511248,
+                  "loss": 1.99431471824646
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 161,
+                  "rmse": 0.6115690691981676,
+                  "mae": 0.48658368602302504,
+                  "pcc": 0.931711857962945,
+                  "scc": 0.9251345433004411,
+                  "loss": 0.36242394858882543
+                },
+                "val": {
+                  "n": 40,
+                  "rmse": 1.4112338322970344,
+                  "mae": 1.0697609663009644,
+                  "pcc": 0.6457406497348829,
+                  "scc": 0.6588169074190953,
+                  "loss": 1.9915809869766234
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 161,
+                  "rmse": 0.6237573283452886,
+                  "mae": 0.49363936548647674,
+                  "pcc": 0.9276797143166428,
+                  "scc": 0.9239357358203231,
+                  "loss": 0.3936999250380766
+                },
+                "val": {
+                  "n": 40,
+                  "rmse": 1.4150029958411943,
+                  "mae": 1.0750039339065551,
+                  "pcc": 0.6454146357767402,
+                  "scc": 0.6577218990429724,
+                  "loss": 2.002233397960663
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 161,
+                  "rmse": 0.6123013508627048,
+                  "mae": 0.4833643540092137,
+                  "pcc": 0.9309535262459192,
+                  "scc": 0.9227708351458134,
+                  "loss": 0.40577753633260727
+                },
+                "val": {
+                  "n": 40,
+                  "rmse": 1.4182577813950212,
+                  "mae": 1.078714871406555,
+                  "pcc": 0.6451694095785051,
+                  "scc": 0.6565651834404483,
+                  "loss": 2.0114551186561584
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 40,
+              "rmse": 1.673238048261923,
+              "mae": 1.372699236869812,
+              "pcc": 0.6568284481272576,
+              "scc": 0.6723434208666011,
+              "loss": 2.7997255325317383
+            }
+          }
+        },
+        "summary": {
+          "protocol": {
+            "pretraining": {
+              "scope": "all_PRA310_structures",
+              "uses_affinity_labels": false,
+              "encoder_updated_during_this_pretraining": false,
+              "encoder_initialization": "fixed_random_backbone",
+              "structure_ids": [
+                "6DCC",
+                "3NMR",
+                "6RT6",
+                "2MJH",
+                "2HGH",
+                "2I91",
+                "1RPU",
+                "3QG9",
+                "2KG0",
+                "1YTU",
+                "3Q0N",
+                "3R2C",
+                "2GJE",
+                "3Q0M",
+                "3K61",
+                "2MFF",
+                "3V7E",
+                "1EC6",
+                "5WWF",
+                "6FPX",
+                "4PDB",
+                "4ERD",
+                "2KXN",
+                "5ZC9",
+                "6O16",
+                "2A9X",
+                "4RCJ",
+                "4KJI",
+                "6G99",
+                "2MQV",
+                "3V74",
+                "4N2Q",
+                "4Z4D",
+                "2ZZN",
+                "1NYB",
+                "4OOG",
+                "3AEV",
+                "3TRZ",
+                "5ID6",
+                "4Z4E",
+                "5WZG",
+                "5U9B",
+                "6NOC",
+                "4QQB",
+                "6DB9",
+                "4L8R",
+                "1RLG",
+                "1ASY",
+                "4B3G",
+                "6RT7",
+                "1Y39",
+                "2LA5",
+                "6NOH",
+                "6NY5",
+                "1U0B",
+                "6GX6",
+                "4R3I",
+                "5F9F",
+                "2LUP",
+                "3AM1",
+                "3ADL",
+                "3UZS",
+                "4Z4C",
+                "2MFG",
+                "3PF5",
+                "4QVD",
+                "3V6Y",
+                "5YTV",
+                "5YTS",
+                "4LCK",
+                "3IAB",
+                "4JXX",
+                "1WWG",
+                "3V71",
+                "4I67",
+                "4N2S",
+                "1ASZ",
+                "6DCB",
+                "3BX3",
+                "1RKJ",
+                "1S03",
+                "2ZI0",
+                "4C7O",
+                "5E3H",
+                "6DCL",
+                "2IHX",
+                "4JVY",
+                "3RW6",
+                "6C6K",
+                "6G2K",
+                "3BSU",
+                "1T0K",
+                "1KOG",
+                "4Z4F",
+                "2MFH",
+                "4CIO",
+                "3K4E",
+                "3MDG",
+                "3EQT",
+                "1YTY",
+                "3Q0S",
+                "5Y58",
+                "5H1L",
+                "2L2K",
+                "5WWW",
+                "2BU1",
+                "6B3K",
+                "5MPL",
+                "2LBS",
+                "1N77",
+                "1N78",
+                "6NOF",
+                "5SZE",
+                "2LEB",
+                "4NGB",
+                "3BSX",
+                "4Z7K",
+                "6SDW",
+                "6CMN",
+                "6MCE",
+                "2IX1",
+                "5DET",
+                "1F6U",
+                "6KWR",
+                "3I5X",
+                "4Z4H",
+                "2QUX",
+                "6KWQ",
+                "4JVH",
+                "5HO4",
+                "2RRA",
+                "5ZKJ",
+                "2LEC",
+                "3NCU",
+                "3ADB",
+                "6F4H",
+                "2RU3",
+                "3K64",
+                "4Z4I",
+                "3QGC",
+                "2M8D",
+                "2MFC",
+                "3SIU",
+                "4Z7L",
+                "5WZH",
+                "3Q0L",
+                "2XS2",
+                "4YVI",
+                "6MCF",
+                "4GHL",
+                "2RQC",
+                "2G4B",
+                "2ANN",
+                "3K5Y",
+                "3R9W",
+                "6SO9",
+                "6GC5",
+                "6FQR",
+                "6U8D",
+                "3IWN",
+                "3K5Z",
+                "3DD2",
+                "5ELR",
+                "1QFQ",
+                "4NKU",
+                "1M8Y",
+                "6PUN",
+                "2C4R",
+                "4MDX",
+                "4OE1",
+                "2XZL",
+                "1YVP",
+                "4KZE",
+                "1M8W",
+                "3LRN",
+                "2UWM",
+                "5GXH",
+                "5F98",
+                "6U9X",
+                "6HYU",
+                "2Y8W",
+                "5JBJ",
+                "1U63",
+                "2KG1",
+                "6FQ3",
+                "3EGZ",
+                "5WLH",
+                "4QI2",
+                "1WWE",
+                "2L41",
+                "6SDY",
+                "5TF6",
+                "5GXI",
+                "1A4T",
+                "2AZ0",
+                "2VPL",
+                "5E08",
+                "3Q0P",
+                "1WWD",
+                "4QG3",
+                "4QVC",
+                "4C9D",
+                "3BX2",
+                "2XC7",
+                "5EIM",
+                "2LI8",
+                "3K0J",
+                "3O3I",
+                "5YTT",
+                "1ZH5",
+                "1MMS",
+                "5ZTM",
+                "5YKI",
+                "1KNZ",
+                "5KLA",
+                "6R7B",
+                "3O7V",
+                "5DNO",
+                "5KL1",
+                "6NOD",
+                "5UDZ",
+                "2MB0",
+                "4PKD",
+                "2XFM",
+                "2YH1",
+                "2PJP",
+                "2R8S",
+                "3FHT",
+                "6A6J",
+                "5M8I",
+                "3O6E",
+                "4TUX",
+                "2ZKO",
+                "4LJ0",
+                "2C4Y",
+                "5F5H",
+                "6B14",
+                "3K5Q",
+                "3PF4",
+                "2KFY",
+                "2KX5",
+                "4JYZ",
+                "2MKN",
+                "4BS2",
+                "1WWF",
+                "2MFE",
+                "3UZT",
+                "5W6V",
+                "2MKI",
+                "2N82",
+                "1M8X",
+                "1L1C",
+                "5KL8",
+                "4O26",
+                "3K62",
+                "5WWG",
+                "1K1G",
+                "2MTV",
+                "2F8K",
+                "4ED5",
+                "3QGB",
+                "5WZJ",
+                "5WZK",
+                "2MKK",
+                "5DV7",
+                "2X1A",
+                "1QTQ",
+                "2MXY",
+                "1IL2",
+                "1K8W",
+                "3K49",
+                "1JBR",
+                "5JB2",
+                "4YHW",
+                "2MS1",
+                "5EN1",
+                "2MZ1",
+                "5W1H",
+                "4M59",
+                "1FJE",
+                "1OOA",
+                "4QEI",
+                "5V7C",
+                "1U6P",
+                "6F4G",
+                "4B8T",
+                "6GBM",
+                "5W1I",
+                "5H1K",
+                "3D2S",
+                "5F9H",
+                "1G59",
+                "4Z4G",
+                "4JXZ",
+                "5WWX",
+                "2C4Q",
+                "3V11",
+                "3VYX",
+                "6FPQ",
+                "5MPG",
+                "1WSU",
+                "6D12",
+                "1ZHO",
+                "2JPP",
+                "5YTX",
+                "2B6G",
+                "5WWE",
+                "3BSB",
+                "2L3C",
+                "4QVI"
+              ],
+              "features_sha256": "e0c500549ba092365f24beeec054d98ff24e9ed0012b7c1cbf7b79ccf4864362",
+              "csv_sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+              "smoke_test": false,
+              "evaluation_note": "All-PRA310 structural pretraining is transductive for downstream overlapping folds; not independent held-out pretraining."
+            },
+            "model_args": {
+              "node_feat_dim": 128,
+              "pair_feat_dim": 64,
+              "joint_pair_feat_dim": 32,
+              "branch_layers": 2,
+              "joint_layers": 2,
+              "cutoff": 15.0,
+              "knn": 15,
+              "mask_ratio": 0.15,
+              "codebook_size": 256,
+              "vq_normalize": true
+            },
+            "train_args": {
+              "dataset": "PRA201",
+              "csv": null,
+              "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+              "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp",
+              "gpu": 0,
+              "epochs": 200,
+              "patience": 201,
+              "batch_size": 8,
+              "eval_batch_size": 8,
+              "num_workers": 2,
+              "lr": 0.0001,
+              "weight_decay": 3e-06,
+              "seed": 42,
+              "amp": true,
+              "node_feat_dim": 128,
+              "pair_feat_dim": 64,
+              "joint_pair_feat_dim": 32,
+              "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+              "codebook_size": 256,
+              "vq_normalize": true,
+              "folds": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "max_train_batches": null,
+              "threads": 4,
+              "branch_layers": 2,
+              "joint_layers": 2,
+              "cutoff": 15.0,
+              "knn": 15,
+              "mask_ratio": 0.15,
+              "mlp_hidden": 128,
+              "dropout": 0.1
+            },
+            "selection": "best validation PCC",
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "smoke_test": false,
+            "note": "When no test rows exist, reported evaluation reuses selection validation; not an independent test."
+          },
+          "pcc": {
+            "mean": 0.5354990420242459,
+            "std": 0.12232975082464387,
+            "values": [
+              0.3902505500931238,
+              0.5884709812709321,
+              0.6547201947268625,
+              0.38722503590305396,
+              0.6568284481272576
+            ]
+          },
+          "scc": {
+            "mean": 0.5198395922672978,
+            "std": 0.1495422999503654,
+            "values": [
+              0.31921182266009845,
+              0.5235988602824108,
+              0.6958194149205384,
+              0.3882244426068404,
+              0.6723434208666011
+            ]
+          },
+          "rmse": {
+            "mean": 1.5063145042372759,
+            "std": 0.25535777170055096,
+            "values": [
+              1.8453027891124976,
+              1.4262562537856667,
+              1.0858106541381614,
+              1.50096477588813,
+              1.673238048261923
+            ]
+          },
+          "mae": {
+            "mean": 1.2091228285824482,
+            "std": 0.24557193724198506,
+            "values": [
+              1.544409472366859,
+              1.113822986682256,
+              0.817815743959867,
+              1.1968667030334472,
+              1.372699236869812
+            ]
+          },
+          "oof_concatenated": {
+            "n": 201,
+            "rmse": 1.5057778868626408,
+            "mae": 1.1886227024135305,
+            "pcc": 0.5181129027490378,
+            "scc": 0.5346464567884217
+          }
+        },
+        "protocol": {
+          "train_args": {
+            "dataset": "PRA201",
+            "csv": null,
+            "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+            "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra201_5fold_200ep_amp",
+            "gpu": 0,
+            "epochs": 200,
+            "patience": 201,
+            "batch_size": 8,
+            "eval_batch_size": 8,
+            "num_workers": 2,
+            "lr": 0.0001,
+            "weight_decay": 3e-06,
+            "seed": 42,
+            "amp": true,
+            "node_feat_dim": 128,
+            "pair_feat_dim": 64,
+            "joint_pair_feat_dim": 32,
+            "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+            "codebook_size": 256,
+            "vq_normalize": true,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "max_train_batches": null,
+            "threads": 4,
+            "branch_layers": 2,
+            "joint_layers": 2,
+            "cutoff": 15.0,
+            "knn": 15,
+            "mask_ratio": 0.15,
+            "mlp_hidden": 128,
+            "dropout": 0.1
+          },
+          "selection": "best validation PCC",
+          "note": "When no test rows exist, reported evaluation reuses selection validation; not an independent test.",
+          "smoke_test": false
+        }
+      },
+      "pra310_5fold_200ep_amp": {
+        "folds": {
+          "0": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 256,
+                  "rmse": 0.6323052690389955,
+                  "mae": 0.5023370590060949,
+                  "pcc": 0.9310087946026739,
+                  "scc": 0.9272889738346044,
+                  "loss": 0.39980995119549334
+                },
+                "val": {
+                  "n": 54,
+                  "rmse": 1.9112858440226022,
+                  "mae": 1.5275718459376582,
+                  "pcc": 0.2833236961991128,
+                  "scc": 0.284219355057447,
+                  "loss": 3.677516051701137
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 256,
+                  "rmse": 0.6722167690007494,
+                  "mae": 0.5495872590690851,
+                  "pcc": 0.9300538088999587,
+                  "scc": 0.9236517030801669,
+                  "loss": 0.4518753916490823
+                },
+                "val": {
+                  "n": 54,
+                  "rmse": 1.895362971070114,
+                  "mae": 1.526650525905468,
+                  "pcc": 0.2845598738510018,
+                  "scc": 0.28425747716261196,
+                  "loss": 3.618057812963213
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 256,
+                  "rmse": 0.666322826904683,
+                  "mae": 0.5189153980463743,
+                  "pcc": 0.925369758500599,
+                  "scc": 0.9236211808864819,
+                  "loss": 0.44398611411452293
+                },
+                "val": {
+                  "n": 54,
+                  "rmse": 1.8880829133904127,
+                  "mae": 1.529350165967588,
+                  "pcc": 0.2852729995986686,
+                  "scc": 0.28368564558513737,
+                  "loss": 3.5907781294413974
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 256,
+                  "rmse": 0.6930351766142164,
+                  "mae": 0.5356854442507029,
+                  "pcc": 0.919619357017191,
+                  "scc": 0.915278993257938,
+                  "loss": 0.4802977591753006
+                },
+                "val": {
+                  "n": 54,
+                  "rmse": 1.890787337513807,
+                  "mae": 1.5271568916462086,
+                  "pcc": 0.28571874443098383,
+                  "scc": 0.2832663024283227,
+                  "loss": 3.60061354296548
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 256,
+                  "rmse": 0.6935421898730154,
+                  "mae": 0.5502424258738756,
+                  "pcc": 0.9203744018227521,
+                  "scc": 0.9152438596989152,
+                  "loss": 0.4810007670894265
+                },
+                "val": {
+                  "n": 54,
+                  "rmse": 1.8911637594642794,
+                  "mae": 1.5267952018313937,
+                  "pcc": 0.2857139023934494,
+                  "scc": 0.28368564558513737,
+                  "loss": 3.6020331382751465
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 54,
+              "rmse": 1.87677252306706,
+              "mae": 1.4682402345869277,
+              "pcc": 0.3654587077338072,
+              "scc": 0.3174185679193576,
+              "loss": 3.552200879369463
+            }
+          },
+          "1": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 243,
+                  "rmse": 0.6648087966847864,
+                  "mae": 0.5207674964465232,
+                  "pcc": 0.9296668722640817,
+                  "scc": 0.9272501767792997,
+                  "loss": 0.44446795626032737
+                },
+                "val": {
+                  "n": 67,
+                  "rmse": 1.3839362419848016,
+                  "mae": 1.111426801823858,
+                  "pcc": 0.43013533903631224,
+                  "scc": 0.3999121956439179,
+                  "loss": 1.923665550020006
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 243,
+                  "rmse": 0.6988092803583886,
+                  "mae": 0.5404184855551386,
+                  "pcc": 0.926059350719106,
+                  "scc": 0.9189152062985068,
+                  "loss": 0.48510587840310987
+                },
+                "val": {
+                  "n": 67,
+                  "rmse": 1.38584905749862,
+                  "mae": 1.111660010779082,
+                  "pcc": 0.4306310374775227,
+                  "scc": 0.3991479257674152,
+                  "loss": 1.93265081776513
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 243,
+                  "rmse": 0.7453933123060255,
+                  "mae": 0.5979423856539,
+                  "pcc": 0.9198928741569171,
+                  "scc": 0.912134535083907,
+                  "loss": 0.5550782618022734
+                },
+                "val": {
+                  "n": 67,
+                  "rmse": 1.3852187667175022,
+                  "mae": 1.111310197346246,
+                  "pcc": 0.43021968685404416,
+                  "scc": 0.4010935287051641,
+                  "loss": 1.9298617839813232
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 243,
+                  "rmse": 0.6619924120343511,
+                  "mae": 0.5141653465145409,
+                  "pcc": 0.935043667341385,
+                  "scc": 0.934618979221372,
+                  "loss": 0.43634480454267993
+                },
+                "val": {
+                  "n": 67,
+                  "rmse": 1.3897241811520344,
+                  "mae": 1.1117183130178878,
+                  "pcc": 0.43034963830983697,
+                  "scc": 0.40024544537332485,
+                  "loss": 1.9476943148507013
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 243,
+                  "rmse": 0.6833832185998041,
+                  "mae": 0.5332555280300816,
+                  "pcc": 0.9317459833360899,
+                  "scc": 0.9267291946517261,
+                  "loss": 0.4640275595649596
+                },
+                "val": {
+                  "n": 67,
+                  "rmse": 1.384913436291891,
+                  "mae": 1.1104939660029625,
+                  "pcc": 0.4304307022324366,
+                  "scc": 0.40264210860000477,
+                  "loss": 1.9290746847788494
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 67,
+              "rmse": 1.4507183544793638,
+              "mae": 1.1618917593315465,
+              "pcc": 0.4614390606753365,
+              "scc": 0.41240621041785147,
+              "loss": 2.120474934577942
+            }
+          },
+          "2": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 254,
+                  "rmse": 0.6557434419123713,
+                  "mae": 0.5193421465205396,
+                  "pcc": 0.937981603714637,
+                  "scc": 0.9333616248337383,
+                  "loss": 0.4271065009525046
+                },
+                "val": {
+                  "n": 56,
+                  "rmse": 1.2495224038480108,
+                  "mae": 0.9713967612811497,
+                  "pcc": 0.5145795436578783,
+                  "scc": 0.5430929885968435,
+                  "loss": 1.5613062594618117
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 254,
+                  "rmse": 0.6753347249465078,
+                  "mae": 0.5353041464888205,
+                  "pcc": 0.9298367865000708,
+                  "scc": 0.927965038143986,
+                  "loss": 0.45378750283271074
+                },
+                "val": {
+                  "n": 56,
+                  "rmse": 1.2721059237805628,
+                  "mae": 0.9846719077655247,
+                  "pcc": 0.5140323446656171,
+                  "scc": 0.5421110212284598,
+                  "loss": 1.618253469467163
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 254,
+                  "rmse": 0.6645760587864217,
+                  "mae": 0.5129978957138662,
+                  "pcc": 0.9293491244634196,
+                  "scc": 0.9268244770208458,
+                  "loss": 0.44399527460336685
+                },
+                "val": {
+                  "n": 56,
+                  "rmse": 1.2767928387141356,
+                  "mae": 0.9882751447813851,
+                  "pcc": 0.5139598628954926,
+                  "scc": 0.544118401754242,
+                  "loss": 1.6301999006952559
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 254,
+                  "rmse": 0.6672337311632193,
+                  "mae": 0.5211147830242248,
+                  "pcc": 0.9353824302685577,
+                  "scc": 0.9341044526172442,
+                  "loss": 0.44823944056406617
+                },
+                "val": {
+                  "n": 56,
+                  "rmse": 1.2650246103617937,
+                  "mae": 0.9795100774083819,
+                  "pcc": 0.5133409119705287,
+                  "scc": 0.5412458344804725,
+                  "loss": 1.6002872586250305
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 254,
+                  "rmse": 0.6858819077945886,
+                  "mae": 0.5256104563164898,
+                  "pcc": 0.9256633010391957,
+                  "scc": 0.9202863102844344,
+                  "loss": 0.46835029823705554
+                },
+                "val": {
+                  "n": 56,
+                  "rmse": 1.2669988405832067,
+                  "mae": 0.9813236934798104,
+                  "pcc": 0.5126857134740905,
+                  "scc": 0.540791394910387,
+                  "loss": 1.6052860702787126
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 56,
+              "rmse": 1.1363701344066568,
+              "mae": 0.9081283722605024,
+              "pcc": 0.6120137997491547,
+              "scc": 0.6444953348263451,
+              "loss": 1.2913370898791723
+            }
+          },
+          "3": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 238,
+                  "rmse": 0.7235300257602666,
+                  "mae": 0.5808210072397184,
+                  "pcc": 0.9153984991174794,
+                  "scc": 0.9150126702176541,
+                  "loss": 0.5216531544923783
+                },
+                "val": {
+                  "n": 72,
+                  "rmse": 1.686356621586758,
+                  "mae": 1.4224145478672452,
+                  "pcc": 0.3650957111152896,
+                  "scc": 0.3598028655524256,
+                  "loss": 2.8437986108991833
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 238,
+                  "rmse": 0.6854181978886773,
+                  "mae": 0.5527037552424839,
+                  "pcc": 0.9238067204976989,
+                  "scc": 0.9159459766259401,
+                  "loss": 0.4688093592723211
+                },
+                "val": {
+                  "n": 72,
+                  "rmse": 1.6904089487766731,
+                  "mae": 1.4246931937005785,
+                  "pcc": 0.36427070151586416,
+                  "scc": 0.3576642924458865,
+                  "loss": 2.8574824068281384
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 238,
+                  "rmse": 0.7192579158239744,
+                  "mae": 0.5799392231372225,
+                  "pcc": 0.9156777191826592,
+                  "scc": 0.9103890176286153,
+                  "loss": 0.5171986679236095
+                },
+                "val": {
+                  "n": 72,
+                  "rmse": 1.6941524729617874,
+                  "mae": 1.4276771346728008,
+                  "pcc": 0.36323352660420843,
+                  "scc": 0.35583517598291003,
+                  "loss": 2.870152566168043
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 238,
+                  "rmse": 0.660270036240775,
+                  "mae": 0.5035655097801144,
+                  "pcc": 0.92420893563607,
+                  "scc": 0.918189847770429,
+                  "loss": 0.43791094099481903
+                },
+                "val": {
+                  "n": 72,
+                  "rmse": 1.6946268501237651,
+                  "mae": 1.4276228812005785,
+                  "pcc": 0.362666559451367,
+                  "scc": 0.3543736935656717,
+                  "loss": 2.8717601431740656
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 238,
+                  "rmse": 0.7340028592726806,
+                  "mae": 0.5651496939298486,
+                  "pcc": 0.9172263138706368,
+                  "scc": 0.9100809640741385,
+                  "loss": 0.5368823225299517
+                },
+                "val": {
+                  "n": 72,
+                  "rmse": 1.6979628252295782,
+                  "mae": 1.4302813013394673,
+                  "pcc": 0.36118083427260594,
+                  "scc": 0.35041525645136906,
+                  "loss": 2.883077753914727
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 72,
+              "rmse": 1.7325669926450626,
+              "mae": 1.4957808189921908,
+              "pcc": 0.4296691961878455,
+              "scc": 0.4247903585147625,
+              "loss": 3.0017884307437472
+            }
+          },
+          "4": {
+            "count": 200,
+            "recent": [
+              {
+                "epoch": 196,
+                "train": {
+                  "n": 249,
+                  "rmse": 0.6484820270155378,
+                  "mae": 0.5221969420651356,
+                  "pcc": 0.9304040416830982,
+                  "scc": 0.925701742048833,
+                  "loss": 0.4093643532251008
+                },
+                "val": {
+                  "n": 61,
+                  "rmse": 1.4607399747470424,
+                  "mae": 1.1475286952784804,
+                  "pcc": 0.5908966783662575,
+                  "scc": 0.5833355369278367,
+                  "loss": 2.206605665385723
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 197,
+                "train": {
+                  "n": 249,
+                  "rmse": 0.6789816564996415,
+                  "mae": 0.5520214862134083,
+                  "pcc": 0.924180532831755,
+                  "scc": 0.9189455315053955,
+                  "loss": 0.4634089437313378
+                },
+                "val": {
+                  "n": 61,
+                  "rmse": 1.4545519392813466,
+                  "mae": 1.1314938654665088,
+                  "pcc": 0.5911425491127322,
+                  "scc": 0.58131478759483,
+                  "loss": 2.1839635372161865
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 198,
+                "train": {
+                  "n": 249,
+                  "rmse": 0.693079174085435,
+                  "mae": 0.5456207382631111,
+                  "pcc": 0.9245285550271711,
+                  "scc": 0.9235819710981339,
+                  "loss": 0.4793820392806083
+                },
+                "val": {
+                  "n": 61,
+                  "rmse": 1.453437261997813,
+                  "mae": 1.1291245007124104,
+                  "pcc": 0.5916223282282624,
+                  "scc": 0.5818018351535024,
+                  "loss": 2.179676726460457
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 199,
+                "train": {
+                  "n": 249,
+                  "rmse": 0.654339786148874,
+                  "mae": 0.5223383846053158,
+                  "pcc": 0.9304243146518105,
+                  "scc": 0.9268069204531709,
+                  "loss": 0.43355879932641983
+                },
+                "val": {
+                  "n": 61,
+                  "rmse": 1.4552729029293714,
+                  "mae": 1.1358739821637263,
+                  "pcc": 0.5917935033216738,
+                  "scc": 0.5806912235238121,
+                  "loss": 2.1871777176856995
+                },
+                "lr": 1e-06
+              },
+              {
+                "epoch": 200,
+                "train": {
+                  "n": 249,
+                  "rmse": 0.7092080714716872,
+                  "mae": 0.5481269905366093,
+                  "pcc": 0.9178272103568896,
+                  "scc": 0.9131511366834394,
+                  "loss": 0.4892258959157516
+                },
+                "val": {
+                  "n": 61,
+                  "rmse": 1.4541175153677444,
+                  "mae": 1.1321342343189678,
+                  "pcc": 0.5918524805935849,
+                  "scc": 0.5814316312769389,
+                  "loss": 2.182892620563507
+                },
+                "lr": 1e-06
+              }
+            ],
+            "all_finite": true,
+            "metrics": {
+              "n": 61,
+              "rmse": 1.4213802049474729,
+              "mae": 1.085702395829998,
+              "pcc": 0.6294441515080877,
+              "scc": 0.621583742605332,
+              "loss": 2.0876160971820354
+            }
+          }
+        },
+        "summary": {
+          "protocol": {
+            "pretraining": {
+              "scope": "all_PRA310_structures",
+              "uses_affinity_labels": false,
+              "encoder_updated_during_this_pretraining": false,
+              "encoder_initialization": "fixed_random_backbone",
+              "structure_ids": [
+                "6DCC",
+                "3NMR",
+                "6RT6",
+                "2MJH",
+                "2HGH",
+                "2I91",
+                "1RPU",
+                "3QG9",
+                "2KG0",
+                "1YTU",
+                "3Q0N",
+                "3R2C",
+                "2GJE",
+                "3Q0M",
+                "3K61",
+                "2MFF",
+                "3V7E",
+                "1EC6",
+                "5WWF",
+                "6FPX",
+                "4PDB",
+                "4ERD",
+                "2KXN",
+                "5ZC9",
+                "6O16",
+                "2A9X",
+                "4RCJ",
+                "4KJI",
+                "6G99",
+                "2MQV",
+                "3V74",
+                "4N2Q",
+                "4Z4D",
+                "2ZZN",
+                "1NYB",
+                "4OOG",
+                "3AEV",
+                "3TRZ",
+                "5ID6",
+                "4Z4E",
+                "5WZG",
+                "5U9B",
+                "6NOC",
+                "4QQB",
+                "6DB9",
+                "4L8R",
+                "1RLG",
+                "1ASY",
+                "4B3G",
+                "6RT7",
+                "1Y39",
+                "2LA5",
+                "6NOH",
+                "6NY5",
+                "1U0B",
+                "6GX6",
+                "4R3I",
+                "5F9F",
+                "2LUP",
+                "3AM1",
+                "3ADL",
+                "3UZS",
+                "4Z4C",
+                "2MFG",
+                "3PF5",
+                "4QVD",
+                "3V6Y",
+                "5YTV",
+                "5YTS",
+                "4LCK",
+                "3IAB",
+                "4JXX",
+                "1WWG",
+                "3V71",
+                "4I67",
+                "4N2S",
+                "1ASZ",
+                "6DCB",
+                "3BX3",
+                "1RKJ",
+                "1S03",
+                "2ZI0",
+                "4C7O",
+                "5E3H",
+                "6DCL",
+                "2IHX",
+                "4JVY",
+                "3RW6",
+                "6C6K",
+                "6G2K",
+                "3BSU",
+                "1T0K",
+                "1KOG",
+                "4Z4F",
+                "2MFH",
+                "4CIO",
+                "3K4E",
+                "3MDG",
+                "3EQT",
+                "1YTY",
+                "3Q0S",
+                "5Y58",
+                "5H1L",
+                "2L2K",
+                "5WWW",
+                "2BU1",
+                "6B3K",
+                "5MPL",
+                "2LBS",
+                "1N77",
+                "1N78",
+                "6NOF",
+                "5SZE",
+                "2LEB",
+                "4NGB",
+                "3BSX",
+                "4Z7K",
+                "6SDW",
+                "6CMN",
+                "6MCE",
+                "2IX1",
+                "5DET",
+                "1F6U",
+                "6KWR",
+                "3I5X",
+                "4Z4H",
+                "2QUX",
+                "6KWQ",
+                "4JVH",
+                "5HO4",
+                "2RRA",
+                "5ZKJ",
+                "2LEC",
+                "3NCU",
+                "3ADB",
+                "6F4H",
+                "2RU3",
+                "3K64",
+                "4Z4I",
+                "3QGC",
+                "2M8D",
+                "2MFC",
+                "3SIU",
+                "4Z7L",
+                "5WZH",
+                "3Q0L",
+                "2XS2",
+                "4YVI",
+                "6MCF",
+                "4GHL",
+                "2RQC",
+                "2G4B",
+                "2ANN",
+                "3K5Y",
+                "3R9W",
+                "6SO9",
+                "6GC5",
+                "6FQR",
+                "6U8D",
+                "3IWN",
+                "3K5Z",
+                "3DD2",
+                "5ELR",
+                "1QFQ",
+                "4NKU",
+                "1M8Y",
+                "6PUN",
+                "2C4R",
+                "4MDX",
+                "4OE1",
+                "2XZL",
+                "1YVP",
+                "4KZE",
+                "1M8W",
+                "3LRN",
+                "2UWM",
+                "5GXH",
+                "5F98",
+                "6U9X",
+                "6HYU",
+                "2Y8W",
+                "5JBJ",
+                "1U63",
+                "2KG1",
+                "6FQ3",
+                "3EGZ",
+                "5WLH",
+                "4QI2",
+                "1WWE",
+                "2L41",
+                "6SDY",
+                "5TF6",
+                "5GXI",
+                "1A4T",
+                "2AZ0",
+                "2VPL",
+                "5E08",
+                "3Q0P",
+                "1WWD",
+                "4QG3",
+                "4QVC",
+                "4C9D",
+                "3BX2",
+                "2XC7",
+                "5EIM",
+                "2LI8",
+                "3K0J",
+                "3O3I",
+                "5YTT",
+                "1ZH5",
+                "1MMS",
+                "5ZTM",
+                "5YKI",
+                "1KNZ",
+                "5KLA",
+                "6R7B",
+                "3O7V",
+                "5DNO",
+                "5KL1",
+                "6NOD",
+                "5UDZ",
+                "2MB0",
+                "4PKD",
+                "2XFM",
+                "2YH1",
+                "2PJP",
+                "2R8S",
+                "3FHT",
+                "6A6J",
+                "5M8I",
+                "3O6E",
+                "4TUX",
+                "2ZKO",
+                "4LJ0",
+                "2C4Y",
+                "5F5H",
+                "6B14",
+                "3K5Q",
+                "3PF4",
+                "2KFY",
+                "2KX5",
+                "4JYZ",
+                "2MKN",
+                "4BS2",
+                "1WWF",
+                "2MFE",
+                "3UZT",
+                "5W6V",
+                "2MKI",
+                "2N82",
+                "1M8X",
+                "1L1C",
+                "5KL8",
+                "4O26",
+                "3K62",
+                "5WWG",
+                "1K1G",
+                "2MTV",
+                "2F8K",
+                "4ED5",
+                "3QGB",
+                "5WZJ",
+                "5WZK",
+                "2MKK",
+                "5DV7",
+                "2X1A",
+                "1QTQ",
+                "2MXY",
+                "1IL2",
+                "1K8W",
+                "3K49",
+                "1JBR",
+                "5JB2",
+                "4YHW",
+                "2MS1",
+                "5EN1",
+                "2MZ1",
+                "5W1H",
+                "4M59",
+                "1FJE",
+                "1OOA",
+                "4QEI",
+                "5V7C",
+                "1U6P",
+                "6F4G",
+                "4B8T",
+                "6GBM",
+                "5W1I",
+                "5H1K",
+                "3D2S",
+                "5F9H",
+                "1G59",
+                "4Z4G",
+                "4JXZ",
+                "5WWX",
+                "2C4Q",
+                "3V11",
+                "3VYX",
+                "6FPQ",
+                "5MPG",
+                "1WSU",
+                "6D12",
+                "1ZHO",
+                "2JPP",
+                "5YTX",
+                "2B6G",
+                "5WWE",
+                "3BSB",
+                "2L3C",
+                "4QVI"
+              ],
+              "features_sha256": "e0c500549ba092365f24beeec054d98ff24e9ed0012b7c1cbf7b79ccf4864362",
+              "csv_sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+              "smoke_test": false,
+              "evaluation_note": "All-PRA310 structural pretraining is transductive for downstream overlapping folds; not independent held-out pretraining."
+            },
+            "model_args": {
+              "node_feat_dim": 128,
+              "pair_feat_dim": 64,
+              "joint_pair_feat_dim": 32,
+              "branch_layers": 2,
+              "joint_layers": 2,
+              "cutoff": 15.0,
+              "knn": 15,
+              "mask_ratio": 0.15,
+              "codebook_size": 256,
+              "vq_normalize": true
+            },
+            "train_args": {
+              "dataset": "PRA310",
+              "csv": null,
+              "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+              "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra310_5fold_200ep_amp",
+              "gpu": 0,
+              "epochs": 200,
+              "patience": 201,
+              "batch_size": 8,
+              "eval_batch_size": 8,
+              "num_workers": 2,
+              "lr": 0.0001,
+              "weight_decay": 3e-06,
+              "seed": 42,
+              "amp": true,
+              "node_feat_dim": 128,
+              "pair_feat_dim": 64,
+              "joint_pair_feat_dim": 32,
+              "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+              "codebook_size": 256,
+              "vq_normalize": true,
+              "folds": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "max_train_batches": null,
+              "threads": 4,
+              "branch_layers": 2,
+              "joint_layers": 2,
+              "cutoff": 15.0,
+              "knn": 15,
+              "mask_ratio": 0.15,
+              "mlp_hidden": 128,
+              "dropout": 0.1
+            },
+            "selection": "best validation PCC",
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "smoke_test": false,
+            "note": "When no test rows exist, reported evaluation reuses selection validation; not an independent test."
+          },
+          "pcc": {
+            "mean": 0.49960498317084634,
+            "std": 0.10376591620906857,
+            "values": [
+              0.3654587077338072,
+              0.4614390606753365,
+              0.6120137997491547,
+              0.4296691961878455,
+              0.6294441515080877
+            ]
+          },
+          "scc": {
+            "mean": 0.48413884285672976,
+            "std": 0.12733323855867137,
+            "values": [
+              0.3174185679193576,
+              0.41240621041785147,
+              0.6444953348263451,
+              0.4247903585147625,
+              0.621583742605332
+            ]
+          },
+          "rmse": {
+            "mean": 1.5235616419091234,
+            "std": 0.2584978209849259,
+            "values": [
+              1.87677252306706,
+              1.4507183544793638,
+              1.1363701344066568,
+              1.7325669926450626,
+              1.4213802049474729
+            ]
+          },
+          "mae": {
+            "mean": 1.223948716200233,
+            "std": 0.22639639515765073,
+            "values": [
+              1.4682402345869277,
+              1.1618917593315465,
+              0.9081283722605024,
+              1.4957808189921908,
+              1.085702395829998
+            ]
+          },
+          "oof_concatenated": {
+            "n": 310,
+            "rmse": 1.5480406237885906,
+            "mae": 1.2319708854921403,
+            "pcc": 0.4372950433485446,
+            "scc": 0.4417718802548342
+          }
+        },
+        "protocol": {
+          "train_args": {
+            "dataset": "PRA310",
+            "csv": null,
+            "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+            "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pra310_5fold_200ep_amp",
+            "gpu": 0,
+            "epochs": 200,
+            "patience": 201,
+            "batch_size": 8,
+            "eval_batch_size": 8,
+            "num_workers": 2,
+            "lr": 0.0001,
+            "weight_decay": 3e-06,
+            "seed": 42,
+            "amp": true,
+            "node_feat_dim": 128,
+            "pair_feat_dim": 64,
+            "joint_pair_feat_dim": 32,
+            "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/full_runs/20260919_seed42_pre100_down200/pretrain_all310_100ep/pretrained_codebooks.pt",
+            "codebook_size": 256,
+            "vq_normalize": true,
+            "folds": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "max_train_batches": null,
+            "threads": 4,
+            "branch_layers": 2,
+            "joint_layers": 2,
+            "cutoff": 15.0,
+            "knn": 15,
+            "mask_ratio": 0.15,
+            "mlp_hidden": 128,
+            "dropout": 0.1
+          },
+          "selection": "best validation PCC",
+          "note": "When no test rows exist, reported evaluation reuses selection validation; not an independent test.",
+          "smoke_test": false
+        }
+      }
+    },
+    "audit": {
+      "all_checks_passed": true,
+      "pretrain_epochs_verified": 300,
+      "original_changed_files": [],
+      "delivered_code_changed_files": [],
+      "summary": {
+        "pra201": {
+          "pcc": {
+            "mean": 0.5354990420242459,
+            "std": 0.12232975082464387,
+            "values": [
+              0.3902505500931238,
+              0.5884709812709321,
+              0.6547201947268625,
+              0.38722503590305396,
+              0.6568284481272576
+            ]
+          },
+          "scc": {
+            "mean": 0.5198395922672978,
+            "std": 0.1495422999503654,
+            "values": [
+              0.31921182266009845,
+              0.5235988602824108,
+              0.6958194149205384,
+              0.3882244426068404,
+              0.6723434208666011
+            ]
+          },
+          "rmse": {
+            "mean": 1.5063145042372759,
+            "std": 0.25535777170055096,
+            "values": [
+              1.8453027891124976,
+              1.4262562537856667,
+              1.0858106541381614,
+              1.50096477588813,
+              1.673238048261923
+            ]
+          },
+          "mae": {
+            "mean": 1.2091228285824482,
+            "std": 0.24557193724198506,
+            "values": [
+              1.544409472366859,
+              1.113822986682256,
+              0.817815743959867,
+              1.1968667030334472,
+              1.372699236869812
+            ]
+          },
+          "oof_concatenated": {
+            "n": 201,
+            "rmse": 1.5057778868626408,
+            "mae": 1.1886227024135305,
+            "pcc": 0.5181129027490378,
+            "scc": 0.5346464567884217
+          }
+        },
+        "pra310": {
+          "pcc": {
+            "mean": 0.49960498317084634,
+            "std": 0.10376591620906857,
+            "values": [
+              0.3654587077338072,
+              0.4614390606753365,
+              0.6120137997491547,
+              0.4296691961878455,
+              0.6294441515080877
+            ]
+          },
+          "scc": {
+            "mean": 0.48413884285672976,
+            "std": 0.12733323855867137,
+            "values": [
+              0.3174185679193576,
+              0.41240621041785147,
+              0.6444953348263451,
+              0.4247903585147625,
+              0.621583742605332
+            ]
+          },
+          "rmse": {
+            "mean": 1.5235616419091234,
+            "std": 0.2584978209849259,
+            "values": [
+              1.87677252306706,
+              1.4507183544793638,
+              1.1363701344066568,
+              1.7325669926450626,
+              1.4213802049474729
+            ]
+          },
+          "mae": {
+            "mean": 1.223948716200233,
+            "std": 0.22639639515765073,
+            "values": [
+              1.4682402345869277,
+              1.1618917593315465,
+              0.9081283722605024,
+              1.4957808189921908,
+              1.085702395829998
+            ]
+          },
+          "oof_concatenated": {
+            "n": 310,
+            "rmse": 1.5480406237885906,
+            "mae": 1.2319708854921403,
+            "pcc": 0.4372950433485446,
+            "scc": 0.4417718802548342
+          }
+        }
+      }
+    },
+    "read_errors": [],
+    "split_evidence": {
+      "PRA201": {
+        "0": {
+          "counts": {
+            "train": 172,
+            "val": 29
+          },
+          "validation_structure_overlap_with_pretraining": 29
+        },
+        "1": {
+          "counts": {
+            "train": 153,
+            "val": 48
+          },
+          "validation_structure_overlap_with_pretraining": 48
+        },
+        "2": {
+          "counts": {
+            "val": 39,
+            "train": 162
+          },
+          "validation_structure_overlap_with_pretraining": 39
+        },
+        "3": {
+          "counts": {
+            "train": 156,
+            "val": 45
+          },
+          "validation_structure_overlap_with_pretraining": 45
+        },
+        "4": {
+          "counts": {
+            "train": 161,
+            "val": 40
+          },
+          "validation_structure_overlap_with_pretraining": 40
+        }
+      },
+      "PRA310": {
+        "0": {
+          "counts": {
+            "train": 256,
+            "val": 54
+          },
+          "validation_structure_overlap_with_pretraining": 54
+        },
+        "1": {
+          "counts": {
+            "train": 243,
+            "val": 67
+          },
+          "validation_structure_overlap_with_pretraining": 67
+        },
+        "2": {
+          "counts": {
+            "val": 56,
+            "train": 254
+          },
+          "validation_structure_overlap_with_pretraining": 56
+        },
+        "3": {
+          "counts": {
+            "train": 238,
+            "val": 72
+          },
+          "validation_structure_overlap_with_pretraining": 72
+        },
+        "4": {
+          "counts": {
+            "train": 249,
+            "val": 61
+          },
+          "validation_structure_overlap_with_pretraining": 61
+        }
+      }
+    },
+    "pretraining_uses_affinity_labels": false,
+    "train_py_sha256": "bc3ad287ee614790fed48fcc543fae5353542ecde86d88cea9764873cea29126"
+  },
+  "reviewed_train_code_matches_remote": true,
+  "state": "complete",
+  "active_step": "pra310_5fold_200ep_amp",
+  "progress": {
+    "fold": 4,
+    "epoch": 200,
+    "latest_logged_metrics": "ep 200 train RMSE=0.7092 PCC=0.9178 | val RMSE=1.4541 MAE=1.1321 PCC=0.5919 SCC=0.5814"
+  },
+  "status_age_seconds": 420.5,
+  "progress_signature": [
+    "20260919_seed42_pre100_down200",
+    "complete",
+    "pra310_5fold_200ep_amp",
+    1348981,
+    {
+      "fold": 4,
+      "epoch": 200,
+      "latest_logged_metrics": "ep 200 train RMSE=0.7092 PCC=0.9178 | val RMSE=1.4541 MAE=1.1321 PCC=0.5919 SCC=0.5814"
+    },
+    16031
+  ],
+  "progress_unchanged_since": "2026-09-19T10:19:08.618867+00:00",
+  "executor_local_sync_verification": {
+    "checked_utc": "2026-09-19T10:19:32.981775+00:00",
+    "files": 55,
+    "all_sha256_match": true
+  },
+  "completion_candidate": true
+}

@@ -1,0 +1,8 @@
+{
+  "checked_utc": "2026-09-19T10:24:24.058046+00:00",
+  "automation_id": "automation-2",
+  "status": "PAUSED",
+  "target_thread_id": "01a0b2cb-d436-7f72-b83f-bad23afcb0fe",
+  "reason": "All authorized completion conditions verified",
+  "executor_automation_modified": false
+}

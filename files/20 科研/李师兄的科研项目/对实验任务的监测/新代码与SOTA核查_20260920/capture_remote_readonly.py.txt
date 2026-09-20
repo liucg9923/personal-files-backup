@@ -1,0 +1,19 @@
+
+from pathlib import Path
+from datetime import datetime
+import base64,json,hashlib,subprocess
+b=Path('/data/lizongming/DeepRSMA/CoPRA_data')
+files=[]
+p=b/'new_vq_2026919'
+files += [x for x in p.iterdir() if x.is_file() and x.suffix in ['.py','.sh','.md','.txt']]
+files += list((p/'pretrain').glob('*.py'))
+for n in ['vq_single_PRA201_20260919_223608_2928221','vq_final_20260920_000141_3293498','vq_PRA201_20260919_220628_2802349']:
+ files += [x for x in (b/'runs'/n).rglob('*') if x.is_file() and x.suffix in ['.json','.jsonl','.csv','.npz','.log'] and x.stat().st_size<5000000]
+files += list((b/'PRA310/splits').glob('*.csv'))
+records=[]
+for x in files:
+ raw=x.read_bytes();records.append({'path':str(x.relative_to(b)), 'sha256':hashlib.sha256(raw).hexdigest(),'bytes':len(raw),'mtime':datetime.fromtimestamp(x.stat().st_mtime).astimezone().isoformat(),'base64':base64.b64encode(raw).decode()})
+ps=subprocess.run(['ps','-eo','pid,user,etime,args'],capture_output=True,text=True).stdout
+procs=[l for l in ps.splitlines() if ('python' in l or 'bash run_vq' in l) and any(k in l for k in ['pretrain_joint','new_vq_2026919','train.py','run_vq_full']) and 'python3 -' not in l]
+gpu=subprocess.run(['nvidia-smi','--query-compute-apps=pid,process_name,gpu_uuid,used_memory','--format=csv,noheader'],capture_output=True,text=True)
+print(json.dumps({'captured_at':datetime.now().astimezone().isoformat(),'base':str(b),'files':records,'processes':procs,'gpu_processes':gpu.stdout,'gpu_error':gpu.stderr}))

@@ -1,0 +1,109 @@
+{
+  "protocol": {
+    "pretraining": {
+      "scope": "custom_structure_pool",
+      "uses_affinity_labels": false,
+      "encoder_updated_during_this_pretraining": false,
+      "encoder_initialization": "fixed_random_backbone",
+      "structure_ids": [
+        "6DCC",
+        "3NMR",
+        "6RT6",
+        "2MJH",
+        "2HGH",
+        "2I91"
+      ],
+      "features_sha256": "da58632ec4b9ff86c0d40f5e59c88c3aee1b80d055603a7c7044ee35633ed767",
+      "csv_sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+      "smoke_test": true,
+      "evaluation_note": "All-PRA310 structural pretraining is transductive for downstream overlapping folds; not independent held-out pretraining."
+    },
+    "model_args": {
+      "node_feat_dim": 128,
+      "pair_feat_dim": 64,
+      "joint_pair_feat_dim": 32,
+      "branch_layers": 2,
+      "joint_layers": 2,
+      "cutoff": 15.0,
+      "knn": 15,
+      "mask_ratio": 0.15,
+      "codebook_size": 256,
+      "vq_normalize": true
+    },
+    "train_args": {
+      "dataset": "PRA201",
+      "csv": null,
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/validation_runs/gpu_downstream_amp_smoke",
+      "gpu": 0,
+      "epochs": 2,
+      "patience": 50,
+      "batch_size": 2,
+      "eval_batch_size": 2,
+      "num_workers": 0,
+      "lr": 0.0001,
+      "weight_decay": 3e-06,
+      "seed": 42,
+      "amp": true,
+      "node_feat_dim": 128,
+      "pair_feat_dim": 64,
+      "joint_pair_feat_dim": 32,
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/validation_runs/gpu_pretrain_smoke/pretrained_codebooks.pt",
+      "codebook_size": 256,
+      "vq_normalize": true,
+      "folds": [
+        0
+      ],
+      "max_train_batches": 2,
+      "threads": 4,
+      "branch_layers": 2,
+      "joint_layers": 2,
+      "cutoff": 15.0,
+      "knn": 15,
+      "mask_ratio": 0.15,
+      "mlp_hidden": 128,
+      "dropout": 0.1
+    },
+    "selection": "best validation PCC",
+    "folds": [
+      0
+    ],
+    "smoke_test": true,
+    "note": "When no test rows exist, reported evaluation reuses selection validation; not an independent test."
+  },
+  "pcc": {
+    "mean": 0.057170674357108736,
+    "std": 0.0,
+    "values": [
+      0.057170674357108736
+    ]
+  },
+  "scc": {
+    "mean": 0.09410025936630922,
+    "std": 0.0,
+    "values": [
+      0.09410025936630922
+    ]
+  },
+  "rmse": {
+    "mean": 8.861110576941698,
+    "std": 0.0,
+    "values": [
+      8.861110576941698
+    ]
+  },
+  "mae": {
+    "mean": 8.657393998113172,
+    "std": 0.0,
+    "values": [
+      8.657393998113172
+    ]
+  },
+  "oof_concatenated": {
+    "n": 29,
+    "rmse": 8.861110576941698,
+    "mae": 8.657393998113172,
+    "pcc": 0.057170674357108736,
+    "scc": 0.09410025936630922
+  }
+}

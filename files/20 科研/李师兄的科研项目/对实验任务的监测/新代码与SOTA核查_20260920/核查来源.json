@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "benchmark-comparison",
+      "title": "PRA201仅PCC超过表中CoPRA；PRA310尚未超过",
+      "queries": [
+        {
+          "id": "recomputed-folds",
+          "source": {
+            "label": "新实验保存预测与CoPRA Table 1",
+            "files": [
+              {
+                "label": "test_predictions.npz（15折）"
+              },
+              {
+                "label": "summary.json（3组实验）"
+              }
+            ],
+            "links": [
+              {
+                "label": "CoPRA论文",
+                "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32001/34156"
+              }
+            ],
+            "caveats": [
+              "数值为各折指标的算术平均；不等同于合并OOF指标。",
+              "没有重跑模型推理或验证多种子显著性。"
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "独立复算",
+                "detail": "三组实验15折，从保存的真实标签和预测值复算四项指标，五折均值与summary最大误差约1.11e-16。"
+              }
+            ]
+          },
+          "columns": [
+            "experiment",
+            "pcc",
+            "scc",
+            "rmse",
+            "mae"
+          ],
+          "rows": [
+            {
+              "experiment": "截图对应PRA201",
+              "pcc": 0.5911314309237673,
+              "scc": 0.5754644454552066,
+              "rmse": 1.3921765165657072,
+              "mae": 1.1275324702378822
+            },
+            {
+              "experiment": "后续500轮PRA201",
+              "pcc": 0.5763793376965987,
+              "scc": 0.5767707381732525,
+              "rmse": 1.4560067267937138,
+              "mae": 1.1337652100910314
+            },
+            {
+              "experiment": "后续500轮PRA310",
+              "pcc": 0.48823156205923046,
+              "scc": 0.4981402345924173,
+              "rmse": 1.5279264965484551,
+              "mae": 1.2168741035617114
+            },
+            {
+              "experiment": "CoPRA PRA201",
+              "pcc": 0.569,
+              "scc": 0.587,
+              "rmse": 1.339,
+              "mae": 1.059
+            },
+            {
+              "experiment": "CoPRA PRA310",
+              "pcc": 0.58,
+              "scc": 0.589,
+              "rmse": 1.391,
+              "mae": 1.129
+            }
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "三组实验的五折均值及对应论文基准。"
+          },
+          "methods": [
+            {
+              "language": "calculation",
+              "code": "每折：RMSE=sqrt(mean((y-p)^2))；MAE=mean(abs(y-p))；PCC=corr(y,p)；SCC=corr(rank(y),rank(p))。五折指标取算术均值。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation-protocol",
+      "title": "本项目与CoPRA官方均有val复用行为，模型选择标准不同",
+      "queries": [
+        {
+          "id": "source-protocol",
+          "source": {
+            "label": "项目代码与CoPRA官方实现",
+            "files": [
+              {
+                "label": "train.py"
+              },
+              {
+                "label": "PRA201.csv"
+              },
+              {
+                "label": "PRA310.csv"
+              }
+            ],
+            "links": [
+              {
+                "label": "CoPRA数据模块",
+                "url": "https://github.com/hanrthu/CoPRA/blob/948debf7914db48faf16f7bcdce280601dd25415/pl_modules/data_module.py"
+              },
+              {
+                "label": "CoPRA训练入口",
+                "url": "https://github.com/hanrthu/CoPRA/blob/948debf7914db48faf16f7bcdce280601dd25415/run.py"
+              }
+            ],
+            "caveats": [
+              "当前结果不是额外的独立测试集结果。",
+              "本项目用最高val PCC选模型，官方代码用最低val MSE；预训练数据来源也不同。"
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "样本角色核对",
+                "detail": "15折预测ID等于对应val样本，真实值与CSV float32标签一致，无独立test行。"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pretraining-change",
+      "title": "可确认预训练方法改变，具体旧bug仍未定位",
+      "queries": [
+        {
+          "id": "code-diff",
+          "source": {
+            "label": "新代码快照与原交付代码",
+            "files": [
+              {
+                "label": "pretrain_joint.py"
+              },
+              {
+                "label": "pretrain_tasks.py"
+              },
+              {
+                "label": "pretrain_codebooks.py"
+              },
+              {
+                "label": "vq.py"
+              },
+              {
+                "label": "model.py"
+              }
+            ],
+            "caveats": [
+              "静态复核及微型梯度检查不能证明整个程序不存在其他错误。",
+              "没有单变量消融，不能将分数变化归因于某一处修改。"
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "源码比较",
+                "detail": "23个顶层Python文件中20个相同，2个修改，1个新增；旧model/VQ/预训练任务文件相同。新增入口让编码器与三个码本共同训练。"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

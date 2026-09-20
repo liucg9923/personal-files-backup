@@ -1,0 +1,14 @@
+{
+  "PRA201": {
+    "label_column": "△G(kcal/mol)",
+    "samples": 201,
+    "label_min": -12.98,
+    "label_max": -5.557
+  },
+  "PRA310": {
+    "label_column": "△G(kcal/mol)",
+    "samples": 310,
+    "label_min": -12.984,
+    "label_max": -5.516
+  }
+}

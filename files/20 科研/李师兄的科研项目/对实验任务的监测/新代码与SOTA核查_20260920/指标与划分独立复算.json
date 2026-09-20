@@ -1,0 +1,1039 @@
+[
+  {
+    "label": "截图对应PRA201",
+    "dataset": "PRA201",
+    "run": "vq_single_PRA201_20260919_223608_2928221/finetune",
+    "folds": [
+      {
+        "fold": 0,
+        "n": 29,
+        "epochs_run": 98,
+        "best_epoch": 48,
+        "metrics": {
+          "pcc": 0.5534968760360126,
+          "scc": 0.473399014778325,
+          "rmse": 1.8097491671051318,
+          "mae": 1.3797614821072282
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 0.0,
+          "reported_equals_best_val_max_error": 0.0
+        }
+      },
+      {
+        "fold": 1,
+        "n": 48,
+        "epochs_run": 108,
+        "best_epoch": 58,
+        "metrics": {
+          "pcc": 0.6757079852341283,
+          "scc": 0.6362698809785787,
+          "rmse": 1.2959043258130396,
+          "mae": 1.0518282353878021
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 1.1102230246251565e-16,
+          "reported_equals_best_val_max_error": 1.1102230246251565e-16
+        }
+      },
+      {
+        "fold": 2,
+        "n": 39,
+        "epochs_run": 90,
+        "best_epoch": 40,
+        "metrics": {
+          "pcc": 0.6440896817888274,
+          "scc": 0.6693658594533252,
+          "rmse": 0.9449006290639449,
+          "mae": 0.7810067030099722
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 3.3306690738754696e-16,
+          "reported_equals_best_val_max_error": 3.3306690738754696e-16
+        }
+      },
+      {
+        "fold": 3,
+        "n": 45,
+        "epochs_run": 53,
+        "best_epoch": 3,
+        "metrics": {
+          "pcc": 0.39410197869597813,
+          "scc": 0.3802088498982322,
+          "rmse": 1.4562301269699418,
+          "mae": 1.241263707478841
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 1.1102230246251565e-16,
+          "reported_equals_best_val_max_error": 1.1102230246251565e-16
+        }
+      },
+      {
+        "fold": 4,
+        "n": 40,
+        "epochs_run": 71,
+        "best_epoch": 21,
+        "metrics": {
+          "pcc": 0.6882606328638898,
+          "scc": 0.7180786221675717,
+          "rmse": 1.4540983338764784,
+          "mae": 1.1838022232055665
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 2.220446049250313e-16,
+          "reported_equals_best_val_max_error": 2.220446049250313e-16
+        }
+      }
+    ],
+    "mean": {
+      "pcc": 0.5911314309237673,
+      "scc": 0.5754644454552066,
+      "rmse": 1.3921765165657072,
+      "mae": 1.1275324702378822
+    },
+    "std": {
+      "pcc": 0.10920514320306281,
+      "scc": 0.12758971719926712,
+      "rmse": 0.2798671646321567,
+      "mae": 0.20274703074477707
+    },
+    "summary_max_error": 1.1102230246251565e-16,
+    "baseline": {
+      "pcc": 0.569,
+      "scc": 0.587,
+      "rmse": 1.339,
+      "mae": 1.059
+    },
+    "improved_vs_baseline": {
+      "pcc": true,
+      "scc": false,
+      "rmse": false,
+      "mae": false
+    },
+    "oof": {
+      "pcc": 0.5160334745234652,
+      "scc": 0.5294775256693455,
+      "rmse": 1.393685550208753,
+      "mae": 1.1152689326461869
+    },
+    "oof_checks": {
+      "n": 201,
+      "unique_ids": 201,
+      "ids_equal_all_csv": true,
+      "max_saved_oof_error": 2.220446049250313e-16
+    },
+    "pretraining": {
+      "epochs_records": 50,
+      "first_epoch": 1,
+      "last_epoch": 50,
+      "args": {
+        "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA310.csv",
+        "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_single_PRA201_20260919_223608_2928221/pretrain",
+        "device": "cuda:0",
+        "epochs": 50,
+        "batch_size": 2,
+        "num_workers": 0,
+        "threads": 4,
+        "seed": 42,
+        "node_feat_dim": 128,
+        "pair_feat_dim": 64,
+        "joint_pair_feat_dim": 32,
+        "branch_layers": 2,
+        "joint_layers": 2,
+        "knn": 15,
+        "codebook_size": 256,
+        "distance_bins": 32,
+        "max_pairs": 2048,
+        "init_batches": 8,
+        "dead_patience": 3,
+        "encoder_lr": 0.0001,
+        "lr": 0.001,
+        "cutoff": 15.0,
+        "mask_ratio": 0.15,
+        "noise_std": 1.0,
+        "vq_weight": 0.1,
+        "protein_weight": 1.0,
+        "rna_weight": 1.0,
+        "distance_weight": 1.0,
+        "vq_normalize": true,
+        "max_samples": null,
+        "max_batches": null
+      },
+      "first_record": {
+        "stage": "joint",
+        "split": "train",
+        "epoch": 1,
+        "loss": 6.8389082693284555,
+        "reconstruction_loss": 6.838391180961363,
+        "protein_loss": 3.2910037779038954,
+        "rna_loss": 1.7159049518646732,
+        "vq_loss": 0.005171009789281074,
+        "protein_vq_loss": 0.0023496376696012676,
+        "rna_vq_loss": 0.0017923132572773724,
+        "complex_vq_loss": 0.001029058851183377,
+        "distance_loss": 1.8314824454246028,
+        "distance_targets": 1854.032258064516,
+        "distance_accuracy": 0.6754050689959719,
+        "protein_angle_loss": 0.3389795934000323,
+        "protein_type_loss": 2.95202417988931,
+        "protein_angle_targets": 251.65806451612903,
+        "protein_type_targets": 51.34193548387097,
+        "rna_angle_loss": 0.2432895917805933,
+        "rna_type_loss": 1.472615357368223,
+        "rna_angle_targets": 48.43225806451613,
+        "rna_type_targets": 7.051612903225807,
+        "encoder_grad_norm": 0.31447883661716214,
+        "codebook_grad_norm": 0.0003619547765758339,
+        "encoder_updated_tensors": {
+          "protein_encoder": 56,
+          "rna_encoder": 57,
+          "joint_input_projection": 2,
+          "modality_embed": 1,
+          "pre_joint_norm": 2,
+          "joint_pair": 11,
+          "joint_ga": 40
+        },
+        "codebooks": {
+          "protein": {
+            "active_codes": 241,
+            "usage_fraction": 0.94140625,
+            "perplexity": 51.642574310302734,
+            "tokens": 53311,
+            "dead_codes_reset": 0
+          },
+          "rna": {
+            "active_codes": 124,
+            "usage_fraction": 0.484375,
+            "perplexity": 10.952887535095215,
+            "tokens": 6982,
+            "dead_codes_reset": 0
+          },
+          "complex": {
+            "active_codes": 235,
+            "usage_fraction": 0.91796875,
+            "perplexity": 4.891339302062988,
+            "tokens": 60293,
+            "dead_codes_reset": 0
+          }
+        },
+        "structures_seen": 310,
+        "batches": 155,
+        "statistics_timing": "assignments_during_epoch_before_any_reset"
+      },
+      "last_record": {
+        "stage": "joint",
+        "split": "train",
+        "epoch": 50,
+        "loss": 5.600142943474554,
+        "reconstruction_loss": 5.5995968418736615,
+        "protein_loss": 3.024014317604803,
+        "rna_loss": 1.2958501743693505,
+        "vq_loss": 0.005460931453853846,
+        "protein_vq_loss": 0.0021046909278318766,
+        "rna_vq_loss": 0.0014454045430606893,
+        "complex_vq_loss": 0.0019108359536696826,
+        "distance_loss": 1.2797323599938424,
+        "distance_targets": 1842.4193548387098,
+        "distance_accuracy": 0.673851219684847,
+        "protein_angle_loss": 0.2823551985525316,
+        "protein_type_loss": 2.7416591213595485,
+        "protein_angle_targets": 253.40645161290323,
+        "protein_type_targets": 51.903225806451616,
+        "rna_angle_loss": 0.19627973228212325,
+        "rna_type_loss": 1.0995704392271657,
+        "rna_angle_targets": 47.69032258064516,
+        "rna_type_targets": 6.916129032258064,
+        "encoder_grad_norm": 5.337493384268976,
+        "codebook_grad_norm": 9.922383877921909e-05,
+        "encoder_updated_tensors": {
+          "protein_encoder": 56,
+          "rna_encoder": 57,
+          "joint_input_projection": 2,
+          "modality_embed": 1,
+          "pre_joint_norm": 2,
+          "joint_pair": 11,
+          "joint_ga": 40
+        },
+        "codebooks": {
+          "protein": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 234.85406494140625,
+            "tokens": 53311,
+            "dead_codes_reset": 0
+          },
+          "rna": {
+            "active_codes": 255,
+            "usage_fraction": 0.99609375,
+            "perplexity": 199.31275939941406,
+            "tokens": 6982,
+            "dead_codes_reset": 0
+          },
+          "complex": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 199.51365661621094,
+            "tokens": 60293,
+            "dead_codes_reset": 0
+          }
+        },
+        "structures_seen": 310,
+        "batches": 155,
+        "statistics_timing": "assignments_during_epoch_before_any_reset"
+      }
+    },
+    "pretrain_structure_count": 310,
+    "eval_structure_overlap_with_pretrain": 201,
+    "train_args": {
+      "dataset": "PRA201",
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_single_PRA201_20260919_223608_2928221/finetune",
+      "gpu": 0,
+      "epochs": 300,
+      "patience": 50,
+      "batch_size": 2,
+      "eval_batch_size": 2,
+      "num_workers": 0,
+      "lr": 0.0001,
+      "weight_decay": 3e-06,
+      "seed": 42,
+      "amp": false,
+      "node_feat_dim": 128,
+      "pair_feat_dim": 64,
+      "joint_pair_feat_dim": 32,
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_single_PRA201_20260919_223608_2928221/pretrain/pretrained_codebooks.pt",
+      "codebook_size": 256,
+      "vq_normalize": true,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_train_batches": null,
+      "threads": 4,
+      "branch_layers": 2,
+      "joint_layers": 2,
+      "cutoff": 15.0,
+      "knn": 15,
+      "mask_ratio": 0.15,
+      "mlp_hidden": 128,
+      "dropout": 0.1
+    }
+  },
+  {
+    "label": "后续500轮PRA201",
+    "dataset": "PRA201",
+    "run": "vq_final_20260920_000141_3293498/PRA201/finetune",
+    "folds": [
+      {
+        "fold": 0,
+        "n": 29,
+        "epochs_run": 85,
+        "best_epoch": 35,
+        "metrics": {
+          "pcc": 0.5258362904052218,
+          "scc": 0.4689655172413792,
+          "rmse": 1.7518782799802743,
+          "mae": 1.3676217999951592
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 0.0,
+          "reported_equals_best_val_max_error": 0.0
+        }
+      },
+      {
+        "fold": 1,
+        "n": 48,
+        "epochs_run": 60,
+        "best_epoch": 10,
+        "metrics": {
+          "pcc": 0.6173745468381413,
+          "scc": 0.6006242368883347,
+          "rmse": 1.6058216445594897,
+          "mae": 1.2775163153807323
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 2.220446049250313e-16,
+          "reported_equals_best_val_max_error": 2.220446049250313e-16
+        }
+      },
+      {
+        "fold": 2,
+        "n": 39,
+        "epochs_run": 78,
+        "best_epoch": 28,
+        "metrics": {
+          "pcc": 0.6550399124885682,
+          "scc": 0.6861683292354592,
+          "rmse": 0.9264704393442226,
+          "mae": 0.7501418407146747
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 1.1102230246251565e-16,
+          "reported_equals_best_val_max_error": 1.1102230246251565e-16
+        }
+      },
+      {
+        "fold": 3,
+        "n": 45,
+        "epochs_run": 110,
+        "best_epoch": 60,
+        "metrics": {
+          "pcc": 0.38467559806437707,
+          "scc": 0.403011135270475,
+          "rmse": 1.6100743410328135,
+          "mae": 1.2296445316738553
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 2.7755575615628914e-16,
+          "reported_equals_best_val_max_error": 2.7755575615628914e-16
+        }
+      },
+      {
+        "fold": 4,
+        "n": 40,
+        "epochs_run": 64,
+        "best_epoch": 14,
+        "metrics": {
+          "pcc": 0.6989703406866854,
+          "scc": 0.7250844722306146,
+          "rmse": 1.3857889290517689,
+          "mae": 1.0439015626907349
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 1.1102230246251565e-16,
+          "reported_equals_best_val_max_error": 1.1102230246251565e-16
+        }
+      }
+    ],
+    "mean": {
+      "pcc": 0.5763793376965987,
+      "scc": 0.5767707381732525,
+      "rmse": 1.4560067267937138,
+      "mae": 1.1337652100910314
+    },
+    "std": {
+      "pcc": 0.1115361561393921,
+      "scc": 0.1235703453926573,
+      "rmse": 0.2895032069504726,
+      "mae": 0.21899246282762067
+    },
+    "summary_max_error": 1.1102230246251565e-16,
+    "baseline": {
+      "pcc": 0.569,
+      "scc": 0.587,
+      "rmse": 1.339,
+      "mae": 1.059
+    },
+    "improved_vs_baseline": {
+      "pcc": true,
+      "scc": false,
+      "rmse": false,
+      "mae": false
+    },
+    "oof": {
+      "pcc": 0.4906339136985858,
+      "scc": 0.5251848901755293,
+      "rmse": 1.479085271224941,
+      "mae": 1.1309821570097511
+    },
+    "oof_checks": {
+      "n": 201,
+      "unique_ids": 201,
+      "ids_equal_all_csv": true,
+      "max_saved_oof_error": 2.7755575615628914e-16
+    },
+    "pretraining": {
+      "epochs_records": 500,
+      "first_epoch": 1,
+      "last_epoch": 500,
+      "args": {
+        "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain",
+        "device": "cuda:0",
+        "epochs": 500,
+        "batch_size": 2,
+        "num_workers": 0,
+        "threads": 4,
+        "seed": 42,
+        "node_feat_dim": 128,
+        "pair_feat_dim": 64,
+        "joint_pair_feat_dim": 32,
+        "branch_layers": 2,
+        "joint_layers": 2,
+        "knn": 15,
+        "codebook_size": 256,
+        "distance_bins": 32,
+        "max_pairs": 2048,
+        "init_batches": 8,
+        "dead_patience": 3,
+        "checkpoint_interval": 10,
+        "encoder_lr": 0.0001,
+        "lr": 0.001,
+        "cutoff": 15.0,
+        "mask_ratio": 0.15,
+        "noise_std": 1.0,
+        "vq_weight": 0.5,
+        "protein_weight": 1.0,
+        "rna_weight": 1.0,
+        "distance_weight": 1.0,
+        "vq_normalize": true,
+        "max_samples": null,
+        "max_batches": null
+      },
+      "first_record": {
+        "stage": "joint",
+        "split": "all_structures",
+        "epoch": 1,
+        "loss": 7.301685040540034,
+        "reconstruction_loss": 7.298789510632505,
+        "protein_loss": 3.313650416855765,
+        "rna_loss": 1.8204024333765012,
+        "vq_loss": 0.005791037388394891,
+        "protein_vq_loss": 0.0025839248670975097,
+        "rna_vq_loss": 0.0018462768034308707,
+        "complex_vq_loss": 0.0013608356880422884,
+        "distance_loss": 2.1647366344338597,
+        "distance_targets": 1241.1683168316831,
+        "distance_accuracy": 0.6031923515740598,
+        "protein_angle_loss": 0.34269108704411155,
+        "protein_type_loss": 2.9709593376310743,
+        "protein_angle_targets": 237.43564356435644,
+        "protein_type_targets": 48.31683168316832,
+        "rna_angle_loss": 0.2871410473443494,
+        "rna_type_loss": 1.5332613923762104,
+        "rna_angle_targets": 32.34653465346535,
+        "rna_type_targets": 4.752475247524752,
+        "encoder_grad_norm": 0.3715272315657965,
+        "codebook_grad_norm": 0.0020306875435335764,
+        "encoder_updated_tensors": {
+          "protein_encoder": 56,
+          "rna_encoder": 57,
+          "joint_input_projection": 2,
+          "modality_embed": 1,
+          "pre_joint_norm": 2,
+          "joint_pair": 11,
+          "joint_ga": 40
+        },
+        "codebooks": {
+          "protein": {
+            "active_codes": 239,
+            "usage_fraction": 0.93359375,
+            "perplexity": 68.59021759033203,
+            "tokens": 32530,
+            "dead_codes_reset": 0
+          },
+          "rna": {
+            "active_codes": 106,
+            "usage_fraction": 0.4140625,
+            "perplexity": 17.073959350585938,
+            "tokens": 3093,
+            "dead_codes_reset": 0
+          },
+          "complex": {
+            "active_codes": 215,
+            "usage_fraction": 0.83984375,
+            "perplexity": 9.316083908081055,
+            "tokens": 35623,
+            "dead_codes_reset": 0
+          }
+        },
+        "structures_seen": 201,
+        "batches": 101,
+        "statistics_timing": "assignments_during_epoch_before_any_reset"
+      },
+      "last_record": {
+        "stage": "joint",
+        "split": "all_structures",
+        "epoch": 500,
+        "loss": 4.25398831792397,
+        "reconstruction_loss": 4.2494840905217846,
+        "protein_loss": 2.5717345842040413,
+        "rna_loss": 0.4949149180683169,
+        "vq_loss": 0.009008434066309197,
+        "protein_vq_loss": 0.0036437114271897788,
+        "rna_vq_loss": 0.003367475802217158,
+        "complex_vq_loss": 0.001997246846123276,
+        "distance_loss": 1.1828346101954432,
+        "distance_targets": 1234.5247524752476,
+        "distance_accuracy": 0.6410454231323582,
+        "protein_angle_loss": 0.27923928024155076,
+        "protein_type_loss": 2.292495314437564,
+        "protein_angle_targets": 236.07920792079207,
+        "protein_type_targets": 48.37623762376238,
+        "rna_angle_loss": 0.19140916290038293,
+        "rna_type_loss": 0.3035057571239419,
+        "rna_angle_targets": 32.386138613861384,
+        "rna_type_targets": 4.752475247524752,
+        "encoder_grad_norm": 10.593341454420939,
+        "codebook_grad_norm": 0.00039433899028964417,
+        "encoder_updated_tensors": {
+          "protein_encoder": 56,
+          "rna_encoder": 57,
+          "joint_input_projection": 2,
+          "modality_embed": 1,
+          "pre_joint_norm": 2,
+          "joint_pair": 11,
+          "joint_ga": 40
+        },
+        "codebooks": {
+          "protein": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 237.57080078125,
+            "tokens": 32530,
+            "dead_codes_reset": 0
+          },
+          "rna": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 187.32594299316406,
+            "tokens": 3093,
+            "dead_codes_reset": 0
+          },
+          "complex": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 207.80088806152344,
+            "tokens": 35623,
+            "dead_codes_reset": 0
+          }
+        },
+        "structures_seen": 201,
+        "batches": 101,
+        "statistics_timing": "assignments_during_epoch_before_any_reset"
+      }
+    },
+    "pretrain_structure_count": 201,
+    "eval_structure_overlap_with_pretrain": 201,
+    "train_args": {
+      "dataset": "PRA201",
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/finetune",
+      "gpu": 0,
+      "epochs": 300,
+      "patience": 50,
+      "batch_size": 2,
+      "eval_batch_size": 2,
+      "num_workers": 0,
+      "lr": 0.0001,
+      "weight_decay": 3e-06,
+      "seed": 42,
+      "amp": true,
+      "node_feat_dim": 128,
+      "pair_feat_dim": 64,
+      "joint_pair_feat_dim": 32,
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+      "codebook_size": 256,
+      "vq_normalize": true,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_train_batches": null,
+      "threads": 4,
+      "branch_layers": 2,
+      "joint_layers": 2,
+      "cutoff": 15.0,
+      "knn": 15,
+      "mask_ratio": 0.15,
+      "mlp_hidden": 128,
+      "dropout": 0.1
+    }
+  },
+  {
+    "label": "后续500轮PRA310",
+    "dataset": "PRA310",
+    "run": "vq_final_20260920_000141_3293498/PRA310/finetune",
+    "folds": [
+      {
+        "fold": 0,
+        "n": 54,
+        "epochs_run": 67,
+        "best_epoch": 17,
+        "metrics": {
+          "pcc": 0.4106590982970072,
+          "scc": 0.41300825774200467,
+          "rmse": 1.7661177110847157,
+          "mae": 1.4325509512865986
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 5.551115123125783e-17,
+          "reported_equals_best_val_max_error": 5.551115123125783e-17
+        }
+      },
+      {
+        "fold": 1,
+        "n": 67,
+        "epochs_run": 112,
+        "best_epoch": 62,
+        "metrics": {
+          "pcc": 0.5141162831812903,
+          "scc": 0.5020453775469266,
+          "rmse": 1.4292904737021488,
+          "mae": 1.1484659750070145
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 2.220446049250313e-16,
+          "reported_equals_best_val_max_error": 2.220446049250313e-16
+        }
+      },
+      {
+        "fold": 2,
+        "n": 56,
+        "epochs_run": 52,
+        "best_epoch": 2,
+        "metrics": {
+          "pcc": 0.5342800982858714,
+          "scc": 0.5755157170950818,
+          "rmse": 1.2500878806371005,
+          "mae": 0.9258437582424709
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 1.1102230246251565e-16,
+          "reported_equals_best_val_max_error": 1.1102230246251565e-16
+        }
+      },
+      {
+        "fold": 3,
+        "n": 72,
+        "epochs_run": 101,
+        "best_epoch": 51,
+        "metrics": {
+          "pcc": 0.4005278389027928,
+          "scc": 0.4376070301399109,
+          "rmse": 1.7041043688176265,
+          "mae": 1.3672357466485765
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 2.220446049250313e-16,
+          "reported_equals_best_val_max_error": 2.220446049250313e-16
+        }
+      },
+      {
+        "fold": 4,
+        "n": 61,
+        "epochs_run": 131,
+        "best_epoch": 81,
+        "metrics": {
+          "pcc": 0.5815744916291904,
+          "scc": 0.5625247904381627,
+          "rmse": 1.4900320485006842,
+          "mae": 1.2102740866238955
+        },
+        "checks": {
+          "ids_equal_val": true,
+          "labels_equal_float32_csv": true,
+          "all_finite": true,
+          "test_rows_in_csv": 0,
+          "max_metric_error": 1.1102230246251565e-16,
+          "reported_equals_best_val_max_error": 1.1102230246251565e-16
+        }
+      }
+    ],
+    "mean": {
+      "pcc": 0.48823156205923046,
+      "scc": 0.4981402345924173,
+      "rmse": 1.5279264965484551,
+      "mae": 1.2168741035617114
+    },
+    "std": {
+      "pcc": 0.07101101205662129,
+      "scc": 0.06489885790862167,
+      "rmse": 0.18768753184315193,
+      "mae": 0.17807134554941612
+    },
+    "summary_max_error": 0.0,
+    "baseline": {
+      "pcc": 0.58,
+      "scc": 0.589,
+      "rmse": 1.391,
+      "mae": 1.129
+    },
+    "improved_vs_baseline": {
+      "pcc": false,
+      "scc": false,
+      "rmse": false,
+      "mae": false
+    },
+    "oof": {
+      "pcc": 0.46326308741230937,
+      "scc": 0.46248895019343184,
+      "rmse": 1.542241604640954,
+      "mae": 1.2207094038686446
+    },
+    "oof_checks": {
+      "n": 310,
+      "unique_ids": 310,
+      "ids_equal_all_csv": true,
+      "max_saved_oof_error": 0.0
+    },
+    "pretraining": {
+      "epochs_records": 500,
+      "first_epoch": 1,
+      "last_epoch": 500,
+      "args": {
+        "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA310.csv",
+        "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA310/pretrain",
+        "device": "cuda:0",
+        "epochs": 500,
+        "batch_size": 2,
+        "num_workers": 0,
+        "threads": 4,
+        "seed": 42,
+        "node_feat_dim": 128,
+        "pair_feat_dim": 64,
+        "joint_pair_feat_dim": 32,
+        "branch_layers": 2,
+        "joint_layers": 2,
+        "knn": 15,
+        "codebook_size": 256,
+        "distance_bins": 32,
+        "max_pairs": 2048,
+        "init_batches": 8,
+        "dead_patience": 3,
+        "checkpoint_interval": 10,
+        "encoder_lr": 0.0001,
+        "lr": 0.001,
+        "cutoff": 15.0,
+        "mask_ratio": 0.15,
+        "noise_std": 1.0,
+        "vq_weight": 0.5,
+        "protein_weight": 1.0,
+        "rna_weight": 1.0,
+        "distance_weight": 1.0,
+        "vq_normalize": true,
+        "max_samples": null,
+        "max_batches": null
+      },
+      "first_record": {
+        "stage": "joint",
+        "split": "all_structures",
+        "epoch": 1,
+        "loss": 6.840208850368377,
+        "reconstruction_loss": 6.837855366737612,
+        "protein_loss": 3.2906922155810943,
+        "rna_loss": 1.715954682903905,
+        "vq_loss": 0.004706976772285998,
+        "protein_vq_loss": 0.0020670281234948383,
+        "rna_vq_loss": 0.0016530885558289988,
+        "complex_vq_loss": 0.0009868600703832212,
+        "distance_loss": 1.8312084797889956,
+        "distance_targets": 1854.032258064516,
+        "distance_accuracy": 0.6754050689959719,
+        "protein_angle_loss": 0.33895170400219576,
+        "protein_type_loss": 2.9517405033111572,
+        "protein_angle_targets": 251.65806451612903,
+        "protein_type_targets": 51.34193548387097,
+        "rna_angle_loss": 0.24332044623311488,
+        "rna_type_loss": 1.4726342385815037,
+        "rna_angle_targets": 48.43225806451613,
+        "rna_type_targets": 7.051612903225807,
+        "encoder_grad_norm": 0.3133099099801433,
+        "codebook_grad_norm": 0.0017173735638930192,
+        "encoder_updated_tensors": {
+          "protein_encoder": 56,
+          "rna_encoder": 57,
+          "joint_input_projection": 2,
+          "modality_embed": 1,
+          "pre_joint_norm": 2,
+          "joint_pair": 11,
+          "joint_ga": 40
+        },
+        "codebooks": {
+          "protein": {
+            "active_codes": 241,
+            "usage_fraction": 0.94140625,
+            "perplexity": 55.08927536010742,
+            "tokens": 53311,
+            "dead_codes_reset": 0
+          },
+          "rna": {
+            "active_codes": 123,
+            "usage_fraction": 0.48046875,
+            "perplexity": 11.15112018585205,
+            "tokens": 6982,
+            "dead_codes_reset": 0
+          },
+          "complex": {
+            "active_codes": 234,
+            "usage_fraction": 0.9140625,
+            "perplexity": 4.861790657043457,
+            "tokens": 60293,
+            "dead_codes_reset": 0
+          }
+        },
+        "structures_seen": 310,
+        "batches": 155,
+        "statistics_timing": "assignments_during_epoch_before_any_reset"
+      },
+      "last_record": {
+        "stage": "joint",
+        "split": "all_structures",
+        "epoch": 500,
+        "loss": 4.151887718323739,
+        "reconstruction_loss": 4.14703095651442,
+        "protein_loss": 2.5790089268838208,
+        "rna_loss": 0.5297522411110901,
+        "vq_loss": 0.009713549202968998,
+        "protein_vq_loss": 0.0039533615427752656,
+        "rna_vq_loss": 0.0036140923223067674,
+        "complex_vq_loss": 0.002146095342393364,
+        "distance_loss": 1.03826980129365,
+        "distance_targets": 1867.1741935483872,
+        "distance_accuracy": 0.6966481591424635,
+        "protein_angle_loss": 0.27978470834993546,
+        "protein_type_loss": 2.2992242136309224,
+        "protein_angle_targets": 252.55483870967743,
+        "protein_type_targets": 51.729032258064514,
+        "rna_angle_loss": 0.19058273593865094,
+        "rna_type_loss": 0.33916950500926996,
+        "rna_angle_targets": 49.07096774193548,
+        "rna_type_targets": 7.122580645161291,
+        "encoder_grad_norm": 10.519084899656233,
+        "codebook_grad_norm": 0.00028994379287225106,
+        "encoder_updated_tensors": {
+          "protein_encoder": 56,
+          "rna_encoder": 57,
+          "joint_input_projection": 2,
+          "modality_embed": 1,
+          "pre_joint_norm": 2,
+          "joint_pair": 11,
+          "joint_ga": 40
+        },
+        "codebooks": {
+          "protein": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 238.91403198242188,
+            "tokens": 53311,
+            "dead_codes_reset": 0
+          },
+          "rna": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 195.8804473876953,
+            "tokens": 6982,
+            "dead_codes_reset": 0
+          },
+          "complex": {
+            "active_codes": 256,
+            "usage_fraction": 1.0,
+            "perplexity": 225.89163208007812,
+            "tokens": 60293,
+            "dead_codes_reset": 0
+          }
+        },
+        "structures_seen": 310,
+        "batches": 155,
+        "statistics_timing": "assignments_during_epoch_before_any_reset"
+      }
+    },
+    "pretrain_structure_count": 310,
+    "eval_structure_overlap_with_pretrain": 310,
+    "train_args": {
+      "dataset": "PRA310",
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA310.csv",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA310/finetune",
+      "gpu": 0,
+      "epochs": 300,
+      "patience": 50,
+      "batch_size": 2,
+      "eval_batch_size": 2,
+      "num_workers": 0,
+      "lr": 0.0001,
+      "weight_decay": 3e-06,
+      "seed": 42,
+      "amp": true,
+      "node_feat_dim": 128,
+      "pair_feat_dim": 64,
+      "joint_pair_feat_dim": 32,
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA310/pretrain/pretrained_codebooks.pt",
+      "codebook_size": 256,
+      "vq_normalize": true,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_train_batches": null,
+      "threads": 4,
+      "branch_layers": 2,
+      "joint_layers": 2,
+      "cutoff": 15.0,
+      "knn": 15,
+      "mask_ratio": 0.15,
+      "mlp_hidden": 128,
+      "dropout": 0.1
+    }
+  }
+]

@@ -1,0 +1,8 @@
+# Tested on macOS arm64, Python 3.12.14, CPU. This is not a CUDA wheel lockfile.
+# On an existing compatible server environment, use its installed torch first.
+torch==2.7.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+biopython==1.81
+pytest==9.1.1

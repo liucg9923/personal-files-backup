@@ -1,0 +1,59 @@
+{
+  "args": {
+    "stage": "all",
+    "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA310.csv",
+    "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+    "out_dir": "/data/lizongming/DeepRSMA/CoPRA_data/rnaprotein_vq_pretrain_20260919/validation_runs/gpu_pretrain_smoke",
+    "input_checkpoint": null,
+    "init_checkpoint": null,
+    "device": "cuda:0",
+    "epochs": 2,
+    "batch_size": 2,
+    "num_workers": 0,
+    "threads": 4,
+    "seed": 42,
+    "lr": 0.001,
+    "vq_weight": 0.1,
+    "mask_ratio": 0.15,
+    "noise_std": 1.0,
+    "codebook_size": 256,
+    "vq_normalize": true,
+    "node_feat_dim": 128,
+    "pair_feat_dim": 64,
+    "joint_pair_feat_dim": 32,
+    "branch_layers": 2,
+    "joint_layers": 2,
+    "cutoff": 15.0,
+    "knn": 15,
+    "distance_bins": 32,
+    "max_pairs": 256,
+    "init_batches": 2,
+    "dead_patience": 3,
+    "max_samples": 6,
+    "max_batches": null
+  },
+  "protocol": {
+    "scope": "custom_structure_pool",
+    "uses_affinity_labels": false,
+    "encoder_updated_during_this_pretraining": false,
+    "encoder_initialization": "fixed_random_backbone",
+    "structure_ids": [
+      "6DCC",
+      "3NMR",
+      "6RT6",
+      "2MJH",
+      "2HGH",
+      "2I91"
+    ],
+    "features_sha256": "da58632ec4b9ff86c0d40f5e59c88c3aee1b80d055603a7c7044ee35633ed767",
+    "csv_sha256": "055adc98b1e3edbb2ed69c13aa156525f978eb17468338cdbbc429f2e2fa9074",
+    "smoke_test": true,
+    "evaluation_note": "All-PRA310 structural pretraining is transductive for downstream overlapping folds; not independent held-out pretraining."
+  },
+  "runtime": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.7.1+cu118",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "device": "cuda:0"
+  }
+}

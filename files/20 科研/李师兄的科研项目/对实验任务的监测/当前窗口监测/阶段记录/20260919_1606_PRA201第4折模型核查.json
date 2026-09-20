@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-09-19T08:06:44.930561+00:00",
+  "run_id": "20260919_seed42_pre100_down200",
+  "dataset": "PRA201",
+  "fold": 3,
+  "checkpoint_bytes": 9406921,
+  "checkpoint_best_epoch": 18,
+  "checkpoint_best_val_pcc": 0.38722503590305396,
+  "history_epochs": 200,
+  "epochs_sequential_1_to_200": true,
+  "history_best_epoch": 18,
+  "checkpoint_selection_matches_history": true,
+  "all_checkpoint_tensors_finite": true,
+  "frozen_codebooks_equal": {
+    "protein_vq.codebook": true,
+    "rna_vq.codebook": true,
+    "complex_vq.codebook": true
+  },
+  "saved_metrics": {
+    "n": 45,
+    "rmse": 1.50096477588813,
+    "mae": 1.1968667030334472,
+    "pcc": 0.38722503590305396,
+    "scc": 0.3882244426068404,
+    "loss": 2.3843114972114563
+  }
+}
