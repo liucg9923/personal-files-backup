@@ -1,0 +1,2 @@
+map i focusInput
+map gi enterInsertMode

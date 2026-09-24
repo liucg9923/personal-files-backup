@@ -3745,6 +3745,18 @@
       "sha256": "46cf4449bd9d7dfa29e9314fec5cf11e84d7f7f0cdccea40da372ee2761af355"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.csv",
+      "backup": "files/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.csv",
+      "bytes": 360013,
+      "sha256": "9b7c02e20ce28169345e3b80b0250bf562e10cf9444c5ad17405429ef433f375"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.md",
+      "backup": "files/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.md",
+      "bytes": 354726,
+      "sha256": "fa52eae15ed70d29162dc66f6ce1c88c9cc16350989037fd7ebb6abeca9e28b8"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
       "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
       "bytes": 5811,
@@ -14725,6 +14737,54 @@
       "sha256": "606235253e5a2b4adea579a2aded238878603a9605462be684ff36aefb428ab8"
     },
     {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/Chrome-ChatGPT平滑滚动-待应用.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/Chrome-ChatGPT平滑滚动-待应用.txt",
+      "bytes": 733,
+      "sha256": "c4d5c65b7bebef10be2b539b9b18be8db71f0651a1b4e5d39ea42e8b4a98827a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/Chrome-ChatGPT平滑滚动说明.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/Chrome-ChatGPT平滑滚动说明.md",
+      "bytes": 3562,
+      "sha256": "e6c953a2192887a45531c4f25096fab376ad74d92e7ce3e50b9884537c7187d0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/Skim分屏验证-2026-09-20.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/Skim分屏验证-2026-09-20.md",
+      "bytes": 3079,
+      "sha256": "71ee3f8360155080df9f06d4ecfb6f03bda74994ea2b75e53f4dc06f195f3740"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/Skim左右滚动与输入法修复-2026-09-20.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/Skim左右滚动与输入法修复-2026-09-20.md",
+      "bytes": 1636,
+      "sha256": "d3a1f8b9d752eb1dab04d3714a4abfe97911d09429dccca44b604f9bb2046789"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/Vimium-C全网站平滑滚动-待应用.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/Vimium-C全网站平滑滚动-待应用.txt",
+      "bytes": 227,
+      "sha256": "a82f499c747292413898abc5a62ad821510344ca31c81512d0dba1db0de86453"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/Vimium-C全网站平滑滚动说明.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/Vimium-C全网站平滑滚动说明.md",
+      "bytes": 2187,
+      "sha256": "939281896cebbf3b26358c25bb11ff81045886cf74a77faff3e3bb2b40ae91e2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/WPS-Skim提速验证-2026-09-20.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/WPS-Skim提速验证-2026-09-20.md",
+      "bytes": 2409,
+      "sha256": "7cccd47c6b94ba02cbaba7e98771dcea81b714c59d32f571adf9ad812e0131c8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/WPS阅读键验证-2026-09-20.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/WPS阅读键验证-2026-09-20.md",
+      "bytes": 8712,
+      "sha256": "8b7685184ad332bf70eda02f06f90a36589d6464210c982d4ce40fc6a7f0f785"
+    },
+    {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/原生全屏分屏验证-2026-09-16.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/原生全屏分屏验证-2026-09-16.md",
       "bytes": 2320,
@@ -14733,14 +14793,56 @@
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
-      "bytes": 8735,
-      "sha256": "38775ba6a0fbadf9fe5e538c3ff92c793cb66be84ef604820a46ee1286a35c86"
+      "bytes": 14388,
+      "sha256": "3f6a908a8bd1f0696b664cbbe15bc7c85e2c335a0c1fcffb0d455e5415bffc25"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
-      "bytes": 15831,
-      "sha256": "3b63d36130c5743dccd3c8cdf0eddb8ad757f870f8500899f6b3c786443d90b7"
+      "bytes": 20868,
+      "sha256": "4bc30f152877f6779803054b859efe020a64a1e16119257f461226ec49a37737"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/Vimium-C原自定义快捷键.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/Vimium-C原自定义快捷键.txt",
+      "bytes": 40,
+      "sha256": "8658c65f2374e849db021ee8aae1e0ca7924da5f4a1ed8129f9928a0f0c910d3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/读取到的滚动设置.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/读取到的滚动设置.txt",
+      "bytes": 208,
+      "sha256": "9f8ab4af86d5a411bdc06f3e0b94b061943dc8fa6ac57df8dac2acbf5a537c61"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/Chrome-ChatGPT平滑滚动-待应用.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/Chrome-ChatGPT平滑滚动-待应用.txt",
+      "bytes": 853,
+      "sha256": "b842e794ed5b089d044ab860f84eeef4b645a48468250f54f4754bd9102ad041"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/Chrome-ChatGPT平滑滚动说明.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/Chrome-ChatGPT平滑滚动说明.md",
+      "bytes": 1946,
+      "sha256": "a5689770e6c0dbdde874c81fb7b50b85c94412c52fb90141c5d144fd794ae678"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/已实测通过-12px配置.txt",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/已实测通过-12px配置.txt",
+      "bytes": 733,
+      "sha256": "177d566a040b8de6547db16740c92eefa58a69a95a65e06818fae8c2520ed96b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/开始使用.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/开始使用.md",
+      "bytes": 12198,
+      "sha256": "14327fec154251480669e272279da314782024579bdaedbb84237a7de6ae7279"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/快捷键速查表.md",
+      "backup": "files/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-map-fix-20260920-030840/快捷键速查表.md",
+      "bytes": 18670,
+      "sha256": "0976d9bfa1150eb1c770392d36d851bbe002616ea454f5c2375953ef374efa8c"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/信息搜集/README.md",

@@ -1,0 +1,6 @@
+map i focusInput
+map gi enterInsertMode
+map j scrollPxDown count=14 smooth=true wait=0
+map k scrollPxUp count=14 smooth=true wait=0
+map h scrollPxLeft count=14 smooth=true wait=0
+map l scrollPxRight count=14 smooth=true wait=0

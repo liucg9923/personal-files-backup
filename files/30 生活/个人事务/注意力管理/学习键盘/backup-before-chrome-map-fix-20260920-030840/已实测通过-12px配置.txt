@@ -1,0 +1,22 @@
+# 保留已有输入模式习惯
+map i focusInput
+map gi enterInsertMode
+
+# 仅 ChatGPT 使用小幅平滑滚动；其他网站沿用原滚动命令
+env studyChatGPT host=":https://chatgpt.com/"
+
+map j runKey expect={"studyChatGPT":"<v-j1>"} keys="<v-j0>"
+map <v-j0> scrollDown
+map <v-j1> scrollPxDown count=12 smooth=true wait=0
+
+map k runKey expect={"studyChatGPT":"<v-k1>"} keys="<v-k0>"
+map <v-k0> scrollUp
+map <v-k1> scrollPxUp count=12 smooth=true wait=0
+
+map h runKey expect={"studyChatGPT":"<v-h1>"} keys="<v-h0>"
+map <v-h0> scrollLeft
+map <v-h1> scrollPxLeft count=12 smooth=true wait=0
+
+map l runKey expect={"studyChatGPT":"<v-l1>"} keys="<v-l0>"
+map <v-l0> scrollRight
+map <v-l1> scrollPxRight count=12 smooth=true wait=0
