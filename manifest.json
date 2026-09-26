@@ -1809,8 +1809,8 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
       "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
-      "bytes": 1828,
-      "sha256": "9be1123a5897c7f20e5f1522736bd9cd7cea91e0f17171e52c48a4f22b5ad898"
+      "bytes": 2211,
+      "sha256": "3f8f49f9bbbd10fbfab16c0ca36c6a32e581287aa67a20a8361a5aac7204b664"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/01-初始化教材示例库.sql",
@@ -1837,10 +1837,46 @@
       "sha256": "0e73af40c3f9ff5253b71b5c3ca460a20af59ee9801cf743bd3f68aa04b5749f"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/保持DBeaver舒适大图标.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/保持DBeaver舒适大图标.command",
+      "bytes": 1624,
+      "sha256": "02de39d8ffed336be302c8e963e2283f7208a614770c7c82199ac09f7e2dc180"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/刷新数据库模型.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/刷新数据库模型.command",
+      "bytes": 626,
+      "sha256": "c477de78b44946b0cdb1d7340a23bc44c025685333e98312f46e0e86ed8302ac"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/打开DBeaver.command",
       "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/打开DBeaver.command",
       "bytes": 28,
       "sha256": "347abe10d35183786b06eed7044b8eabf52729d6828757801a341719b8626f1f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/打开DBeaver关系图.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/打开DBeaver关系图.command",
+      "bytes": 542,
+      "sha256": "dfcec8dac4a859b71fa6632e7dab1517186b295c695a79e95e1874d6dd56405e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/打开pgAdmin关系图.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/打开pgAdmin关系图.command",
+      "bytes": 224,
+      "sha256": "79558c8ed6f06269494420f8aa2b3f82d0bd59f9a0c5f506562d07db7868935e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/打开pgModeler模型.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/打开pgModeler模型.command",
+      "bytes": 177,
+      "sha256": "b2fc05a3b24b951df503baf22865abfc81b9e2b716d61e4ed719fa9e81400ce3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/检查三款关系图工具.command",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/检查三款关系图工具.command",
+      "bytes": 1339,
+      "sha256": "9605b7d9249ad836bd76f47c4803eecdeac240655f980c653b09f819b21d4a3e"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/检查环境.command",
@@ -1865,6 +1901,36 @@
       "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/进入增强终端.command",
       "bytes": 290,
       "sha256": "5633c64473d99f3d4701ca10cdba6c00995929572b7fb86c70e72bb041647b8c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/ER关系图与建模/00-关系图工具使用说明.md",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/ER关系图与建模/00-关系图工具使用说明.md",
+      "bytes": 2482,
+      "sha256": "d0a0d2f291aeb569ced91eb55ae27abe071057ed128cf7002e3ac8052453ad16"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/ER关系图与建模/pgAdmin服务器.json",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/ER关系图与建模/pgAdmin服务器.json",
+      "bytes": 366,
+      "sha256": "8fe3a703694f593dc7aa1d608089ba4e97a4fd3874d7250a8953c786f5c896ec"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/ER关系图与建模/导出图/university-关系模型.svg",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/ER关系图与建模/导出图/university-关系模型.svg",
+      "bytes": 702156,
+      "sha256": "a02b07e1ef4733d4af5942de8414a0d4411a5bf9248d01ba6c3888b484fed401"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/配置备份/DBeaver-大界面前/dbeaver.ini",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/配置备份/DBeaver-大界面前/dbeaver.ini",
+      "bytes": 1643,
+      "sha256": "7fc4a8d983aab4071e42d4e8e74bfca6252177a4586f9f226647032072f99fa2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/配置备份/DBeaver-大图标测试/sql_exec.svg",
+      "backup": "files/10 学习/课程/数据库/04-PostgreSQL练习环境/配置备份/DBeaver-大图标测试/sql_exec.svg",
+      "bytes": 321,
+      "sha256": "081c5a3a428fc43021618ac20bad6d34cdf3812619c681007127f19edb47c2e1"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/05 参考教材/00-教材使用说明.md",
@@ -14793,14 +14859,14 @@
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
-      "bytes": 14388,
-      "sha256": "3f6a908a8bd1f0696b664cbbe15bc7c85e2c335a0c1fcffb0d455e5415bffc25"
+      "bytes": 18072,
+      "sha256": "71ff26d86fa98db70014fa002c32dcab4e50749e3d77a9590bb084702acbb6ab"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
-      "bytes": 20868,
-      "sha256": "4bc30f152877f6779803054b859efe020a64a1e16119257f461226ec49a37737"
+      "bytes": 24668,
+      "sha256": "fa2ee23b79d3c4ed4781006a90a75a9d89e03d202790b8580f5e8ee44c68581a"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/Vimium-C原自定义快捷键.txt",
