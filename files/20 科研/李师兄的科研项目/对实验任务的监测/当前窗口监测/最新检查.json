@@ -1,10 +1,16 @@
 {
-  "checked_utc": "2026-09-19T10:21:54.658297+00:00",
+  "checked_utc": "2026-09-29T00:27:46.384560+00:00",
   "fresh_remote_verification": true,
-  "risks": [],
+  "risks": [
+    {
+      "code": "code_changed",
+      "level": "needs_review",
+      "message": "Remote train.py differs from the reviewed local source; review current code before interpreting behavior"
+    }
+  ],
   "run_id": "20260919_seed42_pre100_down200",
   "observation": {
-    "remote_checked_utc": "2026-09-19T10:21:55.133946+00:00",
+    "remote_checked_utc": "2026-09-29T00:27:47.238587+00:00",
     "status": {
       "run_id": "20260919_seed42_pre100_down200",
       "started": "2026-09-19T14:41:38.180393+08:00",
@@ -161,7 +167,7 @@
       "stderr": ""
     },
     "disk": {
-      "free_bytes": 21204297908224,
+      "free_bytes": 20863380795392,
       "total_bytes": 31873301192704
     },
     "logs": {
@@ -2865,9 +2871,9 @@
       }
     },
     "pretraining_uses_affinity_labels": false,
-    "train_py_sha256": "bc3ad287ee614790fed48fcc543fae5353542ecde86d88cea9764873cea29126"
+    "train_py_sha256": "6a49bfeedac80fd6fdb90df9185a499e30fb5a5070d3a091d1f9baeaf045a756"
   },
-  "reviewed_train_code_matches_remote": true,
+  "reviewed_train_code_matches_remote": false,
   "state": "complete",
   "active_step": "pra310_5fold_200ep_amp",
   "progress": {
@@ -2875,7 +2881,7 @@
     "epoch": 200,
     "latest_logged_metrics": "ep 200 train RMSE=0.7092 PCC=0.9178 | val RMSE=1.4541 MAE=1.1321 PCC=0.5919 SCC=0.5814"
   },
-  "status_age_seconds": 420.5,
+  "status_age_seconds": 828772.6,
   "progress_signature": [
     "20260919_seed42_pre100_down200",
     "complete",

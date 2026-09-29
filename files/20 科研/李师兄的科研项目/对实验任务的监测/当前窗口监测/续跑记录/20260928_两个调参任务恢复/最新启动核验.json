@@ -1,0 +1,352 @@
+{
+  "checked_utc": "2026-09-28T08:49:24.973756+00:00",
+  "workers": {
+    "mse": {
+      "worker_pid": "3131576",
+      "states": {
+        "RUNNING": 1
+      },
+      "launcher_tail": "Dataset=PRA201; pretrained=/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt\nPreflight OK: PRA201, folds=[0, 1, 2, 3, 4], pretrained backbone + three frozen codebooks\nVerified source data, pretrained weights and reviewed code fingerprints.\n[I 2026-09-28 16:48:36,625] A new study created in RDB with name: PRA201_mse\nPRA201_mse: total target=500, remaining=500; direction=minimize\nTrial 0: {'lr': 3e-05, 'batch_size': 24, 'dropout': 0.05, 'branch_layers': 4, 'joint_layers': 2, 'seed': 2043091346}; micro_batch=2; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_mse/trials/trial_00000/train.log\n",
+      "trials": [
+        {
+          "directory": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_mse/trials/trial_00000",
+          "history": [
+            {
+              "path": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_mse/trials/trial_00000/training/fold_0/history.jsonl",
+              "count": 2,
+              "last": {
+                "epoch": 2,
+                "train": {
+                  "n": 172,
+                  "mse": 91.39687010114802,
+                  "rmse": 9.560171028864914,
+                  "mae": 9.43570330808329,
+                  "pcc": 0.11067436576437222,
+                  "scc": 0.11280726342037459,
+                  "loss": 91.39687010114802
+                },
+                "val": {
+                  "n": 29,
+                  "mse": 78.14955444798241,
+                  "rmse": 8.84022366504278,
+                  "mae": 8.638043617380076,
+                  "pcc": 0.3680436239460553,
+                  "scc": 0.393103448275862,
+                  "loss": 78.14955444798241
+                },
+                "lr": 3e-05,
+                "cuda_peak_allocated_gib": 0.9925003051757812,
+                "cuda_peak_reserved_gib": 1.197265625
+              },
+              "all_finite": true,
+              "partial_line": false,
+              "mtime": 1790585351.9648771
+            }
+          ],
+          "params": {
+            "lr": 3e-05,
+            "batch_size": 24,
+            "dropout": 0.05,
+            "branch_layers": 4,
+            "joint_layers": 2,
+            "seed": 2043091346
+          },
+          "log_tail": "Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\nEffective batch=24, micro batch=2, AMP=torch.bfloat16, activation checkpointing=True\n\nFOLD 0: train=172 val=29 test=29 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=3,653,617 trainable=3,555,313\n  breakdown: protein_encoder=1,470,176 | rna_encoder=1,406,624 | joint_input_projection=32,896 | modality_embed_and_norm=512 | joint_pair=11,488 | joint_ga=592,400 | affinity_head=41,217\n  joint latent: Protein=[hP,0], RNA=[0,hR], 256D -> 128D -> Joint GA\nep 001 train loss=95.0411 RMSE=9.7489 MAE=9.6252 PCC=-0.0397 SCC=-0.0239\nep 001 val   loss=80.3361 RMSE=8.9630 MAE=8.7627 PCC=0.1763 SCC=0.1530 *BEST*\nCUDA peak: allocated=0.99 GiB reserved=1.20 GiB\nUpdated validation checkpoints: mse, rmse, scc, pcc\nep 002 train loss=91.3969 RMSE=9.5602 MAE=9.4357 PCC=0.1107 SCC=0.1128\nep 002 val   loss=78.1496 RMSE=8.8402 MAE=8.6380 PCC=0.3680 SCC=0.3931 *BEST*\nCUDA peak: allocated=0.99 GiB reserved=1.20 GiB\nUpdated validation checkpoints: mse, rmse, scc, pcc\n",
+          "checkpoint_files": [
+            {
+              "name": "training/fold_0/best_val_scc.pt",
+              "bytes": 14701557
+            },
+            {
+              "name": "training/fold_0/best_val_rmse.pt",
+              "bytes": 14701827
+            },
+            {
+              "name": "training/fold_0/best_val_pcc.pt",
+              "bytes": 14701557
+            },
+            {
+              "name": "training/fold_0/best_val_mse.pt",
+              "bytes": 14701557
+            }
+          ]
+        }
+      ],
+      "protocol": {
+        "version": 3,
+        "dataset": "PRA201",
+        "metric": "mse",
+        "search_space": {
+          "lr": [
+            1e-05,
+            2e-05,
+            3e-05,
+            4e-05,
+            5e-05,
+            6e-05,
+            7e-05,
+            8e-05,
+            9e-05,
+            0.0001
+          ],
+          "batch_size": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32
+          ],
+          "dropout": [
+            0.05,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.35
+          ],
+          "branch_layers": [
+            2,
+            3,
+            4
+          ],
+          "joint_layers": [
+            2,
+            3,
+            4
+          ],
+          "seed": [
+            0,
+            2147483647
+          ]
+        },
+        "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "csv_sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+        "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "features_sha256": "e47846ebb1789d2b33c5af5d8f883ae3a1004387f407eef2500a9d9066d8bb54",
+        "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+        "pretrained_sha256": "cb43ea2822b608d4c4a51654ee8349d89b09dea4b6003ed0a931a323d05ce7ce",
+        "epochs": 300,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eval_batch_size": 1,
+        "micro_batch_size": 2,
+        "activation_checkpointing": true,
+        "amp_dtype": "auto",
+        "oom_retry": "halve micro batch to 1; restart same trial",
+        "no_oom_micro_fallback": false,
+        "attention_implementation": "contract_v3",
+        "weight_decay": 3e-06,
+        "amp": true,
+        "allow_cpu": false,
+        "num_workers": 0,
+        "threads": 2,
+        "depth_policy": "repeat-last",
+        "codebooks": "frozen",
+        "early_stopping": false,
+        "pruner": "NopPruner",
+        "objective": "mean of per-fold best validation metric",
+        "scheduler_metric": "mse",
+        "scheduler_threshold_mode": "rel"
+      },
+      "original_study": {
+        "states": {
+          "COMPLETE": 16,
+          "FAIL": 484
+        },
+        "db_mtime": 1790273093.4139135
+      }
+    },
+    "pcc": {
+      "worker_pid": "3131579",
+      "states": {
+        "RUNNING": 1
+      },
+      "launcher_tail": "Dataset=PRA201; pretrained=/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt\nPreflight OK: PRA201, folds=[0, 1, 2, 3, 4], pretrained backbone + three frozen codebooks\nVerified source data, pretrained weights and reviewed code fingerprints.\n[I 2026-09-28 16:48:36,553] A new study created in RDB with name: PRA201_pcc\nPRA201_pcc: total target=500, remaining=500; direction=maximize\nTrial 0: {'lr': 7e-05, 'batch_size': 16, 'dropout': 0.1, 'branch_layers': 2, 'joint_layers': 2, 'seed': 1469257239}; micro_batch=2; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_pcc/trials/trial_00000/train.log\n",
+      "trials": [
+        {
+          "directory": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_pcc/trials/trial_00000",
+          "history": [
+            {
+              "path": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_pcc/trials/trial_00000/training/fold_0/history.jsonl",
+              "count": 4,
+              "last": {
+                "epoch": 4,
+                "train": {
+                  "n": 172,
+                  "mse": 63.04905993940947,
+                  "rmse": 7.940343817455858,
+                  "mae": 7.79152760117553,
+                  "pcc": 0.13139605125060114,
+                  "scc": 0.10472056064397875,
+                  "loss": 63.04905993940947
+                },
+                "val": {
+                  "n": 29,
+                  "mse": 50.236398454162355,
+                  "rmse": 7.087763995376988,
+                  "mae": 6.826193957493223,
+                  "pcc": -0.12165992359269356,
+                  "scc": -0.05633133719881914,
+                  "loss": 50.236398454162355
+                },
+                "lr": 7e-05,
+                "cuda_peak_allocated_gib": 0.9710650444030762,
+                "cuda_peak_reserved_gib": 1.177734375
+              },
+              "all_finite": true,
+              "partial_line": false,
+              "mtime": 1790585363.0050583
+            }
+          ],
+          "params": {
+            "lr": 7e-05,
+            "batch_size": 16,
+            "dropout": 0.1,
+            "branch_layers": 2,
+            "joint_layers": 2,
+            "seed": 1469257239
+          },
+          "log_tail": "Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\nEffective batch=16, micro batch=2, AMP=torch.bfloat16, activation checkpointing=True\n\nFOLD 0: train=172 val=29 test=29 explicit_test=False\nEVALUATION: validation reused for reporting; no independent test partition.\nMODEL PARAMETERS: total=2,336,721 trainable=2,238,417\n  breakdown: protein_encoder=811,728 | rna_encoder=748,176 | joint_input_projection=32,896 | modality_embed_and_norm=512 | joint_pair=11,488 | joint_ga=592,400 | affinity_head=41,217\n  joint latent: Protein=[hP,0], RNA=[0,hR], 256D -> 128D -> Joint GA\nep 001 train loss=85.0426 RMSE=9.2219 MAE=9.0903 PCC=-0.0214 SCC=-0.0266\nep 001 val   loss=70.4307 RMSE=8.3923 MAE=8.1742 PCC=-0.1935 SCC=-0.1812 *BEST*\nCUDA peak: allocated=0.97 GiB reserved=1.18 GiB\nUpdated validation checkpoints: mse, rmse, scc, pcc\nep 002 train loss=78.4358 RMSE=8.8564 MAE=8.7198 PCC=0.0022 SCC=0.0074\nep 002 val   loss=64.3750 RMSE=8.0234 MAE=7.7951 PCC=-0.1599 SCC=-0.1403 *BEST*\nCUDA peak: allocated=0.97 GiB reserved=1.18 GiB\nUpdated validation checkpoints: mse, rmse, scc, pcc\nep 003 train loss=71.1944 RMSE=8.4377 MAE=8.2969 PCC=0.1028 SCC=0.0839\nep 003 val   loss=57.4253 RMSE=7.5779 MAE=7.3348 PCC=-0.1412 SCC=-0.0622 *BEST*\nCUDA peak: allocated=0.98 GiB reserved=1.18 GiB\nUpdated validation checkpoints: mse, rmse, scc, pcc\nep 004 train loss=63.0491 RMSE=7.9403 MAE=7.7915 PCC=0.1314 SCC=0.1047\nep 004 val   loss=50.2364 RMSE=7.0878 MAE=6.8262 PCC=-0.1217 SCC=-0.0563 *BEST*\nCUDA peak: allocated=0.97 GiB reserved=1.18 GiB\nUpdated validation checkpoints: mse, rmse, scc, pcc\n",
+          "checkpoint_files": [
+            {
+              "name": "training/fold_0/best_val_scc.pt",
+              "bytes": 9407941
+            },
+            {
+              "name": "training/fold_0/best_val_rmse.pt",
+              "bytes": 9408131
+            },
+            {
+              "name": "training/fold_0/best_val_pcc.pt",
+              "bytes": 9407941
+            },
+            {
+              "name": "training/fold_0/best_val_mse.pt",
+              "bytes": 9407941
+            }
+          ]
+        }
+      ],
+      "protocol": {
+        "version": 3,
+        "dataset": "PRA201",
+        "metric": "pcc",
+        "search_space": {
+          "lr": [
+            1e-05,
+            2e-05,
+            3e-05,
+            4e-05,
+            5e-05,
+            6e-05,
+            7e-05,
+            8e-05,
+            9e-05,
+            0.0001
+          ],
+          "batch_size": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32
+          ],
+          "dropout": [
+            0.05,
+            0.1,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.35
+          ],
+          "branch_layers": [
+            2,
+            3,
+            4
+          ],
+          "joint_layers": [
+            2,
+            3,
+            4
+          ],
+          "seed": [
+            0,
+            2147483647
+          ]
+        },
+        "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "csv_sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+        "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "features_sha256": "e47846ebb1789d2b33c5af5d8f883ae3a1004387f407eef2500a9d9066d8bb54",
+        "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+        "pretrained_sha256": "cb43ea2822b608d4c4a51654ee8349d89b09dea4b6003ed0a931a323d05ce7ce",
+        "epochs": 300,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "eval_batch_size": 1,
+        "micro_batch_size": 2,
+        "activation_checkpointing": true,
+        "amp_dtype": "auto",
+        "oom_retry": "halve micro batch to 1; restart same trial",
+        "no_oom_micro_fallback": false,
+        "attention_implementation": "contract_v3",
+        "weight_decay": 3e-06,
+        "amp": true,
+        "allow_cpu": false,
+        "num_workers": 0,
+        "threads": 2,
+        "depth_policy": "repeat-last",
+        "codebooks": "frozen",
+        "early_stopping": false,
+        "pruner": "NopPruner",
+        "objective": "mean of per-fold best validation metric",
+        "scheduler_metric": "pcc",
+        "scheduler_threshold_mode": "abs"
+      },
+      "original_study": {
+        "states": {
+          "COMPLETE": 22,
+          "FAIL": 478
+        },
+        "db_mtime": 1790297746.059109
+      }
+    }
+  },
+  "remote_root": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026",
+  "gpu": "0, GPU-0813e5ab-2f56-b634-cff1-202166bfc463, 1702 MiB, 24564 MiB, 23 %\n1, GPU-ef1e1e6a-4ea6-6fbc-edb9-a083b2f11cb0, 15 MiB, 24564 MiB, 0 %\n2, GPU-8c191a5d-e614-798d-91e6-d7cc976e9b60, 12109 MiB, 24564 MiB, 27 %\n3, GPU-394871d3-e65e-f540-9240-ed75309279ab, 1659 MiB, 24564 MiB, 23 %\n4, GPU-b992f01f-b91b-3689-ac7d-1396e6276d25, 6197 MiB, 24564 MiB, 17 %\n5, GPU-031bd983-defc-3932-da25-068f698b4480, 16391 MiB, 24564 MiB, 27 %\n6, GPU-92fc1fe2-57d4-88c0-2df0-51644230ab9f, 1087 MiB, 24564 MiB, 16 %\n",
+  "gpu_processes": "GPU-0813e5ab-2f56-b634-cff1-202166bfc463, 3132443, 1658 MiB\nGPU-8c191a5d-e614-798d-91e6-d7cc976e9b60, 1611135, 12086 MiB\nGPU-394871d3-e65e-f540-9240-ed75309279ab, 3132374, 1636 MiB\nGPU-b992f01f-b91b-3689-ac7d-1396e6276d25, 1684097, 1160 MiB\nGPU-b992f01f-b91b-3689-ac7d-1396e6276d25, 2985230, 5008 MiB\nGPU-031bd983-defc-3932-da25-068f698b4480, 3158690, 16368 MiB\nGPU-92fc1fe2-57d4-88c0-2df0-51644230ab9f, 2839867, 1064 MiB\n",
+  "tmux": "recover300_mse_20260928_162026: 1 windows (created Mon Sep 28 16:48:32 2026)\nrecover300_pcc_20260928_162026: 1 windows (created Mon Sep 28 16:48:32 2026)\n",
+  "disk": "文件系统        大小  已用  可用 已用% 挂载点\n/dev/sdb1        29T  8.6T   19T   32% /data\n",
+  "related_processes": [
+    "3131575       1      52 tmux new-session -d -s recover300_mse_20260928_162026 /bin/bash /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/launch_mse.sh",
+    "3131576 3131575      52 /data/lizongming/miniconda3/envs/dassl/bin/python -B -u /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/run_guarded_search.py mse",
+    "3131579 3131575      52 /data/lizongming/miniconda3/envs/dassl/bin/python -B -u /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/run_guarded_search.py pcc",
+    "3132374 3131579      48 /data/lizongming/miniconda3/envs/dassl/bin/python -u /data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py --dataset PRA201 --csv /data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv --processed-dir /data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich --pretrained /data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt --pretrained-mode backbone --pretrained-depth-policy repeat-last --gpu 0 --epochs 300 --patience 0 --correlation-mode max --scheduler-metric pcc --eval-batch-size 1 --num-workers 0 --threads 2 --weight-decay 3e-06 --micro-batch-size 2 --amp-dtype auto --activation-checkpointing --amp --out-dir /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_pcc/trials/trial_00000/training --folds 0 1 2 3 4 --validation-only --lr 7e-05 --batch-size 16 --dropout 0.1 --branch-layers 2 --joint-layers 2 --seed 1469257239",
+    "3132443 3131576      48 /data/lizongming/miniconda3/envs/dassl/bin/python -u /data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py --dataset PRA201 --csv /data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv --processed-dir /data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich --pretrained /data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt --pretrained-mode backbone --pretrained-depth-policy repeat-last --gpu 0 --epochs 300 --patience 0 --correlation-mode max --scheduler-metric mse --eval-batch-size 1 --num-workers 0 --threads 2 --weight-decay 3e-06 --micro-batch-size 2 --amp-dtype auto --activation-checkpointing --amp --out-dir /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026/PRA201_mse/trials/trial_00000/training --folds 0 1 2 3 4 --validation-only --lr 3e-05 --batch-size 24 --dropout 0.05 --branch-layers 4 --joint-layers 2 --seed 2043091346",
+    "3854882       1  367078 bash ./run_optuna_4gpu.sh",
+    "3855091 3854882  367076 python -u /data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py --dataset PRA201 --metric scc --gpu 4 --data-root /data/lizongming/DeepRSMA/CoPRA_data --processed-dir /data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich --pretrained /data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt --out-root /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro --trials 500 --timeout-hours 0.0 --epochs 100 --folds 0 1 2 3 4 --num-workers 0 --threads 2 --eval-batch-size 1 --micro-batch-size 32 --activation-checkpointing --amp-dtype auto --keep-checkpoints best --no-oom-micro-fallback"
+  ],
+  "code_hashes": {
+    "tune_optuna.py": "6ba3ff36c8795905200a16adbfe82592354a585a7394d0b4916f7a381d900107",
+    "train.py": "f4b22728adda78650d247acc4721da211bdba72eb880076e4c646b3b03aa8578",
+    "selection_metrics.py": "d07494eba704fb6cd3688f43106fa676e213c888dc4aa5946463a60950e089c5"
+  }
+}

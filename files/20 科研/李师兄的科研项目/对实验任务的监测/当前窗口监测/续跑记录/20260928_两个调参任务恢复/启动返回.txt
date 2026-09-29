@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-09-28T08:48:32.885932+00:00",
+  "remote_root": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026",
+  "gpu_snapshot": "0, GPU-0813e5ab-2f56-b634-cff1-202166bfc463, 36\n1, GPU-ef1e1e6a-4ea6-6fbc-edb9-a083b2f11cb0, 15\n2, GPU-8c191a5d-e614-798d-91e6-d7cc976e9b60, 12109\n3, GPU-394871d3-e65e-f540-9240-ed75309279ab, 18\n4, GPU-b992f01f-b91b-3689-ac7d-1396e6276d25, 6197\n5, GPU-031bd983-defc-3932-da25-068f698b4480, 16391\n6, GPU-92fc1fe2-57d4-88c0-2df0-51644230ab9f, 1087\n",
+  "started_sessions": [
+    "recover300_mse_20260928_162026",
+    "recover300_pcc_20260928_162026"
+  ]
+}

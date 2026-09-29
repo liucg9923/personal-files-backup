@@ -1,0 +1,57 @@
+{
+  "mse": {
+    "failed_with_cuda_oom": 484,
+    "failed_tail_records": 484,
+    "retained_best_checkpoint": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00012/training/fold_0/best_val_mse.pt",
+    "checkpoint_keys": [
+      "model",
+      "model_args",
+      "train_args",
+      "selection",
+      "direction",
+      "epoch",
+      "train",
+      "val"
+    ],
+    "model_all_finite": true,
+    "saved_epoch": 5,
+    "last_failure_tail": "call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/encoders.py\", line 27, in forward\n    h=self.single(b); z=self.pair(b)\n                        ^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1751, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/protein_modules.py\", line 83, in forward\n    d,dm=pairwise_distances(batch[\"pos_atoms\"],batch[\"mask_atoms\"])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/geometry.py\", line 110, in pairwise_distances\n    d = torch.linalg.norm(\n        ^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 498.00 MiB. GPU 0 has a total capacity of 23.55 GiB of which 417.88 MiB is free. Process 1492670 has 20.18 GiB memory in use. Including non-PyTorch memory, this process has 2.94 GiB memory in use. Of the allocated memory 2.51 GiB is allocated by PyTorch, and 23.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"
+  },
+  "pcc": {
+    "failed_with_cuda_oom": 478,
+    "failed_tail_records": 478,
+    "retained_best_checkpoint": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00010/training/fold_0/best_val_pcc.pt",
+    "checkpoint_keys": [
+      "model",
+      "model_args",
+      "train_args",
+      "selection",
+      "direction",
+      "epoch",
+      "train",
+      "val"
+    ],
+    "model_all_finite": true,
+    "saved_epoch": 11,
+    "last_failure_tail": "/train.py\", line 235, in <module>\n    if __name__==\"__main__\":main()\n                            ^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py\", line 171, in main\n    mt,_,_=run(model,ltr,dev,opt,scaler,a.amp,a.max_train_batches,a.micro_batch_size,amp_dtype);mv,_,_=run(model,lva,dev,None,None,a.amp,micro_batch_size=a.micro_batch_size,amp_dtype=amp_dtype);val_pcc=mv[\"pcc\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py\", line 61, in run\n    else:loss.backward()\n         ^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/_tensor.py\", line 648, in backward\n    torch.autograd.backward(\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/autograd/__init__.py\", line 353, in backward\n    _engine_run_backward(\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/autograd/graph.py\", line 824, in _engine_run_backward\n    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 768.00 MiB. GPU 0 has a total capacity of 23.55 GiB of which 589.88 MiB is free. Process 1479671 has 15.83 GiB memory in use. Including non-PyTorch memory, this process has 7.12 GiB memory in use. Of the allocated memory 6.57 GiB is allocated by PyTorch, and 136.14 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"
+  },
+  "rmse": {
+    "failed_with_cuda_oom": 394,
+    "failed_tail_records": 394,
+    "retained_best_checkpoint": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00093/training/fold_0/best_val_rmse.pt",
+    "checkpoint_keys": [
+      "model",
+      "model_args",
+      "train_args",
+      "selection",
+      "direction",
+      "epoch",
+      "train",
+      "val"
+    ],
+    "model_all_finite": true,
+    "saved_epoch": 79,
+    "last_failure_tail": "^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1751, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/container.py\", line 240, in forward\n    input = module(input)\n            ^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1751, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1762, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/linear.py\", line 125, in forward\n    return F.linear(input, self.weight, self.bias)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 150.00 MiB. GPU 0 has a total capacity of 23.55 GiB of which 5.88 MiB is free. Process 1611135 has 20.57 GiB memory in use. Including non-PyTorch memory, this process has 2.95 GiB memory in use. Of the allocated memory 2.44 GiB is allocated by PyTorch, and 103.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n"
+  },
+  "checked_utc": "2026-09-28T08:17:24.338074+00:00"
+}

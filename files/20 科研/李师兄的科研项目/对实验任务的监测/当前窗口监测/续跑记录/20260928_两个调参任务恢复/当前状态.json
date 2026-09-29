@@ -1,0 +1,96 @@
+{
+  "checked_utc": "2026-09-28T08:49:24.973756+00:00",
+  "status": "running_verified",
+  "request": "恢复学长所指的两个调参任务，300 epoch",
+  "remote_alias": "lige",
+  "host_verified": "jlu4090d",
+  "remote_changes_made": true,
+  "training_started": true,
+  "study_counts": {
+    "mse": {
+      "COMPLETE": 16,
+      "FAIL": 484
+    },
+    "pcc": {
+      "COMPLETE": 22,
+      "FAIL": 478
+    },
+    "rmse": {
+      "COMPLETE": 106,
+      "FAIL": 394
+    },
+    "scc": {
+      "COMPLETE": 133,
+      "RUNNING": 1
+    }
+  },
+  "all_recorded_failures_are_cuda_oom": true,
+  "candidate_idle_gpus_at_check": [
+    0,
+    1,
+    3
+  ],
+  "pending_questions": [],
+  "authorized_metrics": [
+    "mse",
+    "pcc"
+  ],
+  "epochs_per_fold": 300,
+  "attempts_per_study": 500,
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "planned_gpus": [
+    0,
+    3
+  ],
+  "network_evidence": {
+    "ssh_retries": 2,
+    "error": "connect to host 59.72.109.190 port 60: Operation timed out",
+    "en0_ipv4": "172.20.10.3",
+    "last_server_snapshot_beijing": "2026-09-28 16:14–16:18",
+    "current_en0_ipv4": "10.66.32.107",
+    "direct_ssh_status": "restored; verified jlu4090d 2026-09-28 16:47:51 +08:00",
+    "prior_failures_are_historical": true
+  },
+  "requested_route": "MacBook -> Mac mini -> lige",
+  "mini_evidence": {
+    "hostname": "Research-Mini.local resolution failed",
+    "thunderbolt": "192.168.77.2 timed out",
+    "previous_hotspot_address": "172.20.10.4 timed out",
+    "tailscale": "Mini 100.84.103.111 offline; last seen 17h ago"
+  },
+  "actual_route": "MacBook direct campus SSH -> lige; Mini unavailable",
+  "remote_root": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_recovery_300ep_20260928_162026",
+  "workers": {
+    "mse": {
+      "gpu_index": 0,
+      "worker_pid": "3131576",
+      "states": {
+        "RUNNING": 1
+      },
+      "first_fold_completed_epochs": 2,
+      "history_finite": true,
+      "checkpoint_count": 4,
+      "tmux_session": "recover300_mse_20260928_162026"
+    },
+    "pcc": {
+      "gpu_index": 3,
+      "worker_pid": "3131579",
+      "states": {
+        "RUNNING": 1
+      },
+      "first_fold_completed_epochs": 4,
+      "history_finite": true,
+      "checkpoint_count": 4,
+      "tmux_session": "recover300_pcc_20260928_162026"
+    }
+  },
+  "old_studies_preserved": true,
+  "original_scc_worker_present": true,
+  "all_500_trials_complete": false
+}

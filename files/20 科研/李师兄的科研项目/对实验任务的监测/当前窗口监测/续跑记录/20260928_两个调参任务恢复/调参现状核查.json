@@ -1,0 +1,2428 @@
+{
+  "mse": {
+    "counts": {
+      "COMPLETE": 16,
+      "FAIL": 484
+    },
+    "latest_trials": [
+      [
+        499,
+        "FAIL",
+        "2026-09-25 02:04:48.872511",
+        "2026-09-25 02:04:53.411289"
+      ],
+      [
+        498,
+        "FAIL",
+        "2026-09-25 02:04:43.984674",
+        "2026-09-25 02:04:48.631402"
+      ],
+      [
+        497,
+        "FAIL",
+        "2026-09-25 02:04:39.239086",
+        "2026-09-25 02:04:43.755956"
+      ]
+    ],
+    "protocol": {
+      "version": 3,
+      "dataset": "PRA201",
+      "metric": "mse",
+      "search_space": {
+        "lr": [
+          1e-05,
+          2e-05,
+          3e-05,
+          4e-05,
+          5e-05,
+          6e-05,
+          7e-05,
+          8e-05,
+          9e-05,
+          0.0001
+        ],
+        "batch_size": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32
+        ],
+        "dropout": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35
+        ],
+        "branch_layers": [
+          2,
+          3,
+          4
+        ],
+        "joint_layers": [
+          2,
+          3,
+          4
+        ],
+        "seed": [
+          0,
+          2147483647
+        ]
+      },
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "csv_sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "features_sha256": "e47846ebb1789d2b33c5af5d8f883ae3a1004387f407eef2500a9d9066d8bb54",
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+      "pretrained_sha256": "cb43ea2822b608d4c4a51654ee8349d89b09dea4b6003ed0a931a323d05ce7ce",
+      "epochs": 100,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eval_batch_size": 1,
+      "micro_batch_size": 32,
+      "activation_checkpointing": true,
+      "amp_dtype": "auto",
+      "oom_retry": "disabled; fail trial on OOM",
+      "no_oom_micro_fallback": true,
+      "attention_implementation": "contract_v3",
+      "weight_decay": 3e-06,
+      "amp": true,
+      "allow_cpu": false,
+      "num_workers": 0,
+      "threads": 2,
+      "depth_policy": "repeat-last",
+      "codebooks": "frozen",
+      "early_stopping": false,
+      "pruner": "NopPruner",
+      "objective": "mean of per-fold best validation metric",
+      "scheduler_metric": "mse",
+      "scheduler_threshold_mode": "rel"
+    },
+    "best": {
+      "dataset": "PRA201",
+      "metric": "mse",
+      "direction": "minimize",
+      "trial": 12,
+      "value": 1.7442163343538808,
+      "params": {
+        "lr": 0.0001,
+        "batch_size": 4,
+        "dropout": 0.3,
+        "branch_layers": 2,
+        "joint_layers": 4,
+        "seed": 481730911
+      },
+      "selection": "mean across folds of each fold's best validation epoch",
+      "checkpoint_directory": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00012/training",
+      "selected_validation_metrics": {
+        "folds_with_finite_selection": 5,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "epochs": [
+          5,
+          20,
+          10,
+          6,
+          24
+        ],
+        "mse": {
+          "mean": 1.7442163343538808,
+          "std": 0.6398944112869818,
+          "n_finite": 5,
+          "values": [
+            2.5663074895202937,
+            1.323063510023033,
+            0.8830844464059096,
+            2.3906564422022356,
+            1.557969783617932
+          ]
+        },
+        "rmse": {
+          "mean": 1.297260392183214,
+          "std": 0.24765259785945,
+          "n_finite": 5,
+          "values": [
+            1.6019698778442415,
+            1.1502449782646447,
+            0.9397257293518729,
+            1.5461747773787526,
+            1.2481865980765585
+          ]
+        },
+        "mae": {
+          "mean": 1.0156993299640107,
+          "std": 0.18628279084689303,
+          "n_finite": 5,
+          "values": [
+            1.2359827797988365,
+            0.9143490691979727,
+            0.7589487295884353,
+            1.2247722731696236,
+            0.9444437980651855
+          ]
+        },
+        "scc": {
+          "mean": 0.5313941671724994,
+          "std": 0.157489914759745,
+          "n_finite": 5,
+          "values": [
+            0.4089734050334521,
+            0.6087497675866371,
+            0.5446165057631406,
+            0.32108248941953005,
+            0.7735486680597375
+          ]
+        },
+        "pcc": {
+          "mean": 0.5478571946123455,
+          "std": 0.1709120077186626,
+          "n_finite": 5,
+          "values": [
+            0.5336213129771015,
+            0.6244145078482298,
+            0.5952414214099894,
+            0.23636458022316334,
+            0.7496441506032436
+          ]
+        }
+      },
+      "runtime": {
+        "micro_batch_size": 4,
+        "eval_batch_size": 1,
+        "effective_batch_size": 4,
+        "activation_checkpointing": true,
+        "amp_dtype": "auto",
+        "oom_retries": 0,
+        "gpu": "1"
+      },
+      "results": {
+        "mse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            5,
+            20,
+            10,
+            6,
+            24
+          ],
+          "mse": {
+            "mean": 1.7442163343538808,
+            "std": 0.6398944112869818,
+            "n_finite": 5,
+            "values": [
+              2.5663074895202937,
+              1.323063510023033,
+              0.8830844464059096,
+              2.3906564422022356,
+              1.557969783617932
+            ]
+          },
+          "rmse": {
+            "mean": 1.297260392183214,
+            "std": 0.24765259785945,
+            "n_finite": 5,
+            "values": [
+              1.6019698778442415,
+              1.1502449782646447,
+              0.9397257293518729,
+              1.5461747773787526,
+              1.2481865980765585
+            ]
+          },
+          "mae": {
+            "mean": 1.0156993299640107,
+            "std": 0.18628279084689303,
+            "n_finite": 5,
+            "values": [
+              1.2359827797988365,
+              0.9143490691979727,
+              0.7589487295884353,
+              1.2247722731696236,
+              0.9444437980651855
+            ]
+          },
+          "scc": {
+            "mean": 0.5313941671724994,
+            "std": 0.157489914759745,
+            "n_finite": 5,
+            "values": [
+              0.4089734050334521,
+              0.6087497675866371,
+              0.5446165057631406,
+              0.32108248941953005,
+              0.7735486680597375
+            ]
+          },
+          "pcc": {
+            "mean": 0.5478571946123455,
+            "std": 0.1709120077186626,
+            "n_finite": 5,
+            "values": [
+              0.5336213129771015,
+              0.6244145078482298,
+              0.5952414214099894,
+              0.23636458022316334,
+              0.7496441506032436
+            ]
+          }
+        },
+        "rmse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            5,
+            20,
+            10,
+            6,
+            24
+          ],
+          "mse": {
+            "mean": 1.7442163343538808,
+            "std": 0.6398944112869818,
+            "n_finite": 5,
+            "values": [
+              2.5663074895202937,
+              1.323063510023033,
+              0.8830844464059096,
+              2.3906564422022356,
+              1.557969783617932
+            ]
+          },
+          "rmse": {
+            "mean": 1.297260392183214,
+            "std": 0.24765259785945,
+            "n_finite": 5,
+            "values": [
+              1.6019698778442415,
+              1.1502449782646447,
+              0.9397257293518729,
+              1.5461747773787526,
+              1.2481865980765585
+            ]
+          },
+          "mae": {
+            "mean": 1.0156993299640107,
+            "std": 0.18628279084689303,
+            "n_finite": 5,
+            "values": [
+              1.2359827797988365,
+              0.9143490691979727,
+              0.7589487295884353,
+              1.2247722731696236,
+              0.9444437980651855
+            ]
+          },
+          "scc": {
+            "mean": 0.5313941671724994,
+            "std": 0.157489914759745,
+            "n_finite": 5,
+            "values": [
+              0.4089734050334521,
+              0.6087497675866371,
+              0.5446165057631406,
+              0.32108248941953005,
+              0.7735486680597375
+            ]
+          },
+          "pcc": {
+            "mean": 0.5478571946123455,
+            "std": 0.1709120077186626,
+            "n_finite": 5,
+            "values": [
+              0.5336213129771015,
+              0.6244145078482298,
+              0.5952414214099894,
+              0.23636458022316334,
+              0.7496441506032436
+            ]
+          }
+        },
+        "scc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            73,
+            20,
+            22,
+            10,
+            24
+          ],
+          "mse": {
+            "mean": 2.0309739588239757,
+            "std": 0.5980405616892297,
+            "n_finite": 5,
+            "values": [
+              2.9684326662049036,
+              1.323063510023033,
+              1.8743781900407448,
+              2.4310256442332654,
+              1.557969783617932
+            ]
+          },
+          "rmse": {
+            "mean": 1.4099199140654763,
+            "std": 0.20760490058179118,
+            "n_finite": 5,
+            "values": [
+              1.7229140042976328,
+              1.1502449782646447,
+              1.3690793220411828,
+              1.5591746676473632,
+              1.2481865980765585
+            ]
+          },
+          "mae": {
+            "mean": 1.1331357660783345,
+            "std": 0.17397824841783055,
+            "n_finite": 5,
+            "values": [
+              1.35466376666365,
+              0.9143490691979727,
+              1.1986666337037697,
+              1.2535555627610948,
+              0.9444437980651855
+            ]
+          },
+          "scc": {
+            "mean": 0.5747425665521126,
+            "std": 0.13673786268969404,
+            "n_finite": 5,
+            "values": [
+              0.48791936941958935,
+              0.6087497675866371,
+              0.6332979542623653,
+              0.3701970734322337,
+              0.7735486680597375
+            ]
+          },
+          "pcc": {
+            "mean": 0.5661167506361893,
+            "std": 0.13789762628138244,
+            "n_finite": 5,
+            "values": [
+              0.4512883116985029,
+              0.6244145078482298,
+              0.6381694668057019,
+              0.3670673162252681,
+              0.7496441506032436
+            ]
+          }
+        },
+        "pcc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            5,
+            28,
+            22,
+            10,
+            24
+          ],
+          "mse": {
+            "mean": 2.0102467154210673,
+            "std": 0.4148147507783412,
+            "n_finite": 5,
+            "values": [
+              2.5663074895202937,
+              1.6215524696930999,
+              1.8743781900407448,
+              2.4310256442332654,
+              1.557969783617932
+            ]
+          },
+          "rmse": {
+            "mean": 1.4103624786793831,
+            "std": 0.14534233435036598,
+            "n_finite": 5,
+            "values": [
+              1.6019698778442415,
+              1.27340192778757,
+              1.3690793220411828,
+              1.5591746676473632,
+              1.2481865980765585
+            ]
+          },
+          "mae": {
+            "mean": 1.1250078913257637,
+            "std": 0.1299663463644202,
+            "n_finite": 5,
+            "values": [
+              1.2359827797988365,
+              0.9923906822999319,
+              1.1986666337037697,
+              1.2535555627610948,
+              0.9444437980651855
+            ]
+          },
+          "scc": {
+            "mean": 0.5528016383418198,
+            "std": 0.14823926898750106,
+            "n_finite": 5,
+            "values": [
+              0.4089734050334521,
+              0.5779910909213105,
+              0.6332979542623653,
+              0.3701970734322337,
+              0.7735486680597375
+            ]
+          },
+          "pcc": {
+            "mean": 0.5844072377283419,
+            "std": 0.1283922889890017,
+            "n_finite": 5,
+            "values": [
+              0.5336213129771015,
+              0.6335339420303945,
+              0.6381694668057019,
+              0.3670673162252681,
+              0.7496441506032436
+            ]
+          }
+        }
+      },
+      "evaluation_command": [
+        "/data/lizongming/miniconda3/envs/dassl/bin/python",
+        "-u",
+        "/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py",
+        "--dataset",
+        "PRA201",
+        "--csv",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "--processed-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "--pretrained",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+        "--pretrained-mode",
+        "backbone",
+        "--pretrained-depth-policy",
+        "repeat-last",
+        "--gpu",
+        "0",
+        "--epochs",
+        "100",
+        "--patience",
+        "0",
+        "--correlation-mode",
+        "max",
+        "--scheduler-metric",
+        "mse",
+        "--eval-batch-size",
+        "1",
+        "--num-workers",
+        "0",
+        "--threads",
+        "2",
+        "--weight-decay",
+        "3e-06",
+        "--micro-batch-size",
+        "4",
+        "--amp-dtype",
+        "auto",
+        "--activation-checkpointing",
+        "--amp",
+        "--out-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/best_trial_00012_evaluation",
+        "--folds",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "--lr",
+        "1e-04",
+        "--batch-size",
+        "4",
+        "--dropout",
+        "0.3",
+        "--branch-layers",
+        "2",
+        "--joint-layers",
+        "4",
+        "--seed",
+        "481730911"
+      ]
+    },
+    "last_log": "joint_layers': 3, 'seed': 303806831} because of the following error: RecoverableTrialError('Trial 498: CUDA OOM at micro-batch 28; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00498/train.log').\nTraceback (most recent call last):\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/optuna/study/_optimize.py\", line 205, in _run_trial\n    value_or_values = func(trial)\n                      ^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 468, in <lambda>\n    study.optimize(lambda trial: objective(a, directory, trial), n_trials=remaining,\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 268, in objective\n    execute_training(a, params, trial_dir, trial)\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 339, in execute_training\n    raise RecoverableTrialError(\nRecoverableTrialError: Trial 498: CUDA OOM at micro-batch 28; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00498/train.log\n[W 2026-09-25 02:04:48,644] Trial 498 failed with value None.\nTrial 499: {'lr': 2e-05, 'batch_size': 32, 'dropout': 0.1, 'branch_layers': 2, 'joint_layers': 3, 'seed': 317942280}; micro_batch=32; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00499/train.log\n[W 2026-09-25 02:04:53,416] Trial 499 failed with parameters: {'lr': 2e-05, 'batch_size': 32, 'dropout': 0.1, 'branch_layers': 2, 'joint_layers': 3, 'seed': 317942280} because of the following error: RecoverableTrialError('Trial 499: CUDA OOM at micro-batch 32; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00499/train.log').\nTraceback (most recent call last):\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/optuna/study/_optimize.py\", line 205, in _run_trial\n    value_or_values = func(trial)\n                      ^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 468, in <lambda>\n    study.optimize(lambda trial: objective(a, directory, trial), n_trials=remaining,\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 268, in objective\n    execute_training(a, params, trial_dir, trial)\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 339, in execute_training\n    raise RecoverableTrialError(\nRecoverableTrialError: Trial 499: CUDA OOM at micro-batch 32; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_mse/trials/trial_00499/train.log\n[W 2026-09-25 02:04:53,417] Trial 499 failed with value None.\n",
+    "failed_causes": [
+      [
+        "failure_tail",
+        "\"Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\\nEffective batch=28, micro batch=28, AMP=torch.bfloat16, activation ",
+        357
+      ],
+      [
+        "failure_tail",
+        "\"Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\\nEffective batch=32, micro batch=32, AMP=torch.bfloat16, activation ",
+        87
+      ],
+      [
+        "failure_tail",
+        "\"         ^^^^^^^^^^^^\\n  File \\\"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/torch/nn/modules/module.py\\\", line 1751, in _wrapped_call_i",
+        20
+      ],
+      [
+        "failure_tail",
+        "\"^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py\\\", line 55, in run\\",
+        20
+      ]
+    ]
+  },
+  "pcc": {
+    "counts": {
+      "COMPLETE": 22,
+      "FAIL": 478
+    },
+    "latest_trials": [
+      [
+        499,
+        "FAIL",
+        "2026-09-25 08:55:40.961688",
+        "2026-09-25 08:55:46.056988"
+      ],
+      [
+        498,
+        "FAIL",
+        "2026-09-25 08:55:35.637682",
+        "2026-09-25 08:55:40.725966"
+      ],
+      [
+        497,
+        "FAIL",
+        "2026-09-25 08:55:30.284680",
+        "2026-09-25 08:55:35.392556"
+      ]
+    ],
+    "protocol": {
+      "version": 3,
+      "dataset": "PRA201",
+      "metric": "pcc",
+      "search_space": {
+        "lr": [
+          1e-05,
+          2e-05,
+          3e-05,
+          4e-05,
+          5e-05,
+          6e-05,
+          7e-05,
+          8e-05,
+          9e-05,
+          0.0001
+        ],
+        "batch_size": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32
+        ],
+        "dropout": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35
+        ],
+        "branch_layers": [
+          2,
+          3,
+          4
+        ],
+        "joint_layers": [
+          2,
+          3,
+          4
+        ],
+        "seed": [
+          0,
+          2147483647
+        ]
+      },
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "csv_sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "features_sha256": "e47846ebb1789d2b33c5af5d8f883ae3a1004387f407eef2500a9d9066d8bb54",
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+      "pretrained_sha256": "cb43ea2822b608d4c4a51654ee8349d89b09dea4b6003ed0a931a323d05ce7ce",
+      "epochs": 100,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eval_batch_size": 1,
+      "micro_batch_size": 32,
+      "activation_checkpointing": true,
+      "amp_dtype": "auto",
+      "oom_retry": "disabled; fail trial on OOM",
+      "no_oom_micro_fallback": true,
+      "attention_implementation": "contract_v3",
+      "weight_decay": 3e-06,
+      "amp": true,
+      "allow_cpu": false,
+      "num_workers": 0,
+      "threads": 2,
+      "depth_policy": "repeat-last",
+      "codebooks": "frozen",
+      "early_stopping": false,
+      "pruner": "NopPruner",
+      "objective": "mean of per-fold best validation metric",
+      "scheduler_metric": "pcc",
+      "scheduler_threshold_mode": "abs"
+    },
+    "best": {
+      "dataset": "PRA201",
+      "metric": "pcc",
+      "direction": "maximize",
+      "trial": 10,
+      "value": 0.6110758496607802,
+      "params": {
+        "lr": 7e-05,
+        "batch_size": 4,
+        "dropout": 0.1,
+        "branch_layers": 4,
+        "joint_layers": 4,
+        "seed": 11546535
+      },
+      "selection": "mean across folds of each fold's best validation epoch",
+      "checkpoint_directory": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00010/training",
+      "selected_validation_metrics": {
+        "folds_with_finite_selection": 5,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "epochs": [
+          11,
+          34,
+          21,
+          5,
+          17
+        ],
+        "mse": {
+          "mean": 1.9045372934400828,
+          "std": 0.5533027497356529,
+          "n_finite": 5,
+          "values": [
+            2.1029720258073383,
+            1.6629719950134312,
+            1.1335562996988149,
+            2.8151747545504957,
+            1.8080113921303336
+          ]
+        },
+        "rmse": {
+          "mean": 1.3653765751192932,
+          "std": 0.20070899719641802,
+          "n_finite": 5,
+          "values": [
+            1.4501627583851884,
+            1.2895627146492066,
+            1.0646860099103468,
+            1.6778482513476884,
+            1.344623141304036
+          ]
+        },
+        "mae": {
+          "mean": 1.085419217894782,
+          "std": 0.16440019646371254,
+          "n_finite": 5,
+          "values": [
+            1.1385086158226276,
+            1.0295468866825104,
+            0.8760961752671462,
+            1.3687943882412381,
+            1.0141500234603882
+          ]
+        },
+        "scc": {
+          "mean": 0.6051960510413921,
+          "std": 0.13820709264276143,
+          "n_finite": 5,
+          "values": [
+            0.6720103752279694,
+            0.6466149170951946,
+            0.6358342867218045,
+            0.337335304443747,
+            0.734185371718245
+          ]
+        },
+        "pcc": {
+          "mean": 0.6110758496607802,
+          "std": 0.13969738698859974,
+          "n_finite": 5,
+          "values": [
+            0.6948501598620238,
+            0.6874497165778738,
+            0.622648479583266,
+            0.3383361354730957,
+            0.7120947568076417
+          ]
+        }
+      },
+      "runtime": {
+        "micro_batch_size": 4,
+        "eval_batch_size": 1,
+        "effective_batch_size": 4,
+        "activation_checkpointing": true,
+        "amp_dtype": "auto",
+        "oom_retries": 0,
+        "gpu": "5"
+      },
+      "results": {
+        "mse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            11,
+            12,
+            33,
+            10,
+            17
+          ],
+          "mse": {
+            "mean": 1.79591437407572,
+            "std": 0.6071162278924715,
+            "n_finite": 5,
+            "values": [
+              2.1029720258073383,
+              1.468815191822723,
+              0.89393563857461,
+              2.705837622043595,
+              1.8080113921303336
+            ]
+          },
+          "rmse": {
+            "mean": 1.3194315003297536,
+            "std": 0.2345525314578707,
+            "n_finite": 5,
+            "values": [
+              1.4501627583851884,
+              1.2119468601480525,
+              0.9454816965836039,
+              1.6449430452278873,
+              1.344623141304036
+            ]
+          },
+          "mae": {
+            "mean": 1.0445346771412953,
+            "std": 0.18187288393409864,
+            "n_finite": 5,
+            "values": [
+              1.1385086158226276,
+              0.9856198529402415,
+              0.7663781948578663,
+              1.3180166986253528,
+              1.0141500234603882
+            ]
+          },
+          "scc": {
+            "mean": 0.5637534084100619,
+            "std": 0.16495621841567984,
+            "n_finite": 5,
+            "values": [
+              0.6720103752279694,
+              0.5438937980832865,
+              0.6095463860038832,
+              0.25913111101692565,
+              0.734185371718245
+            ]
+          },
+          "pcc": {
+            "mean": 0.5628954804525099,
+            "std": 0.17600738459662943,
+            "n_finite": 5,
+            "values": [
+              0.6948501598620238,
+              0.6050106479920403,
+              0.576182880403244,
+              0.22633895719759944,
+              0.7120947568076417
+            ]
+          }
+        },
+        "rmse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            11,
+            12,
+            33,
+            10,
+            17
+          ],
+          "mse": {
+            "mean": 1.79591437407572,
+            "std": 0.6071162278924715,
+            "n_finite": 5,
+            "values": [
+              2.1029720258073383,
+              1.468815191822723,
+              0.89393563857461,
+              2.705837622043595,
+              1.8080113921303336
+            ]
+          },
+          "rmse": {
+            "mean": 1.3194315003297536,
+            "std": 0.2345525314578707,
+            "n_finite": 5,
+            "values": [
+              1.4501627583851884,
+              1.2119468601480525,
+              0.9454816965836039,
+              1.6449430452278873,
+              1.344623141304036
+            ]
+          },
+          "mae": {
+            "mean": 1.0445346771412953,
+            "std": 0.18187288393409864,
+            "n_finite": 5,
+            "values": [
+              1.1385086158226276,
+              0.9856198529402415,
+              0.7663781948578663,
+              1.3180166986253528,
+              1.0141500234603882
+            ]
+          },
+          "scc": {
+            "mean": 0.5637534084100619,
+            "std": 0.16495621841567984,
+            "n_finite": 5,
+            "values": [
+              0.6720103752279694,
+              0.5438937980832865,
+              0.6095463860038832,
+              0.25913111101692565,
+              0.734185371718245
+            ]
+          },
+          "pcc": {
+            "mean": 0.5628954804525099,
+            "std": 0.17600738459662943,
+            "n_finite": 5,
+            "values": [
+              0.6948501598620238,
+              0.6050106479920403,
+              0.576182880403244,
+              0.22633895719759944,
+              0.7120947568076417
+            ]
+          }
+        },
+        "scc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            11,
+            34,
+            31,
+            5,
+            17
+          ],
+          "mse": {
+            "mean": 1.8721593128288194,
+            "std": 0.6002190289493513,
+            "n_finite": 5,
+            "values": [
+              2.1029720258073383,
+              1.6629719950134312,
+              0.9716663966424991,
+              2.8151747545504957,
+              1.8080113921303336
+            ]
+          },
+          "rmse": {
+            "mean": 1.3495856535122286,
+            "std": 0.225339469828946,
+            "n_finite": 5,
+            "values": [
+              1.4501627583851884,
+              1.2895627146492066,
+              0.9857314018750235,
+              1.6778482513476884,
+              1.344623141304036
+            ]
+          },
+          "mae": {
+            "mean": 1.0785551103226667,
+            "std": 0.1734633109686044,
+            "n_finite": 5,
+            "values": [
+              1.1385086158226276,
+              1.0295468866825104,
+              0.8417756374065692,
+              1.3687943882412381,
+              1.0141500234603882
+            ]
+          },
+          "scc": {
+            "mean": 0.6108694156581597,
+            "std": 0.13991995027701687,
+            "n_finite": 5,
+            "values": [
+              0.6720103752279694,
+              0.6466149170951946,
+              0.6642011098056422,
+              0.337335304443747,
+              0.734185371718245
+            ]
+          },
+          "pcc": {
+            "mean": 0.6083139620181758,
+            "std": 0.1395777468570595,
+            "n_finite": 5,
+            "values": [
+              0.6948501598620238,
+              0.6874497165778738,
+              0.6088390413702436,
+              0.3383361354730957,
+              0.7120947568076417
+            ]
+          }
+        },
+        "pcc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            11,
+            34,
+            21,
+            5,
+            17
+          ],
+          "mse": {
+            "mean": 1.9045372934400828,
+            "std": 0.5533027497356529,
+            "n_finite": 5,
+            "values": [
+              2.1029720258073383,
+              1.6629719950134312,
+              1.1335562996988149,
+              2.8151747545504957,
+              1.8080113921303336
+            ]
+          },
+          "rmse": {
+            "mean": 1.3653765751192932,
+            "std": 0.20070899719641802,
+            "n_finite": 5,
+            "values": [
+              1.4501627583851884,
+              1.2895627146492066,
+              1.0646860099103468,
+              1.6778482513476884,
+              1.344623141304036
+            ]
+          },
+          "mae": {
+            "mean": 1.085419217894782,
+            "std": 0.16440019646371254,
+            "n_finite": 5,
+            "values": [
+              1.1385086158226276,
+              1.0295468866825104,
+              0.8760961752671462,
+              1.3687943882412381,
+              1.0141500234603882
+            ]
+          },
+          "scc": {
+            "mean": 0.6051960510413921,
+            "std": 0.13820709264276143,
+            "n_finite": 5,
+            "values": [
+              0.6720103752279694,
+              0.6466149170951946,
+              0.6358342867218045,
+              0.337335304443747,
+              0.734185371718245
+            ]
+          },
+          "pcc": {
+            "mean": 0.6110758496607802,
+            "std": 0.13969738698859974,
+            "n_finite": 5,
+            "values": [
+              0.6948501598620238,
+              0.6874497165778738,
+              0.622648479583266,
+              0.3383361354730957,
+              0.7120947568076417
+            ]
+          }
+        }
+      },
+      "evaluation_command": [
+        "/data/lizongming/miniconda3/envs/dassl/bin/python",
+        "-u",
+        "/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py",
+        "--dataset",
+        "PRA201",
+        "--csv",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "--processed-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "--pretrained",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+        "--pretrained-mode",
+        "backbone",
+        "--pretrained-depth-policy",
+        "repeat-last",
+        "--gpu",
+        "0",
+        "--epochs",
+        "100",
+        "--patience",
+        "0",
+        "--correlation-mode",
+        "max",
+        "--scheduler-metric",
+        "pcc",
+        "--eval-batch-size",
+        "1",
+        "--num-workers",
+        "0",
+        "--threads",
+        "2",
+        "--weight-decay",
+        "3e-06",
+        "--micro-batch-size",
+        "4",
+        "--amp-dtype",
+        "auto",
+        "--activation-checkpointing",
+        "--amp",
+        "--out-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/best_trial_00010_evaluation",
+        "--folds",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "--lr",
+        "7e-05",
+        "--batch-size",
+        "4",
+        "--dropout",
+        "0.1",
+        "--branch-layers",
+        "4",
+        "--joint-layers",
+        "4",
+        "--seed",
+        "11546535"
+      ]
+    },
+    "last_log": "int_layers': 4, 'seed': 269072417} because of the following error: RecoverableTrialError('Trial 498: CUDA OOM at micro-batch 16; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00498/train.log').\nTraceback (most recent call last):\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/optuna/study/_optimize.py\", line 205, in _run_trial\n    value_or_values = func(trial)\n                      ^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 468, in <lambda>\n    study.optimize(lambda trial: objective(a, directory, trial), n_trials=remaining,\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 268, in objective\n    execute_training(a, params, trial_dir, trial)\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 339, in execute_training\n    raise RecoverableTrialError(\nRecoverableTrialError: Trial 498: CUDA OOM at micro-batch 16; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00498/train.log\n[W 2026-09-25 08:55:40,731] Trial 498 failed with value None.\nTrial 499: {'lr': 9e-05, 'batch_size': 16, 'dropout': 0.35, 'branch_layers': 4, 'joint_layers': 4, 'seed': 248430947}; micro_batch=16; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00499/train.log\n[W 2026-09-25 08:55:46,061] Trial 499 failed with parameters: {'lr': 9e-05, 'batch_size': 16, 'dropout': 0.35, 'branch_layers': 4, 'joint_layers': 4, 'seed': 248430947} because of the following error: RecoverableTrialError('Trial 499: CUDA OOM at micro-batch 16; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00499/train.log').\nTraceback (most recent call last):\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/optuna/study/_optimize.py\", line 205, in _run_trial\n    value_or_values = func(trial)\n                      ^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 468, in <lambda>\n    study.optimize(lambda trial: objective(a, directory, trial), n_trials=remaining,\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 268, in objective\n    execute_training(a, params, trial_dir, trial)\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 339, in execute_training\n    raise RecoverableTrialError(\nRecoverableTrialError: Trial 499: CUDA OOM at micro-batch 16; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_pcc/trials/trial_00499/train.log\n[W 2026-09-25 08:55:46,062] Trial 499 failed with value None.\n",
+    "failed_causes": [
+      [
+        "failure_tail",
+        "\"Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\\nEffective batch=16, micro batch=16, AMP=torch.bfloat16, activation ",
+        474
+      ],
+      [
+        "failure_tail",
+        "\"Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\\nEffective batch=20, micro batch=20, AMP=torch.bfloat16, activation ",
+        4
+      ]
+    ]
+  },
+  "rmse": {
+    "counts": {
+      "COMPLETE": 106,
+      "FAIL": 394
+    },
+    "latest_trials": [
+      [
+        499,
+        "FAIL",
+        "2026-09-28 10:10:20.140458",
+        "2026-09-28 10:10:24.807841"
+      ],
+      [
+        498,
+        "FAIL",
+        "2026-09-28 10:10:15.188898",
+        "2026-09-28 10:10:19.878925"
+      ],
+      [
+        497,
+        "FAIL",
+        "2026-09-28 10:10:10.117355",
+        "2026-09-28 10:10:14.835987"
+      ]
+    ],
+    "protocol": {
+      "version": 3,
+      "dataset": "PRA201",
+      "metric": "rmse",
+      "search_space": {
+        "lr": [
+          1e-05,
+          2e-05,
+          3e-05,
+          4e-05,
+          5e-05,
+          6e-05,
+          7e-05,
+          8e-05,
+          9e-05,
+          0.0001
+        ],
+        "batch_size": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32
+        ],
+        "dropout": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35
+        ],
+        "branch_layers": [
+          2,
+          3,
+          4
+        ],
+        "joint_layers": [
+          2,
+          3,
+          4
+        ],
+        "seed": [
+          0,
+          2147483647
+        ]
+      },
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "csv_sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "features_sha256": "e47846ebb1789d2b33c5af5d8f883ae3a1004387f407eef2500a9d9066d8bb54",
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+      "pretrained_sha256": "cb43ea2822b608d4c4a51654ee8349d89b09dea4b6003ed0a931a323d05ce7ce",
+      "epochs": 100,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eval_batch_size": 1,
+      "micro_batch_size": 32,
+      "activation_checkpointing": true,
+      "amp_dtype": "auto",
+      "oom_retry": "disabled; fail trial on OOM",
+      "no_oom_micro_fallback": true,
+      "attention_implementation": "contract_v3",
+      "weight_decay": 3e-06,
+      "amp": true,
+      "allow_cpu": false,
+      "num_workers": 0,
+      "threads": 2,
+      "depth_policy": "repeat-last",
+      "codebooks": "frozen",
+      "early_stopping": false,
+      "pruner": "NopPruner",
+      "objective": "mean of per-fold best validation metric",
+      "scheduler_metric": "rmse",
+      "scheduler_threshold_mode": "rel"
+    },
+    "best": {
+      "dataset": "PRA201",
+      "metric": "rmse",
+      "direction": "minimize",
+      "trial": 93,
+      "value": 1.2829333018179951,
+      "params": {
+        "lr": 9e-05,
+        "batch_size": 8,
+        "dropout": 0.15,
+        "branch_layers": 3,
+        "joint_layers": 3,
+        "seed": 1384274488
+      },
+      "selection": "mean across folds of each fold's best validation epoch",
+      "checkpoint_directory": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00093/training",
+      "selected_validation_metrics": {
+        "folds_with_finite_selection": 5,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "epochs": [
+          79,
+          28,
+          22,
+          9,
+          67
+        ],
+        "mse": {
+          "mean": 1.7044307638067384,
+          "std": 0.627189920028204,
+          "n_finite": 5,
+          "values": [
+            2.728356997820615,
+            1.3062819557760907,
+            0.8637940266806382,
+            1.9346125828793699,
+            1.6891082558769768
+          ]
+        },
+        "rmse": {
+          "mean": 1.2829333018179951,
+          "std": 0.24189441269511508,
+          "n_finite": 5,
+          "values": [
+            1.651773894278698,
+            1.1429269249501872,
+            0.9294052004807366,
+            1.390903513145096,
+            1.299656976235259
+          ]
+        },
+        "mae": {
+          "mean": 1.0310526789225487,
+          "std": 0.20276836104164228,
+          "n_finite": 5,
+          "values": [
+            1.3273448450811978,
+            0.9442240297794342,
+            0.7416153809963129,
+            1.1789166450500488,
+            0.9631624937057495
+          ]
+        },
+        "scc": {
+          "mean": 0.5475933279230826,
+          "std": 0.11804140136690967,
+          "n_finite": 5,
+          "values": [
+            0.4283603749618286,
+            0.5250265818819891,
+            0.6089890285436967,
+            0.4329707916681831,
+            0.7426198625597152
+          ]
+        },
+        "pcc": {
+          "mean": 0.5799916535072489,
+          "std": 0.0834140584751074,
+          "n_finite": 5,
+          "values": [
+            0.5044144423551563,
+            0.6312433809118247,
+            0.5866394111187564,
+            0.4742651909591865,
+            0.7033958421913209
+          ]
+        }
+      },
+      "runtime": {
+        "micro_batch_size": 8,
+        "eval_batch_size": 1,
+        "effective_batch_size": 8,
+        "activation_checkpointing": true,
+        "amp_dtype": "auto",
+        "oom_retries": 0,
+        "gpu": "2"
+      },
+      "results": {
+        "mse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            79,
+            28,
+            22,
+            9,
+            67
+          ],
+          "mse": {
+            "mean": 1.7044307638067384,
+            "std": 0.627189920028204,
+            "n_finite": 5,
+            "values": [
+              2.728356997820615,
+              1.3062819557760907,
+              0.8637940266806382,
+              1.9346125828793699,
+              1.6891082558769768
+            ]
+          },
+          "rmse": {
+            "mean": 1.2829333018179951,
+            "std": 0.24189441269511508,
+            "n_finite": 5,
+            "values": [
+              1.651773894278698,
+              1.1429269249501872,
+              0.9294052004807366,
+              1.390903513145096,
+              1.299656976235259
+            ]
+          },
+          "mae": {
+            "mean": 1.0310526789225487,
+            "std": 0.20276836104164228,
+            "n_finite": 5,
+            "values": [
+              1.3273448450811978,
+              0.9442240297794342,
+              0.7416153809963129,
+              1.1789166450500488,
+              0.9631624937057495
+            ]
+          },
+          "scc": {
+            "mean": 0.5475933279230826,
+            "std": 0.11804140136690967,
+            "n_finite": 5,
+            "values": [
+              0.4283603749618286,
+              0.5250265818819891,
+              0.6089890285436967,
+              0.4329707916681831,
+              0.7426198625597152
+            ]
+          },
+          "pcc": {
+            "mean": 0.5799916535072489,
+            "std": 0.0834140584751074,
+            "n_finite": 5,
+            "values": [
+              0.5044144423551563,
+              0.6312433809118247,
+              0.5866394111187564,
+              0.4742651909591865,
+              0.7033958421913209
+            ]
+          }
+        },
+        "rmse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            79,
+            28,
+            22,
+            9,
+            67
+          ],
+          "mse": {
+            "mean": 1.7044307638067384,
+            "std": 0.627189920028204,
+            "n_finite": 5,
+            "values": [
+              2.728356997820615,
+              1.3062819557760907,
+              0.8637940266806382,
+              1.9346125828793699,
+              1.6891082558769768
+            ]
+          },
+          "rmse": {
+            "mean": 1.2829333018179951,
+            "std": 0.24189441269511508,
+            "n_finite": 5,
+            "values": [
+              1.651773894278698,
+              1.1429269249501872,
+              0.9294052004807366,
+              1.390903513145096,
+              1.299656976235259
+            ]
+          },
+          "mae": {
+            "mean": 1.0310526789225487,
+            "std": 0.20276836104164228,
+            "n_finite": 5,
+            "values": [
+              1.3273448450811978,
+              0.9442240297794342,
+              0.7416153809963129,
+              1.1789166450500488,
+              0.9631624937057495
+            ]
+          },
+          "scc": {
+            "mean": 0.5475933279230826,
+            "std": 0.11804140136690967,
+            "n_finite": 5,
+            "values": [
+              0.4283603749618286,
+              0.5250265818819891,
+              0.6089890285436967,
+              0.4329707916681831,
+              0.7426198625597152
+            ]
+          },
+          "pcc": {
+            "mean": 0.5799916535072489,
+            "std": 0.0834140584751074,
+            "n_finite": 5,
+            "values": [
+              0.5044144423551563,
+              0.6312433809118247,
+              0.5866394111187564,
+              0.4742651909591865,
+              0.7033958421913209
+            ]
+          }
+        },
+        "scc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            84,
+            36,
+            53,
+            9,
+            84
+          ],
+          "mse": {
+            "mean": 2.0883421022117843,
+            "std": 0.6571735001101408,
+            "n_finite": 5,
+            "values": [
+              2.9437295869483853,
+              2.6579027925804013,
+              1.0841770006144695,
+              1.9346125828793699,
+              1.8212885480362957
+            ]
+          },
+          "rmse": {
+            "mean": 1.425546115823044,
+            "std": 0.23698180072236982,
+            "n_finite": 5,
+            "values": [
+              1.7157300448929562,
+              1.6303075760666763,
+              1.0412382055103768,
+              1.390903513145096,
+              1.3495512395001146
+            ]
+          },
+          "mae": {
+            "mean": 1.154231203391845,
+            "std": 0.21806030080713928,
+            "n_finite": 5,
+            "values": [
+              1.3790259032413876,
+              1.3719687362511952,
+              0.7980384459862342,
+              1.1789166450500488,
+              1.0432062864303588
+            ]
+          },
+          "scc": {
+            "mean": 0.5853288253080712,
+            "std": 0.13156417268337506,
+            "n_finite": 5,
+            "values": [
+              0.43698429040213504,
+              0.6557052866043263,
+              0.630318229771367,
+              0.4329707916681831,
+              0.770665528094345
+            ]
+          },
+          "pcc": {
+            "mean": 0.5782216009461139,
+            "std": 0.09801143046668344,
+            "n_finite": 5,
+            "values": [
+              0.5061528283306436,
+              0.695497374740839,
+              0.5166265144570933,
+              0.4742651909591865,
+              0.6985660962428065
+            ]
+          }
+        },
+        "pcc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            83,
+            33,
+            22,
+            9,
+            15
+          ],
+          "mse": {
+            "mean": 1.7490944927199235,
+            "std": 0.6320171950082226,
+            "n_finite": 5,
+            "values": [
+              2.7752134258354357,
+              1.3950244621559733,
+              0.8637940266806382,
+              1.9346125828793699,
+              1.7768279660481994
+            ]
+          },
+          "rmse": {
+            "mean": 1.3000589080278693,
+            "std": 0.2427783523655006,
+            "n_finite": 5,
+            "values": [
+              1.665897183452639,
+              1.1811115367127583,
+              0.9294052004807366,
+              1.390903513145096,
+              1.332977106348117
+            ]
+          },
+          "mae": {
+            "mean": 1.049630337038681,
+            "std": 0.20783254408940294,
+            "n_finite": 5,
+            "values": [
+              1.3561810625010524,
+              0.9522448281447092,
+              0.7416153809963129,
+              1.1789166450500488,
+              1.0191937685012817
+            ]
+          },
+          "scc": {
+            "mean": 0.5552944690792947,
+            "std": 0.11931760541711386,
+            "n_finite": 5,
+            "values": [
+              0.41489931972830557,
+              0.5830573456634662,
+              0.6089890285436967,
+              0.4329707916681831,
+              0.736555859792822
+            ]
+          },
+          "pcc": {
+            "mean": 0.594411587459321,
+            "std": 0.09421482720503749,
+            "n_finite": 5,
+            "values": [
+              0.5094831959321231,
+              0.6975291505859093,
+              0.5866394111187564,
+              0.4742651909591865,
+              0.7041409887006295
+            ]
+          }
+        }
+      },
+      "evaluation_command": [
+        "/data/lizongming/miniconda3/envs/dassl/bin/python",
+        "-u",
+        "/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py",
+        "--dataset",
+        "PRA201",
+        "--csv",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "--processed-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "--pretrained",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+        "--pretrained-mode",
+        "backbone",
+        "--pretrained-depth-policy",
+        "repeat-last",
+        "--gpu",
+        "0",
+        "--epochs",
+        "100",
+        "--patience",
+        "0",
+        "--correlation-mode",
+        "max",
+        "--scheduler-metric",
+        "rmse",
+        "--eval-batch-size",
+        "1",
+        "--num-workers",
+        "0",
+        "--threads",
+        "2",
+        "--weight-decay",
+        "3e-06",
+        "--micro-batch-size",
+        "8",
+        "--amp-dtype",
+        "auto",
+        "--activation-checkpointing",
+        "--amp",
+        "--out-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/best_trial_00093_evaluation",
+        "--folds",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "--lr",
+        "9e-05",
+        "--batch-size",
+        "8",
+        "--dropout",
+        "0.15",
+        "--branch-layers",
+        "3",
+        "--joint-layers",
+        "3",
+        "--seed",
+        "1384274488"
+      ]
+    },
+    "last_log": "oint_layers': 2, 'seed': 1277247681} because of the following error: RecoverableTrialError('Trial 498: CUDA OOM at micro-batch 8; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00498/train.log').\nTraceback (most recent call last):\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/optuna/study/_optimize.py\", line 205, in _run_trial\n    value_or_values = func(trial)\n                      ^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 468, in <lambda>\n    study.optimize(lambda trial: objective(a, directory, trial), n_trials=remaining,\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 268, in objective\n    execute_training(a, params, trial_dir, trial)\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 339, in execute_training\n    raise RecoverableTrialError(\nRecoverableTrialError: Trial 498: CUDA OOM at micro-batch 8; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00498/train.log\n[W 2026-09-28 10:10:19,884] Trial 498 failed with value None.\nTrial 499: {'lr': 9e-05, 'batch_size': 8, 'dropout': 0.3, 'branch_layers': 3, 'joint_layers': 2, 'seed': 1297258687}; micro_batch=8; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00499/train.log\n[W 2026-09-28 10:10:24,814] Trial 499 failed with parameters: {'lr': 9e-05, 'batch_size': 8, 'dropout': 0.3, 'branch_layers': 3, 'joint_layers': 2, 'seed': 1297258687} because of the following error: RecoverableTrialError('Trial 499: CUDA OOM at micro-batch 8; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00499/train.log').\nTraceback (most recent call last):\n  File \"/data/lizongming/miniconda3/envs/dassl/lib/python3.11/site-packages/optuna/study/_optimize.py\", line 205, in _run_trial\n    value_or_values = func(trial)\n                      ^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 468, in <lambda>\n    study.optimize(lambda trial: objective(a, directory, trial), n_trials=remaining,\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 268, in objective\n    execute_training(a, params, trial_dir, trial)\n  File \"/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/tune_optuna.py\", line 339, in execute_training\n    raise RecoverableTrialError(\nRecoverableTrialError: Trial 499: CUDA OOM at micro-batch 8; micro-batch fallback is disabled. See /data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_rmse/trials/trial_00499/train.log\n[W 2026-09-28 10:10:24,815] Trial 499 failed with value None.\n",
+    "failed_causes": [
+      [
+        "failure_tail",
+        "\"Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\\nEffective batch=8, micro batch=8, AMP=torch.bfloat16, activation ch",
+        273
+      ],
+      [
+        "failure_tail",
+        "\" affinity_head=41,217\\n  joint latent: Protein=[hP,0], RNA=[0,hR], 256D -> 128D -> Joint GA\\nTraceback (most recent call last):\\n  File \\\"/data/lizongming/Deep",
+        31
+      ],
+      [
+        "failure_tail",
+        "\"affinity_head=41,217\\n  joint latent: Protein=[hP,0], RNA=[0,hR], 256D -> 128D -> Joint GA\\nTraceback (most recent call last):\\n  File \\\"/data/lizongming/DeepR",
+        29
+      ],
+      [
+        "failure_tail",
+        "\"Loading pretrained encoders + learned codebooks; fine-tuning encoders, freezing codebooks.\\nEffective batch=20, micro batch=20, AMP=torch.bfloat16, activation ",
+        27
+      ],
+      [
+        "failure_tail",
+        "\"| affinity_head=41,217\\n  joint latent: Protein=[hP,0], RNA=[0,hR], 256D -> 128D -> Joint GA\\nTraceback (most recent call last):\\n  File \\\"/data/lizongming/Dee",
+        21
+      ]
+    ]
+  },
+  "scc": {
+    "counts": {
+      "COMPLETE": 133,
+      "RUNNING": 1
+    },
+    "latest_trials": [
+      [
+        133,
+        "RUNNING",
+        "2026-09-28 15:43:52.934700",
+        null
+      ],
+      [
+        132,
+        "COMPLETE",
+        "2026-09-28 14:55:35.790092",
+        "2026-09-28 15:43:52.700451"
+      ],
+      [
+        131,
+        "COMPLETE",
+        "2026-09-28 14:10:25.037024",
+        "2026-09-28 14:55:35.471424"
+      ]
+    ],
+    "protocol": {
+      "version": 3,
+      "dataset": "PRA201",
+      "metric": "scc",
+      "search_space": {
+        "lr": [
+          1e-05,
+          2e-05,
+          3e-05,
+          4e-05,
+          5e-05,
+          6e-05,
+          7e-05,
+          8e-05,
+          9e-05,
+          0.0001
+        ],
+        "batch_size": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32
+        ],
+        "dropout": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3,
+          0.35
+        ],
+        "branch_layers": [
+          2,
+          3,
+          4
+        ],
+        "joint_layers": [
+          2,
+          3,
+          4
+        ],
+        "seed": [
+          0,
+          2147483647
+        ]
+      },
+      "csv": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+      "csv_sha256": "bab22b1b376400db147e72a8ab02cc47184745ef5cb8aa2f1492d03071342c0a",
+      "processed_dir": "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+      "features_sha256": "e47846ebb1789d2b33c5af5d8f883ae3a1004387f407eef2500a9d9066d8bb54",
+      "pretrained": "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+      "pretrained_sha256": "cb43ea2822b608d4c4a51654ee8349d89b09dea4b6003ed0a931a323d05ce7ce",
+      "epochs": 100,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "eval_batch_size": 1,
+      "micro_batch_size": 32,
+      "activation_checkpointing": true,
+      "amp_dtype": "auto",
+      "oom_retry": "disabled; fail trial on OOM",
+      "no_oom_micro_fallback": true,
+      "attention_implementation": "contract_v3",
+      "weight_decay": 3e-06,
+      "amp": true,
+      "allow_cpu": false,
+      "num_workers": 0,
+      "threads": 2,
+      "depth_policy": "repeat-last",
+      "codebooks": "frozen",
+      "early_stopping": false,
+      "pruner": "NopPruner",
+      "objective": "mean of per-fold best validation metric",
+      "scheduler_metric": "scc",
+      "scheduler_threshold_mode": "abs"
+    },
+    "best": {
+      "dataset": "PRA201",
+      "metric": "scc",
+      "direction": "maximize",
+      "trial": 10,
+      "value": 0.6495449703422085,
+      "params": {
+        "lr": 6e-05,
+        "batch_size": 4,
+        "dropout": 0.35,
+        "branch_layers": 2,
+        "joint_layers": 2,
+        "seed": 762350673
+      },
+      "selection": "mean across folds of each fold's best validation epoch",
+      "checkpoint_directory": "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00010/training",
+      "selected_validation_metrics": {
+        "folds_with_finite_selection": 5,
+        "folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "epochs": [
+          95,
+          83,
+          57,
+          68,
+          100
+        ],
+        "mse": {
+          "mean": 2.1299322066637303,
+          "std": 0.5163993701967905,
+          "n_finite": 5,
+          "values": [
+            2.7803893554804477,
+            2.457951210302587,
+            1.3087820107204828,
+            2.292087838474683,
+            1.810450618340451
+          ]
+        },
+        "rmse": {
+          "mean": 1.447749931501838,
+          "std": 0.18426161428836405,
+          "n_finite": 5,
+          "values": [
+            1.6674499559148537,
+            1.5677854477901583,
+            1.1440201094038875,
+            1.5139642791277088,
+            1.3455298652725813
+          ]
+        },
+        "mae": {
+          "mean": 1.1467108179308692,
+          "std": 0.14915758885979352,
+          "n_finite": 5,
+          "values": [
+            1.2385172515079892,
+            1.3289948006470997,
+            0.9053204732063489,
+            1.20377779006958,
+            1.0569437742233276
+          ]
+        },
+        "scc": {
+          "mean": 0.6495449703422085,
+          "std": 0.09928094232666564,
+          "n_finite": 5,
+          "values": [
+            0.6969064593306624,
+            0.7152596008758146,
+            0.6313871440936157,
+            0.4644494251985143,
+            0.7397222222124352
+          ]
+        },
+        "pcc": {
+          "mean": 0.6183673963563027,
+          "std": 0.10452003994713686,
+          "n_finite": 5,
+          "values": [
+            0.6867788986032713,
+            0.7156605912424482,
+            0.5557776804653356,
+            0.4418253624342297,
+            0.6917944490362284
+          ]
+        }
+      },
+      "runtime": {
+        "micro_batch_size": 4,
+        "eval_batch_size": 1,
+        "effective_batch_size": 4,
+        "activation_checkpointing": true,
+        "amp_dtype": "auto",
+        "oom_retries": 0,
+        "gpu": "4"
+      },
+      "results": {
+        "mse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            96,
+            46,
+            42,
+            13,
+            88
+          ],
+          "mse": {
+            "mean": 1.621689965759229,
+            "std": 0.46071191833190855,
+            "n_finite": 5,
+            "values": [
+              2.120063903308925,
+              1.2092753206565732,
+              0.9599666880340185,
+              2.0495454517574165,
+              1.769598465039212
+            ]
+          },
+          "rmse": {
+            "mean": 1.2594758575974407,
+            "std": 0.18817685800443282,
+            "n_finite": 5,
+            "values": [
+              1.456043922177118,
+              1.0996705509635933,
+              0.9797788975243438,
+              1.4316233623957861,
+              1.3302625549263618
+            ]
+          },
+          "mae": {
+            "mean": 0.9972752438261205,
+            "std": 0.17665023002876418,
+            "n_finite": 5,
+            "values": [
+              1.1544655273700584,
+              0.8973125517368317,
+              0.7170897630544809,
+              1.2035333527459038,
+              1.0139750242233276
+            ]
+          },
+          "scc": {
+            "mean": 0.6210039078745275,
+            "std": 0.10001000301095136,
+            "n_finite": 5,
+            "values": [
+              0.6850735940855717,
+              0.6505528006621751,
+              0.6081981453481909,
+              0.43637094426778567,
+              0.7248240550089136
+            ]
+          },
+          "pcc": {
+            "mean": 0.6132446052104195,
+            "std": 0.09050349413480582,
+            "n_finite": 5,
+            "values": [
+              0.6779892569449211,
+              0.6816437248815219,
+              0.5705674620469019,
+              0.4536201664518084,
+              0.682402415726944
+            ]
+          }
+        },
+        "rmse": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            96,
+            46,
+            42,
+            13,
+            88
+          ],
+          "mse": {
+            "mean": 1.621689965759229,
+            "std": 0.46071191833190855,
+            "n_finite": 5,
+            "values": [
+              2.120063903308925,
+              1.2092753206565732,
+              0.9599666880340185,
+              2.0495454517574165,
+              1.769598465039212
+            ]
+          },
+          "rmse": {
+            "mean": 1.2594758575974407,
+            "std": 0.18817685800443282,
+            "n_finite": 5,
+            "values": [
+              1.456043922177118,
+              1.0996705509635933,
+              0.9797788975243438,
+              1.4316233623957861,
+              1.3302625549263618
+            ]
+          },
+          "mae": {
+            "mean": 0.9972752438261205,
+            "std": 0.17665023002876418,
+            "n_finite": 5,
+            "values": [
+              1.1544655273700584,
+              0.8973125517368317,
+              0.7170897630544809,
+              1.2035333527459038,
+              1.0139750242233276
+            ]
+          },
+          "scc": {
+            "mean": 0.6210039078745275,
+            "std": 0.10001000301095136,
+            "n_finite": 5,
+            "values": [
+              0.6850735940855717,
+              0.6505528006621751,
+              0.6081981453481909,
+              0.43637094426778567,
+              0.7248240550089136
+            ]
+          },
+          "pcc": {
+            "mean": 0.6132446052104195,
+            "std": 0.09050349413480582,
+            "n_finite": 5,
+            "values": [
+              0.6779892569449211,
+              0.6816437248815219,
+              0.5705674620469019,
+              0.4536201664518084,
+              0.682402415726944
+            ]
+          }
+        },
+        "scc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            95,
+            83,
+            57,
+            68,
+            100
+          ],
+          "mse": {
+            "mean": 2.1299322066637303,
+            "std": 0.5163993701967905,
+            "n_finite": 5,
+            "values": [
+              2.7803893554804477,
+              2.457951210302587,
+              1.3087820107204828,
+              2.292087838474683,
+              1.810450618340451
+            ]
+          },
+          "rmse": {
+            "mean": 1.447749931501838,
+            "std": 0.18426161428836405,
+            "n_finite": 5,
+            "values": [
+              1.6674499559148537,
+              1.5677854477901583,
+              1.1440201094038875,
+              1.5139642791277088,
+              1.3455298652725813
+            ]
+          },
+          "mae": {
+            "mean": 1.1467108179308692,
+            "std": 0.14915758885979352,
+            "n_finite": 5,
+            "values": [
+              1.2385172515079892,
+              1.3289948006470997,
+              0.9053204732063489,
+              1.20377779006958,
+              1.0569437742233276
+            ]
+          },
+          "scc": {
+            "mean": 0.6495449703422085,
+            "std": 0.09928094232666564,
+            "n_finite": 5,
+            "values": [
+              0.6969064593306624,
+              0.7152596008758146,
+              0.6313871440936157,
+              0.4644494251985143,
+              0.7397222222124352
+            ]
+          },
+          "pcc": {
+            "mean": 0.6183673963563027,
+            "std": 0.10452003994713686,
+            "n_finite": 5,
+            "values": [
+              0.6867788986032713,
+              0.7156605912424482,
+              0.5557776804653356,
+              0.4418253624342297,
+              0.6917944490362284
+            ]
+          }
+        },
+        "pcc": {
+          "folds_with_finite_selection": 5,
+          "folds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "epochs": [
+            95,
+            63,
+            63,
+            65,
+            100
+          ],
+          "mse": {
+            "mean": 2.2462843335703004,
+            "std": 0.4475380066755779,
+            "n_finite": 5,
+            "values": [
+              2.7803893554804477,
+              2.7789755958939346,
+              1.7834679333676167,
+              2.078138164769052,
+              1.810450618340451
+            ]
+          },
+          "rmse": {
+            "mean": 1.491409224397192,
+            "std": 0.14826617602564324,
+            "n_finite": 5,
+            "values": [
+              1.6674499559148537,
+              1.6670259733711215,
+              1.3354654369797883,
+              1.4415748904476147,
+              1.3455298652725813
+            ]
+          },
+          "mae": {
+            "mean": 1.2084928922518987,
+            "std": 0.14268141130620893,
+            "n_finite": 5,
+            "values": [
+              1.2385172515079892,
+              1.4652760326862335,
+              1.1032051551036346,
+              1.1785222477383084,
+              1.0569437742233276
+            ]
+          },
+          "scc": {
+            "mean": 0.6476849557002274,
+            "std": 0.1017695336221819,
+            "n_finite": 5,
+            "values": [
+              0.6969064593306624,
+              0.7148796070109072,
+              0.6290445739027236,
+              0.4578719160444087,
+              0.7397222222124352
+            ]
+          },
+          "pcc": {
+            "mean": 0.6299633508125875,
+            "std": 0.09579018332114449,
+            "n_finite": 5,
+            "values": [
+              0.6867788986032713,
+              0.7233959384292497,
+              0.5856053999428865,
+              0.46224206805130147,
+              0.6917944490362284
+            ]
+          }
+        }
+      },
+      "evaluation_command": [
+        "/data/lizongming/miniconda3/envs/dassl/bin/python",
+        "-u",
+        "/data/lizongming/DeepRSMA/CoPRA_data/optuna_4090_v3/train.py",
+        "--dataset",
+        "PRA201",
+        "--csv",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/splits/PRA201.csv",
+        "--processed-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/PRA310/dual3d_interface256_rich",
+        "--pretrained",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/vq_final_20260920_000141_3293498/PRA201/pretrain/pretrained_codebooks.pt",
+        "--pretrained-mode",
+        "backbone",
+        "--pretrained-depth-policy",
+        "repeat-last",
+        "--gpu",
+        "0",
+        "--epochs",
+        "100",
+        "--patience",
+        "0",
+        "--correlation-mode",
+        "max",
+        "--scheduler-metric",
+        "scc",
+        "--eval-batch-size",
+        "1",
+        "--num-workers",
+        "0",
+        "--threads",
+        "2",
+        "--weight-decay",
+        "3e-06",
+        "--micro-batch-size",
+        "4",
+        "--amp-dtype",
+        "auto",
+        "--activation-checkpointing",
+        "--amp",
+        "--out-dir",
+        "/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/best_trial_00010_evaluation",
+        "--folds",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "--lr",
+        "6e-05",
+        "--batch-size",
+        "4",
+        "--dropout",
+        "0.35",
+        "--branch-layers",
+        "2",
+        "--joint-layers",
+        "2",
+        "--seed",
+        "762350673"
+      ]
+    },
+    "last_log": "A201_scc/trials/trial_00127/train.log\n[I 2026-09-28 11:49:55,236] Trial 127 finished with value: 0.5909443479027021 and parameters: {'lr': 9e-05, 'batch_size': 4, 'dropout': 0.3, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1058915579}. Best is trial 10 with value: 0.6495449703422085.\nTrial 128: {'lr': 9e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1009300818}; micro_batch=8; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00128/train.log\n[I 2026-09-28 12:33:14,135] Trial 128 finished with value: 0.5292931006984797 and parameters: {'lr': 9e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1009300818}. Best is trial 10 with value: 0.6495449703422085.\nTrial 129: {'lr': 3e-05, 'batch_size': 16, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1246269822}; micro_batch=16; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00129/train.log\n[I 2026-09-28 13:12:09,921] Trial 129 finished with value: 0.5259064568760919 and parameters: {'lr': 3e-05, 'batch_size': 16, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1246269822}. Best is trial 10 with value: 0.6495449703422085.\nTrial 130: {'lr': 9e-05, 'batch_size': 4, 'dropout': 0.05, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1123767464}; micro_batch=4; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00130/train.log\n[I 2026-09-28 14:10:24,806] Trial 130 finished with value: 0.5987205643367238 and parameters: {'lr': 9e-05, 'batch_size': 4, 'dropout': 0.05, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1123767464}. Best is trial 10 with value: 0.6495449703422085.\nTrial 131: {'lr': 2e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 951503524}; micro_batch=8; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00131/train.log\n[I 2026-09-28 14:55:35,499] Trial 131 finished with value: 0.5007512650745554 and parameters: {'lr': 2e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 951503524}. Best is trial 10 with value: 0.6495449703422085.\nTrial 132: {'lr': 7e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 4, 'seed': 986490900}; micro_batch=8; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00132/train.log\n[I 2026-09-28 15:43:52,714] Trial 132 finished with value: 0.5670244291563453 and parameters: {'lr': 7e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 4, 'seed': 986490900}. Best is trial 10 with value: 0.6495449703422085.\nTrial 133: {'lr': 9e-05, 'batch_size': 8, 'dropout': 0.35, 'branch_layers': 2, 'joint_layers': 3, 'seed': 1077394197}; micro_batch=8; log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/PRA201_scc/trials/trial_00133/train.log\n",
+    "failed_causes": []
+  },
+  "launcher_log": "nohup: 忽略输入\nbash: /data/lizongming/miniconda3/envs/kano/lib/libtinfo.so.6: no version information available (required by bash)\nOptuna 4.6.0 PyTorch 2.7.1+cu118\n=== PRA201: four metrics on four GPUs; phase budget=0.0 hours ===\nStarted PRA201/mse: GPU=1, PID=3855089, log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/logs/PRA201_mse.log\nStarted PRA201/rmse: GPU=2, PID=3855090, log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/logs/PRA201_rmse.log\nStarted PRA201/scc: GPU=4, PID=3855091, log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/logs/PRA201_scc.log\nStarted PRA201/pcc: GPU=5, PID=3855092, log=/data/lizongming/DeepRSMA/CoPRA_data/runs/optuna_4090_v3_nomicro/logs/PRA201_pcc.log\n",
+  "runs_top": [
+    "complex_vq",
+    "optuna_4090_v3",
+    "optuna_4090_v3_nomicro",
+    "optuna_finetune_500",
+    "pra201_block_joint",
+    "pra201_prompt_vq",
+    "pra201_rich_branch_joint",
+    "pra201_selfcontained_interface256",
+    "pra310_selfcontained_interface256",
+    "protein_vq",
+    "rna_vq",
+    "vq_PRA201_20260919_220628_2802349",
+    "vq_codebooks_only_hWxj7K",
+    "vq_codebooks_only_pJkg90",
+    "vq_final_20260920_000141_3293498",
+    "vq_single_PRA201_20260919_223608_2928221",
+    "vq_single_PRA201_20260920_121239_2185344"
+  ]
+}
