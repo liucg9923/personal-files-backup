@@ -1803,8 +1803,8 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00-从这里开始.md",
       "backup": "files/10 学习/课程/数据库/00-从这里开始.md",
-      "bytes": 3552,
-      "sha256": "1f8b4d6be570375b7aec6e2c27a1cf7651b7d0c67b1d484e8095ffcf9bcf3ad4"
+      "bytes": 4645,
+      "sha256": "159e803526062239e3e50246cf9b5371f49e3b519a4caa1a1fd1db0a5db64a98"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
@@ -1967,6 +1967,12 @@
       "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/uni.sql",
       "bytes": 11347,
       "sha256": "4f229210e610f9829a1a93db482d3b87fc401d8967b49b106d5c9442ab04fb50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/university-大黑书第6版-MySQL.sql",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/university-大黑书第6版-MySQL.sql",
+      "bytes": 13373,
+      "sha256": "a715ccf61aa5d03b8161bfb65d7e9507f79658f27f5161ec6afae7e109501fc3"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/README.md",
@@ -3181,6 +3187,24 @@
       "sha256": "76d19f49c111bda912584bb8f3d7892bce580d50db4a87f56af0b74250506d25"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/Makefile",
+      "backup": "files/10 学习/课程/编译原理/Makefile",
+      "bytes": 443,
+      "sha256": "d67e0f71d9a87c3853ba1b6d5fe5f4618c2676a7a5be6334075c2bf64b2e8994"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/学习环境入口.md",
+      "backup": "files/10 学习/课程/编译原理/学习环境入口.md",
+      "bytes": 617,
+      "sha256": "ffee25041c34a2cf2405c5e11bd6906e3f43418d80cc0cbaa93ac38febe4a71a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/开始编译器学习.sh",
+      "backup": "files/10 学习/课程/编译原理/开始编译器学习.sh",
+      "bytes": 117,
+      "sha256": "0cb8fbf7c380928063201a7ab4905d124b74e1e53407055cbbffc7c1e3f12b42"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
       "backup": "files/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
       "bytes": 77,
@@ -3189,14 +3213,14 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/Makefile",
       "backup": "files/10 学习/课程/编译原理/暂存资料/Makefile",
-      "bytes": 1949,
-      "sha256": "5afaca6f82ff963bb57d50c23164561e40f8b4ed97abdcb91cd441440644d4c4"
+      "bytes": 2425,
+      "sha256": "fae9188d72ac25b3e0414416b60eb7ac07d58e0dda8c8d9b1bae6ec6886c3a79"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/pyproject.toml",
       "backup": "files/10 学习/课程/编译原理/暂存资料/pyproject.toml",
-      "bytes": 164,
-      "sha256": "2689e8669a6ea67c364756863a11f0a83b11ec9c8c55888075b4c3d5275864b0"
+      "bytes": 219,
+      "sha256": "136239ebb5cb70beabd5a1bb320f30ea652fc533fb21bc38c0c0049c039bfb00"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/requirements.txt",
@@ -3525,8 +3549,8 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/00_开始与导航/从这里开始.md",
       "backup": "files/10 学习/课程/编译原理/暂存资料/00_开始与导航/从这里开始.md",
-      "bytes": 2552,
-      "sha256": "7ac098641e58a502bab06572c65fca7f1804949a0b7c8c96ab1624577946f218"
+      "bytes": 2927,
+      "sha256": "89f92a4916c7e6af2cb54c98660fb2c964ce5f78dce261774f7629997fc7d79f"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/00_开始与导航/整理与命名说明.md",
@@ -3543,8 +3567,8 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/实验导航.md",
       "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/实验导航.md",
-      "bytes": 1609,
-      "sha256": "eda0f685acfb7c3ba011ea9987cee4858e86f6cface0d62ccaf8c18e1a867f6f"
+      "bytes": 1987,
+      "sha256": "fa2f29147cf12054e7bf0ef71b67998f178a7272c21892f8dcbb935d9586397c"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/分阶段实验/02_语法分析/实验任务.md",
@@ -3665,6 +3689,36 @@
       "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/05_吉林大学-编译原理课程设计/05_TM虚拟机源码/02_跨平台参考版（UTF-8）/tm.h",
       "bytes": 136,
       "sha256": "310bcc2dceb0b9de730c70ec98089c871752d37a1b79ff28572b16bc641793cc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/README.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/README.md",
+      "bytes": 3706,
+      "sha256": "16008c79422db20a5e4d80d4693e4ba1c9b4e4941e93f320170be78277669fcb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/tests/test_tiny.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/tests/test_tiny.py",
+      "bytes": 1173,
+      "sha256": "efee4b1cd90fb66e0399ffab160c7edaa1205284877b29c8da9c5ad70dd4e985"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/tiny/cli.py",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/tiny/cli.py",
+      "bytes": 20009,
+      "sha256": "b12a3f0e6ac125b92e13ea19ccf7fa57c9e39a8270789d257d79ace530231cbf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/compare/Jack-Lox对照卡.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/compare/Jack-Lox对照卡.md",
+      "bytes": 2018,
+      "sha256": "79e19738ce5019040fc8743521c0358e630ed3a912788900aa4f5b8ce2d3d9ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/lessons/00_第一次运行.md",
+      "backup": "files/10 学习/课程/编译原理/暂存资料/03_编译实验/07_三层模型学习环境/lessons/00_第一次运行.md",
+      "bytes": 1199,
+      "sha256": "1b87b5f84b910c3c21f5624a273048487e0ed66827434c3368114b9c1827bf07"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/.research_ai_compilers/book.txt",

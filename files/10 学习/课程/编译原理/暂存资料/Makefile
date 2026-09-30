@@ -57,3 +57,14 @@ clean:
 教材示例: textbook-demo
 词法示例: lexer-demo
 虚拟机检查: vm-check
+
+TINY_LAB := 03_编译实验/07_三层模型学习环境
+TINY_PYTHON := .venv/bin/python
+
+.PHONY: tiny-demo tiny-test
+
+tiny-demo:
+	@source "06_环境与工具/本机脚本/加载本机环境.sh" && $(TINY_PYTHON) "$(TINY_LAB)/tiny/cli.py" "$(TINY_LAB)/examples/factorial.tiny" --input 5 --dump tokens ast symbols ir tm --run
+
+tiny-test:
+	@source "06_环境与工具/本机脚本/加载本机环境.sh" && PYTHONDONTWRITEBYTECODE=1 $(TINY_PYTHON) -m pytest "$(TINY_LAB)/tests"
