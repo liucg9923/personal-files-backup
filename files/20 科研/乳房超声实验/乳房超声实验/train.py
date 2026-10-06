@@ -370,7 +370,7 @@ class MultiClassDiceCE(nn.Module):
 
 
 # ==================== Dataset Class ====================
-class ForegroundDataset(Dataset):
+    class ForegroundDataset(Dataset):
     def __init__(self, image_dir, mask_dir, mode='train', transform=None, split_ratio=0.8):
         super().__init__()
         self.image_dir = image_dir
@@ -881,3 +881,4 @@ def main(config):
 if __name__ == '__main__':
     config = Config()
     main(config)
+    

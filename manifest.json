@@ -4309,6 +4309,42 @@
       "sha256": "edfbe01a0b235e5ad1a08e7687d0e620bf36f4faa35e2030393e5f7d136df4b9"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/build_learning_manual.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/build_learning_manual.py",
+      "bytes": 29708,
+      "sha256": "a4dc5fb961c20c7ab074adcfad6ba829fa0c8a10c62bbdac795c9a3363971460"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/论文学习指导手册.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/论文学习指导手册.md",
+      "bytes": 45743,
+      "sha256": "66ddacebc67176f05e22e7a172d3c93cc8b49f05574fd74033cad570f806edd9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/AutoDL实验框架审计报告/build_report.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/AutoDL实验框架审计报告/build_report.py",
+      "bytes": 24641,
+      "sha256": "6d562a3de6fef6bd566c6c3128da450b991913e67c230c0c1c71dfe8c253b71d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/AutoDL实验框架审计报告/generate_figures.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/AutoDL实验框架审计报告/generate_figures.py",
+      "bytes": 5482,
+      "sha256": "b6c42f2a738d5329b75a3ff6384c4095c3b421de092bb05ce559432a941d2bc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/AutoDL实验框架审计报告/乳腺超声分割实验环境与代码框架理解报告.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/AutoDL实验框架审计报告/乳腺超声分割实验环境与代码框架理解报告.md",
+      "bytes": 14491,
+      "sha256": "99a09b3a9dc8d097a9a12099c18cb0019254cc64cc7dcd2757c626a3ca7f32eb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/.vscode/settings.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/.vscode/settings.json",
+      "bytes": 1018,
+      "sha256": "6e31cf004e215ba801527c076dfd8a257b750dfcd82171de9ad77639ef6bc953"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/LICENSE",
       "backup": "files/20 科研/乳房超声实验/乳房超声实验/LICENSE",
       "bytes": 11357,
@@ -4323,8 +4359,8 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/train.py",
       "backup": "files/20 科研/乳房超声实验/乳房超声实验/train.py",
-      "bytes": 38031,
-      "sha256": "a49b56042e3afbff357823895f45a767bc743efe31867735abbd06385749e21f"
+      "bytes": 38041,
+      "sha256": "1d732640d35f47022c8f9566a40bcb477c263ca103073f2ad514d494019e4c96"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
@@ -14831,252 +14867,6 @@
       "backup": "files/20 科研/李师兄的科研项目/实验任务/03_正式训练_20260919_预训练100轮_下游200轮/结果/pra201_5fold_200ep_amp/fold_1/test_metrics.json",
       "bytes": 159,
       "sha256": "84eff669b02561ac120cfbb0262acf4d79ccd513f40b8c7a592b7b049fe7acd7"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/build_learning_manual.py",
-      "backup": "files/20 科研/研究项目/医学图像分割训练/build_learning_manual.py",
-      "bytes": 29708,
-      "sha256": "a4dc5fb961c20c7ab074adcfad6ba829fa0c8a10c62bbdac795c9a3363971460"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/论文学习指导手册.md",
-      "backup": "files/20 科研/研究项目/医学图像分割训练/论文学习指导手册.md",
-      "bytes": 45743,
-      "sha256": "66ddacebc67176f05e22e7a172d3c93cc8b49f05574fd74033cad570f806edd9"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/build_report.py",
-      "backup": "files/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/build_report.py",
-      "bytes": 24641,
-      "sha256": "6d562a3de6fef6bd566c6c3128da450b991913e67c230c0c1c71dfe8c253b71d"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/generate_figures.py",
-      "backup": "files/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/generate_figures.py",
-      "bytes": 5482,
-      "sha256": "b6c42f2a738d5329b75a3ff6384c4095c3b421de092bb05ce559432a941d2bc7"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/乳腺超声分割实验环境与代码框架理解报告.md",
-      "backup": "files/20 科研/研究项目/医学图像分割训练/AutoDL实验框架审计报告/乳腺超声分割实验环境与代码框架理解报告.md",
-      "bytes": 14491,
-      "sha256": "99a09b3a9dc8d097a9a12099c18cb0019254cc64cc7dcd2757c626a3ca7f32eb"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/医学图像分割训练/.vscode/settings.json",
-      "backup": "files/20 科研/研究项目/医学图像分割训练/.vscode/settings.json",
-      "bytes": 1018,
-      "sha256": "6e31cf004e215ba801527c076dfd8a257b750dfcd82171de9ad77639ef6bc953"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/LICENSE",
-      "backup": "files/20 科研/研究项目/分子图神经网络/LICENSE",
-      "bytes": 11357,
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/README.md",
-      "backup": "files/20 科研/研究项目/分子图神经网络/README.md",
-      "bytes": 4853,
-      "sha256": "b7d7c30028764e81786fde23e55c44d9b5d0a328ca7655aa32e445528f0dc377"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_test.txt",
-      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_test.txt",
-      "bytes": 203571,
-      "sha256": "535c304425b4c186bdb227f7e18125ff2aaff9f587bedac4070e52ed857f12b5"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_train.txt",
-      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/classification/hiv/data_train.txt",
-      "bytes": 1824264,
-      "sha256": "53c2f7f1f1c26af1757991ee7351ac21df568102ec5c7d05dd069cc4194dda12"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_test.txt",
-      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_test.txt",
-      "bytes": 208831,
-      "sha256": "7264abb95bd4ab288a72459a5c0dce72fe262aa6c24e9c670a43baa40c6f9e39"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_train.txt",
-      "backup": "files/20 科研/研究项目/分子图神经网络/dataset/regression/photovoltaic/data_train.txt",
-      "bytes": 1880872,
-      "sha256": "65e0d63755d0d3b46aa9515839ae6365f23567ef21c4db8d74991b150e897e6c"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/output/result--hiv--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
-      "backup": "files/20 科研/研究项目/分子图神经网络/output/result--hiv--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
-      "bytes": 495,
-      "sha256": "352f4e52e4bc42334231dc1139644dd4440ec89079f2ad95a6dd51a499b2f189"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/output/result--photovoltaic--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
-      "backup": "files/20 科研/研究项目/分子图神经网络/output/result--photovoltaic--radius1--dim50--layer_hidden6--layer_output6--batch_train32--batch_test32--lr1e-4--lr_decay0.99--decay_interval10--iteration1000.txt",
-      "bytes": 4740,
-      "sha256": "feb49505a605df7fce45bd7126456b0441b5e80ebc257efed2224e20210b05b3"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/main/preprocess.py",
-      "backup": "files/20 科研/研究项目/分子图神经网络/main/preprocess.py",
-      "bytes": 5014,
-      "sha256": "bba6b80b148d5081f993c0aaf2332978013d6c905b0fd9642d3b9ad30a7ba094"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/main/train.py",
-      "backup": "files/20 科研/研究项目/分子图神经网络/main/train.py",
-      "bytes": 9893,
-      "sha256": "a109f7f2c0b711cc6309a7138a65761fd081c87767f70579ad526c4ff8ab47da"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/分子图神经网络/main/train.sh",
-      "backup": "files/20 科研/研究项目/分子图神经网络/main/train.sh",
-      "bytes": 696,
-      "sha256": "daa64647fc615cfddb1c6e545a62b31afe83b16d36d76f8fd368c3ebfb9a648c"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/model.py",
-      "backup": "files/20 科研/研究项目/植物病害识别/model.py",
-      "bytes": 2213,
-      "sha256": "d9f978858afa1ffe059eb0c99a950ace6228a4877bfe18d8b92404a3de6c7f53"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/results_baseline.txt",
-      "backup": "files/20 科研/研究项目/植物病害识别/results_baseline.txt",
-      "bytes": 572,
-      "sha256": "0d367a77f04241b70c18b110e52e71023542dcd04f53c7b51f2f65a6453ec12d"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/train.py",
-      "backup": "files/20 科研/研究项目/植物病害识别/train.py",
-      "bytes": 2660,
-      "sha256": "8906da3b6066cffccf31553249fba4905f3591567463226a6c1a5be8d0a0e14f"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/植物病害识别/utils.py",
-      "backup": "files/20 科研/研究项目/植物病害识别/utils.py",
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/README.md",
-      "bytes": 1622,
-      "sha256": "d996fdee419b9772d9ade4fdd06d8d3b28bdb3dbf575897be4e05fae9c1a6c22"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/papers/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/papers/README.md",
-      "bytes": 1660,
-      "sha256": "4f81b80c9c343dcb412864fd99c3200e041a07e433b29c7d84d50d78540e09d6"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/papers/notes/08_Prompt-DDG.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/papers/notes/08_Prompt-DDG.md",
-      "bytes": 2217,
-      "sha256": "89c3f5b738a91b087f3ec252b8a4416cc88996d11b398588bdda6c6f3fdfa895"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/papers/notes/12_IFUM.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/papers/notes/12_IFUM.md",
-      "bytes": 1857,
-      "sha256": "a4aaf538d28f8d0f8640edb6ce205374d13d503923466aa8bbc7b693326506f5"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/experiments/2026-04-26_first_run.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/experiments/2026-04-26_first_run.md",
-      "bytes": 1645,
-      "sha256": "592f857cdea91d4d2efce4a1a5db0c1a4ea653619663911e97e0d456c853fa14"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/experiments/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/experiments/README.md",
-      "bytes": 544,
-      "sha256": "a3ec192ec4bb4ce70df3f98e9f6c03cd7a2c8a644048423ffd77ec656f373316"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/models/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/models/README.md",
-      "bytes": 512,
-      "sha256": "2c187697dc9ce849621039b8ae5e12db06db069ec5ac005a5878339e18515028"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/docs/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/docs/README.md",
-      "bytes": 268,
-      "sha256": "bc1e57ab520b4f321d0d2de23d9e04a7c355fa9f438054a150f165a8f9843c82"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_ai_capability_brief.py",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_ai_capability_brief.py",
-      "bytes": 9493,
-      "sha256": "8809906a104e541230576d532bbe8fedb5c239badbd4733ba68a673094a352f1"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_progress_report.py",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/gen_progress_report.py",
-      "bytes": 29100,
-      "sha256": "f0686029bbdddfe975b859a8d88a97749a884d967bdae6fddcd2a4e601b4475c"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/parse_log.py",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/parse_log.py",
-      "bytes": 4740,
-      "sha256": "00eacc46720935fc078859f75f193f5b3984373cab554be25e96b1b1004941fc"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/scripts/run_prompt_ddg.sh",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/scripts/run_prompt_ddg.sh",
-      "bytes": 714,
-      "sha256": "6e20958df5b05c87dbf5009cfcdc5b1d7b4eb185d6fa4e04e5fb8e709eaea439"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/ideas/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/ideas/README.md",
-      "bytes": 635,
-      "sha256": "5158da761b4c4cf5e444867cb4fb23aff107118ad0f10676395e059eeabe03bf"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/README.md",
-      "bytes": 1018,
-      "sha256": "ee853845ba1df90fa37ddd3f4877eee23a09a7d2bb00c9553c4005c58909afa9"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/README.md",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/README.md",
-      "bytes": 2063,
-      "sha256": "ab55fc69ac013e71e695a8967995705034ca0ea93548d1c22c5367ae85f55f78"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/run.sh",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/run.sh",
-      "bytes": 1248,
-      "sha256": "2087b8224444ce2cad99fd414af2041f8ac481003e3264d61516f58ab7b29a67"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/setup.sh",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/setup.sh",
-      "bytes": 1726,
-      "sha256": "afe4f3b847b97d35d91ef4c1160c633fc560e1fa4fc59002d308decfa1fd5486"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/full.json",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/full.json",
-      "bytes": 373,
-      "sha256": "2988044453e70cebd793f61cd8dccbc92715b7a0ea8e2f6cbdaabf7550bc6b73"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/mini.json",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/mini.json",
-      "bytes": 371,
-      "sha256": "8c686b5551492851e5d60d7976892d6051827bcbf7f982ac8a46b78f05f06db0"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/sanity.json",
-      "backup": "files/20 科研/研究项目/蛋白质相互作用研究/baselines/prompt-ddg/configs/sanity.json",
-      "bytes": 367,
-      "sha256": "a2d90b8c11435b55215587fcabab200550fc589f398acede5de41618d1cd8dc7"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/README.md",
