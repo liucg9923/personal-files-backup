@@ -1,0 +1,9 @@
+regular files: 120
+symlinks: 13
+PDF files inspected: 57
+PDF parse failures from pdfinfo: 0
+PDF qpdf warning-only files: 39
+Office/ZIP/JAR files inspected: 21
+Office/ZIP/JAR failures: 0
+SHA-256 manifest: SHA256SUMS (120 entries)
+Interpretation: qpdf warning-only files contain linearization hint-table warnings but remain parseable by pdfinfo; they are not treated as damaged.

@@ -1803,8 +1803,176 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00-从这里开始.md",
       "backup": "files/10 学习/课程/数据库/00-从这里开始.md",
-      "bytes": 4645,
-      "sha256": "159e803526062239e3e50246cf9b5371f49e3b519a4caa1a1fd1db0a5db64a98"
+      "bytes": 5011,
+      "sha256": "6b96a09d7da9f66baee898dfbed0ca988824d9dc48eaa416574c4f3668a35cc3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/00-入口与说明.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/00-入口与说明.md",
+      "bytes": 5635,
+      "sha256": "eef0c76f683f15de3b1afce1b77cfa429cda16713e616f8741771906de87aecb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/04-校验与来源记录/校验结果.txt",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/04-校验与来源记录/校验结果.txt",
+      "bytes": 376,
+      "sha256": "d3a7f34cd5ebe3181bf0228c84c725f1d3941a4652e80587a36d480d95064ece"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/02-吉林大学2021年数据库原理及应用作业考核答案下载页.html",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/02-吉林大学2021年数据库原理及应用作业考核答案下载页.html",
+      "bytes": 195044,
+      "sha256": "acfdf42325808f1cb671305f0b129e68c9686e038b5571a08acf20346a6a9616"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/02-吉林大学2021年数据库原理及应用作业考核答案下载页.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/02-吉林大学2021年数据库原理及应用作业考核答案下载页.md",
+      "bytes": 85879,
+      "sha256": "d5a89fe69dd74f650fc26a9e96d89cca7dfb5149422a40635eb478aad173ba6d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/03-吉林大学软件学院数据库原理期末试题A卷预览页.html",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/03-吉林大学软件学院数据库原理期末试题A卷预览页.html",
+      "bytes": 55007,
+      "sha256": "1c095c4c76dae7af98dc90b2c492aa4b612dd5fab4badc866a8af958332c31c6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/03-吉林大学软件学院数据库原理期末试题A卷预览页.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/03-吉林大学软件学院数据库原理期末试题A卷预览页.md",
+      "bytes": 20506,
+      "sha256": "dff9277528da2af9d90ddbc5368dec19f4fd2b9a7217fe75ccea9f10e98e5311"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/03-吉林大学数据库系统原理简答题汇总下.html.抓取失败.txt",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/03-吉林大学数据库系统原理简答题汇总下.html.抓取失败.txt",
+      "bytes": 103,
+      "sha256": "02160a52beec350efa76761876a4a0d7bcec927dcad66cd44698d0ca82326d54"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/03-吉林大学官网/01-数据库与安全课程设计.html",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/03-吉林大学官网/01-数据库与安全课程设计.html",
+      "bytes": 14949,
+      "sha256": "e30543cd494f6ac27cfb7401a7b781b26c423f5b7556cdf5f4fabbf9d27b5d24"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/03-吉林大学官网/01-数据库与安全课程设计.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/03-吉林大学官网/01-数据库与安全课程设计.md",
+      "bytes": 7312,
+      "sha256": "3c4fb8fe7bf7ea85d8d28d162a1d15b30215cd3756088b5cc1972f99d1ef13fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/02-腾讯云/01-吉林大学软件工程数据库应用DB2复习资料.html",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/02-腾讯云/01-吉林大学软件工程数据库应用DB2复习资料.html",
+      "bytes": 59620,
+      "sha256": "9c93badb45b91d06ba397bf93d63332c24f97430f346b317e3465a931c29f1db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/02-腾讯云/01-吉林大学软件工程数据库应用DB2复习资料.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/02-腾讯云/01-吉林大学软件工程数据库应用DB2复习资料.md",
+      "bytes": 27513,
+      "sha256": "c699c512d2f45450f07a81ebc651686405750ada659082176eecdba63a9d9e8c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/00-仓库来源与版本.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/00-仓库来源与版本.md",
+      "bytes": 2448,
+      "sha256": "6c265a96cd98fbdc5fc514c0aef12ee5af6331a8bb595584c818d35175b0c86f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/README.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/README.md",
+      "bytes": 626,
+      "sha256": "87810a2408b815e9e1dff3fda4d7f9ebb929c19a7f2eaf7edafe6038192f79e4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab1.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab1.java",
+      "bytes": 1531,
+      "sha256": "cc3cb433d6864fc1ed70e9f507536ab354ee47b49617a9e3cdcbfab77efc77b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab10.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab10.java",
+      "bytes": 8855,
+      "sha256": "d2f4bb4ea3e5ba1e83e5785f6acc488bfc17929a933d718b1c1e41b492d8e998"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab11.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab11.java",
+      "bytes": 2682,
+      "sha256": "04343c173316cb4efba40804cb295d4c58e4f3b408c9fcafdf92d03aec106141"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab2.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab2.java",
+      "bytes": 6968,
+      "sha256": "d2d7b1e88653e103dee716d87dc5c569435cdf4de4eca96dd584edc2df39e153"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab3.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab3.java",
+      "bytes": 5545,
+      "sha256": "5121537717ca2f0b88204fef388b493b3d95866c71e5bc8742f3aa5f5ce1079e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab4.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab4.java",
+      "bytes": 7725,
+      "sha256": "9f713154c4e09557c7a062e5a3ae766e5eb7ac5b4a117d95a4156a557cf6e024"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab5678.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab5678.java",
+      "bytes": 11083,
+      "sha256": "874b1eb1e689a7be32c72ea262fc1a6f3960e15c570fa4dff21325a1165d8a51"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab8.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab8.java",
+      "bytes": 5543,
+      "sha256": "1c7d12cdb3a520660cae68ec509f36a81ff125c4120cbe9c116f6e527c2a20df"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab91.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab91.java",
+      "bytes": 10044,
+      "sha256": "9ae22e967325537777bdf6db0d5c748a0114e10c1cb9db2d5342ff6f6def38a9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab92.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab92.java",
+      "bytes": 9108,
+      "sha256": "dd0a425e5f27d08ad11a1576c7c4b7b3a70fcc10e28733458397709e21e2c845"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab93.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/lab93.java",
+      "bytes": 4733,
+      "sha256": "9dad1a43e4c374d90796d74a53c134c5c74b6ea3b81f0e4f9d743f7a144ba898"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/02-软件学院-数据库应用DB2复习/README.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/02-软件学院-数据库应用DB2复习/README.md",
+      "bytes": 789,
+      "sha256": "9ffa11abf1638c03ad2341c75f70c5175ff9c0858ecd993e5e5e0728aa401eb8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/02-软件学院-数据库应用DB2复习/代码/GUI代码.java",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/02-软件学院-数据库应用DB2复习/代码/GUI代码.java",
+      "bytes": 12687,
+      "sha256": "d0baa9304aa6ed4ee4d444e39d349a7efb0ca0ad0433b1f413d84809d698d9f5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/04-软件学院-数据库系统原理课程资料/数据库系统应用程序开发（双语）/README.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/04-软件学院-数据库系统原理课程资料/数据库系统应用程序开发（双语）/README.md",
+      "bytes": 47,
+      "sha256": "4702749c5a90dcb98b48f9aba0f6cfe7ff1cda97f713679d6e8edd684ada063a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/01-GitHub/04-软件学院-数据库系统原理课程资料/数据库系统原理（双语）/README.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资料/01-GitHub/04-软件学院-数据库系统原理课程资料/数据库系统原理（双语）/README.md",
+      "bytes": 34,
+      "sha256": "4c2aac43096b9ea7182994c71286a80ae1874524a308342387b2be7189b489e7"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/04-PostgreSQL练习环境/00-从这里开始.md",
@@ -1933,6 +2101,54 @@
       "sha256": "081c5a3a428fc43021618ac20bad6d34cdf3812619c681007127f19edb47c2e1"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/README.md",
+      "backup": "files/10 学习/课程/数据库/数据库备份/README.md",
+      "bytes": 1287,
+      "sha256": "355246c93a21e465bb2cafc2997b1b48847af45d8b1992c8d71f8cd8965288fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/university-before-book-restore-20261009-071313.sql",
+      "backup": "files/10 学习/课程/数据库/数据库备份/university-before-book-restore-20261009-071313.sql",
+      "bytes": 17630,
+      "sha256": "5ae34f2cfc489cc933f25ba54863f97f712c62663cd688ea1fdbc23b1255bd98"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/university-book-baseline.sql",
+      "backup": "files/10 学习/课程/数据库/数据库备份/university-book-baseline.sql",
+      "bytes": 13373,
+      "sha256": "a715ccf61aa5d03b8161bfb65d7e9507f79658f27f5161ec6afae7e109501fc3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/university-checkpoint-20261009-071620.sql",
+      "backup": "files/10 学习/课程/数据库/数据库备份/university-checkpoint-20261009-071620.sql",
+      "bytes": 17760,
+      "sha256": "f5093b71b036c47ccdbbe399bf27a7d82063dce4dff86aa0cc1b1462113b6391"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/university-checkpoint-20261009-071829.sql",
+      "backup": "files/10 学习/课程/数据库/数据库备份/university-checkpoint-20261009-071829.sql",
+      "bytes": 17759,
+      "sha256": "3eb3775963f595b5aa07fefb3edfbaad80e6cd0a4863df03597cdd7d84c2125f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/从备份恢复-university.sh",
+      "backup": "files/10 学习/课程/数据库/数据库备份/从备份恢复-university.sh",
+      "bytes": 442,
+      "sha256": "25884bb7e7856b8d4c959fe70306882462916c9d408548d892bf99e0a2224570"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/保存当前-university.sh",
+      "backup": "files/10 学习/课程/数据库/数据库备份/保存当前-university.sh",
+      "bytes": 793,
+      "sha256": "ed4527cafa7968a09a8003bf13d60b9e8af0afa1579c7610b28aa2f78b6659e8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/数据库备份/恢复到大黑书第六版.sh",
+      "backup": "files/10 学习/课程/数据库/数据库备份/恢复到大黑书第六版.sh",
+      "bytes": 1195,
+      "sha256": "a945e0131a3649c347aa66b8d07f4db37a2a49f77e5ac43dc3567fda28cac0a6"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/05 参考教材/00-教材使用说明.md",
       "backup": "files/10 学习/课程/数据库/05 参考教材/00-教材使用说明.md",
       "bytes": 929,
@@ -1943,6 +2159,24 @@
       "backup": "files/10 学习/课程/数据库/00 上课 PPT/00-整理说明.md",
       "bytes": 23055,
       "sha256": "d422b61c8336788147c3d26b486ace04afca619f11786e437601f7483713efe7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资/04-校验与来源记录/README.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资/04-校验与来源记录/README.md",
+      "bytes": 652,
+      "sha256": "0b93d4ec282ba08e9e94b55db543a9968129bbcb29344e4e3200fdd374373e26"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资/03-直接使用入口/README.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资/03-直接使用入口/README.md",
+      "bytes": 1121,
+      "sha256": "fd4201bb8f645fad0961b30829ff71e7cfed3d0c02c37519c621e0b234b095d5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资/02-公开网页快照/00-网页来源与抓取状态.md",
+      "backup": "files/10 学习/课程/数据库/06 公开补充资/02-公开网页快照/00-网页来源与抓取状态.md",
+      "bytes": 2865,
+      "sha256": "d32679b0103cdd1b269df0fc3411dbfa211ea5c096fb5cd46aa7fc97aba28299"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/主目录实验文件/uni.sql",
@@ -14937,14 +15171,14 @@
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
-      "bytes": 18072,
-      "sha256": "71ff26d86fa98db70014fa002c32dcab4e50749e3d77a9590bb084702acbb6ab"
+      "bytes": 18655,
+      "sha256": "f17079621311d7e688ae65bcf5ede53f1c0eebabbdbe73754aff53cd31b77954"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
-      "bytes": 24668,
-      "sha256": "fa2ee23b79d3c4ed4781006a90a75a9d89e03d202790b8580f5e8ee44c68581a"
+      "bytes": 25202,
+      "sha256": "b9361d0aedb04452553041e7104024503e40c9f906bf61c7d3812d616da0743a"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/Vimium-C原自定义快捷键.txt",
@@ -15296,6 +15530,46 @@
     }
   ],
   "excluded_from_git": [
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/01-吉林大学数据库期末考试试卷讲解.html",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/04-受限或待人工打开/01-吉林大学数据库期末考试试卷讲解.md",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/01-吉林大学2014级数据库原理考试试题A卷自做答案.html",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/01-吉林大学2014级数据库原理考试试题A卷自做答案.md",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/02-吉林大学数据库系统原理简答题汇总上.html",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/02-吉林大学数据库系统原理简答题汇总上.md",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/04-吉林大学数据库SQL与关系代数习题汇总.html",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/02-公开网页快照/01-CSDN/04-吉林大学数据库SQL与关系代数习题汇总.md",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/JDBCUtil.java",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/数据库/06 公开补充资料/01-GitHub/03-软件学院-数据库应用程序开发实验/Code/src/User.java",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
     {
       "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/.editorconfig-checker.json",
       "reason": "凭据名称"
