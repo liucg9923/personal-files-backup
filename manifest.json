@@ -4543,6 +4543,12 @@
       "sha256": "edfbe01a0b235e5ad1a08e7687d0e620bf36f4faa35e2030393e5f7d136df4b9"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/论文草稿_增强EfficientViM乳腺超声病灶分割.md",
+      "backup": "files/20 科研/乳房超声实验/论文草稿_增强EfficientViM乳腺超声病灶分割.md",
+      "bytes": 16915,
+      "sha256": "f3f14e1025628147e83bf5b5560c461ada4eb4f622697eeea2e5f7262ea481f7"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/build_learning_manual.py",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/build_learning_manual.py",
       "bytes": 29708,
@@ -4677,6 +4683,156 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/BUS-UCLM/INFO.csv",
       "backup": "files/20 科研/乳房超声实验/乳房超声实验/BUS-UCLM/INFO.csv",
+      "bytes": 26469,
+      "sha256": "a9d5356f0639caa1bafa5d46de58c70e81894c39ddb4feff10a7858d87d9e91c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/LICENSE",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/sj.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/sj.py",
+      "bytes": 13114,
+      "sha256": "0a4ce35effe0e6d19afba506bdb7c5ede17a86d6c95dc1fce05d3cbea280db5a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/train.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/train.py",
+      "bytes": 38031,
+      "sha256": "a49b56042e3afbff357823895f45a767bc743efe31867735abbd06385749e21f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "9323ffe58a963b8c3989b4bdf90ffce912919c869b3c0e72aedaa68296cf843b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8533maskunet/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8533maskunet/metrics/foreground_metrics_history.csv",
+      "bytes": 33631,
+      "sha256": "1cd626fd45afb517632d3d92db22b550adf6854a4d1553076b06307598cf2ad9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8969efficientvim+++/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8969efficientvim+++/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "1978c5bf57166e0462c03401530648fabf8368697e1c36005f0683602af25400"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8969efficientvim+++/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8969efficientvim+++/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "e1e8b83391fef5fe041c8e54e93a1397efddf9a1394ba81a3c300f041b0f249b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8851efficientvim++/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8851efficientvim++/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "4213164ee2be3dbebdf73b20470e52d0c84e7d3411a66b277e932e388e76a201"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8851efficientvim++/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8851efficientvim++/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "3ef66b5a6f76c2a11d6771ae50c3c25d347ccfb453b3abaa00005f7753ae32e7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvim.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvim.py",
+      "bytes": 15805,
+      "sha256": "cc68f87830bb5bd9b398bd05f8403ddb6c6c1a8d86c69da1af4d010630936ddd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvimg.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvimg.py",
+      "bytes": 18677,
+      "sha256": "5f996b4f3c7cdc6522eb92e13b3355708cb746f681e842c9a06304fad6214052"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvimgg.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvimgg.py",
+      "bytes": 19026,
+      "sha256": "08580aae92e60a8fa93374fb9109b5309e9c90298d6369863c3efd0d37fcbc5a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvimggg.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/efficientvimggg.py",
+      "bytes": 20303,
+      "sha256": "b598b5d7d7a8e7c5e13278e6ed4242889eca566407c2a3f6eba28b388c864dbb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/egeunet.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/egeunet.py",
+      "bytes": 14041,
+      "sha256": "9bab5fa2bc50b08c16df3af229c5efb5b1fc1bea77e3f9ef1205ba5c68aca2bf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/maskunet.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/maskunet.py",
+      "bytes": 9843,
+      "sha256": "e2a861f28756b95d45bfd2c2b6d133a99f2ae7f343a9bb49dbe3ecf171ec5522"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/swinunet.py",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/swinunet.py",
+      "bytes": 21793,
+      "sha256": "6356741048521ad6b809022a8573f322d6a90501f0119abed20c50bb2b9f33b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8265egeunet/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8265egeunet/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "6428df608b56bc8805acfc8d4da3b460ee61c90b102afea95ef2c1929ad67cb6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8265egeunet/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8265egeunet/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "87ada9a2256b9771f22975446c1df98fdb1ea85c9a8d40f98a0aaa40caa5d935"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8774efficientvim+/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8774efficientvim+/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "49d3721a315f9452cd6028a28b1b043350beac73adcf4cd114f1a8bb8fc32c14"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8774efficientvim+/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8774efficientvim+/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "c69ac1c32044c843f47d16f866418cc84db99fcc92eb5dc8786fe4e12c76df26"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8658efficientvim/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8658efficientvim/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "7dab0229fb8499f8c0b51e3776a4ed3104f6f8b0f4903356159c713d0f1c467d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8658efficientvim/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8658efficientvim/metrics/foreground_metrics_history.csv",
+      "bytes": 33632,
+      "sha256": "7c43dcebb3569c54accbdf7430c7f5973fcab8d74a42d92f3f0c4229d0f907bd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8031swinunet/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8031swinunet/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "0d36d931dee2e41664fa143c511decc2462e577c9a8a7202b4ef3995dfdb1257"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8031swinunet/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8031swinunet/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "f86e4259ba8f4d3072e982c530f54135f9a3d1f30d8d2c31deafd9175f000fc4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/BUS-UCLM/INFO.csv",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/BUS-UCLM/INFO.csv",
       "bytes": 26469,
       "sha256": "a9d5356f0639caa1bafa5d46de58c70e81894c39ddb4feff10a7858d87d9e91c"
     },
