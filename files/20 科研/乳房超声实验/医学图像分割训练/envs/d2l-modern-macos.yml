@@ -1,0 +1,21 @@
+name: d2l-modern
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - numpy
+      - pandas
+      - scipy
+      - matplotlib
+      - pillow
+      - requests
+      - jupyter
+      - jupyterlab
+      - ipykernel
+      - tqdm
+      - d2l>=1.0,<2

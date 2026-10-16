@@ -1,0 +1,27 @@
+name: seg-research
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  # Select torch/torchvision only after nvidia-smi and torch.version.cuda are audited.
+  - pip
+  - pip:
+      - numpy
+      - scipy
+      - pandas
+      - scikit-learn
+      - scikit-image
+      - pillow
+      - opencv-python-headless
+      - albumentations
+      - matplotlib
+      - tqdm
+      - tensorboard
+      - jupyterlab
+      - ipykernel
+      - pyyaml
+      - timm
+      - einops

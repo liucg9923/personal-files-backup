@@ -1,0 +1,21 @@
+# Existing project environment: 医学图像分割训练/.venv-research
+# Python 3.12.13, Apple Silicon arm64, PyTorch MPS build.
+torch==2.12.0
+torchvision==0.27.0
+torchaudio==2.11.0
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.9.0
+scikit-image==0.26.0
+matplotlib==3.10.9
+Pillow==12.2.0
+opencv-python==4.13.0.92
+PyYAML==6.0.3
+requests==2.33.1
+tqdm==4.68.2
+jupyterlab==4.5.8
+ipykernel==7.3.0
+d2l==1.0.3
+# Pending because this Mac's package index was unreachable during setup:
+# albumentations, tensorboard, timm, einops
