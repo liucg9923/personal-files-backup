@@ -7,7 +7,8 @@
 - 已确认 PyTorch 2.12.0、torchvision 0.27.0、JupyterLab、科学计算库和 OpenCV 已存在。
 - 通过李沐老师官方安装页下载并解压 `d2l-zh-2.0.0.zip` 到 `d2l/`，保留 `pytorch/`、`mxnet/`、`tensorflow/`、`paddle/` 四套原始 Notebook。
 - 通过 PyPI 官方 wheel 安装 `d2l==1.0.3`，使用 `--no-deps`，因为现有环境已包含其核心运行依赖；这一版本是现代辅助包，书中历史组合 `d2l==0.17.6` 没有覆盖现有环境。
-- `albumentations`、`tensorboard`、`timm`、`einops` 在本机安装阶段遇到 PyPI DNS 不可达，保持待安装状态。当前代码的 `timm`、`einops` 依赖不能被假装成已验收。
+- 当前已确认 `albumentations==2.0.8`、`tensorboard==2.21.0`、`timm==1.0.30`、`einops==0.8.2` 已存在；在用户确认后又安装了 `monai==1.6.1` 和 `mlflow==3.17.1`。MLflow 使用本地 SQLite tracking backend，不连接外部服务。
+- `pip check` 仍会报告 d2l 的历史精确版本声明与现代 NumPy/Pandas/SciPy 组合不一致，以及 TensorBoard/Albumentations 的部分声明依赖缺失；本项目保留现有可运行的现代科学栈，不为消除声明差异而降级 PyTorch 依赖。
 
 运行本地检查：
 
@@ -16,6 +17,13 @@ cd "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训
 source .venv-research/bin/activate
 python scripts/verify_environment.py
 python scripts/smoke_test_unet.py --device cpu
+
+# 当前 Apple Silicon 会优先选择 MPS；Jupyter 入口使用模块调用，避免旧 shebang：
+./.venv-research/bin/python -m jupyter lab
+
+# 本地 MLflow DEMO（只使用合成数据，结果明确标记为 DEMO）：
+MLFLOW_DISABLE_AGENT_HINT=1 ./.venv-research/bin/python scripts/mlflow_demo.py \
+  --tracking-dir research_env/mlruns --device auto
 ```
 
 ## 逻辑环境边界

@@ -1,0 +1,11 @@
+﻿Item,Value
+file,数据-0425-修改垄断行业属性.xlsx
+split_rule,company_level_7:2:1
+seed_used,42
+rows_train,7312
+rows_test,2094
+rows_val,1074
+firms_train,862
+firms_test,246
+firms_val,123
+target,新质生产力类别

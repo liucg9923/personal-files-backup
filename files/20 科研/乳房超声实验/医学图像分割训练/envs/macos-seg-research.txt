@@ -17,5 +17,13 @@ tqdm==4.68.2
 jupyterlab==4.5.8
 ipykernel==7.3.0
 d2l==1.0.3
-# Pending because this Mac's package index was unreachable during setup:
-# albumentations, tensorboard, timm, einops
+albumentations==2.0.8
+tensorboard==2.21.0
+timm==1.0.30
+einops==0.8.2
+monai==1.6.1
+mlflow==3.17.1
+
+# The current environment intentionally keeps the modern NumPy/Pandas/SciPy
+# stack required by PyTorch. d2l's exact historical pins are not applied.
+# pip check may therefore report declaration-only version mismatches.

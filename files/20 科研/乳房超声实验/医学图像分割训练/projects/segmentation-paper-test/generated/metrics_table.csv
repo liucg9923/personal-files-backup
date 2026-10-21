@@ -1,0 +1,13 @@
+metric,value
+device,mps
+network,egeunet
+best_epoch,1
+selection_split,validation
+selection_metric,validation_loss
+best_validation_loss,1.5023292303085327
+test_loss,2.0173186361789703
+test_dice_micro,0.49530029296875
+test_dice_macro,0.33123800971468226
+test_foreground_dice,0.0
+test_iou_macro,0.247650146484375
+test_auc_roc_macro,0.0

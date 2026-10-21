@@ -61,7 +61,7 @@ class Mask2FormerAttention(nn.Module):
 
         # 生成随机mask
         binary_mask = torch.randint(0, 2, (batch_size, height, width), device=x.device)
-        binary_mask = binary_mask.view(batch_size, -1)  # [B, H*W]
+        binary_mask = binary_mask.reshape(batch_size, -1)  # [B, H*W]
         processed_mask = torch.where(
             binary_mask > 0.5,
             torch.tensor(0.0, device=x.device),
@@ -80,7 +80,7 @@ class Mask2FormerAttention(nn.Module):
 
         # 重塑回原始形状
         attention_output = attention_output.permute(0, 2, 1)  # [B, C, H*W]
-        attention_output = attention_output.view(batch_size, channels, height, width)
+        attention_output = attention_output.reshape(batch_size, channels, height, width)
 
         return attention_output
 
@@ -100,6 +100,9 @@ class ConvBlock(nn.Module):
         )
 
     def forward(self, x):
+        # MPS dropout/upsample kernels may hand BatchNorm a non-contiguous
+        # view; normalize the layout at the block boundary for safe backward.
+        x = x.contiguous()
         if self.residual:
             return nn.functional.gelu(x + self.conv_block(x))
         else:
@@ -153,6 +156,9 @@ class UpSample(nn.Module):
 
     def forward(self, x, skip_x):
         x = self.upsample(x)
+        # Apple MPS can return a non-contiguous tensor from bilinear upsampling;
+        # BatchNorm's backward path otherwise attempts an invalid view.
+        x = x.contiguous()
         x = self.upsample_conv(x)
 
         # 调整skip_x的通道数
@@ -161,6 +167,7 @@ class UpSample(nn.Module):
         # 确保空间尺寸一致
         if skip_x.shape[2:] != x.shape[2:]:
             skip_x = F.interpolate(skip_x, size=x.shape[2:], mode='bilinear', align_corners=True)
+        skip_x = skip_x.contiguous()
 
         x = torch.cat([skip_x, x], dim=1)
         x = self.conv(x)

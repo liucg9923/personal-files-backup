@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import importlib.util
+from importlib.metadata import PackageNotFoundError, version as package_version
 import json
 import platform
 import shutil
@@ -14,6 +15,15 @@ from pathlib import Path
 
 
 def version_of(module_name: str) -> str | None:
+    # Prefer package metadata so importing packages such as albumentations or
+    # MLflow cannot trigger network checks or agent hints during an audit.
+    package_name = {"PIL": "Pillow", "cv2": "opencv-python", "sklearn": "scikit-learn"}.get(
+        module_name, module_name
+    )
+    try:
+        return package_version(package_name)
+    except PackageNotFoundError:
+        pass
     try:
         module = __import__(module_name)
     except Exception:
@@ -44,12 +54,12 @@ def main() -> int:
             for name in (
                 "torch", "torchvision", "numpy", "pandas", "scipy", "matplotlib",
                 "PIL", "cv2", "sklearn", "skimage", "yaml", "tqdm", "jupyterlab",
-                "d2l", "albumentations", "tensorboard", "timm", "einops",
+                "d2l", "albumentations", "tensorboard", "timm", "einops", "monai", "mlflow",
             )
         },
         "module_specs": {
             name: bool(importlib.util.find_spec(name))
-            for name in ("torch", "torchvision", "d2l", "jupyterlab")
+            for name in ("torch", "torchvision", "d2l", "jupyterlab", "monai", "mlflow")
         },
         "nvidia_smi": command_output([
             "nvidia-smi", "--query-gpu=name,memory.total,driver_version", "--format=csv,noheader"

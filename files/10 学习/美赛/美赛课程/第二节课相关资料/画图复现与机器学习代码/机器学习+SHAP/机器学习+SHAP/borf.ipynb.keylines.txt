@@ -1,0 +1,22 @@
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
+from sklearn.preprocessing import StandardScaler
+from sklearn.ensemble import RandomForestClassifier
+from skopt import BayesSearchCV
+df = pd.read_excel("C:/Users/qq190/Desktop/数据2.xlsx")
+X = df[features]
+y = df[target]
+'n_estimators': Integer(50, 500),
+'max_depth': Integer(5, 50),
+rf = RandomForestClassifier(random_state=42)
+opt = BayesSearchCV(
+search_spaces=search_space,
+random_state=42
+X_train, X_test, y_train, y_test = train_test_split(
+X, y, test_size=0.3, random_state=run
+borf = RandomForestClassifier(**best_params, random_state=run)
+accuracy = accuracy_score(y_test, y_pred)
+precision = precision_score(y_test, y_pred, zero_division=0)
+recall = recall_score(y_test, y_pred, zero_division=0)
+f1 = f1_score(y_test, y_pred, zero_division=0)
+auc = roc_auc_score(y_test, y_pred_proba)

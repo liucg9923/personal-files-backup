@@ -1,0 +1,189 @@
+schema_version: 1
+status: draft
+purpose: "阶段3实验假设、架构比较、消融和复现追踪矩阵；不会启动训练"
+
+data:
+  name: BUS-UCLM
+  canonical_root: ../rufangchaoshengtxfg/BUS-UCLM
+  info_csv: ../rufangchaoshengtxfg/BUS-UCLM/INFO.csv
+  info_csv_sha256: a9d5356f0639caa1bafa5d46de58c70e81894c39ddb4feff10a7858d87d9e91c
+  split_manifest: research_env/manifests/candidate_group_split_2026-10-17.json
+  split_manifest_sha256: 800674e1aac3c10adcc68cf8490280affdd573fae5413a30f63b5044726b9810
+  split_status: candidate_requires_patient_id_validation
+  group_key: filename_prefix_without_trailing_index
+  patient_level_verified: false
+  counts:
+    total_images: 683
+    train: 445
+    validation: 132
+    test: 106
+  policy:
+    freeze_manifest_after_review: true
+    do_not_claim_patient_level_independence: true
+    raw_data_in_git: false
+
+protocol:
+  task: binary_foreground_segmentation
+  input_channels: 1
+  num_classes: 2
+  patch_size: 512
+  batch_size: 4
+  epochs: 200
+  optimizer: AdamW
+  learning_rate: 0.0005
+  weight_decay: 0.01
+  criterion: multiclass_dice_ce
+  dice_weight: 0.5
+  cross_entropy_weight: 0.5
+  seed: 42
+  num_workers: 0
+  amp: cuda_only
+  selection_split: validation
+  selection_metric: validation_loss
+  test_evaluation: once_after_best_validation_checkpoint
+  devices:
+    allowed: [cpu, mps, cuda]
+    auto_order: [cuda, mps, cpu]
+
+metrics:
+  primary:
+    validation_selection: validation_loss
+    test_segmentation: [foreground_dice, foreground_iou]
+  secondary:
+    - foreground_precision
+    - foreground_recall
+    - foreground_f1
+    - macro_dice
+    - macro_iou
+    - macro_f1
+    - balanced_accuracy
+    - auc_roc_macro
+    - average_precision_macro
+    - confusion_matrix
+    - parameter_count
+    - inference_time_per_image
+  caution:
+    - "pixel-level micro metrics are diagnostic because background dominates"
+    - "AUC/AP must be marked not_computable when a class has no positive/negative pixels"
+    - "HD95 and ASSD are not implemented in the current train.py"
+
+experiments:
+  - id: P0-real-dry-run
+    category: pipeline_gate
+    model: egeunet
+    variant: null
+    status: available
+    scientific_claim: false
+    device_matrix: [cpu, mps, cuda]
+    max_samples: 4
+    max_steps: 1
+    notes: "Use temporary work directory; verify read/forward/backward/update only."
+
+  - id: B-EGE
+    category: architecture_baseline
+    model: egeunet
+    variant: null
+    status: ready_after_data_and_cuda_gate
+    scientific_claim: exploratory_until_patient_mapping_verified
+    seeds: [42]
+    comparison_role: reference_baseline
+
+  - id: B-EV-M1
+    category: architecture_comparison
+    model: efficientvim
+    variant: M1
+    status: ready_after_data_and_cuda_gate
+    scientific_claim: exploratory_until_patient_mapping_verified
+    seeds: [42]
+
+  - id: B-EV-M2
+    category: architecture_comparison
+    model: efficientvim
+    variant: M2
+    status: ready_after_data_and_cuda_gate
+    scientific_claim: exploratory_until_patient_mapping_verified
+    seeds: [42]
+
+  - id: B-EV-M3
+    category: architecture_comparison
+    model: efficientvim
+    variant: M3
+    status: ready_after_data_and_cuda_gate
+    scientific_claim: exploratory_until_patient_mapping_verified
+    seeds: [42]
+
+  - id: B-EV-M4
+    category: architecture_comparison
+    model: efficientvim
+    variant: M4
+    status: ready_after_data_and_cuda_gate
+    scientific_claim: exploratory_until_patient_mapping_verified
+    seeds: [42]
+
+  - id: B-MASK
+    category: architecture_comparison
+    model: maskunet
+    variant: null
+    status: gated_by_backend_compatibility
+    gate: "CPU or CUDA single-batch backward must pass; current Mac MPS backward is blocked"
+    seeds: [42]
+
+  - id: B-SWIN
+    category: architecture_comparison
+    model: swinunet
+    variant: null
+    status: gated_by_backend_compatibility
+    gate: "input-size and single-batch backward must be verified on target device"
+    seeds: [42]
+
+  - id: A-AUG-OFF
+    category: ablation
+    model: finalist_from_B
+    variant: null
+    status: blocked_until_configurable_transform
+    intervention: "disable horizontal/vertical flip, rotation and noise while keeping all else fixed"
+    seeds: [42]
+
+  - id: A-LOSS
+    category: ablation
+    model: finalist_from_B
+    variant: null
+    status: blocked_until_configurable_loss
+    intervention: "compare registered alternative against Dice+CE with identical budget and seed"
+    seeds: [42]
+
+  - id: A-SEED
+    category: robustness
+    model: finalist_from_B
+    variant: null
+    status: blocked_until_protocol_freeze
+    intervention: "repeat the frozen protocol with at least three pre-registered seeds"
+    seeds: [42, 123, 2026]
+
+gates:
+  - patient_or_case_mapping_review
+  - split_manifest_freeze_and_hash
+  - cuda_single_batch_forward_backward
+  - mlflow_training_integration
+  - checkpoint_and_test_once_audit
+  - disk_and_checkpoint_budget_check
+  - practice_latex_export_dry_run
+
+run_id:
+  template: "bus-uclm_<protocol>_<model>_<variant>_seed<seed>_<commit8>_<utcstamp>"
+  candidate_protocol_name: candidateprefix
+  forbid_tokens: [patient, independent_test]
+
+required_artifacts:
+  - command_and_config.json
+  - git_commit
+  - train_py_sha256
+  - info_csv_sha256
+  - split_manifest_sha256
+  - environment_lock
+  - device_summary
+  - history.json
+  - best_validation_checkpoint
+  - test_metrics_after_checkpoint_restore
+  - mlflow_run_id
+  - failure_or_not_computable_notes

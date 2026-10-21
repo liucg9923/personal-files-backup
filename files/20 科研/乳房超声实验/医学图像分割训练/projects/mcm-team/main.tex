@@ -1,0 +1,35 @@
+% !TEX program = pdflatex
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+\title{MCM/ICM Team Paper\\\large Problem Title Goes Here}
+\author{Team Member 1 \and Team Member 2 \and Team Member 3 \and Team Member 4}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+% Keep the integration file stable. Teammates should normally edit the files
+% under sections/ rather than adding large blocks here.
+\input{sections/00_summary}
+\input{sections/01_problem}
+\input{sections/02_model}
+\input{sections/03_solution}
+\input{sections/04_validation}
+\input{sections/05_conclusion}
+
+% Uncomment these two lines after the team adds and cites verified sources in
+% references.bib. Keeping them disabled avoids an empty bibliography in the
+% initial scaffold.
+% \bibliographystyle{plainnat}
+% \bibliography{references}
+
+\end{document}

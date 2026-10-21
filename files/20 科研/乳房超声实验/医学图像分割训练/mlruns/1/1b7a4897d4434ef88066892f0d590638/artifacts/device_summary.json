@@ -1,0 +1,7 @@
+{
+  "selected": "mps",
+  "cuda_available": false,
+  "cuda_device_count": 0,
+  "mps_built": true,
+  "mps_available": true
+}

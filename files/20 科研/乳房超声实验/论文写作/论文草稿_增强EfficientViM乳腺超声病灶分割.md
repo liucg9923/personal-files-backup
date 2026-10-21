@@ -229,7 +229,7 @@ LSKAttention 使用较大卷积核和空间选择机制生成位置相关的特�
 
 以下条目根据当前项目目录中的本地文献文件整理，正式提交前需要补齐作者、卷期、页码、DOI 或正式发表信息，并核对引用格式。
 
-1. U-Net: Convolutional Networks for Biomedical Image Segmentation. 2015. 本地文件：`U-Net_2015_Ronneberger.pdf`。
+1. U-Net: Convolutional Networks for Biomedical Image Segmentation. 2015. 本地文件：`../文献/核心论文/2015_U-Net_生物医学图像分割.pdf`。
 2. Swin-Unet: Unet-like Pure Transformer for Medical Image Segmentation. ECCVW 2022. 本地文件：`ECCVW-2022-SwinUNet-*.pdf`。
 3. EGE-UNet: An Efficient Group Enhanced UNet for Skin Lesion Segmentation. MICCAI 2023. 本地文件：`MICCAI-2023-EGEUNet-*.pdf`。
 4. EfficientViM: Efficient Vision Mamba with Hidden-State Mixer-Based State-Space Duality. CVPR 2025. 本地文件：`CVPR-2025-EfficientViM-*.pdf`。

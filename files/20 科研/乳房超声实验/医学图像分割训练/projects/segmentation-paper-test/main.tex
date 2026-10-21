@@ -1,0 +1,21 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\input{generated/run_metadata.tex}
+\title{BUS-UCLM Run Export Test}
+\author{Local reproducibility pipeline}
+\begin{document}
+\maketitle
+
+This document is a pipeline test generated from an explicit local run.
+The selected device is \RunDevice, the model is \RunNetwork, and the best
+checkpoint was selected using \RunSelection at epoch \RunBestEpoch.
+
+\begin{table}[ht]
+\centering
+\caption{Metrics exported from the selected run.}
+\input{generated/metrics_table.tex}
+\end{table}
+
+The exported run is a DEMO and is not a validated patient-level scientific result.
+\end{document}

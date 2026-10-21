@@ -1,0 +1,14 @@
+# Copy to config/data.local.yaml for a machine-local override.
+# The local file is ignored by Git and must not contain credentials.
+dataset:
+  name: BUS-UCLM
+  root: ../rufangchaoshengtxfg/BUS-UCLM
+  images: images
+  masks: masks
+  info_csv: INFO.csv
+  split_group_key: filename_prefix_without_trailing_index
+  split_manifest: research_env/manifests/split_manifest.yaml
+
+policy:
+  raw_data_not_committed: true
+  results_require_run_id: true

@@ -4075,10 +4075,22 @@
       "sha256": "e02c417b4994246dd2c567cd09aeb9c558338d8a6d1361413cbd9f53b9d21ef1"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/04_最新方向与课堂展示方案_2026-10.md",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/04_最新方向与课堂展示方案_2026-10.md",
+      "bytes": 8186,
+      "sha256": "28a56541e4a55150de6cba979f8b7be9786b3ee07fbd8782dce4f7a224963448"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/demo.py",
       "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/demo.py",
       "bytes": 9393,
       "sha256": "66ac84a89118f05bdb8608bbcecc367d8701a87888b9bfdeba604711b7eb52b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/复跑结果_2026-10-20.json",
+      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/复跑结果_2026-10-20.json",
+      "bytes": 3159,
+      "sha256": "9ab1f2d1549cec1877f7fbcf7ae67c5b8fe9910404b0ec0150c8cffdb875fb5c"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/已验证结果.json",
@@ -4091,6 +4103,18 @@
       "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/参考论文/下载来源与校验.json",
       "bytes": 921,
       "sha256": "3912049c7be33b5bd8e794be5f27f0a159d9e0d9301a8908cc32c24e46b265fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-build/ai-compiler-ppt-v1/build_deck.mjs",
+      "backup": "files/10 学习/课程/编译原理/.codex-build/ai-compiler-ppt-v1/build_deck.mjs",
+      "bytes": 28961,
+      "sha256": "901a0216640d2b382d74f4e027c3818dd4b4ee75a14d0dfb545e115d369864d5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-build/ai-compiler-ppt-v1/finalize.mjs",
+      "backup": "files/10 学习/课程/编译原理/.codex-build/ai-compiler-ppt-v1/finalize.mjs",
+      "bytes": 1972,
+      "sha256": "25a49450adfc7c0bae17a9b5c26fa9de900f474cb84c68eadb3a7cf5e1c73cd4"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/英语/六级备考计划_2026年12月.md",
@@ -4111,304 +4135,850 @@
       "sha256": "fa52eae15ed70d29162dc66f6ce1c88c9cc16350989037fd7ebb6abeca9e28b8"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习代码/SHAP_Results/shap图/sp图.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习代码/SHAP_Results/shap图/sp图.ipynb",
+      "bytes": 1416107,
+      "sha256": "3dbd44c455b2b0ac98f64863634e609fee71b1e44a2461fb6362711d051ad72e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_group5_from_0425.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_group5_from_0425.py",
+      "bytes": 10024,
+      "sha256": "595c3ec8415d516777b5fa381e4079875533598941fdc363ea30467575d2a09e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_interaction_0425_ti_oi_ei.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_interaction_0425_ti_oi_ei.py",
+      "bytes": 11755,
+      "sha256": "77297c326fb6d3ce292960ee77c05ecc07bbeab83f91caf66151054460f3d068"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_ti_oi_ei_pairwise.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_ti_oi_ei_pairwise.py",
+      "bytes": 7570,
+      "sha256": "eee45d44c0bc958ab6e993a1cd863658d118914b6fffe61e591b71fbb5e54e50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap交互图.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap交互图.ipynb",
+      "bytes": 590816,
+      "sha256": "1ac81b1194f7781bc10f4ee300332eead2c0cd5ee1eb1f4f8e603e3c52f395c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap交互图.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap交互图.py",
+      "bytes": 9462,
+      "sha256": "9bd49d71ec6f3d1b05a346cfd67c9dd7ca670e48137e3bd8ca93eb9a5cff63af"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_FirmSize.svg",
+      "bytes": 550938,
+      "sha256": "fd506cc1a063656a972b447c17e8d4e520d237f5dd07904f33c2afbddd2cdae1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_INDCD.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_INDCD.svg",
+      "bytes": 550431,
+      "sha256": "67fdf956d01ae8ad4eca9120eb583e1a31a04d21908ccf97771a665c199c60d8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_Monopoly.svg",
+      "bytes": 187606,
+      "sha256": "525afea28c7c9beca7ff3e9fe7d3ccadffda804a21886bb00ec07642904ff9a5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_SOE.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/EI_SOE.svg",
+      "bytes": 543537,
+      "sha256": "f20e029a84c20ff6fd67f1943986e174364f994d6b5531eec29ce5224acd4c19"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_FirmSize.svg",
+      "bytes": 552823,
+      "sha256": "334659a51c180225cc4f7c3060bbad672a5cfb2adc24066a2bb1b376f936080a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_INDCD.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_INDCD.svg",
+      "bytes": 550403,
+      "sha256": "c3a49ef57ae9e8c942066e875629c2498754293bcc6b7e2b2675284fe4e23b05"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_Monopoly.svg",
+      "bytes": 187963,
+      "sha256": "d995a305b53c49fe9d7ea86944f7a7b3d93e4bd421abc67e60c9eed30447db47"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_SOE.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/OI_SOE.svg",
+      "bytes": 547524,
+      "sha256": "414020d82e1cb11bb80c970470f217d8a4fa9314b74c56aa13f174b6f6d24512"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_FirmSize.svg",
+      "bytes": 552712,
+      "sha256": "0d683b5fa4564ed0fe3cce764de7991f444b2e2077cfab4cbb579932b4075839"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_INDCD.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_INDCD.svg",
+      "bytes": 552195,
+      "sha256": "8a8414dd65276700ae2c76a0665e466e36fb8b31262f8702a808acffcb258ebb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_Monopoly.svg",
+      "bytes": 183311,
+      "sha256": "a97f7548c2bb8197b1f3f60dbb201e93ede3e2517f0f61deef5af50c6bfe83c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_SOE.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/TI_SOE.svg",
+      "bytes": 551755,
+      "sha256": "6b71f5e3110aa36bda2ec57d3916419f094f25ace34f8f81e9cceb8479568bd8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/combined_FirmSize_SOE_Monopoly.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/combined_FirmSize_SOE_Monopoly.svg",
+      "bytes": 1521032,
+      "sha256": "4a57945f43a98bfc7262e2bd9c056c1bbd4ce8c4c7f3f72b20932c7689f778fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group1_AIapp_bar.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group1_AIapp_bar.svg",
+      "bytes": 43119,
+      "sha256": "c77f92f2cc967f97bc729513365a0b0bc523c3bf3399c8c84e8454424b382e71"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group1_AIapp_summary.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group1_AIapp_summary.svg",
+      "bytes": 128399,
+      "sha256": "bb83cfbc520fcf8370acda6bcfd59720bc2083018f0620adc38f2fdd1138ebe4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group2_DigExec_bar.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group2_DigExec_bar.svg",
+      "bytes": 47505,
+      "sha256": "29689c429f751216da84c971905d4ce20f862337475b177a7fc9cbfc706d977b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group2_DigExec_summary.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group2_DigExec_summary.svg",
+      "bytes": 115560,
+      "sha256": "5ecff3a5a8047bfda1d2042ba50ca066c1f91d396040e99500d620e3f33843b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group3_DigFin_bar.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group3_DigFin_bar.svg",
+      "bytes": 40778,
+      "sha256": "7ce52d5ac40a51982d393adce9dd2d1e1553f5df8ef64a32250aaa3f73c19c85"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group3_DigFin_summary.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/group3_DigFin_summary.svg",
+      "bytes": 237342,
+      "sha256": "27013f31d146b36a05efd36df139af43b94864dcfc028b591e2d634108d51cbe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/interaction_matrix_15features.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/interaction_matrix_15features.svg",
+      "bytes": 96744,
+      "sha256": "c6b7b7e606a93fcda2c7805abe564a9c4087c8652cc4f8b1a08c5883e63cffc4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/interaction_matrix_TI_OI_EI.svg",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/interaction_matrix_TI_OI_EI.svg",
+      "bytes": 68646,
+      "sha256": "171c580279f109d93377ead6d2717fa9fa02617e52a2ac43a3330b0aef1b3505"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_Mean_SD_replacement.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_Mean_SD_replacement.csv",
+      "bytes": 657,
+      "sha256": "fb2120384cd14b5ea5aef579c73b2a0383fd2e8c0ef008c1267b4752dec889d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_split_info.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_split_info.csv",
+      "bytes": 244,
+      "sha256": "d61f8b4e92f61e9c49f4be394a88e63f22730033e452287d9fd92ec2899517ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_summary.csv",
+      "bytes": 1630,
+      "sha256": "6d0d037c6f078ccbecc4a9fa8a083d0b1894c856b5585a85573d65c7e4007e87"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_XGBoost_imbalance_comparison.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_XGBoost_imbalance_comparison.csv",
+      "bytes": 332,
+      "sha256": "f1bd953bd1d6c07f811c6e268ac56b9a2ee43230bbad230e962e85fff10c558c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb",
+      "bytes": 14755,
+      "sha256": "045c32d0505907454a1df06e39a7205f5679472df703e354f3f5bd8b1a26c054"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb.keylines.txt",
+      "bytes": 1082,
+      "sha256": "983fa2c563971bd49c2592b5f0de116f8db0bb246bd121d8d9b58a78870870b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/borf.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/borf.ipynb",
+      "bytes": 11844,
+      "sha256": "47283d0e0d28fcac802505eaa86ecea95f076e1373b7a905e15b14ddd9d659bc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/borf.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/borf.ipynb.keylines.txt",
+      "bytes": 969,
+      "sha256": "987ed4df74dc654a94489052e0d542d5d7c5747d5a04bfc0d9203a9f5a1e3670"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/cnn.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/cnn.ipynb",
+      "bytes": 28181,
+      "sha256": "90e6e50b4737b38cecc82763c3beacb7d37c0b81305f3afb3ac3cc8c340648f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/cnn.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/cnn.ipynb.keylines.txt",
+      "bytes": 914,
+      "sha256": "399dd0edea3573a5811bd81109f9996542a520bcb2e1b3bfcf17cab29f306442"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/combine_two_shap_plots.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/combine_two_shap_plots.py",
+      "bytes": 12943,
+      "sha256": "168701a1b531f227ba9d4ddd69a2e3b0c5d70593cc4d962af7cb103481da7add"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_importance_results.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_importance_results.csv",
+      "bytes": 780,
+      "sha256": "9eb39fa5fa2592ef547f94d6b2ccf48ac54816bfeaa29737efe13bf119a4e7db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_rf_xgb_shap_20260501.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_rf_xgb_shap_20260501.csv",
+      "bytes": 2486,
+      "sha256": "1e3f39f298ccbfc445a3241fc91496f279e3ba00ffe527e9ac994a2d17c30805"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_vs_multiclass3_compare_20260501.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_vs_multiclass3_compare_20260501.csv",
+      "bytes": 959,
+      "sha256": "19f4ca630155ca733b8a56f0622d10a8b3a6945c48b9446d990fde43cd2e3639"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_multiclass3_rf_xgb_shap_20260501.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_multiclass3_rf_xgb_shap_20260501.csv",
+      "bytes": 2318,
+      "sha256": "fb4c8470d09de6f22584afc9c0dca3bb7c59858559ac15ff1520ccf7c113cd79"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_rf_xgb_shap_company721.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_ranking_rf_xgb_shap_company721.csv",
+      "bytes": 2340,
+      "sha256": "42d04f6da5cec561a993e498eb8a36121ab503cbe8e7266988a81e4f3562710f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_model.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_model.csv",
+      "bytes": 447,
+      "sha256": "7d130f5b43c28bd483676e891e3c938dceb4ed11cfa207e5cb9f5c92c258aa6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_shap.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_shap.csv",
+      "bytes": 468,
+      "sha256": "6d4df19c83cc696130c8225ba6590e47c47ad570c25726400e756e5d5828874e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_model.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_model.csv",
+      "bytes": 369,
+      "sha256": "27d1a80a55d83bedc01f3255413b547d2f7db1ba48ae89037ba95a552d687996"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_shap.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_shap.csv",
+      "bytes": 352,
+      "sha256": "8996d2c8832f7ab850f6ad416e61f30c84faab8c677e90d5d01e6e63be432d7a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores(1).csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores(1).csv",
+      "bytes": 621121,
+      "sha256": "1aa4e2cde7f8ec0b40c020f5ac8f8b6f365d0f8fc3bc1c754d774b4775af545e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_centers.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_centers.csv",
+      "bytes": 110,
+      "sha256": "3503c30ac1a3b0e34d9d024baf8fcc8f32f2d7ee5429b7511dac1038126a1fc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_kmeans.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_kmeans.csv",
+      "bytes": 721205,
+      "sha256": "46578fc677c29d68acb6af9a75610032e4f44bf7a4517f577bb037f70a7be5d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_summary.csv",
+      "bytes": 246,
+      "sha256": "13c92f5132daf99718b95f8f518a0b3751f25a4c0b25abf9974dfd28387f93ed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb",
+      "bytes": 38731,
+      "sha256": "97b1ec13a45466fefa8ba39497b5ac2d28b279c7fbf8fb85a5d6fad01174cbb1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb.keylines.txt",
+      "bytes": 3378,
+      "sha256": "4a62fbf4287b85e57c14914219b319586c829d20c71588edc6dc1e6d15197c8b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/make_7models_replacement_table.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/make_7models_replacement_table.py",
+      "bytes": 2094,
+      "sha256": "60929083335b78398c5ed7320b7f02368eb3ea748775893cbaafafedc3c9bfbf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_split_info.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_split_info.csv",
+      "bytes": 278,
+      "sha256": "c207933cb72ee3d167cf0a57d201c23ffd7580f0edf8707c5543c2cf71e4da8a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_summary.csv",
+      "bytes": 1636,
+      "sha256": "183a22b9c07b6abdb186ace5a941357a1a5773c6ea1a41882dfa1c85c2716e20"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_split_info.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_split_info.csv",
+      "bytes": 235,
+      "sha256": "f0c9fe7e7f61b3ac8f56234b3771df1686ba4f46560053490d810c6454966cb9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_summary.csv",
+      "bytes": 1625,
+      "sha256": "6067f5c83387f0a680296409454e3a7f413913a62efe5bd34f29929416ca7df9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_summary.csv",
+      "bytes": 1989,
+      "sha256": "69f7f9186f247285dcb4969f43550abd68ebbce1e96448d73d016e142bc0d524"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_all_runs.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_all_runs.csv",
+      "bytes": 18559,
+      "sha256": "5ebd7be4424ad821768bd019d1c7ef58d02ee3d827f389f9ba6ef94fed50d5aa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_summary.csv",
+      "bytes": 1980,
+      "sha256": "476da876565aaf2671fa08ee0c38cbd9ecc1e6dcd709570bf22087df7f3cb23b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized_summary.csv",
+      "bytes": 1984,
+      "sha256": "392d20f896f07c3c38118388e8ef40f77d7a3d0d24c6af02ca243642f4d5258f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_pos2_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_pos2_summary.csv",
+      "bytes": 1981,
+      "sha256": "75cfd142e1541fb0d4cfbbf1620f3296e2cea9cf9dc15b499da65774b582972c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke2_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke2_summary.csv",
+      "bytes": 1204,
+      "sha256": "f89f39d460acd351a50ceb681cbbbc47a567219d037526fc06413471fb018bf8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke_summary.csv",
+      "bytes": 1925,
+      "sha256": "fd6524d8b7d165ba4828379826e93a79e8d04f3abdb61b856f2b47b97abccc2e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_fixna_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_fixna_smoke_summary.csv",
+      "bytes": 1894,
+      "sha256": "cac215314bc2e01c5a3d5ae99f060e1430394718cb58b105e30bea4e7785107d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_gpu_ready_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_gpu_ready_smoke_summary.csv",
+      "bytes": 1219,
+      "sha256": "04ddd729bccb48c8612d84a3f60be834a42351647e3a90ce0045cb6aaa3d6d9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_pos2_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_pos2_summary.csv",
+      "bytes": 1980,
+      "sha256": "3d65d5da49a7a29b9ad504e2d0eb8cf2db77ea65b5d9661397a9a991e095d8ea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_summary.csv",
+      "bytes": 1891,
+      "sha256": "ff1e840891fee732fa6ea15fe5396ddf5f425dd8995b7000616461efcdc561cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_opt2_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_opt2_smoke_summary.csv",
+      "bytes": 1994,
+      "sha256": "9e693fb039e2e0c0ea8f452f4ad10a8d761e162d45ac5c2ccd14990006d97341"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_opt_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_opt_smoke_summary.csv",
+      "bytes": 1992,
+      "sha256": "0b00368a312df5ac13c16050dd341bdba85c140c3d73bafeb4599046516bea13"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_run1_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_run1_summary.csv",
+      "bytes": 834,
+      "sha256": "80de13e6d20f891eccc33471ecb57499461b0c301adc35c0ffb39cb60ddbcf5d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_time_split_summary.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_time_split_summary.csv",
+      "bytes": 821,
+      "sha256": "e70dd37aed6f2959debb668fb138a1b21aeb81990824b282dfe2dde82e9ed15e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb",
+      "bytes": 8194,
+      "sha256": "76d255e06208cc3ebd0ee125db00fd30a96f3e206a5e3fd2913606a6d50625b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb.keylines.txt",
+      "bytes": 885,
+      "sha256": "a76c800475ed7c18894e91686af92f9e0c16ab1bc39db020128078ed1c898776"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf_shap_top10_0425.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf_shap_top10_0425.csv",
+      "bytes": 346,
+      "sha256": "6a5910e2eaef3fe3fbbf006f36067237051a968989560d8e129a60c214d10525"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_full_ranking_0425.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_full_ranking_0425.csv",
+      "bytes": 1125,
+      "sha256": "cd7dfc86a3f5d6be06542f915a07d379287e0faecf1838552f8165cefa1140e3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_top5_0425.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_top5_0425.csv",
+      "bytes": 400,
+      "sha256": "3f706309740c13c5d0c23624d60af16b3c972deeaccebc5834665a6fceb6b950"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_calibration_brier_data4.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_calibration_brier_data4.py",
+      "bytes": 6728,
+      "sha256": "a69e61ca380e8739e304dbfa0e528124c7e775aa5905a6b4105bd215a99735a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_npq_7models_company_split.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_npq_7models_company_split.py",
+      "bytes": 29464,
+      "sha256": "f9563edef99db962b78f34caeec636b1390ef8ccadc1850c030c259b8b7697c3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_npq_9models.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_npq_9models.py",
+      "bytes": 25156,
+      "sha256": "d254f0d22b9971996e70c1c7330a2322367cd38d2f05c3b9d7bb878c04cd470e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_npq_regression_r2.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_npq_regression_r2.py",
+      "bytes": 8433,
+      "sha256": "e58a7ebb0c8514af4ee03dc3e37b4d2efcc54c277a7a58ae1096f3ebe4465df8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_xgboost_imbalance_comparison.py",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/run_xgboost_imbalance_comparison.py",
+      "bytes": 2204,
+      "sha256": "cdf5034fff763bc67c7b63935d64b6b22f4465a9e007293e55408911ec2cab0d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb",
+      "bytes": 19013,
+      "sha256": "53b2eb10172cbaf25c32f1b429a3936c7c83b321f491a02eb58a289d6f8f5d39"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb.keylines.txt",
+      "bytes": 1506,
+      "sha256": "65d22277afbac272379d98a792400eb0b5e26bd508e816c6b4fa8b51776c44b0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/xgb_shap_top10_0425.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/xgb_shap_top10_0425.csv",
+      "bytes": 242,
+      "sha256": "3aac16f8cd3e08674fc72b55018937fc472577a12eb264e2c60f6c86623b6a6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/.vscode/settings.json",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/.vscode/settings.json",
+      "bytes": 134,
+      "sha256": "08cb8065f64b656719d75299f1c153c6667b46d549e18af1749ac4fea610de50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Brier_Score_results.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Brier_Score_results.csv",
+      "bytes": 336,
+      "sha256": "778da74591881db928797e65b67196f91d31b41614926ce25cc5f36f1e0535e9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Calibration_curve_bins.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Calibration_curve_bins.csv",
+      "bytes": 3263,
+      "sha256": "c163c400e0291e6564a521938cf8897a9a3bb331b3ad80983676fbb2adbac099"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Test_probabilities.csv",
+      "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Test_probabilities.csv",
+      "bytes": 561308,
+      "sha256": "e570583435cd071e3dfdc5118be61ca4f1238c3f64c42eb40e39b73660e39c4b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
       "bytes": 5811,
       "sha256": "a177dc67e1493a6de1a26cdc81503910d4c503f83348459e975707c7df05cf05"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
       "bytes": 7483,
       "sha256": "e394732e6b6b8618093721eb1ccbeeb60d55d007cfdd5b56266f41c766546786"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
       "bytes": 7881,
       "sha256": "25611fc6a328138cb2fd0e639c995876ccba27d6ef8361cfd941746f1ea358ba"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
       "bytes": 7827,
       "sha256": "a90231abe7aaa0074a62f9c3727dc4f4f8fb7ab452dfbdbb18563b2c5d8f6c4c"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
       "bytes": 5964,
       "sha256": "ff1195fbb2c0e1531c86a3dc57ab6a1b3efb981202d169994cda18e2e78f870b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
       "bytes": 5293,
       "sha256": "95dcb0c26712ff45c3482072491d37b24504d06fea810888ab0e6db9cd606eff"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
       "bytes": 5075,
       "sha256": "9c87eea247dae530a0a2f55489f24a954217643fdaeca229929d2ef444f075ca"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
       "bytes": 6404,
       "sha256": "3412536a25eea6b372568db779edee5cc16747a229c1bb3307873b521f9f9255"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
       "bytes": 5358,
       "sha256": "34ee7a0196ca423d7bff57cfccba31f974c324ed0ed3a4f8854638c3fce3e479"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
       "bytes": 599,
       "sha256": "290238ed3a3a39207a9e400cc52ae3ab128a4892fc94bdf340105f7c331e4a8b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
       "bytes": 318,
       "sha256": "e07b247fd682f76f14f52b9a9d81b0682fcfca99a5d55fba46ec57317cece446"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
       "bytes": 259,
       "sha256": "765fa8d324f8b0e98e28f3a06d1eaccaaed1e2079342df5df5fb54a3425feadb"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
       "bytes": 355,
       "sha256": "49b11be4fa4a6b923e089698e2878c0d3d44ebace761c266c5375d5caca112c9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
       "bytes": 535,
       "sha256": "00fed4c4612a859c143a543aa23b15c8fc14427907f43e1421492e6f416479cc"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
       "bytes": 418,
       "sha256": "5c841aabeaad4574f4e187146cb853b7d412605a0b957d1cbe689656595abb90"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
       "bytes": 6792,
       "sha256": "758ea828ac53c17cbb0ed85f8a7cf6dc79e74832b9af88bca0620631cab529fe"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
       "bytes": 5774,
       "sha256": "b7920f2ac6c54ffa5fcde8a611464c92bb5c1475b498b53f3bbd5a851902aedd"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
       "bytes": 3953,
       "sha256": "0881a2f03d929703ac10fc308b81db9382f8812776821857e5bc0b24c673dda9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
       "bytes": 4546,
       "sha256": "6ab58c6a1b0181891784a1c7a13632bc3c40f70473f8ece7eed560f315714830"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
       "bytes": 8530,
       "sha256": "96aaa6d6496a047ce321b9442bc36caeb89ed3781b7695e127b387caa0d01784"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
       "bytes": 8517,
       "sha256": "6ee19b094111960931c280660f69e8168617278b1eac0006ff93b0a413c9d07f"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
       "bytes": 8473,
       "sha256": "85f93393e3e2ae2da3c77737c3d942104e33094d4acefd9e91d091ee1eacf0c8"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
       "bytes": 7220,
       "sha256": "50acb587f41c990dc6f1f1176568676f0761fd5feaf6f34465ed34a23e257b0a"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
       "bytes": 6299,
       "sha256": "0ea5476cca834f3bf8ea72ddb56348d7ccf86a88c15b7b9971e0ecb1dbe343ad"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
       "bytes": 7764,
       "sha256": "da5bac3852ada99fd3250bde2f46ff4dea3b5ed695bbf94524e47e46a3dc68fb"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
       "bytes": 5811,
       "sha256": "a177dc67e1493a6de1a26cdc81503910d4c503f83348459e975707c7df05cf05"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
       "bytes": 7483,
       "sha256": "e394732e6b6b8618093721eb1ccbeeb60d55d007cfdd5b56266f41c766546786"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
       "bytes": 7881,
       "sha256": "25611fc6a328138cb2fd0e639c995876ccba27d6ef8361cfd941746f1ea358ba"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
       "bytes": 7827,
       "sha256": "a90231abe7aaa0074a62f9c3727dc4f4f8fb7ab452dfbdbb18563b2c5d8f6c4c"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
       "bytes": 5964,
       "sha256": "ff1195fbb2c0e1531c86a3dc57ab6a1b3efb981202d169994cda18e2e78f870b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
       "bytes": 5293,
       "sha256": "95dcb0c26712ff45c3482072491d37b24504d06fea810888ab0e6db9cd606eff"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
       "bytes": 5075,
       "sha256": "9c87eea247dae530a0a2f55489f24a954217643fdaeca229929d2ef444f075ca"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
       "bytes": 6404,
       "sha256": "3412536a25eea6b372568db779edee5cc16747a229c1bb3307873b521f9f9255"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
       "bytes": 5358,
       "sha256": "34ee7a0196ca423d7bff57cfccba31f974c324ed0ed3a4f8854638c3fce3e479"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
       "bytes": 599,
       "sha256": "290238ed3a3a39207a9e400cc52ae3ab128a4892fc94bdf340105f7c331e4a8b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
       "bytes": 318,
       "sha256": "e07b247fd682f76f14f52b9a9d81b0682fcfca99a5d55fba46ec57317cece446"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
       "bytes": 259,
       "sha256": "765fa8d324f8b0e98e28f3a06d1eaccaaed1e2079342df5df5fb54a3425feadb"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
       "bytes": 355,
       "sha256": "49b11be4fa4a6b923e089698e2878c0d3d44ebace761c266c5375d5caca112c9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
       "bytes": 535,
       "sha256": "00fed4c4612a859c143a543aa23b15c8fc14427907f43e1421492e6f416479cc"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
       "bytes": 418,
       "sha256": "5c841aabeaad4574f4e187146cb853b7d412605a0b957d1cbe689656595abb90"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
       "bytes": 6792,
       "sha256": "758ea828ac53c17cbb0ed85f8a7cf6dc79e74832b9af88bca0620631cab529fe"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
       "bytes": 5774,
       "sha256": "b7920f2ac6c54ffa5fcde8a611464c92bb5c1475b498b53f3bbd5a851902aedd"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
       "bytes": 3953,
       "sha256": "0881a2f03d929703ac10fc308b81db9382f8812776821857e5bc0b24c673dda9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
       "bytes": 4546,
       "sha256": "6ab58c6a1b0181891784a1c7a13632bc3c40f70473f8ece7eed560f315714830"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
       "bytes": 8530,
       "sha256": "96aaa6d6496a047ce321b9442bc36caeb89ed3781b7695e127b387caa0d01784"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
       "bytes": 8517,
       "sha256": "6ee19b094111960931c280660f69e8168617278b1eac0006ff93b0a413c9d07f"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
       "bytes": 8473,
       "sha256": "85f93393e3e2ae2da3c77737c3d942104e33094d4acefd9e91d091ee1eacf0c8"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
       "bytes": 7220,
       "sha256": "50acb587f41c990dc6f1f1176568676f0761fd5feaf6f34465ed34a23e257b0a"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
       "bytes": 6299,
       "sha256": "0ea5476cca834f3bf8ea72ddb56348d7ccf86a88c15b7b9971e0ecb1dbe343ad"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
-      "backup": "files/10 学习/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
       "bytes": 7764,
       "sha256": "da5bac3852ada99fd3250bde2f46ff4dea3b5ed695bbf94524e47e46a3dc68fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/README.md",
+      "backup": "files/20 科研/README.md",
+      "bytes": 1216,
+      "sha256": "cd65d39905434e40b27f4066db8c5340f4254bd2b317f63991e848e677fc9b88"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/升学与科研规划/保研信息分析/README.md",
@@ -4543,22 +5113,40 @@
       "sha256": "edfbe01a0b235e5ad1a08e7687d0e620bf36f4faa35e2030393e5f7d136df4b9"
     },
     {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/论文草稿_增强EfficientViM乳腺超声病灶分割.md",
-      "backup": "files/20 科研/乳房超声实验/论文草稿_增强EfficientViM乳腺超声病灶分割.md",
-      "bytes": 16915,
-      "sha256": "f3f14e1025628147e83bf5b5560c461ada4eb4f622697eeea2e5f7262ea481f7"
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/README.md",
+      "backup": "files/20 科研/乳房超声实验/README.md",
+      "bytes": 1276,
+      "sha256": "f5ed30f148c7148f265caee0c39ba4faebcc6dc96ed4be1f39bab9f75567e1a9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/AGENTS.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/AGENTS.md",
+      "bytes": 1458,
+      "sha256": "fc93d6473319faeb95239a9d709cd0b4e4f501fd353edc34e43e2c0e3598a1e9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/Makefile",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/Makefile",
+      "bytes": 1883,
+      "sha256": "7561fcc67a1e0d48bf953d57e19f05fbb5bd7208c6864e248eec353e9110030f"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/README.md",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/README.md",
-      "bytes": 1168,
-      "sha256": "23da2b3a0ec23477e741bfcc39916e9c97361a81ab0baa544054ff6b8a080726"
+      "bytes": 5531,
+      "sha256": "da4ea28e705e41a35e574ab5a23ff6101f632127ae34d3e6323fd1d3172d5433"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/build_learning_manual.py",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/build_learning_manual.py",
       "bytes": 29708,
       "sha256": "a4dc5fb961c20c7ab074adcfad6ba829fa0c8a10c62bbdac795c9a3363971460"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/research_status.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/research_status.md",
+      "bytes": 5099,
+      "sha256": "573f1aa96f5c0a3fd2afa5141302644e10a4d811fbd30e49186565a67e075be2"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/论文学习指导手册.md",
@@ -11935,22 +12523,154 @@
       "sha256": "50ad33a80537166b28f7b0f18706d8e83e53fede8027ddb989420b03c379f897"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/config/data.example.yaml",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/config/data.example.yaml",
+      "bytes": 441,
+      "sha256": "93aad1223b033c285016949ca2c5d4d12027b8a39788fc82657c7284c83b0e9c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/config/experiment_matrix.yaml",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/config/experiment_matrix.yaml",
+      "bytes": 5429,
+      "sha256": "c0bc5fd4cb187508bebb15cea0e222d159dbf9a2f7b1afdc77d3aaa951d02baa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/references/README.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/references/README.md",
+      "bytes": 2070,
+      "sha256": "244f3503f53bb751019b6c30317e4fc6e91e21aa81e961df1307e29f8ff0580e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/references/zotero-export.bib",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/references/zotero-export.bib",
+      "bytes": 15250,
+      "sha256": "30ac5f0186adc52c6dd5cb083512a4b2c411424b2b5e062be0f0ad3221562303"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/main.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/main.tex",
+      "bytes": 657,
+      "sha256": "e57832291cf7437a4048927b2665b48fc1bcd2a5bbfe033557af70cfe1a9b893"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/metrics_table.csv",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/metrics_table.csv",
+      "bytes": 345,
+      "sha256": "ed2c4be6eaf557cbf085e9a46c73520d07dc50abde0ff62f014d3fc2da0feedb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/metrics_table.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/metrics_table.tex",
+      "bytes": 478,
+      "sha256": "ec548caa19f0bb5076198015e70e6b7339d2d70812d26ab22c3eef7fcef25f76"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/run_manifest.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/run_manifest.json",
+      "bytes": 1744,
+      "sha256": "a46a56f31e264a14c970fbb675196c49d9babdc60fd678c4f0b057b096329d59"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/run_metadata.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/segmentation-paper-test/generated/run_metadata.tex",
+      "bytes": 191,
+      "sha256": "3817705cbdcbc3ef3ad328abf16cbd450d5738294fcd273230bc51f825df1d6f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/README.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/README.md",
+      "bytes": 2933,
+      "sha256": "a1f1c3c0eb5b98fc8d65e230fa7b7bda18622bd77a6112ef32f72d6f11dc4ca8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/main.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/main.tex",
+      "bytes": 1025,
+      "sha256": "82a2c60ec2ff74c8846b697dcee6a88452923329663d3234c74ddb451ba6192b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/references.bib",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/references.bib",
+      "bytes": 129,
+      "sha256": "825d7bccbfe1158550579678fa1f9129ca4b9632f79f81c011a2627e71cabe88"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/00_summary.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/00_summary.tex",
+      "bytes": 424,
+      "sha256": "6ccde91ba0962d614426cc151a78e101dc70f33eba8e8eeacdca5363bc75629b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/01_problem.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/01_problem.tex",
+      "bytes": 402,
+      "sha256": "6e773ceea5a90aa851ad8f88a5fdc1b0ccf9be80776763c0eb5ea4e08828d97e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/02_model.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/02_model.tex",
+      "bytes": 593,
+      "sha256": "2c88d10c2dfaff54f1176e215588d1bede8cbcbbb79d989e716375593ae107f0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/03_solution.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/03_solution.tex",
+      "bytes": 492,
+      "sha256": "f1a1c78eae4d537d629bd60ad17f461a9fd16b900913e991acc8c0e585378146"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/04_validation.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/04_validation.tex",
+      "bytes": 615,
+      "sha256": "d191f03634ad1c310bec61b4f973a12739b6df2fda52f9ffdee3fdaee06f6335"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/05_conclusion.tex",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/projects/mcm-team/sections/05_conclusion.tex",
+      "bytes": 252,
+      "sha256": "1058c7a6fb6e0d55c27fc2cb9ef45c09c6ce3f091988352f367427b860259104"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/ACCEPTANCE_REPORT.md",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/ACCEPTANCE_REPORT.md",
-      "bytes": 1375,
-      "sha256": "3a6e9a2b9a3165626f935be31b436b5625f847e2d3f367f4b98008c0c14fb98d"
+      "bytes": 5314,
+      "sha256": "fc2e611aece78eed64bac83d8d6ace618c04135134db1f231141731d5655c817"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/ENVIRONMENT_AUDIT_2026-10-17.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/ENVIRONMENT_AUDIT_2026-10-17.md",
+      "bytes": 7237,
+      "sha256": "a64de23922d37a2bf0f815564c338067f72e65251c3ef98ab0e953294b3917e8"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/ENVIRONMENT_SETUP.md",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/ENVIRONMENT_SETUP.md",
-      "bytes": 2038,
-      "sha256": "772f982be69f023fc03a573937788506bf241e255f4d6dcedab88978ad30f5b3"
+      "bytes": 2722,
+      "sha256": "f331f7f52bb86252b7b08c74560685b4c11bda9074847dfc5b27936311ed3855"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/ENV_AUDIT.md",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/ENV_AUDIT.md",
-      "bytes": 2630,
-      "sha256": "9692865b4774504b10533c80fc2cb11b4bbea084692c8e0cec377b0dfffffd69"
+      "bytes": 3208,
+      "sha256": "9f22ebd438ca312e73e1129a10f52cbf7bee3a7b908e6e96e868a4317b9bed78"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/EXPERIMENT_PLAN.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/EXPERIMENT_PLAN.md",
+      "bytes": 7842,
+      "sha256": "cbbd0b3dd16098880ff633115db1f271d0094b91e9cd715af86c459bc78ca402"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/LATEX_WORKFLOW.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/LATEX_WORKFLOW.md",
+      "bytes": 4184,
+      "sha256": "b083b1a4d340026173681d06c493683f48fd4cc8ee158f76ea6dbe7af1b9cf00"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/OVERLEAF_WORKFLOW.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/OVERLEAF_WORKFLOW.md",
+      "bytes": 2921,
+      "sha256": "989873950983286f3b22ed9c6829676e0fedc50d54498b0f01d22307754c4a67"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/REMOTE_WORKFLOW.md",
@@ -11965,6 +12685,294 @@
       "sha256": "146db1c274891264550521cc457116046aace30774e889dbef01d2d7b41db291"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/docs/ZOTERO_WORKFLOW.md",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/docs/ZOTERO_WORKFLOW.md",
+      "bytes": 8207,
+      "sha256": "ea094f9fef3b1f94f2194f81cd8ae25ed8fbeae86eb7ad938f9eca5da60984b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1b7a4897d4434ef88066892f0d590638/artifacts/demo_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1b7a4897d4434ef88066892f0d590638/artifacts/demo_summary.json",
+      "bytes": 183,
+      "sha256": "d2a8e9facfcbc28d2cd9617f7290eb443241520cc497803efe365cff07e03a92"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1b7a4897d4434ef88066892f0d590638/artifacts/device_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1b7a4897d4434ef88066892f0d590638/artifacts/device_summary.json",
+      "bytes": 122,
+      "sha256": "b549b727cdb7982082a0f286a3c7e20eb7b1f7e8ac25dd71182337303b18b950"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/config.json",
+      "bytes": 924,
+      "sha256": "37554f2d47d14882dfa135147e7382d0a7b23cad2e2f540caecdc13b0445116b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/run_summary.json",
+      "bytes": 607,
+      "sha256": "5ec830eafe2cfb33a3952787da92eea076da6bba586187a7fcbbcf67164eac74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/938275965ed9412aa3317657f60306f0/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/94dc0b94627c46b88f08f3d657dbae3b/artifacts/demo_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/94dc0b94627c46b88f08f3d657dbae3b/artifacts/demo_summary.json",
+      "bytes": 183,
+      "sha256": "1ff6e576e9a402c677e305dc539c0959167bc3ccb2249f33620c19ae6b403631"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/94dc0b94627c46b88f08f3d657dbae3b/artifacts/device_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/94dc0b94627c46b88f08f3d657dbae3b/artifacts/device_summary.json",
+      "bytes": 122,
+      "sha256": "b549b727cdb7982082a0f286a3c7e20eb7b1f7e8ac25dd71182337303b18b950"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/config.json",
+      "bytes": 893,
+      "sha256": "d050d7c2d5d1d01ab39a80c8928a90067a76948c97795e3da99135cc45b5f1c1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/run_summary.json",
+      "bytes": 579,
+      "sha256": "cc0ab0b2d19059a9b40e2967215aecb4ccb366c6fa09770d7e1e3c0a9f007838"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/fee7835508ff42d7a5f022ae2bdf7ad6/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/config.json",
+      "bytes": 924,
+      "sha256": "37554f2d47d14882dfa135147e7382d0a7b23cad2e2f540caecdc13b0445116b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/run_summary.json",
+      "bytes": 607,
+      "sha256": "5ec830eafe2cfb33a3952787da92eea076da6bba586187a7fcbbcf67164eac74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/60e243734f0e4cd7a08b6f0b9824a905/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/config.json",
+      "bytes": 789,
+      "sha256": "bc86ae6f1681a2652b25bab1d89f71f4d8e3db8f86a57c2c80670d085d98da80"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/run_summary.json",
+      "bytes": 540,
+      "sha256": "b2cbd92eccafa1c47afeb39a7728326b09a6c450dbf71a8f4a3d5474fd2c480a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/e7784f4fb5ec4948baa76572276e126f/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/config.json",
+      "bytes": 924,
+      "sha256": "37554f2d47d14882dfa135147e7382d0a7b23cad2e2f540caecdc13b0445116b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/run_summary.json",
+      "bytes": 607,
+      "sha256": "5ec830eafe2cfb33a3952787da92eea076da6bba586187a7fcbbcf67164eac74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/1e68dd912c744c34876d989940565944/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/eb559386d5b5434ca28c1e9582c21e2d/artifacts/demo_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/eb559386d5b5434ca28c1e9582c21e2d/artifacts/demo_summary.json",
+      "bytes": 183,
+      "sha256": "04545ab62cf4c572a7da92b153e1e963886050f9763d73956fd79a0cb957791d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/eb559386d5b5434ca28c1e9582c21e2d/artifacts/device_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/eb559386d5b5434ca28c1e9582c21e2d/artifacts/device_summary.json",
+      "bytes": 122,
+      "sha256": "b549b727cdb7982082a0f286a3c7e20eb7b1f7e8ac25dd71182337303b18b950"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/config.json",
+      "bytes": 847,
+      "sha256": "503ffe9e24f1a32701bfc292a1c4aed39f2f06752d3a82dfd19511cb8225a633"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/run_summary.json",
+      "bytes": 538,
+      "sha256": "c7c6678e8f1f72d3f489f8ebe2301a042de259f7f0987f0b549ece7250b68b96"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/0c7590991f4342c4aa3bde201c354cea/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/config.json",
+      "bytes": 924,
+      "sha256": "37554f2d47d14882dfa135147e7382d0a7b23cad2e2f540caecdc13b0445116b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/run_summary.json",
+      "bytes": 607,
+      "sha256": "5ec830eafe2cfb33a3952787da92eea076da6bba586187a7fcbbcf67164eac74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/2b2de125cfb44540bc7c2fc93b4eed0c/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/config.json",
+      "bytes": 924,
+      "sha256": "37554f2d47d14882dfa135147e7382d0a7b23cad2e2f540caecdc13b0445116b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/run_summary.json",
+      "bytes": 607,
+      "sha256": "5ec830eafe2cfb33a3952787da92eea076da6bba586187a7fcbbcf67164eac74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/9df9896eea734620af1bd5e81959d21c/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/config.json",
+      "bytes": 924,
+      "sha256": "37554f2d47d14882dfa135147e7382d0a7b23cad2e2f540caecdc13b0445116b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/history.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/history.json",
+      "bytes": 179,
+      "sha256": "b63cc29026a1f960ba7a5137ca4a12daf2b496b0d80d284d780888eba6a157be"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/run_summary.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/run_summary.json",
+      "bytes": 607,
+      "sha256": "5ec830eafe2cfb33a3952787da92eea076da6bba586187a7fcbbcf67164eac74"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/test_metrics.json",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/mlruns/1/5fa0f3258500456aa0b5709891f38b78/artifacts/run/test_metrics.json",
+      "bytes": 1270,
+      "sha256": "c16c40a7ab3d7affc07cebc2ac64943d1651f1677fc12e2c370f6a17fbb7c903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/create_group_split.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/create_group_split.py",
+      "bytes": 4006,
+      "sha256": "bd0293ed20a7f55609ac075f01775efc98d06eb544b2d388f7e5d99f5f111cea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/export_run_artifacts.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/export_run_artifacts.py",
+      "bytes": 6661,
+      "sha256": "7bc5927824458b35c93caa2da878d917ff199beabe086c52a1c8c24490b48623"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/generate_data_manifest.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/generate_data_manifest.py",
+      "bytes": 4804,
+      "sha256": "6e8caddcb836b8f59b4f96a6cfcee54a81881808e17946debffd73da9be556bc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/mlflow_demo.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/mlflow_demo.py",
+      "bytes": 3757,
+      "sha256": "08bc59b455f32241fbe87159146cd4393ab1cbdb6f8690056ad11a1a4ab9dfee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/real_data_dry_run.py",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/real_data_dry_run.py",
+      "bytes": 3340,
+      "sha256": "a412b3f91c64caa8a802ed628cd74af2ef6038b36e1327de5265a3bda1ab7aa3"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/smoke_test_unet.py",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/smoke_test_unet.py",
       "bytes": 4471,
@@ -11973,14 +12981,14 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/scripts/verify_environment.py",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/scripts/verify_environment.py",
-      "bytes": 2447,
-      "sha256": "4baa723bb58d793767be8a44379251b5fc16ded61ac4bad4379418cb455e6990"
+      "bytes": 2950,
+      "sha256": "f44ebaf98b0d216ed402ffdb18a5cbd93f9a2e8b15fd45d2304dc5886397cb34"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/.vscode/settings.json",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/.vscode/settings.json",
-      "bytes": 1018,
-      "sha256": "6e31cf004e215ba801527c076dfd8a257b750dfcd82171de9ad77639ef6bc953"
+      "bytes": 1388,
+      "sha256": "f1783f12d7437cead7cbfc6f5c88aaff53fc3384f58201d16018c713bcb1fd56"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/envs/d2l-modern-macos.yml",
@@ -11995,112 +13003,40 @@
       "sha256": "91ff608294ba3edb9ba71fef09bdbc3ee105c4e78d325a9d409a05d225da79c6"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/envs/macos-seg-research.lock.txt",
+      "backup": "files/20 科研/乳房超声实验/医学图像分割训练/envs/macos-seg-research.lock.txt",
+      "bytes": 4239,
+      "sha256": "6d60cdbf37bcf71a387fa5653cfb69c8dd18f310af906a9dd5e94b905f1e0a0c"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/医学图像分割训练/envs/macos-seg-research.txt",
       "backup": "files/20 科研/乳房超声实验/医学图像分割训练/envs/macos-seg-research.txt",
-      "bytes": 531,
-      "sha256": "e6683b3fc99105b7878745ba932f287d78aeacaebacab703da4e62ce6aed25c2"
+      "bytes": 732,
+      "sha256": "7596e7e45b401d87bbd0f268cf6154a0fe87f79c31e4f8037467a8957f15f767"
     },
     {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/LICENSE",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/LICENSE",
-      "bytes": 11357,
-      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/文献/图像分割领域与乳腺超声实验综述.md",
+      "backup": "files/20 科研/乳房超声实验/文献/图像分割领域与乳腺超声实验综述.md",
+      "bytes": 9797,
+      "sha256": "51e2f6c65c1c2731221af6dcbb211fb49647ab7ed8e63f945d21d5270c42e8ef"
     },
     {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/sj.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/sj.py",
-      "bytes": 13114,
-      "sha256": "0a4ce35effe0e6d19afba506bdb7c5ede17a86d6c95dc1fce05d3cbea280db5a"
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/文献/核心论文/2022_BUSIS_乳腺超声图像分割基准_来源.md",
+      "backup": "files/20 科研/乳房超声实验/文献/核心论文/2022_BUSIS_乳腺超声图像分割基准_来源.md",
+      "bytes": 275,
+      "sha256": "072fe04ef300ff76703fcf29fc73c8521691d665fb49892d104c08fde2df5408"
     },
     {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/train.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/train.py",
-      "bytes": 38041,
-      "sha256": "1d732640d35f47022c8f9566a40bcb477c263ca103073f2ad514d494019e4c96"
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/论文写作/论文草稿_增强EfficientViM乳腺超声病灶分割.md",
+      "backup": "files/20 科研/乳房超声实验/论文写作/论文草稿_增强EfficientViM乳腺超声病灶分割.md",
+      "bytes": 16951,
+      "sha256": "fb9a6e0c418c12fa6df340a19d4aca630ffaf894c57b051cef98b615c4fa7bb5"
     },
     {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
-      "bytes": 1419,
-      "sha256": "9323ffe58a963b8c3989b4bdf90ffce912919c869b3c0e72aedaa68296cf843b"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8533maskunet/metrics/foreground_metrics_history.csv",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/0.8533maskunet/metrics/foreground_metrics_history.csv",
-      "bytes": 33631,
-      "sha256": "1cd626fd45afb517632d3d92db22b550adf6854a4d1553076b06307598cf2ad9"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/efficientvim.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/efficientvim.py",
-      "bytes": 15805,
-      "sha256": "cc68f87830bb5bd9b398bd05f8403ddb6c6c1a8d86c69da1af4d010630936ddd"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/efficientvimg.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/efficientvimg.py",
-      "bytes": 18677,
-      "sha256": "5f996b4f3c7cdc6522eb92e13b3355708cb746f681e842c9a06304fad6214052"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/efficientvimgg.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/efficientvimgg.py",
-      "bytes": 19026,
-      "sha256": "08580aae92e60a8fa93374fb9109b5309e9c90298d6369863c3efd0d37fcbc5a"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/efficientvimggg.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/efficientvimggg.py",
-      "bytes": 20303,
-      "sha256": "b598b5d7d7a8e7c5e13278e6ed4242889eca566407c2a3f6eba28b388c864dbb"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/egeunet.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/egeunet.py",
-      "bytes": 14041,
-      "sha256": "9bab5fa2bc50b08c16df3af229c5efb5b1fc1bea77e3f9ef1205ba5c68aca2bf"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/maskunet.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/maskunet.py",
-      "bytes": 9843,
-      "sha256": "e2a861f28756b95d45bfd2c2b6d133a99f2ae7f343a9bb49dbe3ecf171ec5522"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/models/swinunet.py",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/models/swinunet.py",
-      "bytes": 21793,
-      "sha256": "6356741048521ad6b809022a8573f322d6a90501f0119abed20c50bb2b9f33b7"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8265egeunet/metrics/foreground_best_metrics_report.txt",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/0.8265egeunet/metrics/foreground_best_metrics_report.txt",
-      "bytes": 1419,
-      "sha256": "6428df608b56bc8805acfc8d4da3b460ee61c90b102afea95ef2c1929ad67cb6"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8265egeunet/metrics/foreground_metrics_history.csv",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/0.8265egeunet/metrics/foreground_metrics_history.csv",
-      "bytes": 33630,
-      "sha256": "87ada9a2256b9771f22975446c1df98fdb1ea85c9a8d40f98a0aaa40caa5d935"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8031swinunet/metrics/foreground_best_metrics_report.txt",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/0.8031swinunet/metrics/foreground_best_metrics_report.txt",
-      "bytes": 1419,
-      "sha256": "0d36d931dee2e41664fa143c511decc2462e577c9a8a7202b4ef3995dfdb1257"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/0.8031swinunet/metrics/foreground_metrics_history.csv",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/0.8031swinunet/metrics/foreground_metrics_history.csv",
-      "bytes": 33630,
-      "sha256": "f86e4259ba8f4d3072e982c530f54135f9a3d1f30d8d2c31deafd9175f000fc4"
-    },
-    {
-      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/乳房超声实验/BUS-UCLM/INFO.csv",
-      "backup": "files/20 科研/乳房超声实验/乳房超声实验/BUS-UCLM/INFO.csv",
-      "bytes": 26469,
-      "sha256": "a9d5356f0639caa1bafa5d46de58c70e81894c39ddb4feff10a7858d87d9e91c"
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/mlruns/1/726f007553d548d38a7bb76c4d062cd3/artifacts/run/config.json",
+      "backup": "files/20 科研/乳房超声实验/mlruns/1/726f007553d548d38a7bb76c4d062cd3/artifacts/run/config.json",
+      "bytes": 808,
+      "sha256": "28d19b1c2f5899fec26e7f34f0f7691926d59b6b539eedc9c12b859150a573f7"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/LICENSE",
@@ -12117,8 +13053,8 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/train.py",
       "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/train.py",
-      "bytes": 38031,
-      "sha256": "a49b56042e3afbff357823895f45a767bc743efe31867735abbd06385749e21f"
+      "bytes": 35278,
+      "sha256": "71ecec2b0133a7e6e698622db7e8cf49dded9ead598d1cc636b3b433fe0d9fdf"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
@@ -12189,8 +13125,8 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/maskunet.py",
       "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/models/maskunet.py",
-      "bytes": 9843,
-      "sha256": "e2a861f28756b95d45bfd2c2b6d133a99f2ae7f343a9bb49dbe3ecf171ec5522"
+      "bytes": 10255,
+      "sha256": "82ed70e145b45629e2c4063a13574871854bc4a0afc949aea88de6eb7a476ca0"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/models/swinunet.py",
@@ -12223,6 +13159,12 @@
       "sha256": "c69ac1c32044c843f47d16f866418cc84db99fcc92eb5dc8786fe4e12c76df26"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/results/refactored/config.json",
+      "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/results/refactored/config.json",
+      "bytes": 807,
+      "sha256": "225579ec9d4b1e456d5d7b9a3e06d60471865ee7d0fe2e592e2257c2fb76336f"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8658efficientvim/metrics/foreground_best_metrics_report.txt",
       "backup": "files/20 科研/乳房超声实验/rufangchaoshengtxfg/0.8658efficientvim/metrics/foreground_best_metrics_report.txt",
       "bytes": 1419,
@@ -12253,10 +13195,688 @@
       "sha256": "a9d5356f0639caa1bafa5d46de58c70e81894c39ddb4feff10a7858d87d9e91c"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/LICENSE",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/sj.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/sj.py",
+      "bytes": 13114,
+      "sha256": "0a4ce35effe0e6d19afba506bdb7c5ede17a86d6c95dc1fce05d3cbea280db5a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/train.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/train.py",
+      "bytes": 38041,
+      "sha256": "1d732640d35f47022c8f9566a40bcb477c263ca103073f2ad514d494019e4c96"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/0.8533maskunet/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "9323ffe58a963b8c3989b4bdf90ffce912919c869b3c0e72aedaa68296cf843b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/0.8533maskunet/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/0.8533maskunet/metrics/foreground_metrics_history.csv",
+      "bytes": 33631,
+      "sha256": "1cd626fd45afb517632d3d92db22b550adf6854a4d1553076b06307598cf2ad9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/efficientvim.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/efficientvim.py",
+      "bytes": 15805,
+      "sha256": "cc68f87830bb5bd9b398bd05f8403ddb6c6c1a8d86c69da1af4d010630936ddd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/efficientvimg.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/efficientvimg.py",
+      "bytes": 18677,
+      "sha256": "5f996b4f3c7cdc6522eb92e13b3355708cb746f681e842c9a06304fad6214052"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/efficientvimgg.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/efficientvimgg.py",
+      "bytes": 19026,
+      "sha256": "08580aae92e60a8fa93374fb9109b5309e9c90298d6369863c3efd0d37fcbc5a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/efficientvimggg.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/efficientvimggg.py",
+      "bytes": 20303,
+      "sha256": "b598b5d7d7a8e7c5e13278e6ed4242889eca566407c2a3f6eba28b388c864dbb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/egeunet.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/egeunet.py",
+      "bytes": 14041,
+      "sha256": "9bab5fa2bc50b08c16df3af229c5efb5b1fc1bea77e3f9ef1205ba5c68aca2bf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/maskunet.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/maskunet.py",
+      "bytes": 9843,
+      "sha256": "e2a861f28756b95d45bfd2c2b6d133a99f2ae7f343a9bb49dbe3ecf171ec5522"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/models/swinunet.py",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/models/swinunet.py",
+      "bytes": 21793,
+      "sha256": "6356741048521ad6b809022a8573f322d6a90501f0119abed20c50bb2b9f33b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/0.8265egeunet/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/0.8265egeunet/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "6428df608b56bc8805acfc8d4da3b460ee61c90b102afea95ef2c1929ad67cb6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/0.8265egeunet/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/0.8265egeunet/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "87ada9a2256b9771f22975446c1df98fdb1ea85c9a8d40f98a0aaa40caa5d935"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/0.8031swinunet/metrics/foreground_best_metrics_report.txt",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/0.8031swinunet/metrics/foreground_best_metrics_report.txt",
+      "bytes": 1419,
+      "sha256": "0d36d931dee2e41664fa143c511decc2462e577c9a8a7202b4ef3995dfdb1257"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/0.8031swinunet/metrics/foreground_metrics_history.csv",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/0.8031swinunet/metrics/foreground_metrics_history.csv",
+      "bytes": 33630,
+      "sha256": "f86e4259ba8f4d3072e982c530f54135f9a3d1f30d8d2c31deafd9175f000fc4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/乳房超声实验/历史副本_20260930/BUS-UCLM/INFO.csv",
+      "backup": "files/20 科研/乳房超声实验/历史副本_20260930/BUS-UCLM/INFO.csv",
+      "bytes": 26469,
+      "sha256": "a9d5356f0639caa1bafa5d46de58c70e81894c39ddb4feff10a7858d87d9e91c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/README.md",
+      "backup": "files/20 科研/MachineLearning/README.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/Dockerfile",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/Dockerfile",
+      "bytes": 230,
+      "sha256": "559e8cb91603d4710e5a9d78b8ee0e99145063d2e8ed0ef7820469e677c58fd7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/LICENSE",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/LICENSE",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/README.md",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/README.md",
+      "bytes": 7466,
+      "sha256": "85cc1e31a451c9802ba727cf655ce1a46ca8d020ae1302545439c894cebd1a89"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/evaluate.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/evaluate.py",
+      "bytes": 1846,
+      "sha256": "c28c7155bd56d9365bc9a22e37b2e767d3b9e9e9724ac636275df31b13632d90"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/hubconf.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/hubconf.py",
+      "bytes": 955,
+      "sha256": "a40da9138c667aceeada216140330eb36045702edfb0f94c57ed8904e450e870"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/predict.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/predict.py",
+      "bytes": 4310,
+      "sha256": "3e6ba79e6ca02ae2d3791ac76cef095e8eea8bea40568f66a115830ced588ddd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/requirements.txt",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/requirements.txt",
+      "bytes": 73,
+      "sha256": "3bd4177cd49b2cb30675f8362b9ba207fefb7a995165fc08880e7137ec14a527"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/train.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/train.py",
+      "bytes": 10440,
+      "sha256": "424a8783e08275d7df405e9a18f64d3906c89b799a7024150bed3fe304d902dd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/utils/__init__.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/utils/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/utils/data_loading.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/utils/data_loading.py",
+      "bytes": 4293,
+      "sha256": "180a360db2a135a12bfa2b8c8bd2a9c3c84b447349654fbda15f763e6c147003"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/utils/dice_score.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/utils/dice_score.py",
+      "bytes": 1159,
+      "sha256": "34cccf28a790447bcf4c97c64d2f616ba9c38662df4db5233126f8f2b9c1d251"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/utils/utils.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/utils/utils.py",
+      "bytes": 378,
+      "sha256": "ff11a10ae3e66b2a462a8a8767c11b0dd26a969fb575d22fe9232723af161d67"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/unet/__init__.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/unet/__init__.py",
+      "bytes": 29,
+      "sha256": "2a23e7ccc6f82a84cab822644dfe384c426bef08f81bcd0cc7c1516ee97e83ea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/unet/unet_model.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/unet/unet_model.py",
+      "bytes": 1721,
+      "sha256": "f042e977a90ac4b5b0c7529613ade1ebbcdfe6015f80df82e4fcd8f5753368b0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/unet/unet_parts.py",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/unet/unet_parts.py",
+      "bytes": 2602,
+      "sha256": "4b0441f549caf588642f7e5ef3ba2dfb1032c1ded0ba350e46f96f43caa93ea1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/scripts/download_data.sh",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/scripts/download_data.sh",
+      "bytes": 650,
+      "sha256": "16a4897c895d36b8655c4de52300cd39795f584fc089b2a79dad8527b1bcd90e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/references/Pytorch-UNet/.github/workflows/main.yml",
+      "backup": "files/20 科研/MachineLearning/references/Pytorch-UNet/.github/workflows/main.yml",
+      "bytes": 1159,
+      "sha256": "c7670b006dc61511ca0278fbdd48aabc11fd6dd4ad8515feaa4a0836115438cd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/models/unet.py",
+      "backup": "files/20 科研/MachineLearning/models/unet.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/README.md",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/README.md",
+      "bytes": 22513,
+      "sha256": "32ed5bf9b620f2aaf9e85ffc5c85cd9700347e9a42f947802ec17de939f1fe01"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/README.md",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/README.md",
+      "bytes": 12451,
+      "sha256": "6568007effd08cf8c9a313f2644b7aa09b899dd389d86ad67d48f2141636baaf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/作业不含数据集，太大上传不便.txt",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/作业不含数据集，太大上传不便.txt",
+      "bytes": 250,
+      "sha256": "dca6562ae79997d5826176162bdcbb4f973f327565c2e211b04a17ec3d1d7740"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW07/HW07.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW07/HW07.ipynb",
+      "bytes": 23507,
+      "sha256": "887166db3c49e27eed0939acc8af8f39349dcf86ce8783a35a4cc25a385eec6c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW01/HW01.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW01/HW01.ipynb",
+      "bytes": 82120,
+      "sha256": "59f5891b97cb1ae9b675d77925fecfecb1781f509aa056db4b0f66e91f540f13"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW08/HW08.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW08/HW08.ipynb",
+      "bytes": 123213,
+      "sha256": "eec453a4ecfc0e2f6a6ddd3d7e6b1d707c5d6d08f3e4379e3dfd355f4092b33d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW12/HW12_EN.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW12/HW12_EN.ipynb",
+      "bytes": 241874,
+      "sha256": "61f0cd727d3b907c88ea9e128fdb92d93a824e6fc79d4709147308558bda9ad5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW12/HW12_ZH.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW12/HW12_ZH.ipynb",
+      "bytes": 255304,
+      "sha256": "e4afb21341a798fcf27d4c5323e25427b0293a3b3ad525da9f84a9e28075559a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW15/HW15.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW15/HW15.ipynb",
+      "bytes": 48380,
+      "sha256": "5ae35758d9e90860dc69d7c9c54435095515f030a32d62af743133d2a0780e45"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW13/HW13.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW13/HW13.ipynb",
+      "bytes": 1637768,
+      "sha256": "4b156b76de2d8c143b7631350d945e272acbd2775216d0b9b6b165acfdc59af5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW04/HW04.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW04/HW04.ipynb",
+      "bytes": 26442,
+      "sha256": "585464ae6d4028ee121f038874b23a26e0275e32ed0a68a695015dddaa3abeb1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW03/HW03.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW03/HW03.ipynb",
+      "bytes": 23019,
+      "sha256": "14ee5244c85227d5a5b7554b9178ea4dc9f7993693da0dd8a96d4220528ccb38"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW02/HW02-1.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW02/HW02-1.ipynb",
+      "bytes": 21748,
+      "sha256": "593c7baca574359afa1962d6b3a144615c80b510f30d48873fb7087389e706a0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW02/HW02-2.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW02/HW02-2.ipynb",
+      "bytes": 25087,
+      "sha256": "864f98cbc0d647a0c5d01b8f137fd3f820573474a731625deaaac7429e4207f8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW05/HW05.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW05/HW05.ipynb",
+      "bytes": 81459,
+      "sha256": "bb1607cc6f48e86c0f1280a974ec7150c296e04d21982dff3b991af83825b0e9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW05/HW05_ZH.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW05/HW05_ZH.ipynb",
+      "bytes": 80197,
+      "sha256": "685219b3e8914affa5b4bcd7cefb2a32ac3fadbe15b61492e06cf30bddb89dac"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/Colab/Google_Colab_Tutorial.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/Colab/Google_Colab_Tutorial.ipynb",
+      "bytes": 27319,
+      "sha256": "043c4db1e39f236c48f0f6f5eed259a706cc445909f83d29ad3fc7d19e21067e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/Pytorch/Pytorch_Tutorial.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/Pytorch/Pytorch_Tutorial.ipynb",
+      "bytes": 40271,
+      "sha256": "f86d72cd27fce31984b82f43c699467807cd91cac0f0b47749e88cc8feb57efb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW11/HW11_EN.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW11/HW11_EN.ipynb",
+      "bytes": 482812,
+      "sha256": "d3cb07875708b06ff395e9f14aafd457ec84f4a1eb5d035f2675f3be1caf621b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW11/HW11_ZH.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW11/HW11_ZH.ipynb",
+      "bytes": 470472,
+      "sha256": "77700fb4fccba331934c50c1242eee8d9e238a834fb894ad3158e358a925f8ba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW10/HW10.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW10/HW10.ipynb",
+      "bytes": 13024,
+      "sha256": "e815a0edb2157777cc309da0fc6e675b6605db24674900cc48057218834f2554"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/08 Explainable AI&Adversarial Attack/作业HW9&HW10/hw10_adversarial_attack.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/08 Explainable AI&Adversarial Attack/作业HW9&HW10/hw10_adversarial_attack.ipynb",
+      "bytes": 16748,
+      "sha256": "2cdff4d8ceae048aced7ae4b6975fa4a47d9e3d529daf4039b562e6b481faa3c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/05 Transformer/作业HW5/HW05.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/05 Transformer/作业HW5/HW05.ipynb",
+      "bytes": 92559,
+      "sha256": "f5bc80116156589c32ed27a5d95acbdcd076a14df2d7138370f897ac6af99900"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/05 Transformer/作业HW5/HW05_ZH.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/05 Transformer/作业HW5/HW05_ZH.ipynb",
+      "bytes": 91350,
+      "sha256": "a8807261a758f73567a171a2aec4f15edada9c4c024588e822852b5add7157b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/09 Domain Adaptation/作业HW11/hw11_domain_adaptation.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/09 Domain Adaptation/作业HW11/hw11_domain_adaptation.ipynb",
+      "bytes": 470472,
+      "sha256": "77700fb4fccba331934c50c1242eee8d9e238a834fb894ad3158e358a925f8ba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/09 Domain Adaptation/作业HW11/hw11_domain_adaptation_(en).ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/09 Domain Adaptation/作业HW11/hw11_domain_adaptation_(en).ipynb",
+      "bytes": 482812,
+      "sha256": "d3cb07875708b06ff395e9f14aafd457ec84f4a1eb5d035f2675f3be1caf621b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/13 Meta Learning/作业HW15/ML2021_HW15_Meta_Learning.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/13 Meta Learning/作业HW15/ML2021_HW15_Meta_Learning.ipynb",
+      "bytes": 47901,
+      "sha256": "8781bdf62d49f123788cd2e3c55fb1a74dd952f575aef33d832417707360840c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/03 Self-Attention/作业HW3-4/HW3_CNN.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/03 Self-Attention/作业HW3-4/HW3_CNN.ipynb",
+      "bytes": 22699,
+      "sha256": "58995e6a6a3dea55e594447d56532854739911891c91c3df25c01a7bb0079e94"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/03 Self-Attention/作业HW3-4/ML2021_HW4.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/03 Self-Attention/作业HW3-4/ML2021_HW4.ipynb",
+      "bytes": 357816,
+      "sha256": "0994320d2289fd8527dd71ff8433d9a673b7f128a5042ca6efd5960b46a75f7d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/10 RL/作业HW12/hw12_reinforcement_learning_chinese_version.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/10 RL/作业HW12/hw12_reinforcement_learning_chinese_version.ipynb",
+      "bytes": 255304,
+      "sha256": "e4afb21341a798fcf27d4c5323e25427b0293a3b3ad525da9f84a9e28075559a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/10 RL/作业HW12/hw12_reinforcement_learning_english_version.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/10 RL/作业HW12/hw12_reinforcement_learning_english_version.ipynb",
+      "bytes": 241874,
+      "sha256": "61f0cd727d3b907c88ea9e128fdb92d93a824e6fc79d4709147308558bda9ad5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/12 Life-Long&Compression/作业HW13&HW14/hw13_Network_Compression.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/12 Life-Long&Compression/作业HW13&HW14/hw13_Network_Compression.ipynb",
+      "bytes": 1637768,
+      "sha256": "4b156b76de2d8c143b7631350d945e272acbd2775216d0b9b6b165acfdc59af5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/07 Self-Supervised Learning/作业HW7&8/HW08.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/07 Self-Supervised Learning/作业HW7&8/HW08.ipynb",
+      "bytes": 118434,
+      "sha256": "a3b6f9c1095122bfec6185bf1abe6f72536d464d06e17584a8e31bc6d9378816"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/07 Self-Supervised Learning/作业HW7&8/hw7_bert.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/07 Self-Supervised Learning/作业HW7&8/hw7_bert.ipynb",
+      "bytes": 23069,
+      "sha256": "b97717b97ff7a7aeb629fe2dc5cb30aa175167e8f02fd2cb03597f9c45a04210"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/README.md",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/README.md",
+      "bytes": 72,
+      "sha256": "f05407066eb475e7d2482731036cdd8c84005c70efc1e7a70c157dc82df353c9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/Google_Colab_Tutorial.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/Google_Colab_Tutorial.ipynb",
+      "bytes": 26878,
+      "sha256": "ca62187367170d44d2a96931b8ed2362ef630f799dc8e03089c7c434bafa30d8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/ML2021Spring_HW1.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/ML2021Spring_HW1.ipynb",
+      "bytes": 81395,
+      "sha256": "77a05a140990af32de06bca260f83c55915405d11c393e6f888eba40cae64621"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/Pytorch_Tutorial.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/Pytorch_Tutorial.ipynb",
+      "bytes": 39833,
+      "sha256": "5529207e5e935a8a7d834b7518591122b7e0a142370eeef575061541a5a51b90"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/covid.test.csv",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/covid.test.csv",
+      "bytes": 649766,
+      "sha256": "6b5ba63b3d025889ebe7ee222b23b39d1a0c45761cfb3babfaa20a5ec0dbc051"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/covid.train.csv",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/covid.train.csv",
+      "bytes": 1995396,
+      "sha256": "7b70cccab9712a6f6c780eddbdde2484a43c98e1b63b765d64692b8f2ed9225a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/sampleSubmission.csv",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/sampleSubmission.csv",
+      "bytes": 7053,
+      "sha256": "6c1f11641b0e21af2f5f0df588974bf61028bdacf2e3255744f1d450846f6e8c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/README.md",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/README.md",
+      "bytes": 72,
+      "sha256": "7197d03ed58d86c11101824a6672626d337471314886ecb8e622a5b4abeae927"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/作业HW2/1.txt",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/作业HW2/1.txt",
+      "bytes": 11,
+      "sha256": "8c123877efe6a6c6192338a82e54b6e5cdba680a7f0be1978e9e670e8fb87018"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/作业HW2/SHARE_MLSpring2021_HW2_1.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/作业HW2/SHARE_MLSpring2021_HW2_1.ipynb",
+      "bytes": 21087,
+      "sha256": "887c6e02017de4fe4cf450b2b9beec9bf2d8df83836784d31ea313c1473476f2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/作业HW2/SHARE_MLSpring2021_HW2_2.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/作业HW2/SHARE_MLSpring2021_HW2_2.ipynb",
+      "bytes": 24516,
+      "sha256": "cee05616219619b9da0eaaaa359895ad0136857760b9410e298a80641f2b4ba8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/作业不含数据集，太大上传不便.txt",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/作业不含数据集，太大上传不便.txt",
+      "bytes": 250,
+      "sha256": "dca6562ae79997d5826176162bdcbb4f973f327565c2e211b04a17ec3d1d7740"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW10 Attack/ML2023_HW10_sample_code.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW10 Attack/ML2023_HW10_sample_code.ipynb",
+      "bytes": 313423,
+      "sha256": "67006d002a7660db853ef326d77d48fd39b488faf604511190a32b1770a9a0cf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW14 Life-long Learning/ml2023_hw14_sample_code.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW14 Life-long Learning/ml2023_hw14_sample_code.ipynb",
+      "bytes": 190667,
+      "sha256": "a8d1acde00a9a57aa6d3561ed8365cbc3ba14b6027d903cf6fdc1c40d527a6f6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW15 Meta Learning/ML2023_HW15_Meta_Learning.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW15 Meta Learning/ML2023_HW15_Meta_Learning.ipynb",
+      "bytes": 33537,
+      "sha256": "08342940a554ccdd22c7457d80a303ee00d85267c6983e5e8647ff22f1a0e5cd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/Colab Tutorial/Google_Colab_Tutorial_2023.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/Colab Tutorial/Google_Colab_Tutorial_2023.ipynb",
+      "bytes": 23844,
+      "sha256": "691fcb3b39def1b68a41cd34aec45737fc039f86c7a9c083e66912d7403f651d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW6 Generative Model/hw6-diffusion-model.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW6 Generative Model/hw6-diffusion-model.ipynb",
+      "bytes": 32044,
+      "sha256": "4c60d093f36268f5121eb32635c5587a7cfea76f7fad621253d724c401f0a6cc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW9 Explainable AI/HW9_ExplainableAI.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW9 Explainable AI/HW9_ExplainableAI.ipynb",
+      "bytes": 262495,
+      "sha256": "3359e4981fe2886e64bf07a60a608e0dd70798eb1bb51935949814543d15cf96"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW3 CNN/ML2023_HW3_ImageClassification.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW3 CNN/ML2023_HW3_ImageClassification.ipynb",
+      "bytes": 262542,
+      "sha256": "509c4be3085ffb88c0200713316c5fbfa5cbe3736f4027b17186443ff8cff17d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW5 Transformer/ml2023_hw05.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW5 Transformer/ml2023_hw05.ipynb",
+      "bytes": 89814,
+      "sha256": "2b86c2abc4c2a4b44340f44275a27576384bfffa190a6c3b145a5ff6ab53a551"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW13 Network Compression/ml2023spring_hw13_samplecode.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW13 Network Compression/ml2023spring_hw13_samplecode.ipynb",
+      "bytes": 330224,
+      "sha256": "02b363f663441cb6cc1def4345dbab0b16609e0d00b20c41e4f5b86260e2882d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW11 Adaptation/hw11_domain_adaptation_en.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW11 Adaptation/hw11_domain_adaptation_en.ipynb",
+      "bytes": 607133,
+      "sha256": "3a24d2ce8b92f385d22fc9f363dcde1a1bd78fa4554aaf347988bcbd49f1b9fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW2 Classification/ML2023Spring_HW2.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW2 Classification/ML2023Spring_HW2.ipynb",
+      "bytes": 19853,
+      "sha256": "20034a2188bd16458ba3204769308e7b675750ba7768b691ae8017f798581fe8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW7 BERT/ML2023_HW7_Question_Answering.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW7 BERT/ML2023_HW7_Question_Answering.ipynb",
+      "bytes": 293137,
+      "sha256": "f1d494f85f2ad486c63e9e00be24c11b2aa803acd0ac5e32e8f949a799e3fb0b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW8 Auto-encoder/ML2023Spring_HW8.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW8 Auto-encoder/ML2023Spring_HW8.ipynb",
+      "bytes": 80632,
+      "sha256": "aa33d01c737794b49ceec4c68f76e342732a21e24d6c9fd6ea2acd24c9d5755e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/HW DATA.txt",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/HW DATA.txt",
+      "bytes": 250,
+      "sha256": "dca6562ae79997d5826176162bdcbb4f973f327565c2e211b04a17ec3d1d7740"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/README.md",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/README.md",
+      "bytes": 21689,
+      "sha256": "6204a3f2d8a8280ce3901e05f3eef095f1aeb36bb883e9d828076c58323384b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/12 RL/hw12_reinforcement_learning_english_version.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/12 RL/hw12_reinforcement_learning_english_version.ipynb",
+      "bytes": 272965,
+      "sha256": "da30f6b3e2f7bcb48c47006b7c634db0fadc15d2e9b00f56434be3891df0afde"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/04 Sequence as input/hw04.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/04 Sequence as input/hw04.ipynb",
+      "bytes": 27359,
+      "sha256": "f31adabc43829f8a63334361cbf2bf7e042577f44c760dd78c65638c0802affe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/02 What to do if my network fails to train/ML2022Spring_HW2.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/02 What to do if my network fails to train/ML2022Spring_HW2.ipynb",
+      "bytes": 32785,
+      "sha256": "b3d6022e2e5fbbc1e101d31a90d4b98d0569c97466b512e6dd3203f4b6bc342f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/09 Explainable AI/HW9_XAI.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/09 Explainable AI/HW9_XAI.ipynb",
+      "bytes": 50154,
+      "sha256": "4a430c708f8222634d9f0a65191fbc00416ea474f7db6da75302cac13bc3942d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/13 Network Compression/ml2022spring_hw13_samplecode.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/13 Network Compression/ml2022spring_hw13_samplecode.ipynb",
+      "bytes": 328752,
+      "sha256": "9b91744f5c65a8cff388a749abb387b04c1f4cdafc2c117cff646510b9694d36"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/05 Sequence to sequence/HW05.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/05 Sequence to sequence/HW05.ipynb",
+      "bytes": 89637,
+      "sha256": "0153cac4f9bde623f99e4ee7ef33591135d9e4ede425435859a32864ed967470"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/07 Self-supervised learning for Speech and Image/ML2022Spring_HW7.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/07 Self-supervised learning for Speech and Image/ML2022Spring_HW7.ipynb",
+      "bytes": 23265,
+      "sha256": "c6891c5d9c4d6cb3049dbc71757d95d4d9be6121c42fd51fab580e8ada1f23ba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/03 Images input/2022ML_HW3_Image_Classification.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/03 Images input/2022ML_HW3_Image_Classification.ipynb",
+      "bytes": 412976,
+      "sha256": "94860cb847cee9bc6f116b6d3bc11572963dec492906fb930d46cb76d062178e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/00 Colab&Pytorch/Google_Colab_Tutorial.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/00 Colab&Pytorch/Google_Colab_Tutorial.ipynb",
+      "bytes": 17464,
+      "sha256": "d5615002e241d15bceb7b1a92c311a348b1bd2bfa3e587f2835560829fe0834b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/00 Colab&Pytorch/Pytorch_Tutorial_2.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/00 Colab&Pytorch/Pytorch_Tutorial_2.ipynb",
+      "bytes": 48276,
+      "sha256": "f3672b29c4d16d0a2229429653e2275efee66ab662f61a69d6bac1c363aa03d1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/08 Auto-encoder Anomaly Detection/ML2022Spring_HW8.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/08 Auto-encoder Anomaly Detection/ML2022Spring_HW8.ipynb",
+      "bytes": 17194,
+      "sha256": "31cbef580fba1dd27030ef9e93296ac647e00a8f18adac2581e156aad798aa91"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/11 Adaptation/hw11_domain_adaptation_(en).ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/11 Adaptation/hw11_domain_adaptation_(en).ipynb",
+      "bytes": 465485,
+      "sha256": "10ae759843abb7ba116f9ae899d9b3707c4c46417e6d421e3e86716b81ba71f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/14 Life-long Learning/ML2022Spring_HW14.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/14 Life-long Learning/ML2022Spring_HW14.ipynb",
+      "bytes": 190408,
+      "sha256": "fd3a232b2d33e05d8ac223d8e8b5c38f00d949ca2d134d8a1d0984ac5f938b89"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/01_probability.ipynb",
       "backup": "files/20 科研/MachineLearning/notebooks/01_probability.ipynb",
-      "bytes": 1519,
-      "sha256": "7fac00717360cf605c03c4d20a1c4eb0b19626c14fc99866a576487c30483919"
+      "bytes": 16760,
+      "sha256": "d23f1c380ced89156efba5bcaf511db6890408f8259a336f4009df90daf6df96"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/U-Net_Learning/01_convolution.ipynb",
+      "backup": "files/20 科研/MachineLearning/notebooks/U-Net_Learning/01_convolution.ipynb",
+      "bytes": 762,
+      "sha256": "c5a67171422091729599729cdfd1659466016a180ca79042e021ca950a5c02f4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/U-Net_Learning/02_downsapling.ipynb",
+      "backup": "files/20 科研/MachineLearning/notebooks/U-Net_Learning/02_downsapling.ipynb",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/U-Net_Learning/Practice_Free.ipynb",
+      "backup": "files/20 科研/MachineLearning/notebooks/U-Net_Learning/Practice_Free.ipynb",
+      "bytes": 5814,
+      "sha256": "cded9c3fc5d7e29d2c94001d930a9f2f04394a98ca656aae093e87731a1f1309"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/李师兄的科研项目/从这里开始.md",
@@ -23173,6 +24793,29 @@
       "reason": "命中凭据模式，仅由私密快照覆盖"
     },
     {
+      "path": "10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习代码/SHAP_Results/shap图/shap一条龙.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 4344340
+    },
+    {
+      "path": "10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/combined_FirmSize_SOE_INDCD.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 4826506
+    },
+    {
+      "path": "10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/shap/shap_svg/combined_TI_OI_EI_pairwise.svg",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/shap1.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2496013
+    },
+    {
+      "path": "10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习+SHAP/机器学习+SHAP/shap2.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
       "path": "20 科研/乳房超声实验/医学图像分割训练/d2l/mxnet/chapter_computer-vision/image-augmentation.ipynb",
       "reason": "命中凭据模式，仅由私密快照覆盖"
     },
@@ -23351,6 +24994,66 @@
       "path": "20 科研/乳房超声实验/医学图像分割训练/d2l/pytorch/img/twogpu.svg",
       "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
       "bytes": 2917954
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW09/HW09.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2636619
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW06/HW06.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2720318
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/助教作业范例/HW14/HW14.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 3417876
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/08 Explainable AI&Adversarial Attack/作业HW9&HW10/hw9_xai.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2636619
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/06 GAN/作业HW6/hw6_GAN.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2719895
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/12 Life-Long&Compression/作业HW13&HW14/HW14_lifelong_learning.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 3417876
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW12 Reinforcement Learning/ML_2023_hw12_reinforcement_learning.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW1 Regression/ML2023Spring_HW1.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 14945494
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2023 ML/作业/HW4 Self attention/ML2023_hw04.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/06 Generation/ML_HW6.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/10 Attack/ML2022_hw10.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/01 Introductionof Deep Learning/ML2022Spring_HW1.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 11486711
+    },
+    {
+      "path": "20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/15 Meta Learning/ML2022_HW15_Meta_Learning.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
     },
     {
       "path": "20 科研/李师兄的科研项目/对实验任务的监测/报告工具依赖/PIL/ImageFont.py",

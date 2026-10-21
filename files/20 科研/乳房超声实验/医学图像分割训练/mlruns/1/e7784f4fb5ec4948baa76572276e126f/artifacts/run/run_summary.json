@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "dry_run": true,
+  "device": {
+    "selected": "mps",
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "mps_built": true,
+    "mps_available": true
+  },
+  "network": "egeunet",
+  "best_epoch": 1,
+  "selection_split": "validation",
+  "selection_metric": "validation_loss",
+  "best_validation_loss": 1.5023292303085327,
+  "test_evaluated_once_after_checkpoint_restore": true,
+  "work_dir": "/private/tmp/seg-integration-6EwqOL/ege-run",
+  "test_loss": 2.0173186361789703,
+  "test_foreground_dice": 0.0
+}

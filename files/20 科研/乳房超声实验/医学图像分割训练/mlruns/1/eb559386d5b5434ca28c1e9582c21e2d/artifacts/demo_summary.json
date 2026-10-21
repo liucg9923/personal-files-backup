@@ -1,0 +1,8 @@
+{
+  "run_id": "eb559386d5b5434ca28c1e9582c21e2d",
+  "experiment_id": "1",
+  "device": "mps",
+  "loss_first": 6.253769874572754,
+  "loss_last": 3.378126621246338,
+  "demo_only": true
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9336706399917603,
+    "validation_loss": 1.5023292303085327,
+    "validation_foreground_dice": 0.07915496724160984,
+    "steps": 1
+  }
+]
