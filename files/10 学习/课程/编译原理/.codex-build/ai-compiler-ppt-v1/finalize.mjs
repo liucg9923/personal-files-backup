@@ -21,7 +21,7 @@ const result = await finalizePresentation({
   layoutArgs: ['--expected-slide-size-emu', '12192000,6858000', '--validate-bullet-geometry', '--validate-heading-fit'],
   requiredNativeTableOwnerSlides: [],
   requirements: { explicitTotalSlideCount: 14, requiredNativeTableOwnerSlides: [], requiredNativeChartOwnerSlides: [] },
-  fontPolicy: { basis: 'design', families: ['PingFang SC', 'Menlo'] },
+  fontPolicy: { basis: 'design', families: ['Aptos'], scriptFonts: { ea: 'Aptos' } },
   verifyArtifactToolImport: true,
   receiptPath: path.join(stagingDir, 'AI与编译器_课堂展示版_2026-10.validation.json'),
 });
