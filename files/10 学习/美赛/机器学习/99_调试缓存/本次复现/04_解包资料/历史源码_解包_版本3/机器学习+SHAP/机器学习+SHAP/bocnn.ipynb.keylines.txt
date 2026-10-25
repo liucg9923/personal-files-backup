@@ -1,0 +1,19 @@
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import roc_auc_score, accuracy_score, precision_score, recall_score, f1_score
+from sklearn.preprocessing import StandardScaler
+df = pd.read_excel("C:/Users/qq190/Desktop/数据2.xlsx")
+X = df[features]
+y = df[target]
+scaler = StandardScaler()
+X_scaled = scaler.fit_transform(X)
+train_loader = DataLoader(train_dataset, batch_size=32, shuffle=True)
+test_loader = DataLoader(test_dataset, batch_size=32, shuffle=False)
+optimizer = optim.Adam(model.parameters(), lr=best_params['learning_rate'])
+'Accuracy': accuracy_score(all_labels, all_predictions),
+'Precision': precision_score(all_labels, all_predictions, zero_division=0),
+'Recall': recall_score(all_labels, all_predictions, zero_division=0),
+'F1-score': f1_score(all_labels, all_predictions, zero_division=0),
+'AUC': roc_auc_score(all_labels, all_probabilities)
+'learning_rate': 0.001,   # 示例值，请替换为你的实际最优参数
+X_train, X_test, y_train, y_test = train_test_split(
+X_scaled, y, test_size=0.3, random_state=run

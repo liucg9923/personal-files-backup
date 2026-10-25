@@ -1,0 +1,264 @@
+{
+  "pdf": "05_复现结果/老师两图复现_20261024/复现图_环形SHAP_XGBClassifier.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 57,
+  "text_trace_count": 57,
+  "stroke_path_count": 94,
+  "filled_region_count": 49,
+  "image_region_count": 23,
+  "summary": {
+    "fail": 0,
+    "warn": 10,
+    "contained_fill_overlays": 30,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "20",
+      "text_bbox": [
+        392.8456726074219,
+        332.7104797363281,
+        404.4569091796875,
+        344.3216857910156
+      ],
+      "other_text": null,
+      "other_bbox": [
+        397.4185485839844,
+        319.88134765625,
+        528.2096557617188,
+        419.9306640625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        35
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "1",
+      "text_bbox": [
+        462.3992919921875,
+        631.1126708984375,
+        471.81646728515625,
+        639.4124145507812
+      ],
+      "other_text": null,
+      "other_bbox": [
+        450.7269287109375,
+        510.5843200683594,
+        557.0771484375,
+        639.0928955078125
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        25
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "17",
+      "text_bbox": [
+        489.5126647949219,
+        242.85357666015625,
+        500.85888671875,
+        254.19976806640625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        474.55975341796875,
+        249.7265625,
+        568.1753540039062,
+        381.99652099609375
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        39
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "3",
+      "text_bbox": [
+        684.7009887695312,
+        244.31646728515625,
+        694.2032470703125,
+        251.8336181640625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        617.047607421875,
+        249.4468994140625,
+        710.2365112304688,
+        381.78912353515625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        3
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "15",
+      "text_bbox": [
+        780.5983276367188,
+        331.80908203125,
+        792.2095336914062,
+        343.4202880859375
+      ],
+      "other_text": null,
+      "other_bbox": [
+        657.1363525390625,
+        319.14361572265625,
+        787.81103515625,
+        419.58709716796875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        7
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "11",
+      "text_bbox": [
+        796.0084838867188,
+        525.8522338867188,
+        806.7354125976562,
+        536.7559204101562
+      ],
+      "other_text": null,
+      "other_bbox": [
+        664.2498779296875,
+        468.31451416015625,
+        797.4031372070312,
+        554.121826171875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        13
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "6",
+      "text_bbox": [
+        413.77313232421875,
+        585.33935546875,
+        422.39556884765625,
+        594.634765625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        288.7200012207031,
+        579.2399291992188,
+        418.20001220703125,
+        706.43994140625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        13
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "21",
+      "text_bbox": [
+        434.13043212890625,
+        280.24005126953125,
+        446.142822265625,
+        292.25250244140625
+      ],
+      "other_text": null,
+      "other_bbox": [
+        311.2799987792969,
+        151.31996154785156,
+        447.9599914550781,
+        290.27996826171875
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        18
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "1",
+      "text_bbox": [
+        462.3992919921875,
+        631.1126708984375,
+        471.81646728515625,
+        639.4124145507812
+      ],
+      "other_text": null,
+      "other_bbox": [
+        351.3599853515625,
+        638.3999633789062,
+        478.67999267578125,
+        773.6399536132812
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        12
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-image-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 raster image(s)",
+      "text": "12",
+      "text_bbox": [
+        738.6697998046875,
+        279.5320129394531,
+        750.6822509765625,
+        291.5444641113281
+      ],
+      "other_text": null,
+      "other_bbox": [
+        741.8400268554688,
+        173.16000366210938,
+        854.52001953125,
+        287.8800048828125
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    }
+  ]
+}

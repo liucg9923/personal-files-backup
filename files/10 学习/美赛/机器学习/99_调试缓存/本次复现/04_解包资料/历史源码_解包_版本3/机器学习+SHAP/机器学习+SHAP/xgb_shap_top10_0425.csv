@@ -1,0 +1,11 @@
+﻿rank,feature,shap_importance
+1,AIapp,0.3170383
+2,DigFin,0.3158775
+3,ExecComp,0.31136075
+4,DRTI,0.27470946
+5,OwnConc,0.23265459
+6,Inst,0.20195507
+7,HHI,0.20192617
+8,DigiTrans,0.19051558
+9,ExecAge,0.18697071
+10,ExecTen,0.16879517

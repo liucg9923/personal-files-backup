@@ -1,0 +1,75 @@
+{
+  "data_path": "/Users/liucg/我的文件/10 学习/美赛/机器学习/01_数据与参考图/数据_20260813_原始.xlsx",
+  "data_sha256": "2f66bd17366bf18e0b71a431d6fe1c72b971255da8c5953b62cb2ce724eaf63c",
+  "n_rows": 22009,
+  "n_features": 21,
+  "features": [
+    "EAP",
+    "RG",
+    "CG",
+    "SUB",
+    "MA",
+    "PC",
+    "LINST",
+    "ANAL",
+    "OP",
+    "HON",
+    "INN",
+    "Size",
+    "INDCD",
+    "Lev",
+    "Dual",
+    "Mshare",
+    "RF",
+    "HPF",
+    "Board",
+    "Indep",
+    "SOE"
+  ],
+  "target": "GW",
+  "target_counts": {
+    "0": 17825,
+    "1": 4184
+  },
+  "n_train_split": 15406,
+  "n_test": 6603,
+  "split": {
+    "test_size": 0.3,
+    "random_state": 42,
+    "stratified": true
+  },
+  "fit_scope": "all rows (teacher-style prior reproduction convention)",
+  "model": {
+    "objective": "binary:logistic",
+    "n_estimators": 101,
+    "max_depth": 4,
+    "learning_rate": 0.1021425494824389,
+    "subsample": 0.6871974939341186,
+    "colsample_bytree": 0.730044421112351,
+    "gamma": 0.7855416620025508,
+    "reg_alpha": 0.7555060174615779,
+    "reg_lambda": 0.5120959047056234,
+    "random_state": 42,
+    "n_jobs": 1,
+    "eval_metric": "logloss"
+  },
+  "shap_version": "0.54.1",
+  "xgboost_version": "3.4.1",
+  "interaction_shape": [
+    6603,
+    21,
+    21
+  ],
+  "max_offdiag_mean_abs": 0.032269144839607425,
+  "metrics_on_test": {
+    "accuracy": 0.8502195971528094,
+    "roc_auc": 0.8643001665737947
+  },
+  "panel_thresholds": {
+    "EAP": 0.0,
+    "RG": 16.0,
+    "OP": 0.471354816,
+    "LINST": 0.00296205
+  },
+  "run_utc": "2026-10-24T10:59:55.458448+00:00"
+}

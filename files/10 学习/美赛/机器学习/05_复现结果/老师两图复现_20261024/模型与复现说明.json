@@ -1,0 +1,124 @@
+{
+  "data_file": "/Users/liucg/我的文件/10 学习/美赛/机器学习/01_数据与参考图/数据_20260813_原始.xlsx",
+  "raw_rows": 22009,
+  "rows_used_after_dropna": 22009,
+  "dropped_rows": 0,
+  "source_missing_values": {
+    "Board": 25,
+    "Indep": 25
+  },
+  "train_split_rows_for_display": 15406,
+  "test_split_rows_for_display": 6603,
+  "target": "GW",
+  "features": [
+    "EAP",
+    "RG",
+    "CG",
+    "SUB",
+    "MA",
+    "PC",
+    "LINST",
+    "ANAL",
+    "OP",
+    "HON",
+    "INN",
+    "Size",
+    "INDCD",
+    "Lev",
+    "Dual",
+    "SOE",
+    "Mshare",
+    "RF",
+    "HPF",
+    "Board",
+    "Indep"
+  ],
+  "ring_order": [
+    "EAP",
+    "RG",
+    "CG",
+    "SUB",
+    "LINST",
+    "PC",
+    "ANAL",
+    "MA",
+    "OP",
+    "INN",
+    "HON",
+    "Lev",
+    "Size",
+    "INDCD",
+    "HPF",
+    "Mshare",
+    "RF",
+    "SOE",
+    "Dual",
+    "Board",
+    "Indep"
+  ],
+  "model": "XGBClassifier",
+  "model_fit": "selected model refit on all source rows; SHAP plotted on random_state=42 stratified test split",
+  "params": {
+    "colsample_bytree": 0.730044421112351,
+    "gamma": 0.7855416620025508,
+    "learning_rate": 0.1021425494824389,
+    "max_depth": 4,
+    "n_estimators": 101,
+    "reg_alpha": 0.7555060174615779,
+    "reg_lambda": 0.5120959047056234,
+    "subsample": 0.6871974939341186
+  },
+  "shap_values_shape": [
+    6603,
+    21
+  ],
+  "shap_interaction_shape": [
+    6603,
+    21,
+    21
+  ],
+  "class_counts": {
+    "0": 17825,
+    "1": 4184
+  },
+  "category_mapping": {
+    "RIE": [
+      "EAP",
+      "RG",
+      "CG",
+      "SUB"
+    ],
+    "NIE": [
+      "LINST",
+      "PC",
+      "ANAL",
+      "MA"
+    ],
+    "CIE": [
+      "OP",
+      "INN",
+      "HON",
+      "Lev"
+    ],
+    "CC": [
+      "Size",
+      "INDCD",
+      "HPF",
+      "Mshare",
+      "RF",
+      "Dual",
+      "SOE",
+      "Board",
+      "Indep"
+    ]
+  },
+  "outputs": [
+    "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/复现图_环形SHAP_XGBClassifier.png",
+    "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/复现图_SHAP交互矩阵与分组散点_XGBClassifier.png"
+  ],
+  "figure_claims": {
+    "ring": "Feature-level TreeSHAP contributions are shown in category blocks; color encodes feature value and the rank annulus encodes mean absolute SHAP ranking.",
+    "interaction": "The heatmap is mean absolute pairwise SHAP interaction magnitude; scatter panels show selected interaction values conditional on a thresholded second feature."
+  },
+  "reproduction_limit": "Teacher plotting code was not found locally; the data/model are auditable, while the ring geometry and category ordering are a structural reconstruction of the reference encoding."
+}

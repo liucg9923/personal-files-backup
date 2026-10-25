@@ -1,0 +1,116 @@
+{
+  "data_file": "/Users/liucg/我的文件/10 学习/美赛/机器学习/01_数据与参考图/数据_20260813_原始.xlsx",
+  "rows_in_source": 22009,
+  "missing_rows_dropped": 25,
+  "rows_used": 21984,
+  "train_rows": 15388,
+  "test_rows": 6596,
+  "features": [
+    "EAP",
+    "RG",
+    "CG",
+    "SUB",
+    "LINST",
+    "PC",
+    "ANAL",
+    "MA",
+    "OP",
+    "INN",
+    "HON",
+    "Lev",
+    "Size",
+    "INDCD",
+    "HPF",
+    "Mshare",
+    "RF",
+    "Dual",
+    "SOE",
+    "Board",
+    "Indep"
+  ],
+  "target": "GW",
+  "model_feature_order": [
+    "EAP",
+    "RG",
+    "CG",
+    "SUB",
+    "MA",
+    "PC",
+    "LINST",
+    "ANAL",
+    "OP",
+    "HON",
+    "INN",
+    "Size",
+    "INDCD",
+    "Lev",
+    "Dual",
+    "Mshare",
+    "RF",
+    "HPF",
+    "Board",
+    "Indep",
+    "SOE"
+  ],
+  "model": "XGBClassifier",
+  "model_fit": "RandomizedSearchCV on train split; SHAP on held-out test split",
+  "search_scoring": "neg_mean_squared_error",
+  "search_n_iter": 30,
+  "cv": 3,
+  "random_state": 42,
+  "best_params": {
+    "colsample_bytree": 0.8976682092226249,
+    "gamma": 0.7209399242521293,
+    "learning_rate": 0.07161215837047784,
+    "max_depth": 6,
+    "n_estimators": 164,
+    "reg_alpha": 0.6363326181858954,
+    "reg_lambda": 0.25046181860558414,
+    "subsample": 0.8359483390242175
+  },
+  "best_cv_score": -0.15596561285437405,
+  "class_counts": {
+    "0": 17801,
+    "1": 4183
+  },
+  "groups": {
+    "RIE": [
+      "EAP",
+      "RG",
+      "CG",
+      "SUB"
+    ],
+    "NIE": [
+      "LINST",
+      "PC",
+      "ANAL",
+      "MA"
+    ],
+    "CIE": [
+      "OP",
+      "INN",
+      "HON",
+      "Lev"
+    ],
+    "CC": [
+      "Size",
+      "INDCD",
+      "HPF",
+      "Mshare",
+      "RF",
+      "Dual",
+      "SOE",
+      "Board",
+      "Indep"
+    ]
+  },
+  "assumptions": [
+    "The original ring-figure training script was not found in the workspace.",
+    "The reference ring places Lev as the fourth CIE sector and starts CC at Size; this visible sector boundary is reproduced.",
+    "This is a structural reconstruction; exact teacher-model pixel identity is not claimed."
+  ],
+  "source_evidence": [
+    "03_模型实验/NPQ_多模型/02_笔记本/SHAP_特征重要性工作流.ipynb (XGBoost + GW + EAP/RG/CG/SUB workflow)",
+    "01_数据与参考图/参考图_03_环形SHAP.png (feature label order and category boundaries)"
+  ]
+}

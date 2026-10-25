@@ -1,0 +1,36 @@
+{
+  "data_file": "/Users/liucg/我的文件/10 学习/美赛/机器学习/01_数据与参考图/数据_20260813_原始.xlsx",
+  "rows_used": 22009,
+  "train_rows": 15406,
+  "test_rows": 6603,
+  "features": [
+    "RIE",
+    "NIE",
+    "CIE",
+    "SOE",
+    "RF",
+    "HPF"
+  ],
+  "target": "GW",
+  "model": "XGBClassifier",
+  "model_fit": "selected model refit on all rows; SHAP plotted on random_state=42 test split",
+  "params": {
+    "colsample_bytree": 0.730044421112351,
+    "gamma": 0.7855416620025508,
+    "learning_rate": 0.1021425494824389,
+    "max_depth": 4,
+    "n_estimators": 101,
+    "reg_alpha": 0.7555060174615779,
+    "reg_lambda": 0.5120959047056234,
+    "subsample": 0.6871974939341186
+  },
+  "shap_interaction_shape": [
+    6603,
+    6,
+    6
+  ],
+  "class_counts": {
+    "0": 17825,
+    "1": 4184
+  }
+}

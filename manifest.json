@@ -4141,6 +4141,1308 @@
       "sha256": "fa52eae15ed70d29162dc66f6ce1c88c9cc16350989037fd7ebb6abeca9e28b8"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/牛津词典/oaldpe-jquery-3.6.0.min.js",
+      "backup": "files/10 学习/英语/ 词典/牛津词典/oaldpe-jquery-3.6.0.min.js",
+      "bytes": 89501,
+      "sha256": "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/牛津词典/oaldpe.css",
+      "backup": "files/10 学习/英语/ 词典/牛津词典/oaldpe.css",
+      "bytes": 178994,
+      "sha256": "c496b3d92fd1ca26db8ab759e1ada4421191fa06dedfbfb43fb8f386b20b53df"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/牛津词典/oaldpe.js",
+      "backup": "files/10 学习/英语/ 词典/牛津词典/oaldpe.js",
+      "bytes": 85973,
+      "sha256": "a92cab84e5e4a98f44d89c7a8cec33ed06aee9ca1789fcffd40c8d208e053352"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/朗文词典/lm6.css",
+      "backup": "files/10 学习/英语/ 词典/朗文词典/lm6.css",
+      "bytes": 9757,
+      "sha256": "0ec5da8e8a65fa2180ff55f40a730a48bf11194d54dbc8ee08154b36da8debe5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/朗文词典/lm6.js",
+      "backup": "files/10 学习/英语/ 词典/朗文词典/lm6.js",
+      "bytes": 1839,
+      "sha256": "2dc33a9870f8b3d62b0ba63ac0c6966f47199e679dfd608cdbf4fb910927d5c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/00_工作区说明/README_工作区说明.md",
+      "backup": "files/10 学习/美赛/机器学习/00_工作区说明/README_工作区说明.md",
+      "bytes": 4020,
+      "sha256": "b5ebae02986286468968c28b9037c4ecdf755c21b0246792707ef4338a87b821"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/03_中间输出/GW_SHAP六特征/model_info.json",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/03_中间输出/GW_SHAP六特征/model_info.json",
+      "bytes": 824,
+      "sha256": "1b1cff085b7786bc0b3bfc21523ac2219a0ae2bf4b9dbf3d2101e74bd7bb55b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/复现_老师两张SHAP图.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/复现_老师两张SHAP图.py",
+      "bytes": 21228,
+      "sha256": "c2fe8447d8b9a025ba18bcda19c0fe1f85cd276aa828d4b02b83d2a8eac0c41b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/构建_复现工作簿.mjs",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/构建_复现工作簿.mjs",
+      "bytes": 10422,
+      "sha256": "65524d3e23d7ec11bdd894fc9afaff18ed0e4d38f12e97da54b4be1d63189556"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/查询_图表API.mjs",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/查询_图表API.mjs",
+      "bytes": 264,
+      "sha256": "e28a5fb50f2058851a25006895b123e50783eecfea12ad8e76822fc54b90b05c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/查询_图表API补充.mjs",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/查询_图表API补充.mjs",
+      "bytes": 258,
+      "sha256": "e9a7213079d8b4270f16689c85b62ee369eaa94e7aa5d57d26541c79ce9be06c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/查询_标记API.mjs",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/查询_标记API.mjs",
+      "bytes": 228,
+      "sha256": "9e0809c0589de6a43945f85654774d4f500f8fae0bb9b32ef9206990d7da7a95"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/检查_源数据工作簿.mjs",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/检查_源数据工作簿.mjs",
+      "bytes": 835,
+      "sha256": "98b810e5a8908e7cdd99e4452688de8c044ae7d39baa6f9eda7e6b6e15e9b689"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/比较_GW模型变体.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/比较_GW模型变体.py",
+      "bytes": 1087,
+      "sha256": "093b2a64434c2fdf15e3ceda6cd874aa8f74675306670938d94b781ab0dba5a9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_IE_SHAP全量尺度.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_IE_SHAP全量尺度.py",
+      "bytes": 1572,
+      "sha256": "6caaee8b40c329eb491a110d4024f343b05b7b83c3b763dc144241f9a293c72e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_IE_SHAP尺度.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_IE_SHAP尺度.py",
+      "bytes": 1413,
+      "sha256": "9553b199cb339fadc3138ee687c8808ae1766aeab7899c9dbbac2f2ecec2b9d2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_SHAP尺度.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_SHAP尺度.py",
+      "bytes": 1621,
+      "sha256": "a334011b5cf5cfb2d6185db5b530470371a85a4cd080789d6e7c19d90accd9f8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_SHAP概率输出.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/测试_SHAP概率输出.py",
+      "bytes": 1107,
+      "sha256": "fdaa2972be52c92e0d2a69aeadbf2a5c7d9b29908d93c11f21bc698a95162bd1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/生成_GW_SHAP21交互矩阵分组散点.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/生成_GW_SHAP21交互矩阵分组散点.py",
+      "bytes": 13508,
+      "sha256": "a6b619517947b869018e16a9ab036951f1e0e7503daeeaa4e473dc0b473bb7ff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/生成_GW_SHAP六特征复现图.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/生成_GW_SHAP六特征复现图.py",
+      "bytes": 5101,
+      "sha256": "39d508ea948cf556e462053ec1ec85d7d303320092e711b4811b4f6cb8b100d4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/验证_复现工作簿.mjs",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/01_脚本/验证_复现工作簿.mjs",
+      "bytes": 1692,
+      "sha256": "19dca2876d36abb4b78db519e0da2b2881dcb58a53814f847ce0acb536023868"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_group5_from_0425.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_group5_from_0425.py",
+      "bytes": 10024,
+      "sha256": "595c3ec8415d516777b5fa381e4079875533598941fdc363ea30467575d2a09e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_interaction_0425_ti_oi_ei.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_interaction_0425_ti_oi_ei.py",
+      "bytes": 11755,
+      "sha256": "77297c326fb6d3ce292960ee77c05ecc07bbeab83f91caf66151054460f3d068"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_ti_oi_ei_pairwise.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_ti_oi_ei_pairwise.py",
+      "bytes": 7570,
+      "sha256": "eee45d44c0bc958ab6e993a1cd863658d118914b6fffe61e591b71fbb5e54e50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap交互图.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap交互图.ipynb",
+      "bytes": 590816,
+      "sha256": "1ac81b1194f7781bc10f4ee300332eead2c0cd5ee1eb1f4f8e603e3c52f395c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap交互图.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap交互图.py",
+      "bytes": 9462,
+      "sha256": "9bd49d71ec6f3d1b05a346cfd67c9dd7ca670e48137e3bd8ca93eb9a5cff63af"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_FirmSize.svg",
+      "bytes": 550938,
+      "sha256": "fd506cc1a063656a972b447c17e8d4e520d237f5dd07904f33c2afbddd2cdae1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_INDCD.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_INDCD.svg",
+      "bytes": 550431,
+      "sha256": "67fdf956d01ae8ad4eca9120eb583e1a31a04d21908ccf97771a665c199c60d8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_Monopoly.svg",
+      "bytes": 187606,
+      "sha256": "525afea28c7c9beca7ff3e9fe7d3ccadffda804a21886bb00ec07642904ff9a5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_SOE.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/EI_SOE.svg",
+      "bytes": 543537,
+      "sha256": "f20e029a84c20ff6fd67f1943986e174364f994d6b5531eec29ce5224acd4c19"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_FirmSize.svg",
+      "bytes": 552823,
+      "sha256": "334659a51c180225cc4f7c3060bbad672a5cfb2adc24066a2bb1b376f936080a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_INDCD.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_INDCD.svg",
+      "bytes": 550403,
+      "sha256": "c3a49ef57ae9e8c942066e875629c2498754293bcc6b7e2b2675284fe4e23b05"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_Monopoly.svg",
+      "bytes": 187963,
+      "sha256": "d995a305b53c49fe9d7ea86944f7a7b3d93e4bd421abc67e60c9eed30447db47"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_SOE.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/OI_SOE.svg",
+      "bytes": 547524,
+      "sha256": "414020d82e1cb11bb80c970470f217d8a4fa9314b74c56aa13f174b6f6d24512"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_FirmSize.svg",
+      "bytes": 552712,
+      "sha256": "0d683b5fa4564ed0fe3cce764de7991f444b2e2077cfab4cbb579932b4075839"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_INDCD.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_INDCD.svg",
+      "bytes": 552195,
+      "sha256": "8a8414dd65276700ae2c76a0665e466e36fb8b31262f8702a808acffcb258ebb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_Monopoly.svg",
+      "bytes": 183311,
+      "sha256": "a97f7548c2bb8197b1f3f60dbb201e93ede3e2517f0f61deef5af50c6bfe83c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_SOE.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/TI_SOE.svg",
+      "bytes": 551755,
+      "sha256": "6b71f5e3110aa36bda2ec57d3916419f094f25ace34f8f81e9cceb8479568bd8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/combined_FirmSize_SOE_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/combined_FirmSize_SOE_Monopoly.svg",
+      "bytes": 1521032,
+      "sha256": "4a57945f43a98bfc7262e2bd9c056c1bbd4ce8c4c7f3f72b20932c7689f778fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group1_AIapp_bar.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group1_AIapp_bar.svg",
+      "bytes": 43119,
+      "sha256": "c77f92f2cc967f97bc729513365a0b0bc523c3bf3399c8c84e8454424b382e71"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group1_AIapp_summary.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group1_AIapp_summary.svg",
+      "bytes": 128399,
+      "sha256": "bb83cfbc520fcf8370acda6bcfd59720bc2083018f0620adc38f2fdd1138ebe4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group2_DigExec_bar.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group2_DigExec_bar.svg",
+      "bytes": 47505,
+      "sha256": "29689c429f751216da84c971905d4ce20f862337475b177a7fc9cbfc706d977b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group2_DigExec_summary.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group2_DigExec_summary.svg",
+      "bytes": 115560,
+      "sha256": "5ecff3a5a8047bfda1d2042ba50ca066c1f91d396040e99500d620e3f33843b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group3_DigFin_bar.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group3_DigFin_bar.svg",
+      "bytes": 40778,
+      "sha256": "7ce52d5ac40a51982d393adce9dd2d1e1553f5df8ef64a32250aaa3f73c19c85"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group3_DigFin_summary.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/group3_DigFin_summary.svg",
+      "bytes": 237342,
+      "sha256": "27013f31d146b36a05efd36df139af43b94864dcfc028b591e2d634108d51cbe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/interaction_matrix_15features.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/interaction_matrix_15features.svg",
+      "bytes": 96744,
+      "sha256": "c6b7b7e606a93fcda2c7805abe564a9c4087c8652cc4f8b1a08c5883e63cffc4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/interaction_matrix_TI_OI_EI.svg",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/interaction_matrix_TI_OI_EI.svg",
+      "bytes": 68646,
+      "sha256": "171c580279f109d93377ead6d2717fa9fa02617e52a2ac43a3330b0aef1b3505"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_Mean_SD_replacement.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_Mean_SD_replacement.csv",
+      "bytes": 657,
+      "sha256": "fb2120384cd14b5ea5aef579c73b2a0383fd2e8c0ef008c1267b4752dec889d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_split_info.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_split_info.csv",
+      "bytes": 244,
+      "sha256": "d61f8b4e92f61e9c49f4be394a88e63f22730033e452287d9fd92ec2899517ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_7models_company_721_summary.csv",
+      "bytes": 1630,
+      "sha256": "6d0d037c6f078ccbecc4a9fa8a083d0b1894c856b5585a85573d65c7e4007e87"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_XGBoost_imbalance_comparison.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_XGBoost_imbalance_comparison.csv",
+      "bytes": 332,
+      "sha256": "f1bd953bd1d6c07f811c6e268ac56b9a2ee43230bbad230e962e85fff10c558c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb",
+      "bytes": 14755,
+      "sha256": "045c32d0505907454a1df06e39a7205f5679472df703e354f3f5bd8b1a26c054"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/bocnn.ipynb.keylines.txt",
+      "bytes": 1082,
+      "sha256": "983fa2c563971bd49c2592b5f0de116f8db0bb246bd121d8d9b58a78870870b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/borf.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/borf.ipynb",
+      "bytes": 11844,
+      "sha256": "47283d0e0d28fcac802505eaa86ecea95f076e1373b7a905e15b14ddd9d659bc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/borf.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/borf.ipynb.keylines.txt",
+      "bytes": 969,
+      "sha256": "987ed4df74dc654a94489052e0d542d5d7c5747d5a04bfc0d9203a9f5a1e3670"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/cnn.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/cnn.ipynb",
+      "bytes": 28181,
+      "sha256": "90e6e50b4737b38cecc82763c3beacb7d37c0b81305f3afb3ac3cc8c340648f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/cnn.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/cnn.ipynb.keylines.txt",
+      "bytes": 914,
+      "sha256": "399dd0edea3573a5811bd81109f9996542a520bcb2e1b3bfcf17cab29f306442"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/combine_two_shap_plots.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/combine_two_shap_plots.py",
+      "bytes": 12943,
+      "sha256": "168701a1b531f227ba9d4ddd69a2e3b0c5d70593cc4d962af7cb103481da7add"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_importance_results.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_importance_results.csv",
+      "bytes": 780,
+      "sha256": "9eb39fa5fa2592ef547f94d6b2ccf48ac54816bfeaa29737efe13bf119a4e7db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_rf_xgb_shap_20260501.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_rf_xgb_shap_20260501.csv",
+      "bytes": 2486,
+      "sha256": "1e3f39f298ccbfc445a3241fc91496f279e3ba00ffe527e9ac994a2d17c30805"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_vs_multiclass3_compare_20260501.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_binary_vs_multiclass3_compare_20260501.csv",
+      "bytes": 959,
+      "sha256": "19f4ca630155ca733b8a56f0622d10a8b3a6945c48b9446d990fde43cd2e3639"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_multiclass3_rf_xgb_shap_20260501.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_multiclass3_rf_xgb_shap_20260501.csv",
+      "bytes": 2318,
+      "sha256": "fb4c8470d09de6f22584afc9c0dca3bb7c59858559ac15ff1520ccf7c113cd79"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_rf_xgb_shap_company721.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_ranking_rf_xgb_shap_company721.csv",
+      "bytes": 2340,
+      "sha256": "42d04f6da5cec561a993e498eb8a36121ab503cbe8e7266988a81e4f3562710f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_model.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_model.csv",
+      "bytes": 447,
+      "sha256": "7d130f5b43c28bd483676e891e3c938dceb4ed11cfa207e5cb9f5c92c258aa6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_shap.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_rf_shap.csv",
+      "bytes": 468,
+      "sha256": "6d4df19c83cc696130c8225ba6590e47c47ad570c25726400e756e5d5828874e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_model.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_model.csv",
+      "bytes": 369,
+      "sha256": "27d1a80a55d83bedc01f3255413b547d2f7db1ba48ae89037ba95a552d687996"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_shap.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/feature_top10_xgb_shap.csv",
+      "bytes": 352,
+      "sha256": "8996d2c8832f7ab850f6ad416e61f30c84faab8c677e90d5d01e6e63be432d7a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores(1).csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores(1).csv",
+      "bytes": 621121,
+      "sha256": "1aa4e2cde7f8ec0b40c020f5ac8f8b6f365d0f8fc3bc1c754d774b4775af545e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_centers.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_centers.csv",
+      "bytes": 110,
+      "sha256": "3503c30ac1a3b0e34d9d024baf8fcc8f32f2d7ee5429b7511dac1038126a1fc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_kmeans.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_kmeans.csv",
+      "bytes": 721205,
+      "sha256": "46578fc677c29d68acb6af9a75610032e4f44bf7a4517f577bb037f70a7be5d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/firm_year_scores_cluster3_summary.csv",
+      "bytes": 246,
+      "sha256": "13c92f5132daf99718b95f8f518a0b3751f25a4c0b25abf9974dfd28387f93ed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb",
+      "bytes": 38731,
+      "sha256": "97b1ec13a45466fefa8ba39497b5ac2d28b279c7fbf8fb85a5d6fad01174cbb1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/knn+lr+svm.ipynb.keylines.txt",
+      "bytes": 3378,
+      "sha256": "4a62fbf4287b85e57c14914219b319586c829d20c71588edc6dc1e6d15197c8b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/make_7models_replacement_table.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/make_7models_replacement_table.py",
+      "bytes": 2094,
+      "sha256": "60929083335b78398c5ed7320b7f02368eb3ea748775893cbaafafedc3c9bfbf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_split_info.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_split_info.csv",
+      "bytes": 278,
+      "sha256": "c207933cb72ee3d167cf0a57d201c23ffd7580f0edf8707c5543c2cf71e4da8a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_tuned_v1_summary.csv",
+      "bytes": 1636,
+      "sha256": "183a22b9c07b6abdb186ace5a941357a1a5773c6ea1a41882dfa1c85c2716e20"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_split_info.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_split_info.csv",
+      "bytes": 235,
+      "sha256": "f0c9fe7e7f61b3ac8f56234b3771df1686ba4f46560053490d810c6454966cb9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_7models_company_721_v1_summary.csv",
+      "bytes": 1625,
+      "sha256": "6067f5c83387f0a680296409454e3a7f413913a62efe5bd34f29929416ca7df9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_summary.csv",
+      "bytes": 1989,
+      "sha256": "69f7f9186f247285dcb4969f43550abd68ebbce1e96448d73d016e142bc0d524"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_all_runs.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_all_runs.csv",
+      "bytes": 18559,
+      "sha256": "5ebd7be4424ad821768bd019d1c7ef58d02ee3d827f389f9ba6ef94fed50d5aa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized20_v2_summary.csv",
+      "bytes": 1980,
+      "sha256": "476da876565aaf2671fa08ee0c38cbd9ecc1e6dcd709570bf22087df7f3cb23b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_optimized_summary.csv",
+      "bytes": 1984,
+      "sha256": "392d20f896f07c3c38118388e8ef40f77d7a3d0d24c6af02ca243642f4d5258f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_pos2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_pos2_summary.csv",
+      "bytes": 1981,
+      "sha256": "75cfd142e1541fb0d4cfbbf1620f3296e2cea9cf9dc15b499da65774b582972c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke2_summary.csv",
+      "bytes": 1204,
+      "sha256": "f89f39d460acd351a50ceb681cbbbc47a567219d037526fc06413471fb018bf8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_9models_smoke_summary.csv",
+      "bytes": 1925,
+      "sha256": "fd6524d8b7d165ba4828379826e93a79e8d04f3abdb61b856f2b47b97abccc2e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_fixna_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_fixna_smoke_summary.csv",
+      "bytes": 1894,
+      "sha256": "cac215314bc2e01c5a3d5ae99f060e1430394718cb58b105e30bea4e7785107d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_gpu_ready_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_gpu_ready_smoke_summary.csv",
+      "bytes": 1219,
+      "sha256": "04ddd729bccb48c8612d84a3f60be834a42351647e3a90ce0045cb6aaa3d6d9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_pos2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_pos2_summary.csv",
+      "bytes": 1980,
+      "sha256": "3d65d5da49a7a29b9ad504e2d0eb8cf2db77ea65b5d9661397a9a991e095d8ea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_legacy_smoke_summary.csv",
+      "bytes": 1891,
+      "sha256": "ff1e840891fee732fa6ea15fe5396ddf5f425dd8995b7000616461efcdc561cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_opt2_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_opt2_smoke_summary.csv",
+      "bytes": 1994,
+      "sha256": "9e693fb039e2e0c0ea8f452f4ad10a8d761e162d45ac5c2ccd14990006d97341"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_opt_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_opt_smoke_summary.csv",
+      "bytes": 1992,
+      "sha256": "0b00368a312df5ac13c16050dd341bdba85c140c3d73bafeb4599046516bea13"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_run1_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_run1_summary.csv",
+      "bytes": 834,
+      "sha256": "80de13e6d20f891eccc33471ecb57499461b0c301adc35c0ffb39cb60ddbcf5d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_time_split_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/npq_regression_r2_time_split_summary.csv",
+      "bytes": 821,
+      "sha256": "e70dd37aed6f2959debb668fb138a1b21aeb81990824b282dfe2dde82e9ed15e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb",
+      "bytes": 8194,
+      "sha256": "76d255e06208cc3ebd0ee125db00fd30a96f3e206a5e3fd2913606a6d50625b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf-svm.ipynb.keylines.txt",
+      "bytes": 885,
+      "sha256": "a76c800475ed7c18894e91686af92f9e0c16ab1bc39db020128078ed1c898776"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf_shap_top10_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf_shap_top10_0425.csv",
+      "bytes": 346,
+      "sha256": "6a5910e2eaef3fe3fbbf006f36067237051a968989560d8e129a60c214d10525"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_full_ranking_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_full_ranking_0425.csv",
+      "bytes": 1125,
+      "sha256": "cd7dfc86a3f5d6be06542f915a07d379287e0faecf1838552f8165cefa1140e3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_top5_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/rf_xgb_shap_top5_0425.csv",
+      "bytes": 400,
+      "sha256": "3f706309740c13c5d0c23624d60af16b3c972deeaccebc5834665a6fceb6b950"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_calibration_brier_data4.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_calibration_brier_data4.py",
+      "bytes": 6728,
+      "sha256": "a69e61ca380e8739e304dbfa0e528124c7e775aa5905a6b4105bd215a99735a7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_npq_7models_company_split.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_npq_7models_company_split.py",
+      "bytes": 29464,
+      "sha256": "f9563edef99db962b78f34caeec636b1390ef8ccadc1850c030c259b8b7697c3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_npq_9models.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_npq_9models.py",
+      "bytes": 25156,
+      "sha256": "d254f0d22b9971996e70c1c7330a2322367cd38d2f05c3b9d7bb878c04cd470e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_npq_regression_r2.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_npq_regression_r2.py",
+      "bytes": 8433,
+      "sha256": "e58a7ebb0c8514af4ee03dc3e37b4d2efcc54c277a7a58ae1096f3ebe4465df8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_xgboost_imbalance_comparison.py",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/run_xgboost_imbalance_comparison.py",
+      "bytes": 2204,
+      "sha256": "cdf5034fff763bc67c7b63935d64b6b22f4465a9e007293e55408911ec2cab0d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb",
+      "bytes": 19013,
+      "sha256": "53b2eb10172cbaf25c32f1b429a3936c7c83b321f491a02eb58a289d6f8f5d39"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/xgb+rf.ipynb.keylines.txt",
+      "bytes": 1506,
+      "sha256": "65d22277afbac272379d98a792400eb0b5e26bd508e816c6b4fa8b51776c44b0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/xgb_shap_top10_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/xgb_shap_top10_0425.csv",
+      "bytes": 242,
+      "sha256": "3aac16f8cd3e08674fc72b55018937fc472577a12eb264e2c60f6c86623b6a6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/.vscode/settings.json",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/.vscode/settings.json",
+      "bytes": 134,
+      "sha256": "08cb8065f64b656719d75299f1c153c6667b46d549e18af1749ac4fea610de50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Brier_Score_results.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Brier_Score_results.csv",
+      "bytes": 336,
+      "sha256": "778da74591881db928797e65b67196f91d31b41614926ce25cc5f36f1e0535e9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Calibration_curve_bins.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Calibration_curve_bins.csv",
+      "bytes": 3263,
+      "sha256": "c163c400e0291e6564a521938cf8897a9a3bb331b3ad80983676fbb2adbac099"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Test_probabilities.csv",
+      "backup": "files/10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/20260813_data4_calibration_brier/Test_probabilities.csv",
+      "bytes": 561308,
+      "sha256": "e570583435cd071e3dfdc5118be61ca4f1238c3f64c42eb40e39b73660e39c4b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/合并_SHAP重要性与蜂群图.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/合并_SHAP重要性与蜂群图.py",
+      "bytes": 13125,
+      "sha256": "172b703364eaef0b5ef4940bb51285c2f7087f34f04a8ffc2fc6f96ce46e2111"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/生成_七模型均值标准差表.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/生成_七模型均值标准差表.py",
+      "bytes": 2193,
+      "sha256": "156c9bb1be09b8b533a0113e3909af3b37c8c2386b14e5b2c0fdd958d259e26c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_20260813数据4_校准与Brier.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_20260813数据4_校准与Brier.py",
+      "bytes": 6853,
+      "sha256": "9c903207338ab7356b417e2680004985753083eb0a9e852b6c8226a46f214b9e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_GW_XGBoost_类别不平衡对比.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_GW_XGBoost_类别不平衡对比.py",
+      "bytes": 2372,
+      "sha256": "22faf7d6127dc310cbb34d05df5dc0ac4cc3da2788188ca5be466e2a629ea7c6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_NPQ_七模型公司划分.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_NPQ_七模型公司划分.py",
+      "bytes": 29450,
+      "sha256": "a560a9d58bd7c7ab6d96af6ebd4b1ef6c0f5f443d32a36b771aec5c71691e001"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_NPQ_九模型对比.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_NPQ_九模型对比.py",
+      "bytes": 25142,
+      "sha256": "5fd5cacb58cd4415d543501c8ca7ab5eeb96cfd51236358b3a67444f0c907820"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_NPQ_回归_R2.py",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/01_代码/运行_NPQ_回归_R2.py",
+      "bytes": 8401,
+      "sha256": "976aba049a1242a73af4d71c7d6c3d81a5f1dd7a1c0e37fc2d5e47bbfcdd1faf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/20260813_data4_7models_company_721_split_info.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/20260813_data4_7models_company_721_split_info.csv",
+      "bytes": 244,
+      "sha256": "d61f8b4e92f61e9c49f4be394a88e63f22730033e452287d9fd92ec2899517ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/20260813_data4_7models_company_721_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/20260813_data4_7models_company_721_summary.csv",
+      "bytes": 1630,
+      "sha256": "6d0d037c6f078ccbecc4a9fa8a083d0b1894c856b5585a85573d65c7e4007e87"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/firm_year_scores_cluster3_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/firm_year_scores_cluster3_summary.csv",
+      "bytes": 246,
+      "sha256": "13c92f5132daf99718b95f8f518a0b3751f25a4c0b25abf9974dfd28387f93ed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_tuned_v1_split_info.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_tuned_v1_split_info.csv",
+      "bytes": 278,
+      "sha256": "c207933cb72ee3d167cf0a57d201c23ffd7580f0edf8707c5543c2cf71e4da8a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_tuned_v1_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_tuned_v1_summary.csv",
+      "bytes": 1636,
+      "sha256": "183a22b9c07b6abdb186ace5a941357a1a5773c6ea1a41882dfa1c85c2716e20"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_v1_split_info.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_v1_split_info.csv",
+      "bytes": 235,
+      "sha256": "f0c9fe7e7f61b3ac8f56234b3771df1686ba4f46560053490d810c6454966cb9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_v1_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_7models_company_721_v1_summary.csv",
+      "bytes": 1625,
+      "sha256": "6067f5c83387f0a680296409454e3a7f413913a62efe5bd34f29929416ca7df9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized20_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized20_summary.csv",
+      "bytes": 1989,
+      "sha256": "69f7f9186f247285dcb4969f43550abd68ebbce1e96448d73d016e142bc0d524"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized20_v2_all_runs.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized20_v2_all_runs.csv",
+      "bytes": 18559,
+      "sha256": "5ebd7be4424ad821768bd019d1c7ef58d02ee3d827f389f9ba6ef94fed50d5aa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized20_v2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized20_v2_summary.csv",
+      "bytes": 1980,
+      "sha256": "476da876565aaf2671fa08ee0c38cbd9ecc1e6dcd709570bf22087df7f3cb23b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_optimized_summary.csv",
+      "bytes": 1984,
+      "sha256": "392d20f896f07c3c38118388e8ef40f77d7a3d0d24c6af02ca243642f4d5258f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_pos2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_pos2_summary.csv",
+      "bytes": 1981,
+      "sha256": "75cfd142e1541fb0d4cfbbf1620f3296e2cea9cf9dc15b499da65774b582972c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_smoke2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_smoke2_summary.csv",
+      "bytes": 1204,
+      "sha256": "f89f39d460acd351a50ceb681cbbbc47a567219d037526fc06413471fb018bf8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_9models_smoke_summary.csv",
+      "bytes": 1925,
+      "sha256": "fd6524d8b7d165ba4828379826e93a79e8d04f3abdb61b856f2b47b97abccc2e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_fixna_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_fixna_smoke_summary.csv",
+      "bytes": 1894,
+      "sha256": "cac215314bc2e01c5a3d5ae99f060e1430394718cb58b105e30bea4e7785107d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_gpu_ready_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_gpu_ready_smoke_summary.csv",
+      "bytes": 1219,
+      "sha256": "04ddd729bccb48c8612d84a3f60be834a42351647e3a90ce0045cb6aaa3d6d9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_legacy_smoke_pos2_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_legacy_smoke_pos2_summary.csv",
+      "bytes": 1980,
+      "sha256": "3d65d5da49a7a29b9ad504e2d0eb8cf2db77ea65b5d9661397a9a991e095d8ea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_legacy_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_legacy_smoke_summary.csv",
+      "bytes": 1891,
+      "sha256": "ff1e840891fee732fa6ea15fe5396ddf5f425dd8995b7000616461efcdc561cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_opt2_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_opt2_smoke_summary.csv",
+      "bytes": 1994,
+      "sha256": "9e693fb039e2e0c0ea8f452f4ad10a8d761e162d45ac5c2ccd14990006d97341"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_opt_smoke_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_opt_smoke_summary.csv",
+      "bytes": 1992,
+      "sha256": "0b00368a312df5ac13c16050dd341bdba85c140c3d73bafeb4599046516bea13"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_regression_r2_run1_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_regression_r2_run1_summary.csv",
+      "bytes": 834,
+      "sha256": "80de13e6d20f891eccc33471ecb57499461b0c301adc35c0ffb39cb60ddbcf5d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_regression_r2_time_split_summary.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/npq_regression_r2_time_split_summary.csv",
+      "bytes": 821,
+      "sha256": "e70dd37aed6f2959debb668fb138a1b21aeb81990824b282dfe2dde82e9ed15e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/校准_Brier_20260813数据4/Brier_Score_results.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/校准_Brier_20260813数据4/Brier_Score_results.csv",
+      "bytes": 336,
+      "sha256": "778da74591881db928797e65b67196f91d31b41614926ce25cc5f36f1e0535e9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/校准_Brier_20260813数据4/Calibration_curve_bins.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/校准_Brier_20260813数据4/Calibration_curve_bins.csv",
+      "bytes": 3263,
+      "sha256": "c163c400e0291e6564a521938cf8897a9a3bb331b3ad80983676fbb2adbac099"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/校准_Brier_20260813数据4/Test_probabilities.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/06_运行摘要/校准_Brier_20260813数据4/Test_probabilities.csv",
+      "bytes": 561308,
+      "sha256": "e570583435cd071e3dfdc5118be61ca4f1238c3f64c42eb40e39b73660e39c4b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/99_缓存/.vscode/settings.json",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/99_缓存/.vscode/settings.json",
+      "bytes": 134,
+      "sha256": "08cb8065f64b656719d75299f1c153c6667b46d549e18af1749ac4fea610de50"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP_特征重要性.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP_特征重要性.csv",
+      "bytes": 780,
+      "sha256": "9eb39fa5fa2592ef547f94d6b2ccf48ac54816bfeaa29737efe13bf119a4e7db"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前五_RF与XGBoost_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前五_RF与XGBoost_0425.csv",
+      "bytes": 400,
+      "sha256": "3f706309740c13c5d0c23624d60af16b3c972deeaccebc5834665a6fceb6b950"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_RF_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_RF_0425.csv",
+      "bytes": 346,
+      "sha256": "6a5910e2eaef3fe3fbbf006f36067237051a968989560d8e129a60c214d10525"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_RF模型.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_RF模型.csv",
+      "bytes": 447,
+      "sha256": "7d130f5b43c28bd483676e891e3c938dceb4ed11cfa207e5cb9f5c92c258aa6e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_RF解释器.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_RF解释器.csv",
+      "bytes": 468,
+      "sha256": "6d4df19c83cc696130c8225ba6590e47c47ad570c25726400e756e5d5828874e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_XGBoost_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_XGBoost_0425.csv",
+      "bytes": 242,
+      "sha256": "3aac16f8cd3e08674fc72b55018937fc472577a12eb264e2c60f6c86623b6a6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_XGBoost模型.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_XGBoost模型.csv",
+      "bytes": 369,
+      "sha256": "27d1a80a55d83bedc01f3255413b547d2f7db1ba48ae89037ba95a552d687996"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_XGBoost解释器.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP前十_XGBoost解释器.csv",
+      "bytes": 352,
+      "sha256": "8996d2c8832f7ab850f6ad416e61f30c84faab8c677e90d5d01e6e63be432d7a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP完整排序_RF与XGBoost_0425.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP完整排序_RF与XGBoost_0425.csv",
+      "bytes": 1125,
+      "sha256": "cd7dfc86a3f5d6be06542f915a07d379287e0faecf1838552f8165cefa1140e3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_RF与XGBoost_公司划分721.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_RF与XGBoost_公司划分721.csv",
+      "bytes": 2340,
+      "sha256": "42d04f6da5cec561a993e498eb8a36121ab503cbe8e7266988a81e4f3562710f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_三分类_RF与XGBoost_20260501.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_三分类_RF与XGBoost_20260501.csv",
+      "bytes": 2318,
+      "sha256": "fb4c8470d09de6f22584afc9c0dca3bb7c59858559ac15ff1520ccf7c113cd79"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_二分类_RF与XGBoost_20260501.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_二分类_RF与XGBoost_20260501.csv",
+      "bytes": 2486,
+      "sha256": "1e3f39f298ccbfc445a3241fc91496f279e3ba00ffe527e9ac994a2d17c30805"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_二分类与三分类对比_20260501.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_SHAP排序_二分类与三分类对比_20260501.csv",
+      "bytes": 959,
+      "sha256": "19f4ca630155ca733b8a56f0622d10a8b3a6945c48b9446d990fde43cd2e3639"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_企业年度分数_KMeans.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_企业年度分数_KMeans.csv",
+      "bytes": 721205,
+      "sha256": "46578fc677c29d68acb6af9a75610032e4f44bf7a4517f577bb037f70a7be5d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_企业年度分数_原始.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_企业年度分数_原始.csv",
+      "bytes": 621121,
+      "sha256": "1aa4e2cde7f8ec0b40c020f5ac8f8b6f365d0f8fc3bc1c754d774b4775af545e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_企业年度分数_聚类中心.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/05_SHAP结果/结果_企业年度分数_聚类中心.csv",
+      "bytes": 110,
+      "sha256": "3503c30ac1a3b0e34d9d024baf8fcc8f32f2d7ee5429b7511dac1038126a1fc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/04_结果表/结果_20260813数据4_XGBoost_类别不平衡对比.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/04_结果表/结果_20260813数据4_XGBoost_类别不平衡对比.csv",
+      "bytes": 332,
+      "sha256": "f1bd953bd1d6c07f811c6e268ac56b9a2ee43230bbad230e962e85fff10c558c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/04_结果表/结果_20260813数据4_七模型均值标准差.csv",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/04_结果表/结果_20260813数据4_七模型均值标准差.csv",
+      "bytes": 657,
+      "sha256": "fb2120384cd14b5ea5aef579c73b2a0383fd2e8c0ef008c1267b4752dec889d7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_CNN.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_CNN.ipynb",
+      "bytes": 14756,
+      "sha256": "f0c539ab39871642383bd586394046801d10f8ff4e96419aaf50d42e65fe1287"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_CNN.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_CNN.keylines.txt",
+      "bytes": 1082,
+      "sha256": "983fa2c563971bd49c2592b5f0de116f8db0bb246bd121d8d9b58a78870870b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_随机森林.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_随机森林.ipynb",
+      "bytes": 11844,
+      "sha256": "47283d0e0d28fcac802505eaa86ecea95f076e1373b7a905e15b14ddd9d659bc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_随机森林.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/基线_随机森林.keylines.txt",
+      "bytes": 969,
+      "sha256": "987ed4df74dc654a94489052e0d542d5d7c5747d5a04bfc0d9203a9f5a1e3670"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_KNN_LR_SVM.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_KNN_LR_SVM.ipynb",
+      "bytes": 38731,
+      "sha256": "97b1ec13a45466fefa8ba39497b5ac2d28b279c7fbf8fb85a5d6fad01174cbb1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_KNN_LR_SVM.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_KNN_LR_SVM.keylines.txt",
+      "bytes": 3378,
+      "sha256": "4a62fbf4287b85e57c14914219b319586c829d20c71588edc6dc1e6d15197c8b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_RF_SVM.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_RF_SVM.ipynb",
+      "bytes": 8194,
+      "sha256": "76d255e06208cc3ebd0ee125db00fd30a96f3e206a5e3fd2913606a6d50625b6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_RF_SVM.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_RF_SVM.keylines.txt",
+      "bytes": 885,
+      "sha256": "a76c800475ed7c18894e91686af92f9e0c16ab1bc39db020128078ed1c898776"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_XGBoost_随机森林.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_XGBoost_随机森林.ipynb",
+      "bytes": 19013,
+      "sha256": "53b2eb10172cbaf25c32f1b429a3936c7c83b321f491a02eb58a289d6f8f5d39"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_XGBoost_随机森林.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/对比_XGBoost_随机森林.keylines.txt",
+      "bytes": 1506,
+      "sha256": "65d22277afbac272379d98a792400eb0b5e26bd508e816c6b4fa8b51776c44b0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/训练_CNN.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/训练_CNN.ipynb",
+      "bytes": 28181,
+      "sha256": "90e6e50b4737b38cecc82763c3beacb7d37c0b81305f3afb3ac3cc8c340648f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/训练_CNN.keylines.txt",
+      "backup": "files/10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/训练_CNN.keylines.txt",
+      "bytes": 914,
+      "sha256": "399dd0edea3573a5811bd81109f9996542a520bcb2e1b3bfcf17cab29f306442"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/README_环形SHAP复现说明.md",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/README_环形SHAP复现说明.md",
+      "bytes": 2624,
+      "sha256": "8fed25543e9ff171250a3c995f12c615195790b9cd9c42ecc65c301aae85ca0d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/模型_XGBClassifier_GW.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/模型_XGBClassifier_GW.json",
+      "bytes": 871839,
+      "sha256": "43754658e27ec5c87faaaa7629ae01be4bbb42f8405fc1fa548ef0d1f3d61702"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/模型信息.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/模型信息.json",
+      "bytes": 2360,
+      "sha256": "6f2d3f8cbcd603a34e71e915018cc79ab48f724d09f4e3c564005ec9513a1b08"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/特征重要性_环形SHAP.csv",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/特征重要性_环形SHAP.csv",
+      "bytes": 1112,
+      "sha256": "8e6731780c69c945954d583070e6dab79c231f213f7ade3cac2eebc029c46e00"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互矩阵_碰撞审计.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互矩阵_碰撞审计.json",
+      "bytes": 7318,
+      "sha256": "46cdf94508f69c79745c8213281c93a9bd0c76e001959b7ee03053cbb04831fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互矩阵_面板对齐.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互矩阵_面板对齐.json",
+      "bytes": 3734,
+      "sha256": "cf1fdd24a18bfe4a5e5e062abfa253217b69764d7282155b5f853bb77a9f981f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互矩阵_面板对齐_QA.svg",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互矩阵_面板对齐_QA.svg",
+      "bytes": 1756,
+      "sha256": "0a3b83550ff49bd72da45c484f0676f842fe78e349b1595cce7ff44af5dbaa9e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/复现原理与限制.md",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/复现原理与限制.md",
+      "bytes": 1099,
+      "sha256": "003b364867559df94baf22db41c0c345f5237f3e286af829df8559d3ea2a9330"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/平均SHAP重要性与排名.csv",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/平均SHAP重要性与排名.csv",
+      "bytes": 508,
+      "sha256": "51cdf48eb7860e78f02a609dfe8792bb058baa789ebca796df10d963b18d2ed8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/平均绝对SHAP交互矩阵.csv",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/平均绝对SHAP交互矩阵.csv",
+      "bytes": 5130,
+      "sha256": "a5762ded76d57da139269262122c75ae62299aa6b7a50ab5986b3deda989ec2e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/平均绝对SHAP交互矩阵_含对角原值.csv",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/平均绝对SHAP交互矩阵_含对角原值.csv",
+      "bytes": 5286,
+      "sha256": "a1844d6816f551afbc22dc56d3a41d3c5f844c8de7aa6f515851928151ad397d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/模型与复现说明.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/模型与复现说明.json",
+      "bytes": 2779,
+      "sha256": "c86b237351c856a663de10a0c2254f681c4fe72bd9ad66494052ac0b1c029973"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/环形图_碰撞审计.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/环形图_碰撞审计.json",
+      "bytes": 6086,
+      "sha256": "bc27bc60e7bae5942e899dd1fdd98a155041e55df8b75552fa8add91ed9122fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/README_复现说明.md",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/README_复现说明.md",
+      "bytes": 1708,
+      "sha256": "255e246e9402974f127349c1b083eea07000626f95493b3b2f0bfe57c1a42273"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/均值绝对SHAP交互矩阵_GW_21特征.csv",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/均值绝对SHAP交互矩阵_GW_21特征.csv",
+      "bytes": 8344,
+      "sha256": "6de0c9f3fdec82b558e80da31f634ab4a254e69e90983864be9c1b65a919da7d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/模型信息_GW_21特征.json",
+      "backup": "files/10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/模型信息_GW_21特征.json",
+      "bytes": 1601,
+      "sha256": "b04a8649b5b0e5bbbe7dac44cf9abf917a5d5995b1bc26b3d6123f04d3d44081"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/04_学习笔记/SHAP教程/SHAP_特征重要性示例.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/04_学习笔记/SHAP教程/SHAP_特征重要性示例.ipynb",
+      "bytes": 1416107,
+      "sha256": "3dbd44c455b2b0ac98f64863634e609fee71b1e44a2461fb6362711d051ad72e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/环形_SHAP_21特征/01_代码/生成_环形_SHAP_21特征.py",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/环形_SHAP_21特征/01_代码/生成_环形_SHAP_21特征.py",
+      "bytes": 14248,
+      "sha256": "609e583fb87c67edcd30e6a214632a77a96f12df544487c2bccfe6d80f40a5f6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_SHAP_五组特征.py",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_SHAP_五组特征.py",
+      "bytes": 10194,
+      "sha256": "a736a359e5365cc9bc6c3422be3523e65752e549ab457a4d07fa8e490b6782e7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_TI_OI_EI_两两交互图.py",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_TI_OI_EI_两两交互图.py",
+      "bytes": 7695,
+      "sha256": "063b29016af295047dd55c58b94a248f2d89a2ddcc301571f8477b3dc4b942c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_TI_OI_EI_交互矩阵.py",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_TI_OI_EI_交互矩阵.py",
+      "bytes": 11941,
+      "sha256": "f13f6367785b88b04563771910abe43eca5a81cfccefec7194a32eee48e718fe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_TI_OI_EI_分组交互图.py",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/01_代码/生成_TI_OI_EI_分组交互图.py",
+      "bytes": 9593,
+      "sha256": "161e04f876049cb708265f16d86ee65ddfe875958882a5d6ad582697810c85a0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/07_笔记本/SHAP_TI_OI_EI_分组交互图.ipynb",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/07_笔记本/SHAP_TI_OI_EI_分组交互图.ipynb",
+      "bytes": 590629,
+      "sha256": "42587a6f2e6b513ef2361457d9422d5dff8f0857a6348713c2d846b3682d9b0d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_FirmSize.svg",
+      "bytes": 550938,
+      "sha256": "fd506cc1a063656a972b447c17e8d4e520d237f5dd07904f33c2afbddd2cdae1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_INDCD.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_INDCD.svg",
+      "bytes": 550431,
+      "sha256": "67fdf956d01ae8ad4eca9120eb583e1a31a04d21908ccf97771a665c199c60d8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_Monopoly.svg",
+      "bytes": 187606,
+      "sha256": "525afea28c7c9beca7ff3e9fe7d3ccadffda804a21886bb00ec07642904ff9a5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_SOE.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/EI_SOE.svg",
+      "bytes": 543537,
+      "sha256": "f20e029a84c20ff6fd67f1943986e174364f994d6b5531eec29ce5224acd4c19"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_FirmSize.svg",
+      "bytes": 552823,
+      "sha256": "334659a51c180225cc4f7c3060bbad672a5cfb2adc24066a2bb1b376f936080a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_INDCD.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_INDCD.svg",
+      "bytes": 550403,
+      "sha256": "c3a49ef57ae9e8c942066e875629c2498754293bcc6b7e2b2675284fe4e23b05"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_Monopoly.svg",
+      "bytes": 187963,
+      "sha256": "d995a305b53c49fe9d7ea86944f7a7b3d93e4bd421abc67e60c9eed30447db47"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_SOE.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/OI_SOE.svg",
+      "bytes": 547524,
+      "sha256": "414020d82e1cb11bb80c970470f217d8a4fa9314b74c56aa13f174b6f6d24512"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_FirmSize.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_FirmSize.svg",
+      "bytes": 552712,
+      "sha256": "0d683b5fa4564ed0fe3cce764de7991f444b2e2077cfab4cbb579932b4075839"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_INDCD.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_INDCD.svg",
+      "bytes": 552195,
+      "sha256": "8a8414dd65276700ae2c76a0665e466e36fb8b31262f8702a808acffcb258ebb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_Monopoly.svg",
+      "bytes": 183311,
+      "sha256": "a97f7548c2bb8197b1f3f60dbb201e93ede3e2517f0f61deef5af50c6bfe83c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_SOE.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/TI_SOE.svg",
+      "bytes": 551755,
+      "sha256": "6b71f5e3110aa36bda2ec57d3916419f094f25ace34f8f81e9cceb8479568bd8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/combined_FirmSize_SOE_Monopoly.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/combined_FirmSize_SOE_Monopoly.svg",
+      "bytes": 1521032,
+      "sha256": "4a57945f43a98bfc7262e2bd9c056c1bbd4ce8c4c7f3f72b20932c7689f778fd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group1_AIapp_bar.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group1_AIapp_bar.svg",
+      "bytes": 43119,
+      "sha256": "c77f92f2cc967f97bc729513365a0b0bc523c3bf3399c8c84e8454424b382e71"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group1_AIapp_summary.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group1_AIapp_summary.svg",
+      "bytes": 128399,
+      "sha256": "bb83cfbc520fcf8370acda6bcfd59720bc2083018f0620adc38f2fdd1138ebe4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group2_DigExec_bar.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group2_DigExec_bar.svg",
+      "bytes": 47505,
+      "sha256": "29689c429f751216da84c971905d4ce20f862337475b177a7fc9cbfc706d977b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group2_DigExec_summary.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group2_DigExec_summary.svg",
+      "bytes": 115560,
+      "sha256": "5ecff3a5a8047bfda1d2042ba50ca066c1f91d396040e99500d620e3f33843b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group3_DigFin_bar.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group3_DigFin_bar.svg",
+      "bytes": 40778,
+      "sha256": "7ce52d5ac40a51982d393adce9dd2d1e1553f5df8ef64a32250aaa3f73c19c85"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group3_DigFin_summary.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/group3_DigFin_summary.svg",
+      "bytes": 237342,
+      "sha256": "27013f31d146b36a05efd36df139af43b94864dcfc028b591e2d634108d51cbe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/interaction_matrix_15features.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/interaction_matrix_15features.svg",
+      "bytes": 96744,
+      "sha256": "c6b7b7e606a93fcda2c7805abe564a9c4087c8652cc4f8b1a08c5883e63cffc4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/interaction_matrix_TI_OI_EI.svg",
+      "backup": "files/10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/interaction_matrix_TI_OI_EI.svg",
+      "bytes": 68646,
+      "sha256": "171c580279f109d93377ead6d2717fa9fa02617e52a2ac43a3330b0aef1b3505"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习代码/SHAP_Results/shap图/sp图.ipynb",
       "backup": "files/10 学习/美赛/美赛课程/第二节课相关资料/画图复现与机器学习代码/机器学习代码/SHAP_Results/shap图/sp图.ipynb",
       "bytes": 1416107,
@@ -4681,304 +5983,316 @@
       "sha256": "e570583435cd071e3dfdc5118be61ca4f1238c3f64c42eb40e39b73660e39c4b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/solve_q1.py",
       "bytes": 5811,
       "sha256": "a177dc67e1493a6de1a26cdc81503910d4c503f83348459e975707c7df05cf05"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro.py",
       "bytes": 7483,
       "sha256": "e394732e6b6b8618093721eb1ccbeeb60d55d007cfdd5b56266f41c766546786"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v2.py",
       "bytes": 7881,
       "sha256": "25611fc6a328138cb2fd0e639c995876ccba27d6ef8361cfd941746f1ea358ba"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v3.py",
       "bytes": 7827,
       "sha256": "a90231abe7aaa0074a62f9c3727dc4f4f8fb7ab452dfbdbb18563b2c5d8f6c4c"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v4.py",
       "bytes": 5964,
       "sha256": "ff1195fbb2c0e1531c86a3dc57ab6a1b3efb981202d169994cda18e2e78f870b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v5.py",
       "bytes": 5293,
       "sha256": "95dcb0c26712ff45c3482072491d37b24504d06fea810888ab0e6db9cd606eff"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_final_pro_v6.py",
       "bytes": 5075,
       "sha256": "9c87eea247dae530a0a2f55489f24a954217643fdaeca229929d2ef444f075ca"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_pro.py",
       "bytes": 6404,
       "sha256": "3412536a25eea6b372568db779edee5cc16747a229c1bb3307873b521f9f9255"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题1/visualize_v3_master.py",
       "bytes": 5358,
       "sha256": "34ee7a0196ca423d7bff57cfccba31f974c324ed0ed3a4f8854638c3fce3e479"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 1.csv",
       "bytes": 599,
       "sha256": "290238ed3a3a39207a9e400cc52ae3ab128a4892fc94bdf340105f7c331e4a8b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 2.csv",
       "bytes": 318,
       "sha256": "e07b247fd682f76f14f52b9a9d81b0682fcfca99a5d55fba46ec57317cece446"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 3.csv",
       "bytes": 259,
       "sha256": "765fa8d324f8b0e98e28f3a06d1eaccaaed1e2079342df5df5fb54a3425feadb"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 4.csv",
       "bytes": 355,
       "sha256": "49b11be4fa4a6b923e089698e2878c0d3d44ebace761c266c5375d5caca112c9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 5.csv",
       "bytes": 535,
       "sha256": "00fed4c4612a859c143a543aa23b15c8fc14427907f43e1421492e6f416479cc"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/数据/附表 6.csv",
       "bytes": 418,
       "sha256": "5c841aabeaad4574f4e187146cb853b7d412605a0b957d1cbe689656595abb90"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/solve_q2.py",
       "bytes": 6792,
       "sha256": "758ea828ac53c17cbb0ed85f8a7cf6dc79e74832b9af88bca0620631cab529fe"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_pro.py",
       "bytes": 5774,
       "sha256": "b7920f2ac6c54ffa5fcde8a611464c92bb5c1475b498b53f3bbd5a851902aedd"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_q2_sensitivity.py",
       "bytes": 3953,
       "sha256": "0881a2f03d929703ac10fc308b81db9382f8812776821857e5bc0b24c673dda9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题2/visualize_v3_master.py",
       "bytes": 4546,
       "sha256": "6ab58c6a1b0181891784a1c7a13632bc3c40f70473f8ece7eed560f315714830"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/solve_q4_nsga2.py",
       "bytes": 8530,
       "sha256": "96aaa6d6496a047ce321b9442bc36caeb89ed3781b7695e127b387caa0d01784"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题4/visualize_q4_pro_v2.py",
       "bytes": 8517,
       "sha256": "6ee19b094111960931c280660f69e8168617278b1eac0006ff93b0a413c9d07f"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/solve_q3.py",
       "bytes": 8473,
       "sha256": "85f93393e3e2ae2da3c77737c3d942104e33094d4acefd9e91d091ee1eacf0c8"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_extra.py",
       "bytes": 7220,
       "sha256": "50acb587f41c990dc6f1f1176568676f0761fd5feaf6f34465ed34a23e257b0a"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_q3_pro.py",
       "bytes": 6299,
       "sha256": "0ea5476cca834f3bf8ea72ddb56348d7ccf86a88c15b7b9971e0ecb1dbe343ad"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/提交文件/支撑材料/问题3/visualize_v3_master.py",
       "bytes": 7764,
       "sha256": "da5bac3852ada99fd3250bde2f46ff4dea3b5ed695bbf94524e47e46a3dc68fb"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/solve_q1.py",
       "bytes": 5811,
       "sha256": "a177dc67e1493a6de1a26cdc81503910d4c503f83348459e975707c7df05cf05"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro.py",
       "bytes": 7483,
       "sha256": "e394732e6b6b8618093721eb1ccbeeb60d55d007cfdd5b56266f41c766546786"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v2.py",
       "bytes": 7881,
       "sha256": "25611fc6a328138cb2fd0e639c995876ccba27d6ef8361cfd941746f1ea358ba"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v3.py",
       "bytes": 7827,
       "sha256": "a90231abe7aaa0074a62f9c3727dc4f4f8fb7ab452dfbdbb18563b2c5d8f6c4c"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v4.py",
       "bytes": 5964,
       "sha256": "ff1195fbb2c0e1531c86a3dc57ab6a1b3efb981202d169994cda18e2e78f870b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v5.py",
       "bytes": 5293,
       "sha256": "95dcb0c26712ff45c3482072491d37b24504d06fea810888ab0e6db9cd606eff"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_final_pro_v6.py",
       "bytes": 5075,
       "sha256": "9c87eea247dae530a0a2f55489f24a954217643fdaeca229929d2ef444f075ca"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_pro.py",
       "bytes": 6404,
       "sha256": "3412536a25eea6b372568db779edee5cc16747a229c1bb3307873b521f9f9255"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题1/visualize_v3_master.py",
       "bytes": 5358,
       "sha256": "34ee7a0196ca423d7bff57cfccba31f974c324ed0ed3a4f8854638c3fce3e479"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 1.csv",
       "bytes": 599,
       "sha256": "290238ed3a3a39207a9e400cc52ae3ab128a4892fc94bdf340105f7c331e4a8b"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 2.csv",
       "bytes": 318,
       "sha256": "e07b247fd682f76f14f52b9a9d81b0682fcfca99a5d55fba46ec57317cece446"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 3.csv",
       "bytes": 259,
       "sha256": "765fa8d324f8b0e98e28f3a06d1eaccaaed1e2079342df5df5fb54a3425feadb"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 4.csv",
       "bytes": 355,
       "sha256": "49b11be4fa4a6b923e089698e2878c0d3d44ebace761c266c5375d5caca112c9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 5.csv",
       "bytes": 535,
       "sha256": "00fed4c4612a859c143a543aa23b15c8fc14427907f43e1421492e6f416479cc"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/数据/附表 6.csv",
       "bytes": 418,
       "sha256": "5c841aabeaad4574f4e187146cb853b7d412605a0b957d1cbe689656595abb90"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/solve_q2.py",
       "bytes": 6792,
       "sha256": "758ea828ac53c17cbb0ed85f8a7cf6dc79e74832b9af88bca0620631cab529fe"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_pro.py",
       "bytes": 5774,
       "sha256": "b7920f2ac6c54ffa5fcde8a611464c92bb5c1475b498b53f3bbd5a851902aedd"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_q2_sensitivity.py",
       "bytes": 3953,
       "sha256": "0881a2f03d929703ac10fc308b81db9382f8812776821857e5bc0b24c673dda9"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题2/visualize_v3_master.py",
       "bytes": 4546,
       "sha256": "6ab58c6a1b0181891784a1c7a13632bc3c40f70473f8ece7eed560f315714830"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/solve_q4_nsga2.py",
       "bytes": 8530,
       "sha256": "96aaa6d6496a047ce321b9442bc36caeb89ed3781b7695e127b387caa0d01784"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题4/visualize_q4_pro_v2.py",
       "bytes": 8517,
       "sha256": "6ee19b094111960931c280660f69e8168617278b1eac0006ff93b0a413c9d07f"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/solve_q3.py",
       "bytes": 8473,
       "sha256": "85f93393e3e2ae2da3c77737c3d942104e33094d4acefd9e91d091ee1eacf0c8"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_extra.py",
       "bytes": 7220,
       "sha256": "50acb587f41c990dc6f1f1176568676f0761fd5feaf6f34465ed34a23e257b0a"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_q3_pro.py",
       "bytes": 6299,
       "sha256": "0ea5476cca834f3bf8ea72ddb56348d7ccf86a88c15b7b9971e0ecb1dbe343ad"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
-      "backup": "files/10 学习/美赛/竞赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
+      "source": "/Users/liucg/我的文件/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
+      "backup": "files/10 学习/美赛/数学建模/校赛要求/B题一等奖(1)/校赛作业/校赛作业/B_049/支撑材料/问题3/visualize_v3_master.py",
       "bytes": 7764,
       "sha256": "da5bac3852ada99fd3250bde2f46ff4dea3b5ed695bbf94524e47e46a3dc68fb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛 Python 文件/10.24.py",
+      "backup": "files/10 学习/美赛/美赛 Python 文件/10.24.py",
+      "bytes": 4341,
+      "sha256": "07f7ad73ce3f8c1c2cb3b1dcbc684a47f673ca628e98a47ad36e4387ed327b06"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/美赛/美赛 Python 文件/20260302-Python绘制六边形分箱散点回归拟合图.py",
+      "backup": "files/10 学习/美赛/美赛 Python 文件/20260302-Python绘制六边形分箱散点回归拟合图.py",
+      "bytes": 7758,
+      "sha256": "31a88128d274a5a32434cec898554dc6cca25997608c3d9384f323418a1afe69"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/README.md",
@@ -24796,6 +26110,96 @@
     },
     {
       "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.test.override.yml",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/03_中间输出/GW_SHAP六特征/shap_points.csv",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 3009797
+    },
+    {
+      "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/03_中间输出/GW_SHAP六特征/shap_reproduction.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 9744209
+    },
+    {
+      "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/combined_FirmSize_SOE_INDCD.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 4826506
+    },
+    {
+      "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/shap/shap_svg/combined_TI_OI_EI_pairwise.svg",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/shap1.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2496013
+    },
+    {
+      "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/04_解包资料/历史源码_解包_版本3/机器学习+SHAP/机器学习+SHAP/shap2.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/SHAP_特征重要性工作流.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2495813
+    },
+    {
+      "path": "10 学习/美赛/机器学习/03_模型实验/NPQ_多模型/02_笔记本/SHAP_特征重要性补充.ipynb",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/SHAP值_测试集_21特征.csv",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2854976
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/GW_SHAP_环形_20261024/复现图_环形SHAP_21特征.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 5773982
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/交互分组散点_完整.csv",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2128320
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/复现图_SHAP交互矩阵与分组散点_XGBClassifier.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2523119
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/老师两图复现_20261024/复现图_环形SHAP_XGBClassifier.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 13567918
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/GW_SHAP_六特征_20261024/SHAP交互点_完整.csv",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 3009797
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/六组SHAP交互散点_GW_21特征.csv",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 2257776
+    },
+    {
+      "path": "10 学习/美赛/机器学习/05_复现结果/GW_SHAP_21特征_20261024/复现图_GW_SHAP21交互矩阵与分组散点.svg",
+      "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/美赛/机器学习/04_学习笔记/SHAP教程/SHAP_完整教程流程.ipynb",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 4344340
+    },
+    {
+      "path": "10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/combined_FirmSize_SOE_INDCD.svg",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 4826506
+    },
+    {
+      "path": "10 学习/美赛/机器学习/02_SHAP交互分析/TI_OI_EI_SHAP/05_图表_SVG/combined_TI_OI_EI_pairwise.svg",
       "reason": "命中凭据模式，仅由私密快照覆盖"
     },
     {

@@ -1,0 +1,13 @@
+﻿Item,Value
+file,20260813-数据(4).xlsx
+split_rule,company_level_7:2:1
+drop_year_feature,False
+tune_models,False
+seed_used,42
+rows_train,15405
+rows_test,4407
+rows_val,2197
+firms_train,1185
+firms_test,339
+firms_val,169
+target,GW

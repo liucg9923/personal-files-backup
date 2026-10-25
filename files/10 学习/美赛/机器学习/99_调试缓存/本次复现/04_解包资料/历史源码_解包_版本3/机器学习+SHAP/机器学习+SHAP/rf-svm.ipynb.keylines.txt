@@ -1,0 +1,17 @@
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier, VotingClassifier
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score
+df = pd.read_excel("C:/Users/qq190/Desktop/数据2.xlsx")
+X = df[features]
+y = df[target]
+svm = SVC(probability=True, random_state=42)  # SVM需要设置probability=True
+rf = RandomForestClassifier(random_state=42)  # 随机森林
+# 定义融合模型 - 使用VotingClassifier
+fusion_model = VotingClassifier(
+X_train, X_test, y_train, y_test = train_test_split(
+X, y, test_size=0.3, random_state=run
+accuracy = accuracy_score(y_test, y_pred)
+precision = precision_score(y_test, y_pred, zero_division=0)
+recall = recall_score(y_test, y_pred, zero_division=0)
+f1 = f1_score(y_test, y_pred, zero_division=0)
+auc = roc_auc_score(y_test, y_pred_proba)

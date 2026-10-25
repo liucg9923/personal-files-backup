@@ -1,0 +1,17 @@
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import roc_auc_score, accuracy_score, precision_score, recall_score, f1_score
+from sklearn.preprocessing import StandardScaler
+df = pd.read_excel("C:/Users/qq190/Desktop/数据2.xlsx")
+X = df[features].values
+y = df[target].values
+scaler = StandardScaler()
+X_scaled = scaler.fit_transform(X)
+X_train, X_test, y_train, y_test = train_test_split(
+X_scaled, y, test_size=0.3, random_state=run
+train_loader = DataLoader(train_dataset, batch_size=32, shuffle=True)
+test_loader = DataLoader(test_dataset, batch_size=32, shuffle=False)
+accuracy = accuracy_score(y_true_list, y_pred_class)
+precision = precision_score(y_true_list, y_pred_class, zero_division=0)
+recall = recall_score(y_true_list, y_pred_class, zero_division=0)
+f1 = f1_score(y_true_list, y_pred_class, zero_division=0)
+auc = roc_auc_score(y_true_list, y_pred_proba)
