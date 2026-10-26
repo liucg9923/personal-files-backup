@@ -1,0 +1,15 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-toolsai.jupyter",
+    "ms-toolsai.datawrangler",
+    "ms-toolsai.tensorboard",
+    "charliermarsh.ruff",
+    "ms-python.black-formatter",
+    "usernamehw.errorlens",
+    "njpwerner.autodocstring",
+    "continue.continue",
+    "formulahendry.code-runner"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  // ── Python 解释器（conda dl 环境：PyTorch 2.14 + d2l + JupyterLab）─
+  "python.defaultInterpreterPath": "/opt/homebrew/Caskroom/miniforge/base/envs/dl/bin/python",
+  "python.terminal.activateEnvironment": true,
+
+  // ── Python 分析（Pylance）─────────────────────────────
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": true,
+
+  // ── 格式化与检查 ───────────────────────────────────────
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit",
+      "source.fixAll": "explicit"
+    }
+  },
+  "black-formatter.args": ["--line-length", "100"],
+  "ruff.lint.args": ["--line-length", "100"],
+
+  // ── Jupyter ────────────────────────────────────────────
+  "jupyter.askForKernelSelection": true,
+  "jupyter.interactiveWindow.textEditor.executeSelection": true,
+
+  // ── 错误透镜（内联显示错误与类型）────────────────────
+  "errorLens.enabled": true,
+  "errorLens.onSave": true,
+
+  // ── 自动生成 docstring ─────────────────────────────────
+  "autoDocstring.docstringFormat": "google",
+
+  // ── 其他 ───────────────────────────────────────────────
+"files.autoSave": "afterDelay",
+"python-envs.defaultEnvManager": "ms-python.python:conda",
+"python-envs.defaultPackageManager": "ms-python.python:conda"
+}

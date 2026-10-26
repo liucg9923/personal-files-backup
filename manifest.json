@@ -3409,18 +3409,6 @@
       "sha256": "c54844ef60e0c3f4e8c99b662873fb9341f18688d68cd28d39cede137fc5003a"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/软件工程/学习导航.md",
-      "backup": "files/10 学习/课程/软件工程/学习导航.md",
-      "bytes": 1203,
-      "sha256": "3d9e61a6052d93f4217f3b098ffdbf3e2d4772c3ae99dd8552b5f6ae07ea84eb"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/软件工程/来源说明.md",
-      "backup": "files/10 学习/课程/软件工程/来源说明.md",
-      "bytes": 1004,
-      "sha256": "76d19f49c111bda912584bb8f3d7892bce580d50db4a87f56af0b74250506d25"
-    },
-    {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/Makefile",
       "backup": "files/10 学习/课程/编译原理/Makefile",
       "bytes": 443,
@@ -4139,36 +4127,6 @@
       "backup": "files/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.md",
       "bytes": 354726,
       "sha256": "fa52eae15ed70d29162dc66f6ce1c88c9cc16350989037fd7ebb6abeca9e28b8"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/牛津词典/oaldpe-jquery-3.6.0.min.js",
-      "backup": "files/10 学习/英语/ 词典/牛津词典/oaldpe-jquery-3.6.0.min.js",
-      "bytes": 89501,
-      "sha256": "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/牛津词典/oaldpe.css",
-      "backup": "files/10 学习/英语/ 词典/牛津词典/oaldpe.css",
-      "bytes": 178994,
-      "sha256": "c496b3d92fd1ca26db8ab759e1ada4421191fa06dedfbfb43fb8f386b20b53df"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/牛津词典/oaldpe.js",
-      "backup": "files/10 学习/英语/ 词典/牛津词典/oaldpe.js",
-      "bytes": 85973,
-      "sha256": "a92cab84e5e4a98f44d89c7a8cec33ed06aee9ca1789fcffd40c8d208e053352"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/朗文词典/lm6.css",
-      "backup": "files/10 学习/英语/ 词典/朗文词典/lm6.css",
-      "bytes": 9757,
-      "sha256": "0ec5da8e8a65fa2180ff55f40a730a48bf11194d54dbc8ee08154b36da8debe5"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/英语/ 词典/朗文词典/lm6.js",
-      "backup": "files/10 学习/英语/ 词典/朗文词典/lm6.js",
-      "bytes": 1839,
-      "sha256": "2dc33a9870f8b3d62b0ba63ac0c6966f47199e679dfd608cdbf4fb910927d5c5"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/00_工作区说明/README_工作区说明.md",
@@ -14977,6 +14935,12 @@
       "sha256": "6c1f11641b0e21af2f5f0df588974bf61028bdacf2e3255744f1d450846f6e8c"
     },
     {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/Practice/Read.ipynb",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/01 Introduction/作业HW1/Practice/Read.ipynb",
+      "bytes": 1409950,
+      "sha256": "fb787291df7b23b1870ca8c5f78d4f157d88f0b597e2a38b032e8b9dee25ad85"
+    },
+    {
       "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/README.md",
       "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2021 ML/02 Deep Learning/README.md",
       "bytes": 72,
@@ -15173,6 +15137,24 @@
       "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/2022 ML/14 Life-long Learning/ML2022Spring_HW14.ipynb",
       "bytes": 190408,
       "sha256": "fd3a232b2d33e05d8ac223d8e8b5c38f00d949ca2d134d8a1d0984ac5f938b89"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/.vscode/extensions.json",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/.vscode/extensions.json",
+      "bytes": 349,
+      "sha256": "76357d7bd9b62157903a55113e508a4a0520104dbd8240e510efd269f3c0b1f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/.vscode/settings.json",
+      "backup": "files/20 科研/MachineLearning/李宏毅作业/Lhy_Machine_Learning/.vscode/settings.json",
+      "bytes": 1978,
+      "sha256": "1712579629feffc1be69585f199b36790383b06256c6b6ccb8028d7b0f7081bd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/Practice/刘二大人课程实践/01.ipynb",
+      "backup": "files/20 科研/MachineLearning/Practice/刘二大人课程实践/01.ipynb",
+      "bytes": 374,
+      "sha256": "d200a57bca75ab30a3f26c7777e5257a2f6de703354558690196e7ba70c22058"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/01_probability.ipynb",
