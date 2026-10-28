@@ -111,7 +111,7 @@ def git_snapshot():
  write_json(REPORT/'GitHub备份状态.json',result);return result
 
 def sources():
- return [ROOT,H/'Documents',H/'Downloads',H/'Desktop',H/'Movies',H/'Music',H/'Pictures',H/'Zotero',H/'calibre 書庫',H/'GNS3-NetLab',H/'Downloads/个人/同步空间',H/'Library/Containers/com.utmapp.UTM/Data/Documents',H/'.colima',STATE/'consistent-data']
+ return [ROOT,H/'Documents',H/'Downloads',H/'Desktop',H/'Movies',H/'Music',H/'Pictures',H/'Zotero',H/'calibre 書庫',H/'GNS3-NetLab',H/'Downloads/个人/同步空间',H/'Library/Eudb_en',H/'Library/Containers/com.utmapp.UTM/Data/Documents',H/'.colima',STATE/'consistent-data']
 
 def cloud_copy():
  # restic 只在本地运行；备份事务完成后复制不可变对象，快照最后发布。

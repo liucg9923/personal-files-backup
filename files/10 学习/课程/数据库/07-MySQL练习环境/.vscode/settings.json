@@ -1,0 +1,22 @@
+{
+  // 只在本文件夹（MySQL 练习环境）里生效，不影响你其他的 SQL 文件。
+  "files.associations": {
+    "*.sql": "sql"
+  },
+
+  // 全局设置里关闭了自动提示，这里只对 SQL 打开，方便补全表名和列名。
+  "[sql]": {
+    "editor.wordWrap": "on",
+    "editor.tabSize": 4,
+    "editor.defaultFormatter": "mtxr.sqltools",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true
+  },
+
+  // SQLTools 结果默认最多 50 行，练习时放宽到 100 行。
+  "sqltools.results.limit": 100
+}

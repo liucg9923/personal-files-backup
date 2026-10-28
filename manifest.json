@@ -1803,8 +1803,8 @@
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/00-从这里开始.md",
       "backup": "files/10 学习/课程/数据库/00-从这里开始.md",
-      "bytes": 5011,
-      "sha256": "6b96a09d7da9f66baee898dfbed0ca988824d9dc48eaa416574c4f3668a35cc3"
+      "bytes": 5410,
+      "sha256": "a5e22523eb831ec7a73c10557a010c81c5a3e71d170dcd38434d28a2da077338"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/06 公开补充资料/00-入口与说明.md",
@@ -2179,6 +2179,84 @@
       "sha256": "d32679b0103cdd1b269df0fc3411dbfa211ea5c096fb5cd46aa7fc97aba28299"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/00-从这里开始.md",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/00-从这里开始.md",
+      "bytes": 6429,
+      "sha256": "ea2289c86f828f7e877f781c5e359c61146475fc058021002ca9f7c6f6dfe49e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/01-连接与浏览.sql",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/01-连接与浏览.sql",
+      "bytes": 1292,
+      "sha256": "56a9758cec94df6b96b966d3a762e2b5b8cb18457228e930b30d7e5639fc8ba6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/02-查询练习-db_lab.sql",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/02-查询练习-db_lab.sql",
+      "bytes": 3258,
+      "sha256": "96e60ca24e3d30b268bbe4758df804de07f35a0138e50ab2deb3b6dd58d56b6f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/03-查询练习-university.sql",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/03-查询练习-university.sql",
+      "bytes": 2387,
+      "sha256": "8381d675f6527cdf0c41bbda212da61d8666aa47da617155c307fe1cd016f50f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/04-查询练习-Chinook.sql",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/04-查询练习-Chinook.sql",
+      "bytes": 2543,
+      "sha256": "e3ca77f48fa88c6c00ffe098fb644ee8e0029d8c5f542e5114fca5375acbc934"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/05-建表与修改练习.sql",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/05-建表与修改练习.sql",
+      "bytes": 2008,
+      "sha256": "3bc23e3838797735f3a97f6b18b344051a3857b6622c3824e9bc597344d84aee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/MySQL练习.code-workspace",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/MySQL练习.code-workspace",
+      "bytes": 298,
+      "sha256": "b31a2a44332cb8fb43598b9eb24c98d51e7e16bc105f1f01597753429f7be39c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/复制数据库密码.command",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/复制数据库密码.command",
+      "bytes": 671,
+      "sha256": "45ee0f470b36eec6924bc8e6c8924613aed745e5e6a5db12601567058a374da7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/检查MySQL环境.command",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/检查MySQL环境.command",
+      "bytes": 1061,
+      "sha256": "87e5bc0f6f217ca989063ef6707bca373b0747bf8e57e14f75fa0abbabe221fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/用VSCode打开MySQL练习.command",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/用VSCode打开MySQL练习.command",
+      "bytes": 144,
+      "sha256": "81993c3aa320f9e132b5dfb86d082268b4a6b16ef39bae4ae67e82c983ded27f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/07-MySQL练习环境/.vscode/settings.json",
+      "backup": "files/10 学习/课程/数据库/07-MySQL练习环境/.vscode/settings.json",
+      "bytes": 631,
+      "sha256": "696740eec793ee0fe727527c56629759636265e16d47c6833b8d436e6bf518e5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/第7章-E-R模型入门示意图.svg",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/第7章-E-R模型入门示意图.svg",
+      "bytes": 30778,
+      "sha256": "6f26253e75163b9d0dd7d32b50092b0848c372041feb6619bff0e63c48f4eb60"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/第7章-联系的属性放在哪里.html",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/第7章-联系的属性放在哪里.html",
+      "bytes": 7808,
+      "sha256": "b4904b131c1a82e707b385e6dcb80fa731a991691ce360eb55327bd464fc4ff9"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/主目录实验文件/uni.sql",
       "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/主目录实验文件/uni.sql",
       "bytes": 0,
@@ -2207,6 +2285,18 @@
       "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/课程SQL/university-大黑书第6版-MySQL.sql",
       "bytes": 13373,
       "sha256": "a715ccf61aa5d03b8161bfb65d7e9507f79658f27f5161ec6afae7e109501fc3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/第7章-联系属性交互示例/app.js",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/第7章-联系属性交互示例/app.js",
+      "bytes": 5607,
+      "sha256": "4ff7adf38fadcae31588b4d7afad97dad00592eac8f010702919ae99b2804d69"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/第7章-联系属性交互示例/index.html",
+      "backup": "files/10 学习/课程/数据库/03-当前练习与个人资料/第7章-联系属性交互示例/index.html",
+      "bytes": 3787,
+      "sha256": "eda621181993f65e5dcf4004805e37b0ac2c5d70f78748c550f1da6d6de5cbb6"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/数据库/03-当前练习与个人资料/关系代数练习/README.md",
@@ -15153,8 +15243,8 @@
     {
       "source": "/Users/liucg/我的文件/20 科研/MachineLearning/Practice/刘二大人课程实践/01.ipynb",
       "backup": "files/20 科研/MachineLearning/Practice/刘二大人课程实践/01.ipynb",
-      "bytes": 374,
-      "sha256": "d200a57bca75ab30a3f26c7777e5257a2f6de703354558690196e7ba70c22058"
+      "bytes": 1215,
+      "sha256": "7b67aeab5c0766d1b0e04352a941abf8c4d7d0a7ab944ab3cb00fc479e2059b7"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/01_probability.ipynb",
@@ -25983,8 +26073,8 @@
     {
       "source": "/Users/liucg/我的文件/90 文件管理/工具/backup.py",
       "backup": "files/90 文件管理/工具/backup.py",
-      "bytes": 16361,
-      "sha256": "4ab26e918bb940a0f738665ae3caa7598c8b103bd3210797aade7b73e59aea1f"
+      "bytes": 16381,
+      "sha256": "0df09af239a454adea129b47aeeb144129dfea07e2ddaba12da37fce78d5c1fa"
     },
     {
       "source": "/Users/liucg/我的文件/90 文件管理/工具/icloud-status.swift",

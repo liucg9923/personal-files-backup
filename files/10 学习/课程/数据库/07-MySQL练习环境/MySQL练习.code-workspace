@@ -1,0 +1,11 @@
+// MySQL 练习工作区。
+// 双击“用VSCode打开MySQL练习.command”即可打开这个工作区。
+// 连接入口：活动栏（窗口底部）→ SQLTools → “本地 MySQL（练习）”→ Connect。
+{
+  "folders": [
+    {
+      "name": "MySQL 练习",
+      "path": "."
+    }
+  ]
+}

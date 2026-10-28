@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>联系的属性放在哪里？（交互示例）</title>
+<style>
+  body { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f6f8; color: #222; margin: 0; padding: 24px; }
+  .card { background: #fff; max-width: 820px; margin: 0 auto 18px; padding: 18px 22px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  .hint { color: #666; margin: 0; }
+  button { font-size: 14px; padding: 6px 12px; margin: 0 6px 6px 0; border: 1px solid #bbb; border-radius: 6px; background: #fff; cursor: pointer; }
+  button.active { background: #2c5d8f; color: #fff; border-color: #2c5d8f; }
+
+  /* 迷你 E-R 图 */
+  .er { display: flex; align-items: flex-start; justify-content: center; gap: 0; margin: 10px 0 4px; }
+  .slot { display: flex; flex-direction: column; align-items: center; width: 170px; }
+  .entity { border: 2px solid #2c5d8f; background: #dbe7f5; color: #2c5d8f; font-weight: bold; padding: 10px 0; width: 130px; text-align: center; }
+  .diamond { width: 62px; height: 62px; margin: 4px 0; transform: rotate(45deg); border: 2px solid #c46a1b; background: #fdebd3; display: flex; align-items: center; justify-content: center; }
+  .diamond span { transform: rotate(-45deg); color: #c46a1b; font-weight: bold; font-size: 13px; }
+  .link { width: 40px; border-top: 2px solid #222; margin-top: 21px; }
+  .attr { margin-top: 10px; padding: 3px 10px; border: 1px solid #3d8b40; background: #e3f2e1; color: #3d8b40; border-radius: 4px; font-family: Menlo, monospace; visibility: hidden; }
+  .attr.show { visibility: visible; }
+
+  table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  th, td { border: 1px solid #ddd; padding: 6px 10px; text-align: left; }
+  th { background: #f0f2f5; }
+  td.conflict { background: #f8d7d7; color: #c0392b; font-weight: bold; }
+  .verdict { margin-top: 12px; padding: 10px 12px; border-radius: 6px; }
+  .verdict.ok { background: #f3faf3; border: 1px solid #8bc58e; color: #2e7d32; }
+  .verdict.bad { background: #fdf4f4; border: 1px solid #e6a0a0; color: #c0392b; }
+  .stats { color: #555; font-size: 14px; margin-top: 8px; }
+  input { font-size: 14px; padding: 5px 8px; width: 120px; margin-right: 6px; }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>联系的属性放在哪里？</h1>
+  <p class="hint">选一个场景，再选属性放在哪里，看看会不会出现"一个格子要存两个值"的冲突。</p>
+</div>
+
+<div class="card">
+  <h2>① 选择场景</h2>
+  <div id="scenario-buttons"></div>
+  <p class="hint" id="scenario-title"></p>
+</div>
+
+<div class="card">
+  <h2>② 选择属性放在哪里</h2>
+  <div id="place-buttons"></div>
+  <div class="er">
+    <div class="slot"><div class="entity" id="er-left"></div><div class="attr" id="attr-left"></div></div>
+    <div class="link"></div>
+    <div class="slot"><div class="diamond"><span id="er-rel"></span></div><div class="attr" id="attr-rel"></div></div>
+    <div class="link"></div>
+    <div class="slot"><div class="entity" id="er-right"></div><div class="attr" id="attr-right"></div></div>
+  </div>
+  <div id="table"></div>
+  <div id="verdict" class="verdict"></div>
+  <div id="stats" class="stats"></div>
+</div>
+
+<div class="card">
+  <h2>③ 自己添加一条联系记录试试</h2>
+  <p class="hint">例如在 advisor 场景里添加"Srinivasan 也指导 Zhang"，观察"放到学生"是否还合法。</p>
+  <p>
+    <input id="in-left"><input id="in-right"><input id="in-value">
+    <button id="btn-add">添加</button>
+    <button id="btn-reset">恢复初始数据</button>
+  </p>
+</div>
+
+<!-- 外联的 JavaScript 文件 -->
+<script src="app.js"></script>
+</body>
+</html>
