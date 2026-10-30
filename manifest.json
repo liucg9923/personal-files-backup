@@ -4129,6 +4129,12 @@
       "sha256": "68ebf3eb1ae7de71975883e4077a7f2208c16c72f84e30a3b966577f8dce3d89"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/PPT/符号表-Display表-活动记录关系图解.html",
+      "backup": "files/10 学习/课程/编译原理/PPT/符号表-Display表-活动记录关系图解.html",
+      "bytes": 54806,
+      "sha256": "53ae21d35c64a9eb04b1d3af30204af47b35227272c329d10c482ee2da8cf5c6"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/00_选题与研究报告.md",
       "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/00_选题与研究报告.md",
       "bytes": 21087,
@@ -4205,6 +4211,12 @@
       "backup": "files/10 学习/英语/六级备考计划_2026年12月.md",
       "bytes": 22325,
       "sha256": "46cf4449bd9d7dfa29e9314fec5cf11e84d7f7f0cdccea40da372ee2761af355"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/Anki 牌组/anki 牌组样式配置文件/anki_cet6_complete_styling.css",
+      "backup": "files/10 学习/英语/Anki 牌组/anki 牌组样式配置文件/anki_cet6_complete_styling.css",
+      "bytes": 3747,
+      "sha256": "30288f208279288f59b08b89a7724207008964089b30ac96aca21fb5fad83b10"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.csv",
@@ -15241,10 +15253,10 @@
       "sha256": "1712579629feffc1be69585f199b36790383b06256c6b6ccb8028d7b0f7081bd"
     },
     {
-      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/Practice/刘二大人课程实践/01.ipynb",
-      "backup": "files/20 科研/MachineLearning/Practice/刘二大人课程实践/01.ipynb",
-      "bytes": 1215,
-      "sha256": "7b67aeab5c0766d1b0e04352a941abf8c4d7d0a7ab944ab3cb00fc479e2059b7"
+      "source": "/Users/liucg/我的文件/20 科研/MachineLearning/Practice/刘二大人课程实践/01_MyFIrstModel.ipynb",
+      "backup": "files/20 科研/MachineLearning/Practice/刘二大人课程实践/01_MyFIrstModel.ipynb",
+      "bytes": 193444,
+      "sha256": "fcf49fdb9e9a4a49bfa6192c687b4b57f0bab3af490a5a7be2b5d95f29cba0f1"
     },
     {
       "source": "/Users/liucg/我的文件/20 科研/MachineLearning/notebooks/01_probability.ipynb",

@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>符号表 · Display 表 · 过程活动记录 —— 关系图解</title>
+<style>
+:root{
+  --c0:#2f6fd6; --c1:#1f9a6a; --c2:#e07a1f;
+  --t0:#e8f0fc; --t1:#e3f5ec; --t2:#fcefe2;
+  --dl:#7b4fc4; --env:#d33f3a; --ink:#1d2330; --muted:#667085;
+  --bg:#fafaf7; --card:#fff; --line:#d9dce3;
+}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);margin:0;line-height:1.7}
+main{max-width:1180px;margin:0 auto;padding:28px 24px 80px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:20px;margin:44px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:18px 0 6px}
+.lead{color:var(--muted);margin:0 0 10px}
+.fig{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.fig svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:var(--muted);margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+pre.code{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:13px;line-height:1.55;background:#1f2430;color:#e6e6e6;border-radius:8px;padding:12px 0;margin:0;overflow:auto}
+pre.code .ln{display:block;padding:0 14px;white-space:pre}
+pre.code .ln.hl{background:#3d4a2a;box-shadow:inset 3px 0 0 #b5e655}
+pre.code .no{color:#7a8396;display:inline-block;width:2.2em}
+pre.code .cm{color:#8fbf7f}
+pre.code .k0{color:#8fb7ff} pre.code .k1{color:#6fe0b0} pre.code .k2{color:#ffb36b}
+table.t{border-collapse:collapse;font-size:13.5px;width:100%;background:#fff}
+table.t th,table.t td{border:1px solid var(--line);padding:5px 9px;vertical-align:top;text-align:left}
+table.t th{background:#f2f3f6}
+.tag{display:inline-block;border-radius:4px;padding:0 6px;font-size:12px;color:#fff}
+.b0{background:var(--c0)} .b1{background:var(--c1)} .b2{background:var(--c2)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}
+.controls button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 12px;font-size:14px;cursor:pointer}
+.controls button:hover{background:#f2f4f8}
+.controls button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.steps button{border:1px solid var(--line);background:#fff;border-radius:14px;padding:2px 10px;font-size:12.5px;cursor:pointer;color:var(--muted)}
+.steps button.on{background:#fff4d6;border-color:#e0b54a;color:var(--ink)}
+.status{font-size:13.5px;background:#f6f7fa;border-radius:8px;padding:8px 12px;margin-bottom:10px}
+.status b{display:inline-block;min-width:9.5em;color:var(--muted);font-weight:500}
+.note{background:#fffbea;border-left:3px solid #e0b54a;padding:8px 12px;border-radius:4px;font-size:14px}
+ul.tight li{margin:2px 0}
+kbd{font-family:inherit;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;font-size:12px;background:#fff}
+</style>
+</head>
+<body>
+<main>
+
+<h1>符号表 · Display 表 · 过程活动记录（AR）关系图解</h1>
+<p class="lead">记号与课件第 17、18、24、25 讲一致：抽象地址写作 <b>(L, off)</b>，主程序为第 0 层，第 i 层过程里声明的标识符层数为 i+1；变量 X(L, off) 属于第 L−1 层过程，运行时到 Display[L−1] 指向的 AR 中按 off 定位。</p>
+
+<div class="note"><b>一句话：</b>符号表在<b>编译时</b>为每个名字算出 <b>(L, off)</b>，并把它写进目标代码；<b>运行时</b>每调用一次过程，就在栈上压入一个<b>活动记录</b>；<b>Display 表</b>给出“每一层当前该用哪一个 AR”。程序中的 <code>Display[L−1] + off</code> 就是把这三者连起来的那个地址公式。</div>
+
+<!-- ================= 图 1 ================= -->
+<h2>图 1　三者的总体关系</h2>
+<div class="fig">
+<svg viewBox="0 0 1000 420" font-size="13">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d33f3a"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f9a6a"/></marker>
+  </defs>
+  <rect x="10" y="10" width="615" height="400" rx="12" fill="#f3f5fa"/>
+  <rect x="640" y="10" width="350" height="400" rx="12" fill="#fdf5ee"/>
+  <text x="24" y="34" font-weight="700" fill="#556">编译时（静态，只发生一次）</text>
+  <text x="654" y="34" font-weight="700" fill="#a55">运行时（动态，随调用不断变化）</text>
+
+  <!-- A 符号表 -->
+  <rect x="30" y="50" width="260" height="150" rx="8" fill="#e8f0fc" stroke="#2f6fd6" stroke-width="1.5"/>
+  <text x="44" y="74" font-weight="700" fill="#2f6fd6">① 符号表</text>
+  <text x="44" y="98">按局部化单位登记，Scope 栈管作用域</text>
+  <text x="44" y="120">变量项：层数 L、偏移 off、dir/indir</text>
+  <text x="44" y="142">过程项：层数 N、形参表、AR 大小 size</text>
+  <text x="44" y="164">一个声明 → 只有一个表项</text>
+  <text x="44" y="186" fill="#667085">编译结束后，运行时不再需要</text>
+
+  <!-- B 目标代码 -->
+  <rect x="345" y="50" width="260" height="150" rx="8" fill="#fff" stroke="#888" stroke-width="1.5"/>
+  <text x="359" y="74" font-weight="700" fill="#444">② 目标代码（编译产物）</text>
+  <text x="359" y="98">本层变量：sp + off</text>
+  <text x="359" y="120">外层变量：Display[L−1] + off</text>
+  <text x="359" y="142">过程调用：按被调层数 N 分配</text>
+  <text x="359" y="164">　size 个单元，并建立 Display</text>
+  <text x="359" y="186" fill="#667085">地址公式在编译时就确定了</text>
+
+  <!-- C Display -->
+  <rect x="690" y="50" width="280" height="150" rx="8" fill="#fdeceb" stroke="#d33f3a" stroke-width="1.5"/>
+  <text x="704" y="74" font-weight="700" fill="#d33f3a">③ Display 表</text>
+  <text x="704" y="98">Display[i] = 第 i 层过程</text>
+  <text x="704" y="120">　　最新活跃 AR 的起始地址</text>
+  <text x="704" y="142">= 当前过程的“变量访问环境”</text>
+  <text x="704" y="164">局部式：每个 AR 自带一份</text>
+  <text x="704" y="186">全局式：整个程序一张 D[ ]</text>
+
+  <!-- D AR -->
+  <rect x="690" y="250" width="280" height="150" rx="8" fill="#e3f5ec" stroke="#1f9a6a" stroke-width="1.5"/>
+  <text x="704" y="274" font-weight="700" fill="#1f9a6a">④ 过程活动记录 AR（运行栈）</text>
+  <text x="704" y="298">管理信息｜访问环境｜形参｜局部｜临时</text>
+  <text x="704" y="320">每调用一次压入一个，返回时弹出</text>
+  <text x="704" y="342">递归 → 同一过程同时有多个 AR</text>
+  <text x="704" y="364">动态链按调用顺序把它们串起来</text>
+  <text x="704" y="386" fill="#667085">sp 指当前 AR 起址，top 指栈顶</text>
+
+  <!-- arrows -->
+  <line x1="290" y1="125" x2="343" y2="125" stroke="#444" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="317" y="115" text-anchor="middle" font-size="12">(L, off)</text>
+  <text x="317" y="143" text-anchor="middle" font-size="12">写入代码</text>
+
+  <line x1="605" y1="125" x2="688" y2="125" stroke="#d33f3a" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text x="646" y="115" text-anchor="middle" font-size="12" fill="#d33f3a">按 L−1</text>
+  <text x="646" y="143" text-anchor="middle" font-size="12" fill="#d33f3a">查 Display</text>
+
+  <line x1="760" y1="200" x2="760" y2="248" stroke="#d33f3a" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text x="752" y="220" text-anchor="end" font-size="12" fill="#d33f3a">得到 AR 起址</text>
+  <text x="752" y="238" text-anchor="end" font-size="12" fill="#d33f3a">起址 + off → 存储单元</text>
+
+  <line x1="900" y1="250" x2="900" y2="202" stroke="#1f9a6a" stroke-width="1.6" marker-end="url(#ahg)"/>
+  <text x="908" y="215" font-size="11.5" fill="#1f9a6a">调用时复制</text>
+  <text x="908" y="230" font-size="11.5" fill="#1f9a6a">前 N 项</text>
+  <text x="908" y="245" font-size="11.5" fill="#1f9a6a">+ newsp</text>
+
+  <path d="M475 200 C475 270, 600 285, 688 285" fill="none" stroke="#444" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <text x="484" y="238" font-size="12">调用/返回代码</text>
+  <text x="484" y="255" font-size="12">负责压栈、弹栈</text>
+
+  <path d="M160 200 C160 335, 480 340, 688 340" fill="none" stroke="#2f6fd6" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="200" y="368" font-size="12" fill="#2f6fd6">变量项的 off 就是该变量在 AR 内的偏移；</text>
+  <text x="200" y="386" font-size="12" fill="#2f6fd6">过程项的 size 和层数 N 决定 AR 有多大、Display 有几项。</text>
+</svg>
+<div class="cap">左边是编译时的产物，右边是运行时的结构。符号表本身不进入运行时，它的结果通过 (L, off) 写进代码。Display 和 AR 互相依赖：Display 的每一项指向一个 AR，局部 Display 又存放在 AR 内部。</div>
+</div>
+
+<!-- ================= 示例程序 ================= -->
+<h2>贯穿全文的示例程序</h2>
+<div class="two">
+<div>
+<pre class="code" id="codeA"></pre>
+</div>
+<div>
+<h3 style="margin-top:0">它覆盖了三种调用情形</h3>
+<ul class="tight">
+<li><span class="tag b1">R→P</span> 同层调用（1 层调 1 层）：新 Display 只复制前 1 项。</li>
+<li><span class="tag b2">P→Q</span> 浅层调深层（1 层调 2 层）：被调过程正好是调用者的直接内层。</li>
+<li><span class="tag b2">Q→P</span> 深层调浅层（2 层调 1 层），同时形成<b>递归</b>：栈里会同时存在两个 AR(P) 和两个 AR(Q)。</li>
+</ul>
+<h3>声明链（静态嵌套）与调用链（动态）</h3>
+<svg viewBox="0 0 520 170" font-size="13">
+  <defs><marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+  <text x="10" y="18" fill="#667085">声明嵌套（决定 L，编译时确定）</text>
+  <rect x="20" y="30" width="60" height="28" rx="5" fill="#e8f0fc" stroke="#2f6fd6"/><text x="50" y="49" text-anchor="middle">M 0层</text>
+  <rect x="120" y="30" width="60" height="28" rx="5" fill="#e3f5ec" stroke="#1f9a6a"/><text x="150" y="49" text-anchor="middle">P 1层</text>
+  <rect x="220" y="30" width="60" height="28" rx="5" fill="#fcefe2" stroke="#e07a1f"/><text x="250" y="49" text-anchor="middle">Q 2层</text>
+  <rect x="120" y="70" width="60" height="28" rx="5" fill="#e3f5ec" stroke="#1f9a6a"/><text x="150" y="89" text-anchor="middle">R 1层</text>
+  <line x1="80" y1="44" x2="118" y2="44" stroke="#555" marker-end="url(#ah2)"/>
+  <line x1="180" y1="44" x2="218" y2="44" stroke="#555" marker-end="url(#ah2)"/>
+  <path d="M65 58 L65 84 L118 84" fill="none" stroke="#555" marker-end="url(#ah2)"/>
+  <text x="300" y="42" font-size="12" fill="#667085">DeclaChain(Q) = (M, P, Q)</text>
+  <text x="300" y="88" font-size="12" fill="#667085">DeclaChain(R) = (M, R)</text>
+  <text x="10" y="128" fill="#667085">一次运行中的调用链（决定栈里有哪些 AR）</text>
+  <text x="20" y="154" font-size="14">M → R → P → Q → P → Q</text>
+  <text x="250" y="154" font-size="12" fill="#667085">（Q 第二次算出 c = 13 ≥ 10，递归停止）</text>
+</svg>
+</div>
+</div>
+
+<!-- ================= 图 2 ================= -->
+<h2>图 2　符号表中的 (L, off) 来自 AR 的布局</h2>
+<p>这里假设 AR 的管理信息占偏移 0–4：动态链、返回地址、返回值、过程层数、AR 大小（寄存器状态等略去）。采用<b>局部 Display</b> 时，第 N 层过程的 AR 从偏移 5 开始存放 N+1 项 Display，因此控制信息大小为 <b>d = 5 + (N+1)</b>，第一个形参的偏移就是 d。这对应课件中的“(ℓ, off) Proc p( → (ℓ+1, d)”。</p>
+<div class="two">
+<div>
+<table class="t" id="symtab"></table>
+<div class="cap">全部表项一览（局部 Display 布局）。按课件第 18 讲的写法，标识符层数 = 所在过程层数 + 1；变参 v 的访问方式为 indir，单元里存放的是实参地址。</div>
+</div>
+<div class="fig" style="margin:0"><svg id="tplsvg"></svg>
+<div class="cap">三种 AR 的“模板”。符号表中的 off 就是这里的行号。同一过程每被调用一次，就按这个模板在栈上压入一份。</div></div>
+</div>
+
+<!-- ================= 图 3 ================= -->
+<h2>图 3　编译时：符号表与 Scope 栈的变化</h2>
+<p>编译器按源程序顺序扫描，<b>进入</b>局部化单位时把当前表尾位置压入 Scope 栈，<b>退出</b>时执行 <code>s := Scope[ℓ]−1；ℓ := ℓ−1</code>（删除法）。查找使用性出现的标识符时从表尾往前查，因此先找到的就是最内层的声明。</p>
+<div class="fig"><svg id="scopesvg"></svg>
+<div class="cap">红色箭头表示查找路径。前四列使用删除法；最后一列是驻留法（跳转法）：退出时不删表项，而是添加一个 <code>(#, Scope(ℓ)−1)</code> 跳转项，查找时遇到 # 就跳过已失效的部分。注意 Q 退出后表项 Q 仍然保留，因为它是在 P 中声明的名字，P 的过程体还要调用它。</div>
+</div>
+
+<!-- ================= 图 4 交互 ================= -->
+<h2>图 4　运行时：逐步观察 AR 栈、Display 与符号表的联动（可交互）</h2>
+<p>左栏是符号表，中栏是本步的地址计算过程，右栏是运行栈（高地址在上）。<span style="color:var(--dl)">紫色实线</span>是动态链，<span style="color:var(--env)">红色虚线</span>是变量访问环境（Display、静态链或 D 表）。灰色 AR 仍在栈中，但当前过程无法访问。可以用 <kbd>←</kbd> <kbd>→</kbd> 键切换步骤。</p>
+<div class="controls">
+  <span>访问环境实现：</span>
+  <button data-mode="local" class="on">局部 Display 表</button>
+  <button data-mode="global">全局 Display 表 D[ ]</button>
+  <button data-mode="static">静态链</button>
+  <span style="flex:1"></span>
+  <button id="prev">◀ 上一步</button><button id="next">下一步 ▶</button>
+</div>
+<div class="steps" id="steps"></div>
+<div class="two" style="grid-template-columns:minmax(0,3fr) minmax(0,2fr)">
+  <div class="status" id="status"></div>
+  <pre class="code" id="codeB" style="font-size:11.5px;max-height:220px"></pre>
+</div>
+<div class="fig"><svg id="runsvg"></svg></div>
+<div class="cap" id="modecap"></div>
+
+<!-- ================= 图 5 ================= -->
+<h2>图 5　同一个变量 c：一个表项，多个存储单元</h2>
+<div class="fig">
+<svg viewBox="0 0 1000 290" font-size="13">
+  <defs>
+    <marker id="ah5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+    <marker id="ah5r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d33f3a"/></marker>
+    <marker id="ah5g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#aaa"/></marker>
+  </defs>
+  <text x="20" y="24" font-weight="700">源程序</text>
+  <rect x="20" y="40" width="170" height="44" rx="6" fill="#1f2430"/>
+  <text x="32" y="67" fill="#e6e6e6" font-family="Menlo,monospace" font-size="12.5">6  var c : integer;</text>
+  <text x="20" y="108" font-size="12" fill="#667085">在 Q 中声明一次</text>
+
+  <text x="235" y="24" font-weight="700" fill="#2f6fd6">符号表（1 项）</text>
+  <rect x="235" y="40" width="200" height="44" rx="6" fill="#e8f0fc" stroke="#2f6fd6"/>
+  <text x="247" y="60" font-family="Menlo,monospace" font-size="12">c varKind intPtr dir</text>
+  <text x="247" y="77" font-family="Menlo,monospace" font-size="12">L = 3   off = 9</text>
+  <line x1="190" y1="62" x2="233" y2="62" stroke="#444" marker-end="url(#ah5)"/>
+
+  <text x="480" y="24" font-weight="700">代码中的地址公式</text>
+  <rect x="480" y="40" width="200" height="66" rx="6" fill="#fff" stroke="#888"/>
+  <text x="492" y="62" font-size="12.5">在 Q 自己体内：sp + 9</text>
+  <text x="492" y="82" font-size="12.5">（若有）在 Q 的内层过程里：</text>
+  <text x="492" y="99" font-size="12.5">　[sp+5+2] + 9 = Display[2]+9</text>
+  <line x1="435" y1="62" x2="478" y2="62" stroke="#444" marker-end="url(#ah5)"/>
+
+  <text x="730" y="24" font-weight="700" fill="#1f9a6a">运行栈（M→R→P→Q→P→Q 时）</text>
+  <g font-size="12">
+    <rect x="730" y="40" width="240" height="26" fill="#fcefe2" stroke="#e07a1f"/><text x="740" y="58">AR(Q#2) @144　　c @153 = 13</text>
+    <rect x="730" y="66" width="240" height="22" fill="#e3f5ec" stroke="#1f9a6a"/><text x="740" y="82">AR(P#2) @135</text>
+    <rect x="730" y="88" width="240" height="26" fill="#f1f2f4" stroke="#bbb"/><text x="740" y="106" fill="#999">AR(Q#1) @125　　c @134 = 4</text>
+    <rect x="730" y="114" width="240" height="22" fill="#f1f2f4" stroke="#bbb"/><text x="740" y="130" fill="#999">AR(P#1) @116</text>
+    <rect x="730" y="136" width="240" height="22" fill="#f1f2f4" stroke="#bbb"/><text x="740" y="152" fill="#999">AR(R) @108</text>
+    <rect x="730" y="158" width="240" height="22" fill="#e8f0fc" stroke="#2f6fd6"/><text x="740" y="174">AR(M) @100</text>
+  </g>
+  <path d="M680 62 C705 62, 705 53, 728 53" fill="none" stroke="#d33f3a" stroke-width="1.6" marker-end="url(#ah5r)"/>
+  <path d="M680 92 C705 92, 705 101, 728 101" fill="none" stroke="#aaa" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah5g)"/>
+  <text x="480" y="128" font-size="11.5" fill="#888">红线：当前 sp=144 → 153</text>
+  <text x="480" y="145" font-size="11.5" fill="#888">灰虚线：当初 Q#1 活动时 sp=125 → 134</text>
+  <text x="20" y="215" font-size="13">• 编译时，名字 c 只对应一个符号表项和一个偏移 9；运行时 Q 每活动一次就多一个 c 单元（134、153……）。</text>
+  <text x="20" y="238" font-size="13">• 当前活动的是 Q#2，sp = 144，所以 sp+9 = 153。Q#1 的 c 仍在栈里，但只有等 Q#2 和 P#2 都返回、sp 回到 125 后，它才重新可见。</text>
+  <text x="20" y="261" font-size="13">• “访问哪一个单元”在运行时由 sp 和 Display 决定。符号表只给出相对位置，也就是“第几层、第几个格子”。</text>
+</svg>
+</div>
+</div>
+
+<!-- ================= 对照表 ================= -->
+<h2>表 1　三者对照</h2>
+<table class="t">
+<tr><th></th><th>符号表</th><th>Display 表</th><th>过程活动记录 AR</th></tr>
+<tr><td>存在于</td><td>编译时（编译器内存）</td><td>运行时（局部式在 AR 内；全局式是一张独立的表或一组寄存器）</td><td>运行时栈区</td></tr>
+<tr><td>谁建立</td><td>编译器在扫描声明时填写</td><td>被调过程的入口代码建立</td><td>调用代码：<code>sp:=top; top:=top+size</code></td></tr>
+<tr><td>数量</td><td>每个声明一项；每个局部化单位一段</td><td>局部式：每个 AR 一份；全局式：全程序一份</td><td>每次调用一个；递归时同一过程有多个</td></tr>
+<tr><td>按什么索引</td><td>名字（由内向外查找）</td><td>层号 i = L−1</td><td>偏移 off</td></tr>
+<tr><td>存的内容</td><td>种类、类型、(L, off)、dir/indir、size……</td><td>各层最新活跃 AR 的起址</td><td>管理信息、访问环境、形参、局部、临时变量的值</td></tr>
+<tr><td>作用域/生存期</td><td>反映<b>静态</b>作用域：退出单元即删除或跳过</td><td>反映<b>静态</b>嵌套在运行时的具体实例</td><td>反映<b>动态</b>调用：返回时弹出</td></tr>
+<tr><td>和另外两者的接口</td><td>off → AR 内偏移；L → Display 下标；size/N → AR 与 Display 大小</td><td>下标来自符号表的 L；内容是 AR 起址</td><td>局部 Display 存在 AR 的“变量访问环境”区</td></tr>
+</table>
+
+<!-- ================= 三种实现 ================= -->
+<h2>表 2　变量访问环境的三种实现（对应图 4 的三个按钮）</h2>
+<p>设当前过程层数为 cur，变量为 X(L, off)，令 ℓ = L−1 表示 X 所在过程的层数。如果 ℓ = cur，三种方法都直接用 <code>sp + off</code>。</p>
+<table class="t">
+<tr><th>方法</th><th>AR 中存什么</th><th>调用时</th><th>返回时</th><th>访问外层变量 X</th></tr>
+<tr><td>局部 Display</td><td>N+1 项 Display</td><td>新 Display = 调用者 Display 的前 N 项 + newsp</td><td>无需恢复，因为调用者 AR 里有自己的 Display</td><td><code>[sp + 5 + ℓ] + off</code>（即 [sp+D+L]+off）</td></tr>
+<tr><td>全局 Display</td><td>1 个 Resume 单元</td><td><code>Resume := D[N]; D[N] := newsp</code></td><td><code>D[N] := Resume</code></td><td><code>D[ℓ] + off</code></td></tr>
+<tr><td>静态链</td><td>1 个静态链单元</td><td>k = cur − (N−1)，静态链 := Indir(sp, k)</td><td>无需恢复</td><td>k = cur − ℓ，<code>Indir(sp, k) + off</code></td></tr>
+</table>
+<p class="cap">由于三种方法的访问环境区大小不同，符号表中的 off 也会随之变化。切换图 4 的按钮后，左栏符号表会同步更新。</p>
+
+<!-- ================= C ================= -->
+<h2>图 6　对照：并列式语言（C）不需要 Display</h2>
+<div class="fig">
+<svg viewBox="0 0 1000 190" font-size="13">
+  <defs><marker id="ah6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+  <rect x="20" y="20" width="300" height="150" rx="8" fill="#1f2430"/>
+  <g font-family="Menlo,monospace" font-size="12.5" fill="#e6e6e6" style="white-space:pre" xml:space="preserve">
+&#160;&#160;&#160;&#160;<text x="34" y="46">int&#160;x,&#160;y;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#8fbf7f">//&#160;x(0,0)&#160;y(0,1)</tspan></text>
+&#160;&#160;&#160;&#160;<text x="34" y="68">int&#160;f()&#160;{</text>
+&#160;&#160;&#160;&#160;<text x="34" y="90">&#160;&#160;&#160;&#160;int&#160;i;&#160;&#160;&#160;&#160;&#160;&#160;<tspan fill="#8fbf7f">//&#160;i(1,d)</tspan></text>
+&#160;&#160;&#160;&#160;<text x="34" y="112">&#160;&#160;&#160;&#160;y&#160;=&#160;x&#160;*&#160;i;</text>
+&#160;&#160;&#160;&#160;<text x="34" y="134">&#160;&#160;&#160;&#160;return&#160;y;</text>
+&#160;&#160;&#160;&#160;<text x="34" y="156">}</text>
+&#160;&#160;</g>
+  <rect x="360" y="20" width="250" height="150" rx="8" fill="#e8f0fc" stroke="#2f6fd6"/>
+  <text x="374" y="44" font-weight="700" fill="#2f6fd6">符号表（只有 0、1 两层）</text>
+  <g font-family="Menlo,monospace" font-size="12">
+    <text x="374" y="70">x  varKind  0  0</text>
+    <text x="374" y="92">y  varKind  0  1</text>
+    <text x="374" y="114">f  routKind 0</text>
+    <text x="374" y="136">i  varKind  1  d</text>
+  </g>
+  <text x="374" y="160" font-size="12" fill="#667085">层 0 → sp0 + off；层 1 → sp + off</text>
+  <rect x="680" y="20" width="200" height="40" fill="#e3f5ec" stroke="#1f9a6a"/><text x="690" y="45">AR(f)：…… i @ sp+d</text>
+  <rect x="680" y="60" width="200" height="36" fill="#f1f2f4" stroke="#bbb"/><text x="690" y="83" fill="#888">AR(main)</text>
+  <rect x="680" y="120" width="200" height="50" fill="#e8f0fc" stroke="#2f6fd6"/><text x="690" y="142">静态区：x @ sp0+0</text><text x="690" y="162">　　　　y @ sp0+1</text>
+  <text x="640" y="64" text-anchor="end">sp</text><line x1="644" y1="60" x2="678" y2="60" stroke="#444" marker-end="url(#ah6)"/>
+  <text x="640" y="174" text-anchor="end">sp0</text><line x1="644" y1="170" x2="678" y2="170" stroke="#444" marker-end="url(#ah6)"/>
+</svg>
+<div class="cap">C 函数不能嵌套定义，只有“全局”和“当前函数”两层，访问环境固定为 [sp0, sp]，因此用两个指针就够了，不需要 Display。分程序 {…} 虽然是独立的局部化区，但层数都是 1，偏移在同一个 AR 里继续往后排。</div>
+</div>
+</div>
+
+<!-- ================= 易错点 ================= -->
+<h2>容易混淆的几点</h2>
+<ul>
+<li><b>标识符层数和过程层数相差 1。</b>P 是 1 层过程，P 里声明的 b、i 是 2 层标识符，所以访问 b 用的是 Display[1]，而不是 Display[2]。</li>
+<li><b>动态链不等于访问环境。</b>Q#2 运行时，动态链是 [M, R, P#1, Q#1, P#2, Q#2]，访问环境只有 [M, P#2, Q#2]。R、P#1、Q#1 都在栈中，但对 Q#2 不可见。</li>
+<li><b>Display[i] 指向声明链上第 i 层那个过程的最新 AR（LAR）。</b>它不是栈中任意一个第 i 层的 AR。例如 Q#2 运行时，Display[1] 指向 P#2，而不是同为 1 层的 R。</li>
+<li><b>局部 Display 的长度 = 过程层数 + 1</b>，所以 d 随层数变化，符号表中的 off 也随之变化。全局 Display 和静态链只占 1 个单元。</li>
+<li><b>过程或函数作为形参时占 2 个单元</b>：一个存实参过程的入口地址，另一个存调用点的 Display（或静态链）信息。原因是被传入的过程将来被调用时，需要知道自己的外层环境。</li>
+<li><b>符号表的“删除”是编译时的事</b>，与运行时 AR 的弹出无关。前者对应静态作用域结束，后者对应一次调用结束。</li>
+</ul>
+
+</main>
+
+<script>
+/* ================= 数据 ================= */
+const MG = 5; // 管理信息占偏移 0..4
+const PROCS = {
+  M:{level:0, params:[], locals:['a','x']},
+  P:{level:1, params:[['b','val']], locals:['i']},
+  Q:{level:2, params:[['v','var']], locals:['c']},
+  R:{level:1, params:[], locals:['y']},
+};
+const DECL = [['a','M'],['x','M'],['P','M',1],['b','P'],['i','P'],['Q','P',1],['v','Q'],['c','Q'],['R','M',1],['y','R']];
+const DECLCHAIN = {M:['M'], P:['M','P'], Q:['M','P','Q'], R:['M','R']};
+const LV = ['#2f6fd6','#1f9a6a','#e07a1f'], LT = ['#e8f0fc','#e3f5ec','#fcefe2'];
+const DLC = '#7b4fc4', ENV = '#d33f3a', GRAY = '#b5bac3';
+const PAL = ['#e4572e','#0f9fb0','#7b4fc4','#c48a00','#4c8c2b'];
+const BADGE = ['①','②','③','④','⑤','⑥'];
+
+const SRC = [
+ ['program M;','M：第 0 层',0],
+ ['  var a, x : integer;','a(1,6)  x(1,7)',0],
+ ['  procedure P(b : integer);','P：第 1 层  b(2,7)',1],
+ ['    var i : integer;','i(2,8)',1],
+ ['    procedure Q(var v : integer);','Q：第 2 层  v(3,8) indir',2],
+ ['      var c : integer;','c(3,9)',2],
+ ['    begin','Q 的过程体',2],
+ ['      c := a + b + i;','访问 1、2、3 层的变量',2],
+ ['      v := c;','经 v 间接写 x',2],
+ ['      if c < 10 then P(c)','深层调浅层，递归',2],
+ ['    end;','',2],
+ ['  begin','P 的过程体',1],
+ ['    i := b * 2;','',1],
+ ['    Q(x)','浅层调深层',1],
+ ['  end;','',1],
+ ['  procedure R;','R：第 1 层',1],
+ ['    var y : integer;','y(2,7)',1],
+ ['  begin','R 的过程体',1],
+ ['    y := a;','',1],
+ ['    P(y)','同层调用',1],
+ ['  end;','',1],
+ ['begin','主程序体',0],
+ ['  a := 1;','',0],
+ ['  R','',0],
+ ['end.','',0],
+];
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function codeHTML(hl, compact){
+  return SRC.map(([c,cm,lv],i)=>{
+    const pad = compact ? 32 : 36;
+    const body = esc(c).padEnd(pad + (esc(c).length - c.length),' ');
+    const com = cm ? `<span class="cm">{ ${esc(cm)} }</span>` : '';
+    return `<span class="ln${hl&&hl.includes(i+1)?' hl':''}"><span class="no">${i+1}</span><span class="k${lv}">${body}</span>${com}</span>`;
+  }).join('');
+}
+document.getElementById('codeA').innerHTML = codeHTML(null,false);
+
+function envSize(mode, lv){ return mode==='local' ? lv+1 : 1; }
+function buildSym(mode){
+  const sym={}, rows=[], size={};
+  for(const p in PROCS){ const P=PROCS[p]; size[p]=MG+envSize(mode,P.level)+P.params.length+P.locals.length; }
+  for(const [n,owner,isProc] of DECL){
+    const O=PROCS[owner];
+    let e;
+    if(isProc){ const P=PROCS[n]; e={name:n,kind:'routKind',level:P.level,owner,size:size[n],proc:true}; }
+    else{
+      const all=[...O.params.map(x=>x[0]),...O.locals];
+      const pm=O.params.find(x=>x[0]===n);
+      e={name:n,kind:'varKind',level:O.level+1,off:MG+envSize(mode,O.level)+all.indexOf(n),acc:pm&&pm[1]==='var'?'indir':'dir',owner};
+    }
+    rows.push(e); sym[n]=e;
+  }
+  return {sym,rows,size};
+}
+
+/* ================= 模拟运行 ================= */
+function simulate(mode){
+  const {sym,rows,size}=buildSym(mode);
+  const mem={}, frames=[], steps=[], cnt={}; let D=[];
+  const cur=()=>frames[frames.length-1];
+  const fb=b=>frames.find(f=>f.base===b);
+  const nm=f=>`AR(${f.p}${(f.p==='P'||f.p==='Q')?'#'+f.inst:''})`;
+  function envOf(f){
+    if(mode==='local') return f.display.slice();
+    if(mode==='global') return D.slice(0,f.level+1);
+    const out=[]; let g=f; for(let l=f.level;l>=0;l--){ out[l]=g.base; if(l>0) g=fb(g.sl); } return out;
+  }
+  function resolve(n){
+    const s=sym[n], c=cur(), lo=s.level-1, lines=[]; let base;
+    if(lo===c.level){
+      base=c.base; lines.push(`L−1 = ${lo} = 当前层 → 本层变量`); lines.push(`地址 = sp + ${s.off} = ${c.base} + ${s.off} = ${base+s.off}`);
+    }else if(mode==='local'){
+      base=c.display[lo];
+      lines.push(`L−1 = ${lo} ≠ 当前层 ${c.level} → 外层变量`);
+      lines.push(`Display[${lo}] = [sp+${MG}+${lo}] = [${c.base+MG+lo}] = ${base}`);
+      lines.push(`地址 = ${base} + ${s.off} = ${base+s.off}`);
+    }else if(mode==='global'){
+      base=D[lo];
+      lines.push(`L−1 = ${lo} ≠ 当前层 ${c.level} → 外层变量`);
+      lines.push(`D[${lo}] = ${base}`); lines.push(`地址 = ${base} + ${s.off} = ${base+s.off}`);
+    }else{
+      const k=c.level-lo; let g=c; const path=[c.base];
+      for(let j=0;j<k;j++){ g=fb(g.sl); path.push(g.base); }
+      base=g.base;
+      lines.push(`k = 当前层 ${c.level} − ${lo} = ${k}`);
+      lines.push(`Indir(sp,${k})：${path.join(' → ')}`);
+      lines.push(`地址 = ${base} + ${s.off} = ${base+s.off}`);
+    }
+    const addr=base+s.off; let target=addr;
+    if(s.acc==='indir'){ target=mem[addr]; lines.push(`indir：[${addr}] 存的是地址 ${target}，再间接一次`); }
+    return {name:n, head:`${n}  (${s.level}, ${s.off})  ${s.acc}`, addr, target, lines};
+  }
+  const get=n=>mem[resolve(n).target];
+  const set=(n,v)=>{ mem[resolve(n).target]=v; };
+  function push(p,args){
+    const P=PROCS[p], c=cur(), base=c?c.base+c.size:100;
+    cnt[p]=(cnt[p]||0)+1;
+    const f={p,inst:cnt[p],level:P.level,base,size:size[p],dl:c?c.base:null};
+    const info=[c?`sp := top = ${base}；top := ${base}+${size[p]} = ${base+size[p]}；动态链 := 旧 sp ${c.base}`:`sp = ${base}；top = ${base+size[p]}`];
+    if(mode==='local'){
+      f.display=c?c.display.slice(0,P.level).concat([base]):[base];
+      info.push(c?`新 Display = 调用者 Display 的前 N=${P.level} 项 [${c.display.slice(0,P.level).join(', ')}] + newsp ${base} → [${f.display.join(', ')}]`:`Display = [${base}]`);
+    }else if(mode==='static'){
+      if(c){ const k=c.level-(P.level-1); let g=c; for(let j=0;j<k;j++) g=fb(g.sl); f.sl=g.base;
+        info.push(`k = 当前层 ${c.level} − (新层 ${P.level} − 1) = ${k}；静态链 := Indir(sp,${k}) = ${g.base}`);
+      }else{ f.sl=null; info.push('主程序：静态链 = nil'); }
+    }else{
+      f.resume=(D[P.level]===undefined||D[P.level]===null)?null:D[P.level]; D[P.level]=base;
+      info.push(`Resume := D[${P.level}]（${f.resume===null?'空':f.resume}）；D[${P.level}] := ${base}`);
+    }
+    frames.push(f);
+    P.params.forEach(([n],i)=>{ mem[base+sym[n].off]=args[i]; });
+    return info;
+  }
+  function pop(){
+    const f=frames.pop(), c=cur();
+    for(let a=f.base;a<f.base+f.size;a++) delete mem[a];
+    const info=[`top := sp = ${f.base}；sp := 动态链 = ${f.dl}`];
+    if(mode==='global'){ D[f.level]=f.resume; info.push(`D[${f.level}] := Resume = ${f.resume===null?'空':f.resume}，恢复调用前的访问环境`); }
+    else if(mode==='local') info.push(`访问环境自动恢复：${nm(c)} 的 AR 中保存着自己的 Display [${c.display.join(', ')}]`);
+    else info.push(`访问环境自动恢复：${nm(c)} 的 AR 中保存着自己的静态链`);
+    return {f,info};
+  }
+  function snap(o){
+    const c=cur();
+    steps.push(JSON.parse(JSON.stringify({...o, frames, mem, D, env:envOf(c), cur:c.base, top:c.base+c.size,
+      chain:frames.map(f=>f.p), dyn:frames.map(f=>`${nm(f)}@${f.base}`), decl:DECLCHAIN[c.p], names:frames.map(nm)})));
+  }
+  let info, tr;
+  // 0
+  info=push('M',[]); tr=[resolve('a')]; set('a',1);
+  snap({title:'M 开始',code:[23],stmt:'a := 1',info,trace:tr});
+  // 1
+  info=push('R',[]); tr=[resolve('a'),resolve('y')]; set('y',get('a'));
+  snap({title:'M 调用 R',code:[19],stmt:'y := a（0 层调 1 层）',info,trace:tr});
+  // 2
+  let v=get('y'); info=push('P',[v]); info.push(`值参 b := 实参 y 的值 ${v}`);
+  tr=[resolve('b'),resolve('i')]; set('i',get('b')*2);
+  snap({title:'R 调用 P(y)',code:[13],stmt:'i := b * 2（同层调用 1→1）',info,trace:tr});
+  // 3
+  let xa=resolve('x').addr; info=push('Q',[xa]); info.push(`变参 v := x 的地址 ${xa}（在 P 中按 x(1,${sym.x.off}) 求得）`);
+  tr=[resolve('a'),resolve('b'),resolve('i'),resolve('c')]; set('c',get('a')+get('b')+get('i'));
+  tr.push(resolve('v')); set('v',get('c'));
+  snap({title:'P 调用 Q(x)',code:[8,9],stmt:'c := a + b + i；v := c（1→2）',info,trace:tr});
+  // 4
+  v=get('c'); info=push('P',[v]); info.push(`值参 b := 实参 c 的值 ${v}`);
+  tr=[resolve('b'),resolve('i')]; set('i',get('b')*2);
+  snap({title:'Q 调用 P(c)（递归）',code:[13],stmt:'i := b * 2（深层调浅层 2→1）',info,trace:tr});
+  // 5
+  xa=resolve('x').addr; info=push('Q',[xa]); info.push(`变参 v := x 的地址 ${xa}`);
+  tr=[resolve('a'),resolve('b'),resolve('i'),resolve('c')]; set('c',get('a')+get('b')+get('i'));
+  tr.push(resolve('v')); set('v',get('c'));
+  snap({title:'P 调用 Q(x)（第 2 次）',code:[8,9,10],stmt:'c := a+b+i；v := c；c=13 ≥ 10，不再递归',info,trace:tr});
+  // returns
+  for(let k=0;k<5;k++){
+    const r=pop(), c=cur();
+    const line = r.f.p==='Q' ? [15] : r.f.p==='R' ? [25] : (c.p==='Q' ? [11] : [21]);
+    snap({title:`${nm(r.f)} 返回`,code:line,stmt:`${nm(r.f)} 结束，回到 ${nm(c)}`,info:r.info,trace:[]});
+  }
+  return {mode,sym,rows,size,steps,multi:new Set(['P','Q'])};
+}
+const SIMS={local:simulate('local'),global:simulate('global'),static:simulate('static')};
+
+/* ================= 图 2：符号表 + AR 模板 ================= */
+(function(){
+  const {rows}=SIMS.local;
+  let h='<tr><th>名字</th><th>种类</th><th>层数 L</th><th>偏移 off</th><th>访问</th><th>说明</th></tr>';
+  rows.forEach(e=>{
+    const ol=e.proc?PROCS[e.name].level-1:PROCS[e.owner].level;
+    const col=e.proc?LV[Math.max(0,PROCS[e.name].level-1)]:LV[PROCS[e.owner].level];
+    h+=`<tr><td style="border-left:4px solid ${col}"><b>${e.name}</b></td><td>${e.kind}</td><td>${e.level}</td><td>${e.proc?'—':e.off}</td><td>${e.proc?'—':e.acc}</td><td>${e.proc?`过程层数 ${PROCS[e.name].level}，AR 大小 size=${e.size}`:`属于 ${e.owner}（${PROCS[e.owner].level} 层过程）`}</td></tr>`;
+  });
+  document.getElementById('symtab').innerHTML=h;
+
+  const svg=document.getElementById('tplsvg');
+  const RH=22, cols=[['M',0],['P',1],['Q',2]], W=170, GX=12;
+  let out=[], maxRows=0;
+  const lists=cols.map(([p,lv])=>{
+    const P=PROCS[p], r=[['动态链指针','#efe8fa'],['返回地址','#f3f3f3'],['返回值','#f3f3f3'],[`过程层数 = ${lv}`,'#f3f3f3'],[`AR 大小 = ${SIMS.local.size[p]}`,'#f3f3f3']];
+    for(let i=0;i<=lv;i++) r.push([`Display[${i}]`,'#fdeceb']);
+    P.params.forEach(([n,m])=>r.push([`${n}${m==='var'?'（变参）':''}  ↔ (${lv+1}, ${r.length})`,LT[lv]]));
+    P.locals.forEach(n=>r.push([`${n}  ↔ (${lv+1}, ${r.length})`,LT[lv]]));
+    maxRows=Math.max(maxRows,r.length); return r;
+  });
+  const H=46+(maxRows+1)*RH+30;
+  cols.forEach(([p,lv],ci)=>{
+    const x=8+ci*(W+GX), r=lists[ci];
+    out.push(`<text x="${x+W/2}" y="18" text-anchor="middle" font-weight="700" fill="${LV[lv]}">AR(${p}${p==='P'?' / R':''})　第 ${lv} 层</text>`);
+    out.push(`<text x="${x+W/2}" y="34" text-anchor="middle" font-size="11" fill="#667085">d = 5+${lv+1} = ${MG+lv+1}</text>`);
+    let y=H-26;
+    r.forEach((row,i)=>{
+      y-=RH;
+      out.push(`<rect x="${x+26}" y="${y}" width="${W-26}" height="${RH}" fill="${row[1]}" stroke="#c9ccd3"/>`);
+      out.push(`<text x="${x+20}" y="${y+15}" text-anchor="end" font-size="11" fill="#667085">${i}</text>`);
+      out.push(`<text x="${x+32}" y="${y+15}" font-size="11.5">${esc(row[0])}</text>`);
+    });
+    y-=RH;
+    out.push(`<rect x="${x+26}" y="${y}" width="${W-26}" height="${RH}" fill="#fff" stroke="#c9ccd3" stroke-dasharray="4 3"/><text x="${x+32}" y="${y+15}" font-size="11.5" fill="#999">临时变量区（略）</text>`);
+    out.push(`<text x="${x+26}" y="${H-8}" font-size="11" fill="#667085">↑ sp（偏移 0）</text>`);
+  });
+  if(true){ const x=8+(W+GX); out.push(`<text x="${x+W/2}" y="${H+10}" text-anchor="middle" font-size="11" fill="#667085">R 的形状相同，只是没有形参，局部变量 y 位于 7</text>`); }
+  svg.setAttribute('viewBox',`0 0 ${3*W+2*GX+16} ${H+16}`);
+  svg.setAttribute('font-size','12');
+  svg.innerHTML=out.join('');
+})();
+
+/* ================= 图 3：Scope 栈 ================= */
+(function(){
+  const S=SIMS.local.sym;
+  const lab=n=>n==='#'?'#':`${n}`;
+  const info=n=>{ if(n.startsWith('#')) return ''; const e=S[n]; return e.proc?`routKind  层 ${e.level}`:`(${e.level}, ${e.off})`; };
+  const owner=n=>{ if(n.startsWith('#')) return -1; const e=S[n]; return e.proc?PROCS[e.name].level-1:PROCS[e.owner].level; };
+  const snaps=[
+    {t:['t1：编译 Q 的过程体','（第 8 行 c := a+b+i）'], e:['a','x','P','b','i','Q','v','c'], sc:[[1,1],[2,4],[3,7]], path:[8,7,6,5,4,3,2,1], hit:1, note:['查 a：从表尾往前','c→v→Q→i→b→P→x→a','命中 a(1,6)']},
+    {t:['t2：Q 的局部化区结束','（第 11 行之后）'], e:['a','x','P','b','i','Q'], sc:[[1,1],[2,4]], note:['s := Scope[3]−1 = 6','删去 v、c；Q 还在','（Q 是 P 中的名字）']},
+    {t:['t3：编译 R 的过程体','（第 19 行 y := a）'], e:['a','x','P','R','y'], sc:[[1,1],[2,5]], path:[5,4,3,2,1], hit:1, note:['P 结束时已删 b、i、Q','R 填到第 4 项','查 a：y→R→P→x→a']},
+    {t:['t4：编译主程序体','（第 23 行 a := 1）'], e:['a','x','P','R'], sc:[[1,1]], note:['只剩第 1 层的名字','a、x、P、R']},
+    {t:['驻留法（跳转法）','t3 时刻的同一张表'], e:['a','x','P','b','i','Q','v','c','#→6','#→3','R','y'], sc:[[1,1],[2,12]], path:[12,11,10,3,2,1], hit:1, jump:[10,3], note:['不删除，只加跳转项','查 a：y→R→#→跳到 3','→P→x→a']},
+  ];
+  const CW=192, RH=21, X0=6, Y0=56;
+  let out=[`<defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${ENV}"/></marker></defs>`];
+  let maxH=0;
+  snaps.forEach((s,ci)=>{
+    const x=X0+ci*CW;
+    out.push(`<text x="${x+4}" y="18" font-weight="700" font-size="12.5">${esc(s.t[0])}</text><text x="${x+4}" y="35" font-size="11.5" fill="#667085">${esc(s.t[1])}</text>`);
+    // rows top-down index 1..n
+    const rowY=i=>Y0+(i-1)*RH;
+    s.e.forEach((n,i)=>{
+      const y=rowY(i+1), o=owner(n);
+      const fill=o<0?'#f4f4f4':LT[o], stroke=o<0?'#bbb':LV[o];
+      out.push(`<text x="${x+46}" y="${y+15}" text-anchor="end" font-size="10.5" fill="#999">${i+1}</text>`);
+      out.push(`<rect x="${x+50}" y="${y}" width="110" height="${RH}" fill="${fill}" stroke="#c9ccd3"/><rect x="${x+50}" y="${y}" width="4" height="${RH}" fill="${stroke}"/>`);
+      out.push(`<text x="${x+60}" y="${y+15}" font-size="12" font-weight="600">${esc(n)}</text><text x="${x+82}" y="${y+15}" font-size="10.5" fill="#556">${esc(info(n))}</text>`);
+    });
+    // scope pointers
+    s.sc.forEach(([lv,idx])=>{
+      const y=rowY(idx)+RH/2;
+      out.push(`<text x="${x+2}" y="${y+4}" font-size="10" fill="${LV[lv-1]}">S[${lv}]</text><line x1="${x+24}" y1="${y}" x2="${x+30}" y2="${y}" stroke="${LV[lv-1]}" stroke-width="2"/>`);
+    });
+    // lookup path
+    if(s.path){
+      for(let k=0;k<s.path.length-1;k++){
+        const a=s.path[k], b=s.path[k+1];
+        const ya=rowY(a)+RH/2, yb=rowY(b)+RH/2;
+        if(s.jump && a===s.jump[0] && b===s.jump[1]){
+          out.push(`<path d="M${x+160} ${ya} C${x+186} ${ya}, ${x+186} ${yb}, ${x+162} ${yb}" fill="none" stroke="${ENV}" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar3)"/>`);
+        }else{
+          out.push(`<path d="M${x+160} ${ya} C${x+172} ${ya-3}, ${x+172} ${yb+3}, ${x+162} ${yb+2}" fill="none" stroke="${ENV}" stroke-width="1.3" marker-end="url(#ar3)"/>`);
+        }
+      }
+      const yh=rowY(s.hit);
+      out.push(`<rect x="${x+50}" y="${yh}" width="110" height="${RH}" fill="none" stroke="${ENV}" stroke-width="2"/>`);
+    }
+    const ny=Y0+s.e.length*RH+18;
+    s.note.forEach((l,i)=>out.push(`<text x="${x+8}" y="${ny+i*16}" font-size="11.5" fill="#444">${esc(l)}</text>`));
+    maxH=Math.max(maxH, ny+s.note.length*16);
+  });
+  const svg=document.getElementById('scopesvg');
+  svg.setAttribute('viewBox',`0 0 ${X0+snaps.length*CW} ${maxH+6}`);
+  svg.setAttribute('font-size','12');
+  svg.innerHTML=out.join('');
+})();
+
+/* ================= 图 4：交互 ================= */
+let mode='local', idx=5;
+const X={tab:8, tabW:290, card:318, cardW:282, addr:660, cell:718, cellR:912, dtab:992};
+function wrap(t,max){
+  const out=[]; let line='', w=0;
+  for(const ch of String(t)){ const cw=/[\u0000-ÿ]/.test(ch)?0.56:1; if(w+cw>max&&line){ out.push(line); line=''; w=0; } line+=ch; w+=cw; }
+  if(line) out.push(line); return out;
+}
+function frameRows(f,st,sym){
+  const P=PROCS[f.p], r=[];
+  r.push({kind:'dl', off:'0', addr:f.base, text:`动态链 → ${f.dl===null?'nil':f.dl}`});
+  r.push({kind:'mg', off:'1–4', addr:`${f.base+1}–${f.base+4}`, text:`管理信息：层数=${f.level}，size=${f.size}`});
+  if(mode==='local') f.display.forEach((v,i)=>r.push({kind:'disp', off:MG+i, addr:f.base+MG+i, text:`Display[${i}] = ${v}`, i, target:v}));
+  else if(mode==='static') r.push({kind:'sl', off:MG, addr:f.base+MG, text:`静态链 → ${f.sl===null?'nil':f.sl}`, target:f.sl});
+  else r.push({kind:'res', off:MG, addr:f.base+MG, text:`Resume = ${f.resume===null?'—':f.resume}（旧 D[${f.level}]）`});
+  [...P.params.map(x=>x[0]),...P.locals].forEach(n=>{
+    const s=sym[n], a=f.base+s.off, v=st.mem[a];
+    r.push({kind:'var', off:s.off, addr:a, name:n, text: s.acc==='indir' ? `${n} = ↗${v===undefined?'?':v}（存 x 的地址）` : `${n} = ${v===undefined?'?':v}`});
+  });
+  return r;
+}
+function render(){
+  const sim=SIMS[mode], st=sim.steps[idx], sym=sim.sym;
+  const nm=f=>`AR(${f.p}${sim.multi.has(f.p)?'#'+f.inst:''})`;
+  const RH=19, HR=21, GAP=9;
+  const frs=st.frames.map(f=>({f, rows:frameRows(f,st,sym)}));
+  const stackH=frs.reduce((s,x)=>s+x.rows.length*RH+HR+GAP,0)+40;
+  // cards
+  const cards=[];
+  cards.push({title:`本步：${st.title}`, lines:wrap(st.stmt,25), color:'#333'});
+  cards.push({title: st.trace.length?'压栈并建立访问环境':'弹栈并恢复访问环境', lines:st.info.flatMap(l=>wrap('· '+l,25)), color:'#333'});
+  st.trace.forEach((t,i)=>{
+    const val=st.mem[t.target];
+    const lines=t.lines.flatMap(l=>wrap(l,25)); lines.push(`值 = ${val}${t.target!==t.addr?`（单元 ${t.target}）`:''}`);
+    cards.push({title:`${BADGE[i]} ${t.head}`, lines, color:PAL[i], t, i});
+  });
+  let cy=48; cards.forEach(c=>{ c.y=cy; c.h=26+c.lines.length*15+6; cy+=c.h+10; });
+  const tabH=48+(sim.rows.length+1)*22+20;
+  const H=Math.max(stackH+30, cy+10, tabH, 380);
+  const out=[]; const mk=new Set();
+  const M=c=>{ mk.add(c); return `url(#m${c.slice(1)})`; };
+
+  // headers
+  out.push(`<text x="${X.tab}" y="22" font-weight="700" fill="#2f6fd6">符号表（编译时产物）</text>`);
+  out.push(`<text x="${X.card}" y="22" font-weight="700">地址计算</text>`);
+  out.push(`<text x="${X.addr}" y="22" font-weight="700" fill="#1f9a6a">运行栈（高地址在上）</text>`);
+  if(mode==='global') out.push(`<text x="${X.dtab}" y="22" font-weight="700" fill="${ENV}">全局 D 表</text>`);
+
+  // symbol table
+  const tcols=[0,34,104,130,160,200], th=['名','种类','L','off','访问','备注'];
+  th.forEach((h,i)=>out.push(`<text x="${X.tab+6+tcols[i]}" y="44" font-size="11.5" fill="#667085">${h}</text>`));
+  const symY={};
+  const hlSym={}; st.trace.forEach((t,i)=>{ if(!(t.name in hlSym)) hlSym[t.name]=PAL[i]; });
+  sim.rows.forEach((e,i)=>{
+    const y=50+i*22; symY[e.name]=y+11;
+    const ol=e.proc?Math.max(0,PROCS[e.name].level-1):PROCS[e.owner].level;
+    const hc=hlSym[e.name];
+    out.push(`<rect x="${X.tab}" y="${y}" width="${X.tabW}" height="22" fill="${hc?hc+'22':'#fff'}" stroke="${hc||'#dde'}" stroke-width="${hc?1.6:1}"/>`);
+    out.push(`<rect x="${X.tab}" y="${y}" width="4" height="22" fill="${LV[ol]}"/>`);
+    const cells=[e.name,e.kind,e.level,e.proc?'—':e.off,e.proc?'—':e.acc,e.proc?`size=${e.size}`:`∈${e.owner}`];
+    cells.forEach((c,j)=>out.push(`<text x="${X.tab+6+tcols[j]}" y="${y+15}" font-size="12" ${j===0?'font-weight="700"':''}>${esc(c)}</text>`));
+  });
+  out.push(`<text x="${X.tab}" y="${50+sim.rows.length*22+18}" font-size="11" fill="#667085">左侧色条 = 所属过程的层数（蓝 0 / 绿 1 / 橙 2）</text>`);
+
+  // cards
+  cards.forEach(c=>{
+    out.push(`<rect x="${X.card}" y="${c.y}" width="${X.cardW}" height="${c.h}" rx="6" fill="#fff" stroke="${c.color}" stroke-width="${c.t?1.6:1}"/>`);
+    out.push(`<text x="${X.card+8}" y="${c.y+18}" font-size="12.5" font-weight="700" fill="${c.color}">${esc(c.title)}</text>`);
+    c.lines.forEach((l,i)=>out.push(`<text x="${X.card+8}" y="${c.y+36+i*15}" font-size="11.5">${esc(l)}</text>`));
+  });
+
+  // stack
+  const visible=new Set(st.env.filter(v=>v!==null&&v!==undefined));
+  let y=H-22; const baseY={}, cellY={}, rowsByFrame=[];
+  frs.forEach(({f,rows},fi)=>{
+    const vis=visible.has(f.base), isCur=f.base===st.cur;
+    const fill=vis?LT[f.level]:'#f2f3f5', tcol=vis?'#1d2330':'#9aa0aa';
+    rows.forEach(r=>{
+      y-=RH; r.y=y;
+      if(typeof r.addr==='number') cellY[r.addr]=y+RH/2;
+      if(r.kind==='dl') baseY[f.base]=y+RH/2;
+      const rf = r.kind==='disp'||r.kind==='sl'||r.kind==='res' ? (vis?'#fdeceb':'#f6eeee') : r.kind==='dl' ? (vis?'#efe8fa':'#f3f0f7') : r.kind==='mg' ? (vis?'#f6f6f6':'#f4f4f4') : fill;
+      const rc = r.kind==='disp'||r.kind==='sl' ? (vis?ENV:'#c99') : r.kind==='dl' ? (vis?DLC:'#b9a8d6') : tcol;
+      out.push(`<rect x="${X.addr}" y="${y}" width="${X.cell-X.addr}" height="${RH}" fill="#fafafa" stroke="#d5d8de"/><text x="${X.cell-5}" y="${y+14}" text-anchor="end" font-size="10.5" fill="#8a909b">${r.addr}</text>`);
+      out.push(`<rect x="${X.cell}" y="${y}" width="${X.cellR-X.cell}" height="${RH}" fill="${rf}" stroke="#d5d8de"/>`);
+      out.push(`<text x="${X.cell+5}" y="${y+14}" font-size="11.5" fill="${rc}"><tspan fill="#9aa0aa" font-size="10.5">[${r.off}]</tspan> ${esc(r.text)}</text>`);
+    });
+    y-=HR;
+    out.push(`<rect x="${X.addr}" y="${y}" width="${X.cellR-X.addr}" height="${HR}" fill="${vis?LV[f.level]:GRAY}"/>`);
+    out.push(`<text x="${X.addr+6}" y="${y+15}" font-size="12" font-weight="700" fill="#fff">${nm(f)}　第 ${f.level} 层　起址 ${f.base}${isCur?'　◀ sp':''}${vis?'':'（不可见）'}</text>`);
+    rowsByFrame.push({f,rows,fi});
+    y-=GAP;
+  });
+  out.push(`<text x="${X.addr}" y="${y+2}" font-size="11.5" fill="#667085">top = ${st.top}（下一个可用单元）</text>`);
+
+  // dynamic links
+  rowsByFrame.forEach(({f,rows,fi})=>{
+    if(f.dl===null) return;
+    const y0=rows[0].y+RH/2, y1=baseY[f.dl], w=18+(fi%2)*16;
+    out.push(`<path d="M${X.addr} ${y0} C${X.addr-w} ${y0}, ${X.addr-w} ${y1}, ${X.addr-2} ${y1}" fill="none" stroke="${DLC}" stroke-width="1.5" marker-end="${M(DLC)}"/>`);
+  });
+  // access environment
+  if(mode==='local'){
+    const cf=rowsByFrame[rowsByFrame.length-1];
+    cf.rows.filter(r=>r.kind==='disp').forEach(r=>{
+      const y0=r.y+RH/2, y1=baseY[r.target], w=20+r.i*18;
+      out.push(`<path d="M${X.cellR} ${y0} C${X.cellR+w} ${y0}, ${X.cellR+w} ${y1}, ${X.cellR+2} ${y1}" fill="none" stroke="${ENV}" stroke-width="1.6" stroke-dasharray="5 3" marker-end="${M(ENV)}"/>`);
+    });
+  }else if(mode==='static'){
+    const chain=new Set(); { let g=st.frames[st.frames.length-1]; while(g){ chain.add(g.base); g=g.sl===null?null:st.frames.find(z=>z.base===g.sl);} }
+    rowsByFrame.forEach(({f,rows,fi})=>{
+      if(f.sl===null) return;
+      const r=rows.find(z=>z.kind==='sl'), y0=r.y+RH/2, y1=baseY[f.sl], w=18+(fi%3)*14;
+      const on=chain.has(f.base), col=on?ENV:'#c4b0b0';
+      out.push(`<path d="M${X.cellR} ${y0} C${X.cellR+w} ${y0}, ${X.cellR+w} ${y1}, ${X.cellR+2} ${y1}" fill="none" stroke="${col}" stroke-width="${on?1.7:1.2}" stroke-dasharray="5 3" marker-end="${M(col)}"/>`);
+    });
+  }else{
+    for(let i=0;i<3;i++){
+      const v=st.D[i], yy=40+i*30, active=i<=st.frames[st.frames.length-1].level;
+      out.push(`<rect x="${X.dtab}" y="${yy}" width="100" height="24" rx="4" fill="${v===null||v===undefined?'#f4f4f4':'#fdeceb'}" stroke="${ENV}"/>`);
+      out.push(`<text x="${X.dtab+8}" y="${yy+16}" font-size="12">D[${i}] = ${v===null||v===undefined?'—':v}</text>`);
+      if(v!==null&&v!==undefined&&baseY[v]!==undefined){
+        const y1=baseY[v], col=active?ENV:'#c4b0b0';
+        out.push(`<path d="M${X.dtab} ${yy+12} C${X.dtab-40} ${yy+12}, ${X.cellR+40} ${y1}, ${X.cellR+2} ${y1}" fill="none" stroke="${col}" stroke-width="1.5" stroke-dasharray="5 3" marker-end="${M(col)}"/>`);
+      }
+    }
+    out.push(`<text x="${X.dtab}" y="${40+3*30+8}" font-size="10.5" fill="#667085">D[i] 指向第 i 层</text><text x="${X.dtab}" y="${40+3*30+22}" font-size="10.5" fill="#667085">最新活跃 AR</text>`);
+  }
+  // trace links
+  cards.filter(c=>c.t).forEach(c=>{
+    const t=c.t, col=c.color, ys=symY[t.name], yc=c.y+14;
+    out.push(`<path d="M${X.tab+X.tabW} ${ys} C${X.card-8} ${ys}, ${X.tab+X.tabW+8} ${yc}, ${X.card-2} ${yc}" fill="none" stroke="${col}" stroke-width="1.4" marker-end="${M(col)}"/>`);
+    const targets=[t.addr]; if(t.target!==t.addr) targets.push(t.target);
+    targets.forEach((a,k)=>{
+      const yy=cellY[a]; if(yy===undefined) return;
+      out.push(`<rect x="${X.cell+1}" y="${yy-RH/2+1}" width="${X.cellR-X.cell-2}" height="${RH-2}" fill="none" stroke="${col}" stroke-width="2.2" ${k?'stroke-dasharray="3 2"':''}/>`);
+      out.push(`<text x="${X.cellR-6}" y="${yy+5}" text-anchor="end" font-size="13" fill="${col}" font-weight="700">${BADGE[c.i]}</text>`);
+      if(k===0) out.push(`<path d="M${X.card+X.cardW} ${yc} C${X.addr-30} ${yc}, ${X.card+X.cardW+30} ${yy}, ${X.addr-2} ${yy}" fill="none" stroke="${col}" stroke-width="1" stroke-dasharray="2 3" opacity=".75" marker-end="${M(col)}"/>`);
+    });
+  });
+
+  const defs=[...mk].map(c=>`<marker id="m${c.slice(1)}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`).join('');
+  const svg=document.getElementById('runsvg');
+  svg.setAttribute('viewBox',`0 0 1100 ${H}`);
+  svg.setAttribute('font-size','12');
+  svg.innerHTML=`<defs>${defs}</defs>`+out.join('');
+
+  // status
+  const envNames=st.env.map((b,i)=>{ const f=st.frames.find(z=>z.base===b); return f?`${nm(f)}@${b}`:'—'; });
+  document.getElementById('status').innerHTML=
+    `<div><b>调用链 CallChain</b>(${st.chain.join(', ')})</div>`+
+    `<div><b>动态链</b>[${st.dyn.join(', ')}]</div>`+
+    `<div><b>当前过程的声明链</b>(${st.decl.join(', ')})</div>`+
+    `<div><b>变量访问环境</b><span style="color:${ENV}">[${envNames.join(', ')}]</span></div>`+
+    `<div style="color:#667085;margin-top:4px">动态链中有、访问环境中没有的 AR，在右图中显示为灰色。</div>`;
+  document.getElementById('codeB').innerHTML=codeHTML(st.code,true);
+  const hl=document.querySelector('#codeB .hl'); if(hl){ const pre=document.getElementById('codeB'); pre.scrollTop=Math.max(0,hl.getBoundingClientRect().top-pre.getBoundingClientRect().top+pre.scrollTop-pre.clientHeight/2+10); }
+  document.querySelectorAll('#steps button').forEach((b,i)=>b.classList.toggle('on',i===idx));
+  document.getElementById('modecap').innerHTML = {
+    local:'局部 Display：每个 AR 的偏移 5 起存 N+1 项 Display，红线只画出当前 AR 的 Display。返回时不需要恢复任何东西。',
+    global:'全局 Display：全程序只有一张 D 表。调用时把旧 D[N] 存入新 AR 的 Resume 单元，返回时写回。可以对照第 5→6 步，以及第 6→7 步中 D[2]、D[1] 的变化。注意：Resume 只占 1 个单元，所以 P、Q、R 中变量的 off 比局部 Display 时小 1～2（代码注释按局部 Display 计算）。',
+    static:'静态链：每个 AR 只存 1 个指针，指向“直接外层过程”的最新 AR。红色是当前过程的静态链，沿它走 k 步就到第 L−1 层。注意：访问环境区只占 1 个单元，所以 P、Q、R 中变量的 off 比局部 Display 时小 1～2（代码注释按局部 Display 计算）。'
+  }[mode];
+}
+function buildSteps(){
+  const el=document.getElementById('steps');
+  el.innerHTML=SIMS[mode].steps.map((s,i)=>`<button>${i}. ${esc(s.title)}</button>`).join('');
+  el.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{ idx=i; render(); });
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{
+  mode=b.dataset.mode; document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('on',x===b)); buildSteps(); render();
+});
+document.getElementById('prev').onclick=()=>{ idx=Math.max(0,idx-1); render(); };
+document.getElementById('next').onclick=()=>{ idx=Math.min(SIMS[mode].steps.length-1,idx+1); render(); };
+document.addEventListener('keydown',e=>{ if(e.key==='ArrowLeft') document.getElementById('prev').click(); if(e.key==='ArrowRight') document.getElementById('next').click(); });
+(function(){ const m=location.hash.match(/mode=(local|global|static)/), k=location.hash.match(/step=(\d+)/);
+  if(m){ mode=m[1]; document.querySelectorAll('[data-mode]').forEach(x=>x.classList.toggle('on',x.dataset.mode===mode)); }
+  if(k) idx=Math.min(+k[1],SIMS[mode].steps.length-1); })();
+buildSteps(); render();
+</script>
+</body>
+</html>
