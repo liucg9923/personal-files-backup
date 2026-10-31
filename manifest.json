@@ -25705,6 +25705,204 @@
       "sha256": "84eff669b02561ac120cfbb0262acf4d79ccd513f40b8c7a592b7b049fe7acd7"
     },
     {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/00 使用说明.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/00 使用说明.md",
+      "bytes": 6242,
+      "sha256": "37e7b9f393a16e6ed77586a175ee73eb1c5ae49d5de97d3cb6be81fe565f90c1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/01 聊天风格与人设.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/01 聊天风格与人设.md",
+      "bytes": 9202,
+      "sha256": "52bb52f1e47676fc7c6fd37bb7e519fc58ecd2610b19787451deb27fa990f0a9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/02 希望被记住的信息.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/02 希望被记住的信息.md",
+      "bytes": 4299,
+      "sha256": "8acf831899f5747f34cfdc59999a74cd10156a9aa58c7d9fd799734610647859"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/03 关键聊天摘要.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/03 关键聊天摘要.md",
+      "bytes": 1210,
+      "sha256": "aa6a6bd9a6c72c278c52194da158fd83cbb4f06d9dd14904e801e3d86e40efea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/04 修订与删除记录.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/04 修订与删除记录.md",
+      "bytes": 5512,
+      "sha256": "69fd7341cfc95d48f9dc0760899c28550b6f67d323cf81111b8cd1f67d6cbdf0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/05 人物参考与设计依据.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/05 人物参考与设计依据.md",
+      "bytes": 5458,
+      "sha256": "b03376d953e54913e50eadeff5b653fa1a6d2f2d3f5c1cbb3a3958abcd418e45"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/06 风格反馈与候选调整.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/06 风格反馈与候选调整.md",
+      "bytes": 11377,
+      "sha256": "b0e7f27c13df38b2da6a6bff0a7416bc7d770da4b671ddfd0e2136b081464c7e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/00 使用说明.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/00 使用说明.md",
+      "bytes": 3205,
+      "sha256": "9b4a50765cfc9a0da47028490d971cbc12fd91d3bab4b9372187b784ac92eb11"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/01 聊天风格与人设.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/01 聊天风格与人设.md",
+      "bytes": 1803,
+      "sha256": "701c212bb964dad37a96e403aa9e3fc8575098fb48912ded2a622a87f1d2bde6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/02 希望被记住的信息.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/02 希望被记住的信息.md",
+      "bytes": 2332,
+      "sha256": "839c78e4d134d7963d234a89b54f49e7921ac46cc19110cbd492387e513c32a1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/03 关键聊天摘要.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/03 关键聊天摘要.md",
+      "bytes": 1210,
+      "sha256": "aa6a6bd9a6c72c278c52194da158fd83cbb4f06d9dd14904e801e3d86e40efea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/04 修订与删除记录.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/04 修订与删除记录.md",
+      "bytes": 644,
+      "sha256": "7a111a586c7d417d53cfbcc470137797006b587ab03e32c3a72d7dfb5d4d2dbc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/00 使用说明.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/00 使用说明.md",
+      "bytes": 5175,
+      "sha256": "51ab786f65d887a39375dd4d8877240b5d688c8db0baed8b64f4dada67432efb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/01 聊天风格与人设.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/01 聊天风格与人设.md",
+      "bytes": 6007,
+      "sha256": "8fe69c6bb5cf748e475f19e7f9f6563c296f33db6b6f2190ba0e3e58ecd17c59"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/02 希望被记住的信息.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/02 希望被记住的信息.md",
+      "bytes": 2734,
+      "sha256": "4dad59912812e3cb70feac74f8b64c9c28924ae887630443364c42985eb8731b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/03 关键聊天摘要.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/03 关键聊天摘要.md",
+      "bytes": 1210,
+      "sha256": "aa6a6bd9a6c72c278c52194da158fd83cbb4f06d9dd14904e801e3d86e40efea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/04 修订与删除记录.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/04 修订与删除记录.md",
+      "bytes": 1943,
+      "sha256": "66aaacc41680126e6ca52e604957e5f24214a13f5e2146600a7cb259644ad369"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/05 人物参考与设计依据.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/05 人物参考与设计依据.md",
+      "bytes": 4549,
+      "sha256": "2a9e5236729b44eac31ef9deb85dc087a018dbe1fcfa9871596e4e2c577db661"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/06 风格反馈与候选调整.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1-20261030-225059/06 风格反馈与候选调整.md",
+      "bytes": 3225,
+      "sha256": "5e542bd473795a1db341be467f7dd7c4cc60312f83633a9bb62e7d43e831b067"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/00 使用说明.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/00 使用说明.md",
+      "bytes": 5540,
+      "sha256": "3ea3b1d6b7718c7d54161cc855c5c82066c0093349b94b41d56a17ea99e6cffc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/01 聊天风格与人设.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/01 聊天风格与人设.md",
+      "bytes": 7041,
+      "sha256": "10e40b8f099e34f62bd130d2b10cc62398a4195a2fa809c98b648059c5166e1c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/02 希望被记住的信息.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/02 希望被记住的信息.md",
+      "bytes": 3250,
+      "sha256": "5551342ddad9aa22f7d1cb8207f148337d9745af5ab3fb3e399dd0dd3d9c8943"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/03 关键聊天摘要.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/03 关键聊天摘要.md",
+      "bytes": 1210,
+      "sha256": "aa6a6bd9a6c72c278c52194da158fd83cbb4f06d9dd14904e801e3d86e40efea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/04 修订与删除记录.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/04 修订与删除记录.md",
+      "bytes": 3097,
+      "sha256": "335e1dcc70022ea63ed304ab88ad870fe04b5f483afb04048f53213f94bb16a8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/05 人物参考与设计依据.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/05 人物参考与设计依据.md",
+      "bytes": 4549,
+      "sha256": "2a9e5236729b44eac31ef9deb85dc087a018dbe1fcfa9871596e4e2c577db661"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/06 风格反馈与候选调整.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.1-20261030-231147/06 风格反馈与候选调整.md",
+      "bytes": 6636,
+      "sha256": "4c93eb81b0953d6cccdc46b4c7aa99407526b2db46d71a75123f3c2342512877"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/00 使用说明.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/00 使用说明.md",
+      "bytes": 5894,
+      "sha256": "e7389f3d1b5cad01e4713321d6db32c589401b898150ac4bf054f5ac7f0aab62"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/01 聊天风格与人设.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/01 聊天风格与人设.md",
+      "bytes": 8387,
+      "sha256": "a7a5180f737ca05b7f4249a80f4a2f9d39a42be10efc66576ff7bb7361963dff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/02 希望被记住的信息.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/02 希望被记住的信息.md",
+      "bytes": 3912,
+      "sha256": "f6ff35a41628aee4fbd9b44af416f4ea775735e53933e3e9fbaca103d144fb0e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/03 关键聊天摘要.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/03 关键聊天摘要.md",
+      "bytes": 1210,
+      "sha256": "aa6a6bd9a6c72c278c52194da158fd83cbb4f06d9dd14904e801e3d86e40efea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/04 修订与删除记录.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/04 修订与删除记录.md",
+      "bytes": 4404,
+      "sha256": "5346e1568c03242a4b773fffad4bf3837a26be9bef083e26a8bb73dc6fc17576"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/05 人物参考与设计依据.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/05 人物参考与设计依据.md",
+      "bytes": 4549,
+      "sha256": "2a9e5236729b44eac31ef9deb85dc087a018dbe1fcfa9871596e4e2c577db661"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/06 风格反馈与候选调整.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.1.2-20261031-065402/06 风格反馈与候选调整.md",
+      "bytes": 9096,
+      "sha256": "6911cb4da437449029368e2e81abc2a99f24a111bcc204809c0fba3d202a9d2a"
+    },
+    {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/README.md",
       "backup": "files/30 生活/个人事务/注意力管理/README.md",
       "bytes": 802,
@@ -25773,14 +25971,14 @@
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/开始使用.md",
-      "bytes": 18655,
-      "sha256": "f17079621311d7e688ae65bcf5ede53f1c0eebabbdbe73754aff53cd31b77954"
+      "bytes": 21115,
+      "sha256": "827f8fa3e79e835555f6821e7afe7ff034be5631a72988a51a0005261658bf4c"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
       "backup": "files/30 生活/个人事务/注意力管理/学习键盘/快捷键速查表.md",
-      "bytes": 25202,
-      "sha256": "b9361d0aedb04452553041e7104024503e40c9f906bf61c7d3812d616da0743a"
+      "bytes": 25856,
+      "sha256": "02b918fdbc7069d049197656be011981890e34f27390623ac0f339ee5c0a4369"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人事务/注意力管理/学习键盘/backup-before-chrome-smooth-20260920-030120/Vimium-C原自定义快捷键.txt",
@@ -26015,6 +26213,12 @@
       "backup": "files/30 生活/个人工具/B站学习模式/extension/static_rules.json",
       "bytes": 1945,
       "sha256": "156c0e409fa5e33a3e40cdf04a08356222b8ddeb0f37caf21253c89a7ca57f53"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/个人工具/通信与上网/CTExcel 卡渠道与连接.md",
+      "backup": "files/30 生活/个人工具/通信与上网/CTExcel 卡渠道与连接.md",
+      "bytes": 6119,
+      "sha256": "8272f2b72449a1f2081badd2647b7088f2fd5b49159e8cca70502d7e703ad02b"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/个人工具/易经记录/yijing.py",
