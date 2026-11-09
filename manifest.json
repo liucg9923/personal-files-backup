@@ -1,6 +1,30 @@
 {
   "files": [
     {
+      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/使用说明.md",
+      "backup": "files/10 学习/微机接口实验/汇编练习/使用说明.md",
+      "bytes": 2778,
+      "sha256": "dc397a618a815277310472368b28e95407c15454e688e0656790eece313d1b34"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/.tools/asm_workflow.py",
+      "backup": "files/10 学习/微机接口实验/汇编练习/.tools/asm_workflow.py",
+      "bytes": 4709,
+      "sha256": "c659b3cc92b5963a32bf2009165697df2aab2b6091929dec9b362e8e6b066e91"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/.vscode/settings.json",
+      "backup": "files/10 学习/微机接口实验/汇编练习/.vscode/settings.json",
+      "bytes": 90,
+      "sha256": "a9c303ad820a9a8fa7e3c4f2e1c984c4499d2a4b6d5c33192fc0df55bce29350"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/.vscode/tasks.json",
+      "backup": "files/10 学习/微机接口实验/汇编练习/.vscode/tasks.json",
+      "bytes": 691,
+      "sha256": "71e7a316281664ab5aff38a52137bbcf1fe1e20c91c1582003fcfd4f57037a54"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/00_阅读入口.html",
       "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/00_阅读入口.html",
       "bytes": 467466,
@@ -4229,6 +4253,1428 @@
       "backup": "files/10 学习/英语/ChatGPT 单词序列/cet6_vocab_master.md",
       "bytes": 354726,
       "sha256": "fa52eae15ed70d29162dc66f6ce1c88c9cc16350989037fd7ebb6abeca9e28b8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/Archive备份.md",
+      "backup": "files/10 学习/英语/run/Archive备份.md",
+      "bytes": 695,
+      "sha256": "3be222ab2fa7b552816cd3c4937c6a4c37a8426b6e5f493d0a11dd20bd5c8882"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/CodeOfConduct.md",
+      "backup": "files/10 学习/英语/run/CodeOfConduct.md",
+      "bytes": 555,
+      "sha256": "12050dbe08119337015eac0c477cf44911945d0f69bfc81781fde1635b787a9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/LICENSE",
+      "backup": "files/10 学习/英语/run/LICENSE",
+      "bytes": 20131,
+      "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/README.md",
+      "backup": "files/10 学习/英语/run/README.md",
+      "bytes": 7552,
+      "sha256": "7273b911b3e38aa63c34166a7e9915dfd468ba0b06b4b172f7944d88f0dc0366"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/SECURITY.md",
+      "backup": "files/10 学习/英语/run/SECURITY.md",
+      "bytes": 619,
+      "sha256": "ba9643955bfcb04524a6fe5a8c2929b54abc2e67bb3480ce806e742d506e4dc9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/往期更新.md",
+      "backup": "files/10 学习/英语/run/往期更新.md",
+      "bytes": 13743,
+      "sha256": "104c0b1f879e041d74321793fdaf283db9258d95086dc9db335cd48b5094c1c0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学纲领.md",
+      "backup": "files/10 学习/英语/run/润学纲领.md",
+      "bytes": 1973,
+      "sha256": "58f62135da93edbd807cd7a031fddfc2e14ef5290493da752cd4faffbfe25b66"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学之衙学基础/README.md",
+      "backup": "files/10 学习/英语/run/润学之衙学基础/README.md",
+      "bytes": 138,
+      "sha256": "d8472d7fdd3a89185bde6f5d75dbd3b92b1781d20cfe04034ee7f6383a3e664c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学之衙学基础/衙学第一篇：公务员范围、职位、级别与工资.md",
+      "backup": "files/10 学习/英语/run/润学之衙学基础/衙学第一篇：公务员范围、职位、级别与工资.md",
+      "bytes": 4770,
+      "sha256": "1809d7debdd3cc2317ba83989b399c8a1a45fe307f704a2fcc4d410613018bed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/README.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/README.md",
+      "bytes": 792,
+      "sha256": "a4042fc9661de7a5f8d7f8e4467f9d399ac11b4d4c5d5e5229e1e8187e4e5e9f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/“动态清零”是综合社会成本最低的抗疫策略.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/“动态清零”是综合社会成本最低的抗疫策略.md",
+      "bytes": 3185,
+      "sha256": "e2b031ed030e6897be3bb31d93dfeb2b08cf175f12535c96ba866ed354b72749"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/中国清零防疫政策.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/中国清零防疫政策.md",
+      "bytes": 4836,
+      "sha256": "81ccc31207ad1668676313b9b38322ff4c7dce4cca601a4a678486880e642bf7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/党的领导是打赢疫情防控阻击战的根本保证.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/党的领导是打赢疫情防控阻击战的根本保证.md",
+      "bytes": 15132,
+      "sha256": "f9a5c8b3ba5f1c1407610b275483c7ee7c1fad520a3b17626684c65299cba65b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/国际组织对中国清零政策的评价.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/国际组织对中国清零政策的评价.md",
+      "bytes": 830,
+      "sha256": "345d854375ce22fd6b6d5296f78452967c87e90ee8842d003df0c1555339d6d1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/如果疫情一直不会结束最终世界会是什么样子的.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/如果疫情一直不会结束最终世界会是什么样子的.md",
+      "bytes": 477,
+      "sha256": "8fd4da23d4dd1aba89b5a87286c809374eeaeb609d5e7ac777408484c878dab3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/方舱医院现状.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/方舱医院现状.md",
+      "bytes": 174,
+      "sha256": "e4ebf69a4b8ccb04d7163475328fc2637264f264c31b2a96fb9b86c5abf97c42"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/溯源问题.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/溯源问题.md",
+      "bytes": 1186,
+      "sha256": "d40f47d57c345303f85d59dced21820c7ac194d30d159506743c480a7c2bab83"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/疫情相关诉讼.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/疫情相关诉讼.md",
+      "bytes": 173,
+      "sha256": "1b578471653fde65db2becc8b44f727c254105bfce19184d17dad7c9dcfd58cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/相关创作.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/相关创作.md",
+      "bytes": 2614,
+      "sha256": "96f8427d7c1e7b4c688c4890611e9529a188fa779c090d8a11ab4238276d36e9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/离开上海.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/离开上海.md",
+      "bytes": 555,
+      "sha256": "10cead14b7923549f91e02f4c26a3d4b3948f079b1335a51bd7ecfa133ac2403"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/被虐杀的宠物/README.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/被虐杀的宠物/README.md",
+      "bytes": 963,
+      "sha256": "431edd1d4d64bf72696b4dc3e96972eb031f458685ab712c92378645f7fd7525"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/居民抗议/README.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/居民抗议/README.md",
+      "bytes": 3467,
+      "sha256": "422520930816f75b6953d7b11ba5a580cc05dc677ee55a1a040c869ed5d022e6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/居民抗议/德国人与居委会的录音听后感.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/居民抗议/德国人与居委会的录音听后感.md",
+      "bytes": 1374,
+      "sha256": "8b0df889808f646c434cb2df6a88f22357f4b1282137b3aa96114b5b05f6381e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/README.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/README.md",
+      "bytes": 796,
+      "sha256": "eea566c8a81447fcadc0014de5418382b617527a4ebd2c7c29164ef6a102881f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/上海市民陈顺平4月14日去世发生经过.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/上海市民陈顺平4月14日去世发生经过.md",
+      "bytes": 6084,
+      "sha256": "18db5278d16618f6f950ed2b26defce1652ec013430ca814445110aeaf2a2de5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/上海疫情逝者名单.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/上海疫情逝者名单.md",
+      "bytes": 1023,
+      "sha256": "61a1c7a099d6c47793d2b74cc9aceb0e9b6279d8c329992248c2970745ade58d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/求救，华东理工93岁教授夫妇.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/记录在案的次生伤害/求救，华东理工93岁教授夫妇.md",
+      "bytes": 5599,
+      "sha256": "a1fbbd1b0192a1f1fbb7f44d5a409361dd6f05e8833addae8e3061418e55238a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/新冠疫情相关/莲花清瘟/README.md",
+      "backup": "files/10 学习/英语/run/新冠疫情相关/莲花清瘟/README.md",
+      "bytes": 817,
+      "sha256": "8900ade91021ccd5c981263ebe7c4fb78ff1b9e09bf87d2f6660be51e6f79e0d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/README.md",
+      "backup": "files/10 学习/英语/run/内宣/README.md",
+      "bytes": 274,
+      "sha256": "b3c8fff9673d83d123ea521757cebc8fc83ab8b944263325c6a614419ed08bf1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/丧事喜办.md",
+      "backup": "files/10 学习/英语/run/内宣/丧事喜办.md",
+      "bytes": 1337,
+      "sha256": "301647968038594ddc5a938cea4f744e9cf42b5a8ecd5a5993be47b09523cce9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/有多少热门事件查无后续.md",
+      "backup": "files/10 学习/英语/run/内宣/有多少热门事件查无后续.md",
+      "bytes": 4406,
+      "sha256": "42b5f8874b1edfb93dedc76591b9bea5459f02d6a4cdab1631bcc30f068666c1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/假新闻/README.md",
+      "backup": "files/10 学习/英语/run/内宣/假新闻/README.md",
+      "bytes": 2986,
+      "sha256": "41302712c84cc1e734ea62365fd22cb7255da552ff2818632e8f1ebf6ab88a2f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/全过程民主/README.md",
+      "backup": "files/10 学习/英语/run/内宣/全过程民主/README.md",
+      "bytes": 298,
+      "sha256": "e85cb8fe38723d95d898543bdf6512b9d8641fd7ae9160ee6074942fae72972f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/新疆专栏/README.md",
+      "backup": "files/10 学习/英语/run/内宣/新疆专栏/README.md",
+      "bytes": 869,
+      "sha256": "06b1b893e91d805a33ea391e176fd6b565c2f8233963e655db1a7d58a901d432"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/新疆专栏/谈谈兵团移民.md",
+      "backup": "files/10 学习/英语/run/内宣/新疆专栏/谈谈兵团移民.md",
+      "bytes": 18486,
+      "sha256": "466878c2eeb8a4ed1e0ab626eede1571ba0b84d9d3d5c4525762a7e186aef493"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/网络民议/README.md",
+      "backup": "files/10 学习/英语/run/内宣/网络民议/README.md",
+      "bytes": 4765,
+      "sha256": "ad31b5f41e702e757b897d637ca0039f07222bf965e9b767436528c66301af51"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/网络民议/郑州710事件.md",
+      "backup": "files/10 学习/英语/run/内宣/网络民议/郑州710事件.md",
+      "bytes": 750,
+      "sha256": "d66df8e9cb6779c3935fc769535268b3bc9ae264f40b94ba88c6173c4b468cc7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/内宣/合订本/README.md",
+      "backup": "files/10 学习/英语/run/内宣/合订本/README.md",
+      "bytes": 1830,
+      "sha256": "6ca96db75fcab7ae9f6d3bc5a3f8a76c0b04206b9ac53fafbc63562a634ec016"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/1978年以来中国资本家地位变化.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/1978年以来中国资本家地位变化.md",
+      "bytes": 17664,
+      "sha256": "0e5f6089367f15051a28271b9f3a5427d999455b1191e0e0aa30bbc1151edc9b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/4月份经济数据比较.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/4月份经济数据比较.md",
+      "bytes": 397,
+      "sha256": "019a0f3dbf529661f031766c7d069e731f50cdc0a24f2924e2579ae00a7afafa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/README.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/README.md",
+      "bytes": 1087,
+      "sha256": "9fcb1ad435e57f830c37334dbada986fbe0ffc54a8cc6a3142681bd8cab2493a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/中国经济的真实状况.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/中国经济的真实状况.md",
+      "bytes": 35847,
+      "sha256": "d950063edcb70abbd41277f9b920f665b23076583b1ea6474eb4007b7e896e2a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/为什么我们的内需没有美国那么旺盛.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/为什么我们的内需没有美国那么旺盛.md",
+      "bytes": 7025,
+      "sha256": "cc7e56e382b41375355615fba6e826878ec86c55f727f48ae91674b9d1720a9a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/全国各省市烂尾楼停贷通知汇总.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/全国各省市烂尾楼停贷通知汇总.md",
+      "bytes": 650,
+      "sha256": "d1c21d58fe961e4fb788ddb42f4bdcf1e4b78e61da190c742fb0d192a8a86c43"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/国内汽车销量数据分析.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/国内汽车销量数据分析.md",
+      "bytes": 4376,
+      "sha256": "ba20e9ac1b93649cff6b15fb6f754cbf10c0cf586f1b325cf79f03d8ba05b01a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/国务院十万人大会.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/国务院十万人大会.md",
+      "bytes": 3397,
+      "sha256": "b79b4c219e1866685bf043d2f099c7a0d697c96a7fcec71185478d924497bd64"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/国进民退的三次教训.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/国进民退的三次教训.md",
+      "bytes": 20372,
+      "sha256": "3e577e72e7627c7afe608a093e7ee5c1bb53bbeb9ec5cbcbee906856ea60b0d3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/外企大量撤资去印度越南会不会造成国人大量失业.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/外企大量撤资去印度越南会不会造成国人大量失业.md",
+      "bytes": 14040,
+      "sha256": "363b5228f1203959451c26197b7ddf043dbb01bdff6aa5e8398c5563e91eca93"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/我们到底为抗疫花了多少钱.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/我们到底为抗疫花了多少钱.md",
+      "bytes": 15764,
+      "sha256": "2d5c009c97a4fd1ae0cc44eca3d06ac36d8866d37551d162a4ee70f4b8d784b4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/我们的经济会变好吗.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/我们的经济会变好吗.md",
+      "bytes": 23034,
+      "sha256": "39ad8b0c521778ffafd47826ac7696aee2e5d92306290d3f41118834895acb01"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/承德公安没收远程程序员三年工资.txt",
+      "backup": "files/10 学习/英语/run/经济问题相关/承德公安没收远程程序员三年工资.txt",
+      "bytes": 111,
+      "sha256": "fe2b9af6effa7c27f1516d4a2bbcbe6d78c4daa8cfc0b47c82b7ac8d48d4e9e4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/硕博生困于烂尾楼.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/硕博生困于烂尾楼.md",
+      "bytes": 11617,
+      "sha256": "b3b0fd6bad87143ee8f142e80e65638071788e8e4ed4d9444b3a0e61a5fc1304"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/社融数据.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/社融数据.md",
+      "bytes": 9727,
+      "sha256": "373d373a92c0059a46fcb450fed4944cedb9219cfc0a5512db38f63f3969867e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/经济学人：习近平正如何摧毁中国经济.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/经济学人：习近平正如何摧毁中国经济.md",
+      "bytes": 243,
+      "sha256": "9ed3eedf2712e6f7923e9f08e6c26305c89114ac8a2a36b8df11869d21b578dd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济问题相关/金融数据全面坍塌.md",
+      "backup": "files/10 学习/英语/run/经济问题相关/金融数据全面坍塌.md",
+      "bytes": 7394,
+      "sha256": "22a6a21f7511513b1c08c3aaaf6df983f7e943a82018597645f103c5932bc41d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/README.md",
+      "backup": "files/10 学习/英语/run/哲学概念/README.md",
+      "bytes": 593,
+      "sha256": "9e4a85dd5ec60e3156117cf9dae92bbd2aeb45114e3416ef4b1358b5213ee2d1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/中国的审查.md",
+      "backup": "files/10 学习/英语/run/哲学概念/中国的审查.md",
+      "bytes": 5150,
+      "sha256": "c3d9388f6cb9bf9e275756256e0571a2fd5527bc2984a66eddf7b16444c37b45"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/为何而润.md",
+      "backup": "files/10 学习/英语/run/哲学概念/为何而润.md",
+      "bytes": 12813,
+      "sha256": "4593e2702d99ffe75f428d78647e612fb19169e233f7b15193e2d851294a7635"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/从沉没成本谬误到损失厌恶情结.md",
+      "backup": "files/10 学习/英语/run/哲学概念/从沉没成本谬误到损失厌恶情结.md",
+      "bytes": 14024,
+      "sha256": "e4d6162d75524461073d913fa2a5378954017f86f4943edc5347ab10cfb9ea3c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/布尔什维克.md",
+      "backup": "files/10 学习/英语/run/哲学概念/布尔什维克.md",
+      "bytes": 3083,
+      "sha256": "e3407b7a67e1edfa8915117e5a75eaf5f78f492a59a74a8eaa3b2a5614fbaaed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/法家和秦制.md",
+      "backup": "files/10 学习/英语/run/哲学概念/法家和秦制.md",
+      "bytes": 67964,
+      "sha256": "bd27b544a59019e8ec785978ddad236eb1b8046597240bf265d5c87c0de02f5c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/法西斯主义.md",
+      "backup": "files/10 学习/英语/run/哲学概念/法西斯主义.md",
+      "bytes": 135,
+      "sha256": "4dc8f781f96244e7080631c6efb04b3f53993417dadca255c90999c6635c29a8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/社会多样性.md",
+      "backup": "files/10 学习/英语/run/哲学概念/社会多样性.md",
+      "bytes": 972,
+      "sha256": "40812b593b3e8aa0262c8ca6c0065d3a180e144e59491666fb302199893046fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/空想管理学.md",
+      "backup": "files/10 学习/英语/run/哲学概念/空想管理学.md",
+      "bytes": 2931,
+      "sha256": "bd68308645f19dccc492caaf4a5ba624faac7f3026e1eda49880b86877feee41"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/统治的三种形态.md",
+      "backup": "files/10 学习/英语/run/哲学概念/统治的三种形态.md",
+      "bytes": 7190,
+      "sha256": "3d1bc7bb3bf1efb5e136aa917bc6a986b713bd27a5895a488deede49629c3486"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/维稳.md",
+      "backup": "files/10 学习/英语/run/哲学概念/维稳.md",
+      "bytes": 1634,
+      "sha256": "32011784b83194e48c29455f996af6efd0a42b52970bb1271fe52dbb0103f96e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/自发秩序.md",
+      "backup": "files/10 学习/英语/run/哲学概念/自发秩序.md",
+      "bytes": 8134,
+      "sha256": "f97a9cd55cf3f05919c8e1c05a5757b7f6034c4b3ba24d1b972be956715cc8e4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/自由主义.md",
+      "backup": "files/10 学习/英语/run/哲学概念/自由主义.md",
+      "bytes": 6258,
+      "sha256": "b662b13a84ccd5778cbb120983579068e1721e7b8d66429cf519853116fc1511"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/言论自由.md",
+      "backup": "files/10 学习/英语/run/哲学概念/言论自由.md",
+      "bytes": 14492,
+      "sha256": "28cd325594b15d9e2564cdc55bb12a406449b181ac8e4c6ad749b96a4052734a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/哲学概念/雷荷波系统.md",
+      "backup": "files/10 学习/英语/run/哲学概念/雷荷波系统.md",
+      "bytes": 457,
+      "sha256": "87996cdfbd6ccda62dd9290d90f2d98134aaade59353c3983624e9c8a1d6a4ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/README.md",
+      "bytes": 8802,
+      "sha256": "a33d784634ea1492a7712f73b066017b62df1401c3b882b8404569f731f0be45"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/初高中生的挂壁润美国指南.md",
+      "backup": "files/10 学习/英语/run/润学方法论/初高中生的挂壁润美国指南.md",
+      "bytes": 5208,
+      "sha256": "18c9ca8c0573b29755e0db5423393d9e5d8ba81048fd60cfff0bfaec97225c77"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/如何寻找适合自己的方案.md",
+      "backup": "files/10 学习/英语/run/润学方法论/如何寻找适合自己的方案.md",
+      "bytes": 11244,
+      "sha256": "71d51f7392234f501adf69a0e22a656b32394a29ceac27fa2891657e84a0bd7b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/底层鼠人逃跑指南.md",
+      "backup": "files/10 学习/英语/run/润学方法论/底层鼠人逃跑指南.md",
+      "bytes": 3041,
+      "sha256": "0a6823cdd7c196760d1b12e1a40e121ce7e771fb4c814673eefb326904a24abc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/绿卡-永居-国籍的概念与区分.md",
+      "backup": "files/10 学习/英语/run/润学方法论/绿卡-永居-国籍的概念与区分.md",
+      "bytes": 2704,
+      "sha256": "8deaefc717c9ccbb799f4dd1dde7f5674acfd57aeb5dad7fac1be4593bd04624"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/避坑/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/避坑/README.md",
+      "bytes": 4557,
+      "sha256": "1b108a2cdd75fc6e2e14934f7cef3ba6cff0378d2f70a865ef7853c9b8f9885a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/GDP排名前40的国家.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/GDP排名前40的国家.md",
+      "bytes": 24730,
+      "sha256": "5c65a78b35ab1311cf82b1ae5eb3df7cdd49f37d6910bc2331bb074789db79c1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/README.md",
+      "bytes": 154,
+      "sha256": "0ba1b9c28e5b6c340fb763b5e3afb752f59b4399a1a7a3da00c94a84e97f96fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/穷蛆跑路指南.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/穷蛆跑路指南.md",
+      "bytes": 7851,
+      "sha256": "9e309f8ad802638bd23099f7e8b9b938f3fbce66fede4018e994a051c72b508a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/澳大利亚/如何去澳洲读注册护士移民.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/澳大利亚/如何去澳洲读注册护士移民.md",
+      "bytes": 6365,
+      "sha256": "2cb39dbb4dff1ad05e15150d0827756b2692cd6fcdc63e4e2137925be7fd9de3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/澳大利亚/没钱人如何移民澳洲.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/澳大利亚/没钱人如何移民澳洲.md",
+      "bytes": 10797,
+      "sha256": "0e14f18f86d60923614c86069efcab1078a020badcfd5be927ba08b60447f11d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/README.md",
+      "bytes": 93,
+      "sha256": "adb401eb645abf3947def60e7b859316ec6a3e8d3cbdd02cda8f0ddd6d29051d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/润日指南.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/润日指南.md",
+      "bytes": 21957,
+      "sha256": "1c6c505a1ccbf6368b77602322399536728bd7a2e1e3fccf113ddd46521a87ad"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/程序员润日.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/程序员润日.md",
+      "bytes": 13913,
+      "sha256": "edf5ba4ce13cecb75f879b14eb2522bd5829daf6880469fbd38d7c4d986d98ab"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/读硕士润日.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/亚洲和大洋洲/日本/读硕士润日.md",
+      "bytes": 4193,
+      "sha256": "99f0470454bdc6bf4a2187b1afd4fe4653231fd16d9519c6f79394c4a4bf398c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/README.md",
+      "bytes": 153,
+      "sha256": "39be1d8eed2274523c050e7b18c6b3bfad74a0495f0051c86017442cfe756720"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/北欧文化.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/北欧文化.md",
+      "bytes": 2274,
+      "sha256": "93c6078a52622be571af70b70335808cede311512f77f415234df495a137626e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/大部分西欧及北欧国家永居、入籍条件.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/大部分西欧及北欧国家永居、入籍条件.md",
+      "bytes": 461,
+      "sha256": "e48d8921d012a3b39750f67653c9eccfd3e7ff1a1d53ed5495779e864ee29eec"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/意大利/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/意大利/README.md",
+      "bytes": 546,
+      "sha256": "76d9ab3cba9c193df86721915311e49b99eece3165d8d8e378c71e94c3983706"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/瑞典/瑞典生活常用网站.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/瑞典/瑞典生活常用网站.md",
+      "bytes": 549,
+      "sha256": "456971f351277d4c1caed3d7b855d5c894126c54bb7f7c066dfb823d92c72410"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/荷兰/readme.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/荷兰/readme.md",
+      "bytes": 1500,
+      "sha256": "ad16de89b977752bca4250791f516fde640ee1dae2eef596019bd417648f3bb2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/芬兰/芬兰留学移民优缺点.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/芬兰/芬兰留学移民优缺点.md",
+      "bytes": 4747,
+      "sha256": "a35b2caccb32505b5fa30ef0a1a898978d84c450d9989b43ce542d7b51e397f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/西欧北欧/丹麦/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/西欧北欧/丹麦/README.md",
+      "bytes": 44,
+      "sha256": "a769259371c4618d5841212e38346517325759409ab99648ea214f06a9f8df22"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/厄瓜多尔/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/厄瓜多尔/README.md",
+      "bytes": 1218,
+      "sha256": "1b3404b35721e3bb9d93f78d6f9ce8a26240d4af9a6423a8874d16442d4655bd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/CS教授的靠谱润学.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/CS教授的靠谱润学.md",
+      "bytes": 5351,
+      "sha256": "e7aeeb4d04c71bf7ab2bf622e4999d1afed856e30cebafcabbcbd7a2ccbc9491"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/NIW.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/NIW.md",
+      "bytes": 112,
+      "sha256": "e324def320ecbf7e819d93520432d0e4dbb4ab9c33cac380d3b5436b82a817d6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/README.md",
+      "bytes": 1099,
+      "sha256": "2c67de2e6ecbcb8a95a522b11b53d09cfe338b3b1296590b7fd0f57f58849214"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/中美常用生活app映射.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/中美常用生活app映射.md",
+      "bytes": 847,
+      "sha256": "1cfda1b87a42f4e901d5072ef001a011c5554c418a1119796de66cdeac005cc6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/冷门美签简介.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/冷门美签简介.md",
+      "bytes": 3500,
+      "sha256": "5991ddd5d107ec0983cea5460d21352210208277b29bc860647f7b6e5e646716"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/境外申请EB1A全攻略.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/境外申请EB1A全攻略.md",
+      "bytes": 12696,
+      "sha256": "7a221d9bb0cbdb392fe7afaf91b3278f5fdd1a8dcdabdacacad40714c20dac64"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/文科女生不好找程序员的工作如何润美国.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/文科女生不好找程序员的工作如何润美国.md",
+      "bytes": 3099,
+      "sha256": "d43f7a34183e575f692a0cf6dac7e14383d0ac6226b22665f3d04d850fd2db61"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/没抽到H1B怎么办.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/没抽到H1B怎么办.md",
+      "bytes": 2866,
+      "sha256": "3b4d0ddcd89f9940fad74c908823ab578cdfd867f36d95410c3566edd3764934"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/润美国网meiguo.run系列：EB1，NIW与O1申请实操指南.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/润美国网meiguo.run系列：EB1，NIW与O1申请实操指南.md",
+      "bytes": 12692,
+      "sha256": "9665a648afe40c32ca3f0a2b3ee900abee94f0770af545f796681fd88663e386"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/王探长系列之：H1B没抽中签如何轻松破解.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/王探长系列之：H1B没抽中签如何轻松破解.md",
+      "bytes": 5540,
+      "sha256": "d99b64dabbdfd2246472bb22fc247590bf21d055a1874b7600b2b88dfc07397d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/王探长系列之：为什么来了就是美国人.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/王探长系列之：为什么来了就是美国人.md",
+      "bytes": 6636,
+      "sha256": "7c6d64305004ac10808bf28430ceb30366de3e24d0e69875ab03862ccd8755aa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/王探长系列之：美国EB-5投资移民签证实操圣经.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/王探长系列之：美国EB-5投资移民签证实操圣经.md",
+      "bytes": 5859,
+      "sha256": "9211054d30a550fa510dfa73e605f48e4edba9001cc3c6f8a00409d24e9e6f2e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/美东ICC公司合集.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/美东ICC公司合集.md",
+      "bytes": 258,
+      "sha256": "779ecc18ce4d14ac8f268a0f5c7fcaba02fb38286c68d9e2a837b91180c82bf1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/美国工作签证的基本常识.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/美国工作签证的基本常识.md",
+      "bytes": 3693,
+      "sha256": "1b17955eac96dcda348d4daf62c8c4ef47d4d942ddd753f5b91927ac5113d17c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/美国/身份和签证顺序.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/美国/身份和签证顺序.md",
+      "bytes": 1156,
+      "sha256": "3fa3a4bf314efc5517a2f9a7820b9712fb0ff275facdec326a578f199a6ae6ed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/墨西哥/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/墨西哥/README.md",
+      "bytes": 1366,
+      "sha256": "f55a9afb9c52da8a34af439909f0e7f9a268b0dfb9fbc272c3db081a2576848a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/README.md",
+      "bytes": 162,
+      "sha256": "2fffaf155180f2cc9086e66d36d63bde52bb72aece4b8a0426fc69e8940f5cf9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/加拿大各省提名具体要求.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/加拿大各省提名具体要求.md",
+      "bytes": 7380,
+      "sha256": "a98f9c52070c4279871b2e8f4c5dd8f7126f8ec81ba528c68b3b810ed9b2f5d4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/润加优点缺点参考.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/润加优点缺点参考.md",
+      "bytes": 1541,
+      "sha256": "12a695073d795d51cb9f6d454a7935d715bb3659551dc5e97b6f9061637df9b9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/联邦技术移民.md",
+      "backup": "files/10 学习/英语/run/润学方法论/各国选择/美洲/加拿大/联邦技术移民.md",
+      "bytes": 13604,
+      "sha256": "71551e0b32cf8d58d3531d934b16c9e87301d08d5b904b8b2885d4cd9befae94"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/前期准备/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/前期准备/README.md",
+      "bytes": 39,
+      "sha256": "4d34564b7811f17bc537d3d1d1076cfb79f17f0e8f5e813c9ab4ba848d89b809"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/前期准备/英语学习/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/前期准备/英语学习/README.md",
+      "bytes": 72,
+      "sha256": "0b89bbb279d595bb91652d555ceda788de6804d28e174c6aa420fe843102f2c5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/前期准备/英语学习/学好英文的十个步骤.md",
+      "backup": "files/10 学习/英语/run/润学方法论/前期准备/英语学习/学好英文的十个步骤.md",
+      "bytes": 4956,
+      "sha256": "ec0269ee21a6837c55cf06bd57c4ffaeff45a8af96315e0c48efad1ed30bca11"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/前期准备/英语学习/英语学习资料分享.md",
+      "backup": "files/10 学习/英语/run/润学方法论/前期准备/英语学习/英语学习资料分享.md",
+      "bytes": 3395,
+      "sha256": "116cc38e5214f17de1f0d871ff17da22d58425a4f7a9b9fa135169afc90b89b4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/前期准备/护照获取/README.md",
+      "backup": "files/10 学习/英语/run/润学方法论/前期准备/护照获取/README.md",
+      "bytes": 1828,
+      "sha256": "f038d3091314246c60235b6b5ac3c295d160cd785c31a7f578e6f6f7303b941f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学方法论/前期准备/护照获取/国家移民管理局之从严限制中国公民非必要出境活动.md",
+      "backup": "files/10 学习/英语/run/润学方法论/前期准备/护照获取/国家移民管理局之从严限制中国公民非必要出境活动.md",
+      "bytes": 7091,
+      "sha256": "0f1e97816e3f3f66288ba57f5113f14574eb54ac38af969f01531ad574904538"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/README.md",
+      "backup": "files/10 学习/英语/run/润学感悟/README.md",
+      "bytes": 2005,
+      "sha256": "d6b22600e0664874c01259abb924fc3c12628fa4f7f83e08d452c8e362ae4592"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/一个失去理智的司机有多危险.md",
+      "backup": "files/10 学习/英语/run/润学感悟/一个失去理智的司机有多危险.md",
+      "bytes": 4651,
+      "sha256": "15035afb6bbb91d3283f2e1a505d720db67490a9d372b7ecaab54fef05a47c11"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/一个宿舍的神神兔兔该如何相处.md",
+      "backup": "files/10 学习/英语/run/润学感悟/一个宿舍的神神兔兔该如何相处.md",
+      "bytes": 1901,
+      "sha256": "f070d53df21b528d372f285498675ad925760fb27c964362a4c26889e0ed8648"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/上海是预示未来一百年的大河.md",
+      "backup": "files/10 学习/英语/run/润学感悟/上海是预示未来一百年的大河.md",
+      "bytes": 961,
+      "sha256": "bf1fd8ed3c54f7e711fa45e08bb66ae9be4ced3a61d261412491b0084f3686c2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/上海解封后会出现大量沪漂慢慢离开上海吗.md",
+      "backup": "files/10 学习/英语/run/润学感悟/上海解封后会出现大量沪漂慢慢离开上海吗.md",
+      "bytes": 3682,
+      "sha256": "ac534ed4abc5a2bc4d30f75c1bd69ee9046f71efe460a6b3c43263390ae351cf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/中国的性少数群体现状.md",
+      "backup": "files/10 学习/英语/run/润学感悟/中国的性少数群体现状.md",
+      "bytes": 4351,
+      "sha256": "ec46a33e976d8a0987ed6479fc7055926c9a3dd1185003ca58b2efe146249d4e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/为了更好的润，我心中的润学.md",
+      "backup": "files/10 学习/英语/run/润学感悟/为了更好的润，我心中的润学.md",
+      "bytes": 13469,
+      "sha256": "ed0a5a574285d63edb8fe24edac478a874774d13f75ddc2b8320caf04df8e8fc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/为什么中国最近20年发展就跟开了挂一样.md",
+      "backup": "files/10 学习/英语/run/润学感悟/为什么中国最近20年发展就跟开了挂一样.md",
+      "bytes": 3098,
+      "sha256": "dc7d40655359a98874b38c3f7b282413b4e799eb5e59fe18d3945e148e1feba8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/为什么清朝如此专制能统治中国这么长时间.md",
+      "backup": "files/10 学习/英语/run/润学感悟/为什么清朝如此专制能统治中国这么长时间.md",
+      "bytes": 3288,
+      "sha256": "7339da5a683fc5e15ce2167d5452fcf7d1f7ea918961357d49e7aa9c8b9d2c5b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/从偷着乐到䟏.md",
+      "backup": "files/10 学习/英语/run/润学感悟/从偷着乐到䟏.md",
+      "bytes": 45,
+      "sha256": "4de02f61d3103a435f7a5967a8008b696f611e18da509a3924f495f2274c2367"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/全世界可口可乐到底是不是一个味道.md",
+      "backup": "files/10 学习/英语/run/润学感悟/全世界可口可乐到底是不是一个味道.md",
+      "bytes": 1884,
+      "sha256": "b5ccdbc39d6ac996b1afec7361afc873ae5cbb3182bcc8e9e11f9eb2b6ac7d6b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/决定定居他国且不可能回国是什么样的心态.md",
+      "backup": "files/10 学习/英语/run/润学感悟/决定定居他国且不可能回国是什么样的心态.md",
+      "bytes": 3213,
+      "sha256": "a1a08089873f74c010c408c5d35fb7f71c92b9b68718c28a1d2af044d5b1e2bf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/如何评价人民日报谈凌晨三点的迪也不是没蹦过.md",
+      "backup": "files/10 学习/英语/run/润学感悟/如何评价人民日报谈凌晨三点的迪也不是没蹦过.md",
+      "bytes": 3185,
+      "sha256": "f2616e64945c090a2dffdada569351f29f980d18170221a66301d7020b1951b8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/张爱玲逃港记.md",
+      "backup": "files/10 学习/英语/run/润学感悟/张爱玲逃港记.md",
+      "bytes": 16547,
+      "sha256": "c8d830bd1e1a93cee45768f47184ba3d2ca50225773cb52dcc4ae0d669ae03a5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/当代互联网大厂的“岁静人”.md",
+      "backup": "files/10 学习/英语/run/润学感悟/当代互联网大厂的“岁静人”.md",
+      "bytes": 4678,
+      "sha256": "234593bb7cf37143b9c9d8e24464247801949c83b0109aa080e333476fdb1d06"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/我现在明白为啥要润了.md",
+      "backup": "files/10 学习/英语/run/润学感悟/我现在明白为啥要润了.md",
+      "bytes": 503,
+      "sha256": "65ce9903c993fa377e16187123a1c95944ac11fd8254cfb6607049359186347b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/我理解为什么有人会留在国内.md",
+      "backup": "files/10 学习/英语/run/润学感悟/我理解为什么有人会留在国内.md",
+      "bytes": 1358,
+      "sha256": "f165e12672621d77470ab3770cc592b99081d39e6e2b92762f53efc8a54e639f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/戴庆成：移民海外港人为何不快乐？.md",
+      "backup": "files/10 学习/英语/run/润学感悟/戴庆成：移民海外港人为何不快乐？.md",
+      "bytes": 5166,
+      "sha256": "89f1dd6a17cd9e90548a63cc0d0cc211628c66cc5286f3be2a5d674410a0899c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/政治体制改革总体设想.md",
+      "backup": "files/10 学习/英语/run/润学感悟/政治体制改革总体设想.md",
+      "bytes": 23127,
+      "sha256": "73a005ae8eec8c65dcad0b590e9b27a27ccb41bcf69fad89da8ae21278344bbf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/时刻不忘反对个人崇拜.md",
+      "backup": "files/10 学习/英语/run/润学感悟/时刻不忘反对个人崇拜.md",
+      "bytes": 6687,
+      "sha256": "6c43bfcd50dcb8658e878c964ec1c79624b3e13f2c07d460b0edec8b1aacbd81"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/棱镜.md",
+      "backup": "files/10 学习/英语/run/润学感悟/棱镜.md",
+      "bytes": 4872,
+      "sha256": "3042a205517fdaaaa63274780ca1be93dd6cf60f08f879eade1a9d6698001851"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/比莉波特与王思聪.md",
+      "backup": "files/10 学习/英语/run/润学感悟/比莉波特与王思聪.md",
+      "bytes": 170,
+      "sha256": "5ad8533a7af382681f66190cdffa4ce16ec48325d29806e8cd0b1dffd30828f8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/民间趣谈.md",
+      "backup": "files/10 学习/英语/run/润学感悟/民间趣谈.md",
+      "bytes": 2677,
+      "sha256": "aef8743cdf6680db4f9442301396c269405885171b2fa7fc690b98c616872594"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/润学伦理与国际主义精神.md",
+      "backup": "files/10 学习/英语/run/润学感悟/润学伦理与国际主义精神.md",
+      "bytes": 9316,
+      "sha256": "a39fe3b5acfd21a0d3fbb6ebb3d657af5c345f7274d1af8668cefc0a07826ba3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/润文解字.md",
+      "backup": "files/10 学习/英语/run/润学感悟/润文解字.md",
+      "bytes": 2340,
+      "sha256": "d2408047299c55e167c7bc01da1b9ff123747fd7a5a728aa97e8c828744ae111"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/湾区的华人工程师们是否觉得自己被大材小用了.md",
+      "backup": "files/10 学习/英语/run/润学感悟/湾区的华人工程师们是否觉得自己被大材小用了.md",
+      "bytes": 1768,
+      "sha256": "47dc603db7806882e90e4b92f10b672718c16a9d59d4c1dc091d5ff995387433"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/爱因斯坦为什么不去苏联.md",
+      "backup": "files/10 学习/英语/run/润学感悟/爱因斯坦为什么不去苏联.md",
+      "bytes": 11791,
+      "sha256": "d785f5226f49eb588455a43451d80ea0925839cbc8bcddf1a7d7918b76505338"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/理性润，辩证润.md",
+      "backup": "files/10 学习/英语/run/润学感悟/理性润，辩证润.md",
+      "bytes": 6314,
+      "sha256": "db9b0b78ea1220740c2ffe3ff3a7167731b79bdfcbb0d0b54d7a91eb436e22cb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/纪念张爱玲诞辰100周年.md",
+      "backup": "files/10 学习/英语/run/润学感悟/纪念张爱玲诞辰100周年.md",
+      "bytes": 13315,
+      "sha256": "01657cc7e5c25362207ed4bffc6a5ab241097cd2fe59e4a0c508c4d7a1cc4fb9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/美丽新世界.md",
+      "backup": "files/10 学习/英语/run/润学感悟/美丽新世界.md",
+      "bytes": 4542,
+      "sha256": "966a04939e9e2d7d5bb37422d76a5b9f1d2395a85774a8227cd14339fc224dff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/美国人的自由到底是什么自由.md",
+      "backup": "files/10 学习/英语/run/润学感悟/美国人的自由到底是什么自由.md",
+      "bytes": 10158,
+      "sha256": "7f9d08b1240ae19ef1055df6faf7c0a404c755d02da045189c63be7062af9b0c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/聊聊“润”.md",
+      "backup": "files/10 学习/英语/run/润学感悟/聊聊“润”.md",
+      "bytes": 4253,
+      "sha256": "50ac5ec4b622078f58d9a73e2a86852669b013606ff95d42d8e1d4938bc0d7f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/苏联是如何在意识形态领域自废武功.md",
+      "backup": "files/10 学习/英语/run/润学感悟/苏联是如何在意识形态领域自废武功.md",
+      "bytes": 5600,
+      "sha256": "4d65cde6890ba25a530411fc7d13df04f5546a8104d2c11bbf05133eb88e4164"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/西方媒体是怎样给西方人洗脑的.md",
+      "backup": "files/10 学习/英语/run/润学感悟/西方媒体是怎样给西方人洗脑的.md",
+      "bytes": 5535,
+      "sha256": "30c4c670cb7d63a63412c7b10f929852c3fc5e5f34fcbb594236b5a376627e5f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/资本主义和共产主义有什么区别.md",
+      "backup": "files/10 学习/英语/run/润学感悟/资本主义和共产主义有什么区别.md",
+      "bytes": 646,
+      "sha256": "bae2e5deba26317d6b74d3b4775f53c57c41132f9cb7f846fa7503982eaa3553"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/近代中国落后，清朝作为异族统治王朝是不是主要原因.md",
+      "backup": "files/10 学习/英语/run/润学感悟/近代中国落后，清朝作为异族统治王朝是不是主要原因.md",
+      "bytes": 13120,
+      "sha256": "1df92fdfea58dbee8f854e21d1de0bb7695c6bede3293ec67525fe0fdd52af42"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/重拾两个“凡是”，绝对不是蠢而是恶.md",
+      "backup": "files/10 学习/英语/run/润学感悟/重拾两个“凡是”，绝对不是蠢而是恶.md",
+      "bytes": 7062,
+      "sha256": "d1d74eb3ae817fa3b1e68aa89dcbb3a13b6a6c8b05a3ebc2d3c27ddc5a7eed78"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/须破除人民幸福是党和政府恩赐的错误认识.md",
+      "backup": "files/10 学习/英语/run/润学感悟/须破除人民幸福是党和政府恩赐的错误认识.md",
+      "bytes": 5795,
+      "sha256": "c010d4368dc9256de0e76371db6e4287f4fcac16100ddbcd2ce3cbafd2788b96"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/01，顶层设计.md",
+      "backup": "files/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/01，顶层设计.md",
+      "bytes": 33420,
+      "sha256": "e8f0b43d287edaf3e5ba4602883785e9f48d7c1ec0e62e4ca066f9c592e4332c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/02，中小学投毒式教育.md",
+      "backup": "files/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/02，中小学投毒式教育.md",
+      "bytes": 19839,
+      "sha256": "dec8dd0e4b7b8ba1731c50657caa098512fd4de7ea49d1b673b5eddec3aef221"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/03，高校里的人民战争.md",
+      "backup": "files/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/03，高校里的人民战争.md",
+      "bytes": 42228,
+      "sha256": "530233036a52e1382c6229162fbd499241b3e8cfde2eee19301313080ff3458a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/04，限制高校学术自由.md",
+      "backup": "files/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/04，限制高校学术自由.md",
+      "bytes": 25313,
+      "sha256": "f0f8331e98c8569eee3f9c4307a451717cb3e0a767fbbb689699efc6b18a28a4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/05，闭关锁国全记录.md",
+      "backup": "files/10 学习/英语/run/润学感悟/九年来倒行逆施盘点/05，闭关锁国全记录.md",
+      "bytes": 33321,
+      "sha256": "aa3fb55eddfd869a09e469418993ae110ea6393c313610b0887d38f3b2e5d696"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/README.md",
+      "backup": "files/10 学习/英语/run/历史的先声/README.md",
+      "bytes": 1509,
+      "sha256": "f71247ff9530b803b1913abc3f91fad260cec3dfd55b218268af0683f2f80e53"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/为笔的解放而斗争——“九一”记者节所感.md",
+      "backup": "files/10 学习/英语/run/历史的先声/为笔的解放而斗争——“九一”记者节所感.md",
+      "bytes": 2666,
+      "sha256": "8e11dd2345335ddc2bae3ba497f071505d318dceee7325779e044e3464853979"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/争民主是全国人民的事情.md",
+      "backup": "files/10 学习/英语/run/历史的先声/争民主是全国人民的事情.md",
+      "bytes": 3972,
+      "sha256": "3a728a2b0690aa085554cbce8181b54d9c796f8db47400b0ab53875bfac8a2bf"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/人民自由又遭损害，内政部颁限制游行法.md",
+      "backup": "files/10 学习/英语/run/历史的先声/人民自由又遭损害，内政部颁限制游行法.md",
+      "bytes": 971,
+      "sha256": "4e735d0728f78eabf6bcfa5c46cebbb8d44e1e0af78451d1d4b5f796a094edb1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/保障人民自由的开端.md",
+      "backup": "files/10 学习/英语/run/历史的先声/保障人民自由的开端.md",
+      "bytes": 4615,
+      "sha256": "c4e428421a4c926dc21c620f6bf6f249a6becccc19a79102b9cedbcec388a5ce"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/出版业的危机！.md",
+      "backup": "files/10 学习/英语/run/历史的先声/出版业的危机！.md",
+      "bytes": 4826,
+      "sha256": "c6d0cc707fd489bc123f89a02e1e82c3d7358fc4d2ff4c7dc8f337c689fde0b5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/奴才见解.md",
+      "backup": "files/10 学习/英语/run/历史的先声/奴才见解.md",
+      "bytes": 5469,
+      "sha256": "3abf31deac9c62ed51f7f490928ef30ea5c55080dcce7960a973efb8a7e4e16e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/学校要做民主的堡垒.md",
+      "backup": "files/10 学习/英语/run/历史的先声/学校要做民主的堡垒.md",
+      "bytes": 4391,
+      "sha256": "206866896e8492c87151f481d7686fa1d356ec47901903be1d3a61de8a1923ed"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/民主第一.md",
+      "backup": "files/10 学习/英语/run/历史的先声/民主第一.md",
+      "bytes": 3583,
+      "sha256": "8b9311aed17554265cad97de02087a9d671c5cc6f276825f6b001b5466a1af62"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/民主颂——献给美国的独立纪念日.md",
+      "backup": "files/10 学习/英语/run/历史的先声/民主颂——献给美国的独立纪念日.md",
+      "bytes": 2694,
+      "sha256": "20e244aa8be5d1a3ab56cfe06d9d03ef5e7756363b5249b3a071dcbffa59c690"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/法治与人权.md",
+      "backup": "files/10 学习/英语/run/历史的先声/法治与人权.md",
+      "bytes": 6822,
+      "sha256": "be99cf4565910bbc9c65d12a5b97c2a4d3a128fa62494732c7e07611989952f1"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/祝记者节.md",
+      "backup": "files/10 学习/英语/run/历史的先声/祝记者节.md",
+      "bytes": 3406,
+      "sha256": "a568728e0c58772b2489c7177b1b14d144072b75d7080f2dd5f2fcaca14d7d93"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/纪念五四，贯澈为民主自由的斗争.md",
+      "backup": "files/10 学习/英语/run/历史的先声/纪念五四，贯澈为民主自由的斗争.md",
+      "bytes": 5532,
+      "sha256": "ec6a7f519e55b16bb688fe637c83aa9ffc01ba95c133c078cec6087bb467e047"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/纪念杰弗逊先生.md",
+      "backup": "files/10 学习/英语/run/历史的先声/纪念杰弗逊先生.md",
+      "bytes": 3287,
+      "sha256": "a6cfbcd717e8aedef2034a65358c345a349f012fa02784ba7e07cdb3ec03b128"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/蒋夫人论民主精神.md",
+      "backup": "files/10 学习/英语/run/历史的先声/蒋夫人论民主精神.md",
+      "bytes": 3634,
+      "sha256": "5846a7885af2a81b2069fae69eb9d5d8957e53074cfe9ad25c009420b3894fb5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/言论自由与民主.md",
+      "backup": "files/10 学习/英语/run/历史的先声/言论自由与民主.md",
+      "bytes": 1269,
+      "sha256": "e9e052b884b670c215bf98b83dda0a5768db8789dce1f5555aef49ed51d38cba"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/历史的先声/论英美的民主精神.md",
+      "backup": "files/10 学习/英语/run/历史的先声/论英美的民主精神.md",
+      "bytes": 4443,
+      "sha256": "f06f103f5b8bb44198f12bd17444e56c6d549b50792ec9eb021d703dbc8b53d2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/README.md",
+      "bytes": 115,
+      "sha256": "cd3238142bb69795c25660d9d23a24e6a007f5b043ec7474f375c0bb60344a75"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/10043学校如何润/10043介绍.md",
+      "backup": "files/10 学习/英语/run/润学实例/10043学校如何润/10043介绍.md",
+      "bytes": 2017,
+      "sha256": "1996cbc3d42b7526295bb3b7986894e8dd6ff4207ea60169cebac5eff4b5359e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/10043学校如何润/10043润美方法.md",
+      "backup": "files/10 学习/英语/run/润学实例/10043学校如何润/10043润美方法.md",
+      "bytes": 3469,
+      "sha256": "d46d57e76ccd7e0a747cd1e677430493a7ac5b860f7fa8297ce572872935cac3"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/10043学校如何润/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/10043学校如何润/README.md",
+      "bytes": 83,
+      "sha256": "f0865f6496bd6e635dd62ac92eb43137c7ec3c47eec58f7a77f400a74a76f7e4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/README.md",
+      "bytes": 705,
+      "sha256": "d0785f538d185600ec0f60e2d05988be0cdebb4d005e016861e9e06146ad1546"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/一些常见的计算机去美国问题总结.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/一些常见的计算机去美国问题总结.md",
+      "bytes": 1844,
+      "sha256": "03a76596b4a925632d5e5b8890573228240c8f71290c6ce25b60335fab6e95da"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/去美国当程序员V2.5.0.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/去美国当程序员V2.5.0.md",
+      "bytes": 17043,
+      "sha256": "f67ea8e39d270b4141b45859cff47ca5a50aeec93d0b43936e796500f4128b22"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/如何在国内申请美国绿卡.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/如何在国内申请美国绿卡.md",
+      "bytes": 16921,
+      "sha256": "8848d887c5494c33bb662dff8f06951a171bad096e0f535db0afc6d899952d64"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/小李在荷兰之在荷兰生活的第一年.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/小李在荷兰之在荷兰生活的第一年.md",
+      "bytes": 6106,
+      "sha256": "c19b2e4b1a22bb7ede7bbc809a8a163dc6123767f9eef28635684e9df84fe2ff"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/小李在荷兰之离开北京前往荷兰.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/小李在荷兰之离开北京前往荷兰.md",
+      "bytes": 4482,
+      "sha256": "f35a68c53ba633cafa05510f7ca72e6485b087e63f2acdc455293961da10ef6f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/浙大本科美国三本佛罗里达数据工程师.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/浙大本科美国三本佛罗里达数据工程师.md",
+      "bytes": 3344,
+      "sha256": "764b0edf531e9abd1ae0755615467d179c68303886810ac4e9ab081f15951def"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/硕士秋招SDE找工时间线总结.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/硕士秋招SDE找工时间线总结.md",
+      "bytes": 10459,
+      "sha256": "6e66f5b71480ae49a880c13794bba5d4992cb473e1f3501b208194f01a3870fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/通过L1来美帝.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/通过L1来美帝.md",
+      "bytes": 1711,
+      "sha256": "f8e2d1580d1cba443c1018964f5a7d6b1e81d240a97f888ea70be5e385bfb5a8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/计算机/高中学历润日本.md",
+      "backup": "files/10 学习/英语/run/润学实例/计算机/高中学历润日本.md",
+      "bytes": 3283,
+      "sha256": "e8a2f003c14119a053ce1d31142987c5eb2d02bf9c2f63e94cd7d1ed2f8387e5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/技工/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/技工/README.md",
+      "bytes": 84,
+      "sha256": "5077317e80c1a8f3bc665db3a90e09af8ad95bfa6e04bf526e732518a3eb3b3e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/技工/贝贝拉如何去澳洲攒金币.md",
+      "backup": "files/10 学习/英语/run/润学实例/技工/贝贝拉如何去澳洲攒金币.md",
+      "bytes": 9226,
+      "sha256": "f09120859c2b0bee984643a43db15d98cdd8af8cd20c7c25afc01035ceae4f8e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/文科/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/文科/README.md",
+      "bytes": 79,
+      "sha256": "248567780e84f6cc5476563de614fbc424a0f1a0e5dfb33d2678bb6587567adb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/文科/爱尔兰双非非计算机/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/文科/爱尔兰双非非计算机/README.md",
+      "bytes": 163,
+      "sha256": "77c865d8ad8df1fd912f71c190428b614d66569e9d5eab9f276067adab6efbbe"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/物理/README.md",
+      "backup": "files/10 学习/英语/run/润学实例/物理/README.md",
+      "bytes": 258,
+      "sha256": "b1ef0f3682aad36afbfc7742dfdefebd46cfeffbd103eec9f8a769d44e77ada2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/物理/一些常见的物理去美国读PhD的问题解答.md",
+      "backup": "files/10 学习/英语/run/润学实例/物理/一些常见的物理去美国读PhD的问题解答.md",
+      "bytes": 1732,
+      "sha256": "70d6d4ac145f003e3532375ab94ca897da3a431bad90bc6c5e24af5fb2f12102"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/物理/理科壬润美心路.md",
+      "backup": "files/10 学习/英语/run/润学实例/物理/理科壬润美心路.md",
+      "bytes": 7434,
+      "sha256": "04ea6c23a80933c8de1ee9eaf7e7a1819590eb7c26e5b385b9857db6f06013b7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/润学实例/物理/理科生申请PhD，你需要做什么.md",
+      "backup": "files/10 学习/英语/run/润学实例/物理/理科生申请PhD，你需要做什么.md",
+      "bytes": 1094,
+      "sha256": "4960dd07d02da8c6bf17a953571ac63341858a913fcce842ff2a95795923ea55"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/经济与投资/为什么港股中概股和A股在23年下半年崩盘.md",
+      "backup": "files/10 学习/英语/run/经济与投资/为什么港股中概股和A股在23年下半年崩盘.md",
+      "bytes": 3702,
+      "sha256": "c3e47e08cba4034be622ecf4a526210061bab4468c52bd296fca1e2fc2761a35"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/对润学的报道/China_young_elite_are_considering_moving_abroad.md",
+      "backup": "files/10 学习/英语/run/对润学的报道/China_young_elite_are_considering_moving_abroad.md",
+      "bytes": 8517,
+      "sha256": "219fff189f1ee97af1fb02c5ad9ed3cb5360fed5ae3573f3d75b301196df2722"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/对润学的报道/README.md",
+      "backup": "files/10 学习/英语/run/对润学的报道/README.md",
+      "bytes": 521,
+      "sha256": "5c533f40971a205a371448595f2b4782f44349caa16c09db13a12c98d4ad7afd"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/对润学的报道/“最后一代”和“润学”：中国年轻人的绝望与幻灭.md",
+      "backup": "files/10 学习/英语/run/对润学的报道/“最后一代”和“润学”：中国年轻人的绝望与幻灭.md",
+      "bytes": 8241,
+      "sha256": "9372b7216704c93d9a2fbe43a3e01fad1712020612025cb5f9de19d198a4a30e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/对润学的报道/下午察：如何理解网络流行语“润”.md",
+      "backup": "files/10 学习/英语/run/对润学的报道/下午察：如何理解网络流行语“润”.md",
+      "bytes": 7592,
+      "sha256": "08f713d2defb1eb275b2687431cc8658297bc74714c05f90afb951415de88f88"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/.github/workflows/Check.yml",
+      "backup": "files/10 学习/英语/run/.github/workflows/Check.yml",
+      "bytes": 568,
+      "sha256": "6f2e8f1016b40f6c20847ff867ebef6cad01b95002e110bcd23d69781750afd9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/README.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/README.md",
+      "bytes": 440,
+      "sha256": "baea56aa6ad90b8829d541aec32de762e0c4a40b47601571b8a68e44e0edc4d6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/一胎制政策.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/一胎制政策.md",
+      "bytes": 3917,
+      "sha256": "b45f57ecd12a95e05d0ba8d5c4b34aa1016696e89bf14cc0b8402fce12afc03d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/中国人口数据.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/中国人口数据.md",
+      "bytes": 2240,
+      "sha256": "f592bdf381660e30e282ebf49bc7381fb2b50c701392b804fb8f5e6387eae104"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/人口之惑.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/人口之惑.md",
+      "bytes": 492,
+      "sha256": "1061c279db15f5dd0f5d620ca29989a91621fbe4332c0c5a11aadef3e80cd4c7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/人口老龄化.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/人口老龄化.md",
+      "bytes": 1623,
+      "sha256": "f2dfdf6747ba240d46775087547fb5ee0183de9ba769410bcae35f7caa336f11"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/建议生1个孩子奖励100万.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/建议生1个孩子奖励100万.md",
+      "bytes": 8644,
+      "sha256": "de5193bed380b9bf05ab8019bec931f3ca9ae2f6d821164cc5976b8b153f807b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/我们是最后一代.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/我们是最后一代.md",
+      "bytes": 1585,
+      "sha256": "5a3730090ede551235382f93b4c719928eb12b902039d4a09b37399096359f0d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/生育率数据.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/生育率数据.md",
+      "bytes": 1121,
+      "sha256": "04bacbdb3249ad9aca7329b2d1aaae9d3c964d15c076136bd175fcd072fe5671"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/人口问题相关/黄文政观点.md",
+      "backup": "files/10 学习/英语/run/人口问题相关/黄文政观点.md",
+      "bytes": 10982,
+      "sha256": "865eb8e4898f980c3dcb02edfcd2b299aaaabfef9f3d897d64aefb4b4805f9df"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/README.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/README.md",
+      "bytes": 205,
+      "sha256": "71181d12e1bc271417cdb49eeff53e50e3df677e07637ffffe9869f609228243"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/战狼外交.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/战狼外交.md",
+      "bytes": 1403,
+      "sha256": "56328a1ea38f1e3e73676b70571574b682edd7fcc325b4ce3b5966dce14700ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/赵立坚/README.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/赵立坚/README.md",
+      "bytes": 3813,
+      "sha256": "082f1de5f7e877ac71e1b9f8f2402037db403bbb001de063b1b1c47af0690a4c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/汪文斌/README.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/汪文斌/README.md",
+      "bytes": 208,
+      "sha256": "73126ff41a3a27d1c0f2bf64bd3c0b7cbc244abff93c321a2d680b3aedf769fa"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/合订本/README.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/合订本/README.md",
+      "bytes": 328,
+      "sha256": "859200cb29b4d9390e09538d83b3aea0caad1257ed71bddaddce17772a043bc5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/华春莹/README.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/华春莹/README.md",
+      "bytes": 236,
+      "sha256": "4dd74b288060a0f4615a6b79b8d2467443c3e9f4fcb094e6d04da7167ea0d888"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/外交部发言精选/姜瑜/README.md",
+      "backup": "files/10 学习/英语/run/外交部发言精选/姜瑜/README.md",
+      "bytes": 1412,
+      "sha256": "7e682ec12dac5ef121d75dd30dfa4ca3551f7a029c11e9deefc79b31405b3a46"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/README.md",
+      "bytes": 1003,
+      "sha256": "0eaf9d5a51fefc6480173f0e8e25d8f343fa4722f2f7ba4845a36f108dc199ab"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/曹丰泽/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/曹丰泽/README.md",
+      "bytes": 323,
+      "sha256": "73f16992f62d982661f6b8354775024caa094d5e9a91aaf94d089658eb00f59f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/白岩松/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/白岩松/README.md",
+      "bytes": 169,
+      "sha256": "9826b11a50f3b20880e7c5b98bf38703a8545028c7b3be833c62bfe461733bf4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/其他/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/其他/README.md",
+      "bytes": 110,
+      "sha256": "d1b621271e3c945015ed0128393f4dc6f94ec13400e2ea8e74be63612c10c1ea"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/沈逸/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/沈逸/README.md",
+      "bytes": 870,
+      "sha256": "a6f90a9ba669d625267754e1cdac787bd129048ff7197c0a2cb5b65df76a06de"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/金灿荣/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/金灿荣/README.md",
+      "bytes": 175,
+      "sha256": "33f0f25de629e2dddf24c9e130e5f1d4abbf995d5d153165248460f65017d8bb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/张维为/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/张维为/README.md",
+      "bytes": 981,
+      "sha256": "5f8c4fe82a69fe5bb202a250d7564e55ff0ac98a6df76e5a711a14f1176ccee9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/陈平/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/陈平/README.md",
+      "bytes": 1995,
+      "sha256": "ff5e97cf27256c3035b9e1ceb94840cb9958c0dd14bfb288dfd2a34c482c2f2a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/陈平/陈平不等式.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/陈平/陈平不等式.md",
+      "bytes": 1343,
+      "sha256": "236ab5d290b7abd0474a1e81e20352959a955e5f0363b1aed1a130bdd27120f0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/陈平/陈平与林毅夫.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/陈平/陈平与林毅夫.md",
+      "bytes": 4813,
+      "sha256": "5024ef7d2370a4076ed4698f5a29a4f0a41ed299b1e38ec51c565149ad215643"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/胡锡进/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/胡锡进/README.md",
+      "bytes": 372,
+      "sha256": "131a009ca24b678058dbc32b19975473ef4f2fe9cb0c3b7a9486f29d17a07f7e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/李子暘/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/李子暘/README.md",
+      "bytes": 115,
+      "sha256": "3037a5bf085c04415bfde35cb135ce972713d77145b27f45cffe00231202a4f9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/黄有光/README.md",
+      "backup": "files/10 学习/英语/run/张维为陈平曹丰泽等知名言论收集/黄有光/README.md",
+      "bytes": 175,
+      "sha256": "b25ca562a290f4d0a79f2cf49f0eba86655dfc146b1782eeca568aa166f7ea8d"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/美赛/机器学习/00_工作区说明/README_工作区说明.md",
@@ -26723,6 +28169,14 @@
     {
       "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.test.override.yml",
       "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/英语/run/.markdownlinks.json",
+      "reason": "凭据名称"
+    },
+    {
+      "path": "10 学习/英语/run/.markdownlinter.json",
+      "reason": "凭据名称"
     },
     {
       "path": "10 学习/美赛/机器学习/99_调试缓存/本次复现/03_中间输出/GW_SHAP六特征/shap_points.csv",

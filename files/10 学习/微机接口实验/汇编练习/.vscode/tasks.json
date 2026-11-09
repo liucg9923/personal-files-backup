@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "汇编：编译当前文件",
+      "type": "process",
+      "command": "/usr/bin/python3",
+      "args": ["${workspaceFolder}/.tools/asm_workflow.py", "build", "${file}"],
+      "group": {"kind": "build", "isDefault": true},
+      "problemMatcher": [],
+      "presentation": {"reveal": "always", "panel": "shared"}
+    },
+    {
+      "label": "汇编：编译并运行当前 DOS 程序",
+      "type": "process",
+      "command": "/usr/bin/python3",
+      "args": ["${workspaceFolder}/.tools/asm_workflow.py", "run", "${file}"],
+      "problemMatcher": [],
+      "presentation": {"reveal": "always", "panel": "shared"}
+    }
+  ]
+}
