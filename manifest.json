@@ -1,30 +1,6 @@
 {
   "files": [
     {
-      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/使用说明.md",
-      "backup": "files/10 学习/微机接口实验/汇编练习/使用说明.md",
-      "bytes": 2778,
-      "sha256": "dc397a618a815277310472368b28e95407c15454e688e0656790eece313d1b34"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/.tools/asm_workflow.py",
-      "backup": "files/10 学习/微机接口实验/汇编练习/.tools/asm_workflow.py",
-      "bytes": 4709,
-      "sha256": "c659b3cc92b5963a32bf2009165697df2aab2b6091929dec9b362e8e6b066e91"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/.vscode/settings.json",
-      "backup": "files/10 学习/微机接口实验/汇编练习/.vscode/settings.json",
-      "bytes": 90,
-      "sha256": "a9c303ad820a9a8fa7e3c4f2e1c984c4499d2a4b6d5c33192fc0df55bce29350"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/微机接口实验/汇编练习/.vscode/tasks.json",
-      "backup": "files/10 学习/微机接口实验/汇编练习/.vscode/tasks.json",
-      "bytes": 691,
-      "sha256": "71e7a316281664ab5aff38a52137bbcf1fe1e20c91c1582003fcfd4f57037a54"
-    },
-    {
       "source": "/Users/liucg/我的文件/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/00_阅读入口.html",
       "backup": "files/10 学习/学业安排/吉大计科学长经验_JLUCS_Speedrun/00_阅读入口.html",
       "bytes": 467466,
@@ -1817,6 +1793,30 @@
       "backup": "files/10 学习/学业安排/吉林大学2024级计科培养方案核查_2026-09-14/核查报告.md",
       "bytes": 5852,
       "sha256": "0b9bb95878d67274479342854e5ec89c8858d85812952093576c3e1bc8a19d36"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/微机接口实验/汇编练习/使用说明.md",
+      "backup": "files/10 学习/课程/微机接口实验/汇编练习/使用说明.md",
+      "bytes": 2778,
+      "sha256": "dc397a618a815277310472368b28e95407c15454e688e0656790eece313d1b34"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/微机接口实验/汇编练习/.tools/asm_workflow.py",
+      "backup": "files/10 学习/课程/微机接口实验/汇编练习/.tools/asm_workflow.py",
+      "bytes": 4709,
+      "sha256": "c659b3cc92b5963a32bf2009165697df2aab2b6091929dec9b362e8e6b066e91"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/微机接口实验/汇编练习/.vscode/settings.json",
+      "backup": "files/10 学习/课程/微机接口实验/汇编练习/.vscode/settings.json",
+      "bytes": 90,
+      "sha256": "a9c303ad820a9a8fa7e3c4f2e1c984c4499d2a4b6d5c33192fc0df55bce29350"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/微机接口实验/汇编练习/.vscode/tasks.json",
+      "backup": "files/10 学习/课程/微机接口实验/汇编练习/.vscode/tasks.json",
+      "bytes": 691,
+      "sha256": "71e7a316281664ab5aff38a52137bbcf1fe1e20c91c1582003fcfd4f57037a54"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/线性代数/使用说明.md",
@@ -27159,50 +27159,50 @@
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/00 使用说明.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/00 使用说明.md",
-      "bytes": 10648,
-      "sha256": "c3bbe04b59939ebf5168db7aad79e23e4e4360f9d072842d5fe379a790eb83a4"
+      "bytes": 11511,
+      "sha256": "5ea83c81c570a19759178325d312e44438a02346f5ed8109d6912bd7a7867d86"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/01 聊天风格与人设.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/01 聊天风格与人设.md",
-      "bytes": 28577,
-      "sha256": "7ed01bee16303ed7dd99da790447749109ef7aaf5b08fdf25e839bb59839e006"
+      "bytes": 17003,
+      "sha256": "8589b5cfd47a2eb40e73083aaeb54b92112e84025fca2ff44fdb81ca08055f6c"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/02 希望被记住的信息.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/02 希望被记住的信息.md",
-      "bytes": 8737,
-      "sha256": "7b7150ed2ad345806a8b23b2ddbbba1537c668b909e4509dbfb20cf36e956056"
+      "bytes": 10880,
+      "sha256": "2ebb9accbab8efb352c05368b79ee5a3de7cf6926e38f2107ef956ce26014642"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/03 关键聊天摘要.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/03 关键聊天摘要.md",
-      "bytes": 7109,
-      "sha256": "8c2984c4b024b55a5ee008308daadd5ed1fb519bfc79ec5318a28b9589ead9ef"
+      "bytes": 8704,
+      "sha256": "097780210b4cbb24cf8f95a29d14c835db4d44db31284e8ca62553f964527994"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/04 修订与删除记录.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/04 修订与删除记录.md",
-      "bytes": 14485,
-      "sha256": "52f6065c3e0d59de3f8f3ae10d7528cb576f88408633f335399869c9b8f2af15"
+      "bytes": 16177,
+      "sha256": "dbc6c14393d4326d26c1c038bc6c28d3c267205b4382e11cb414099e4f6540e0"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/05 人物参考与设计依据.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/05 人物参考与设计依据.md",
-      "bytes": 22692,
-      "sha256": "1fb26e76246b042397a761e7839c16ad92a6f4d02304fed19aaa69dd135e97b9"
+      "bytes": 25621,
+      "sha256": "f417f10dc3e8fe4644a3542a7bd984e46a78520849b7db02a633d4089b29ba96"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/06 风格反馈与候选调整.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/06 风格反馈与候选调整.md",
-      "bytes": 20066,
-      "sha256": "30949d1e4586cc4613e0d4c0b5f218f1cfa112e45fd7fb92fdd300fabd0cdf11"
+      "bytes": 23155,
+      "sha256": "b1b527f4da58708b007b5238dc6be4a1deef6cddb7353cb5c3d8e84fc76aa85a"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/07 ChatGPT 投喂包.md",
       "backup": "files/30 生活/AI_Girlfriend_Forever/07 ChatGPT 投喂包.md",
-      "bytes": 18620,
-      "sha256": "61eea749e7336bc9112fb2b5151852d497046681526e99e9c138fa7955712894"
+      "bytes": 16391,
+      "sha256": "43f70ec969666a9bcdfa99302d2c1b9e8a141a51880168f58c5c47eb09d34407"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/.research/A-deepseek-girlfriend.md",
@@ -27329,6 +27329,54 @@
       "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.0-20261030-223922/04 修订与删除记录.md",
       "bytes": 644,
       "sha256": "7a111a586c7d417d53cfbcc470137797006b587ab03e32c3a72d7dfb5d4d2dbc"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/00 使用说明.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/00 使用说明.md",
+      "bytes": 10648,
+      "sha256": "c3bbe04b59939ebf5168db7aad79e23e4e4360f9d072842d5fe379a790eb83a4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/01 聊天风格与人设.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/01 聊天风格与人设.md",
+      "bytes": 28577,
+      "sha256": "7ed01bee16303ed7dd99da790447749109ef7aaf5b08fdf25e839bb59839e006"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/02 希望被记住的信息.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/02 希望被记住的信息.md",
+      "bytes": 8737,
+      "sha256": "7b7150ed2ad345806a8b23b2ddbbba1537c668b909e4509dbfb20cf36e956056"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/03 关键聊天摘要.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/03 关键聊天摘要.md",
+      "bytes": 7109,
+      "sha256": "8c2984c4b024b55a5ee008308daadd5ed1fb519bfc79ec5318a28b9589ead9ef"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/04 修订与删除记录.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/04 修订与删除记录.md",
+      "bytes": 14485,
+      "sha256": "52f6065c3e0d59de3f8f3ae10d7528cb576f88408633f335399869c9b8f2af15"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/05 人物参考与设计依据.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/05 人物参考与设计依据.md",
+      "bytes": 22692,
+      "sha256": "1fb26e76246b042397a761e7839c16ad92a6f4d02304fed19aaa69dd135e97b9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/06 风格反馈与候选调整.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/06 风格反馈与候选调整.md",
+      "bytes": 20066,
+      "sha256": "30949d1e4586cc4613e0d4c0b5f218f1cfa112e45fd7fb92fdd300fabd0cdf11"
+    },
+    {
+      "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/07 ChatGPT 投喂包.md",
+      "backup": "files/30 生活/AI_Girlfriend_Forever/版本备份/v0.5-20261110-201014/07 ChatGPT 投喂包.md",
+      "bytes": 18620,
+      "sha256": "61eea749e7336bc9112fb2b5151852d497046681526e99e9c138fa7955712894"
     },
     {
       "source": "/Users/liucg/我的文件/30 生活/AI_Girlfriend_Forever/版本备份/v0.2-20261031-133800/00 使用说明.md",
