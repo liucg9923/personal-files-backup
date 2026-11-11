@@ -157,14 +157,17 @@ def full_backup():
   print('推送 GitHub 私有文本快照',flush=True)
   try:status['github']=git_snapshot()
   except Exception as e:status['warnings'].append('GitHub 推送失败；继续进行文件快照：'+str(e))
-  running=run(['/usr/bin/pgrep','-f','qemu-system|com.utmapp.UTM|Virtualization.VirtualMachine'],check=False).returncode==0
+  utm_running=run(['/usr/bin/pgrep','-f','qemu-system|com.utmapp.UTM|Virtualization.VirtualMachine'],check=False).returncode==0
+  colima_running=False
   if Path('/opt/homebrew/bin/colima').exists():
-   running=running or run(['/opt/homebrew/bin/colima','status'],check=False).returncode==0
+   colima_running=run(['/opt/homebrew/bin/colima','status'],check=False).returncode==0
   src=[p for p in sources() if p.exists()]
-  if running:src=[p for p in src if 'com.utmapp.UTM' not in str(p) and p!=H/'.colima']
-  if running:status['warnings'].append('虚拟机运行中：本轮跳过 UTM/Colima 虚拟磁盘，旧快照仍保留')
+  if utm_running:src=[p for p in src if 'com.utmapp.UTM' not in str(p)]
+  if colima_running:src=[p for p in src if p!=H/'.colima']
+  if utm_running:status['warnings'].append('其他虚拟机运行中：本轮跳过 UTM 虚拟磁盘，旧快照仍保留')
+  if colima_running:status['warnings'].append('Colima 运行中：本轮跳过 Colima 虚拟磁盘，旧快照仍保留')
   exclusions=['**/node_modules','**/__pycache__','**/.DS_Store','**/.venv*','**/venv-*','**/research_env','**/.cache','**/.pytest_cache','**/site-packages',str(REPORT/'最近运行.json')]
-  config={'sources':[str(p) for p in src],'excluded_patterns':exclusions,'vm_omitted_because_running':running,'does_not_follow_symlinks':True}
+  config={'sources':[str(p) for p in src],'excluded_patterns':exclusions,'vm_omitted_because_running':utm_running or colima_running,'utm_omitted_because_running':utm_running,'colima_omitted_because_running':colima_running,'does_not_follow_symlinks':True}
   write_json(REPORT/'备份范围.json',config)
   args=[RESTIC,'-r',str(REPO),'-p',str(KEY),'backup','--json','--exclude-caches','--exclude-cloud-files','--host','liucg-mac','--tag','personal-files','--pack-size','64']
   for x in exclusions:args+=['--exclude',x]
