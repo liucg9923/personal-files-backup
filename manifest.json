@@ -3523,24 +3523,6 @@
       "sha256": "c54844ef60e0c3f4e8c99b662873fb9341f18688d68cd28d39cede137fc5003a"
     },
     {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/Makefile",
-      "backup": "files/10 学习/课程/编译原理/Makefile",
-      "bytes": 443,
-      "sha256": "d67e0f71d9a87c3853ba1b6d5fe5f4618c2676a7a5be6334075c2bf64b2e8994"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/学习环境入口.md",
-      "backup": "files/10 学习/课程/编译原理/学习环境入口.md",
-      "bytes": 617,
-      "sha256": "ffee25041c34a2cf2405c5e11bd6906e3f43418d80cc0cbaa93ac38febe4a71a"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/开始编译器学习.sh",
-      "backup": "files/10 学习/课程/编译原理/开始编译器学习.sh",
-      "bytes": 117,
-      "sha256": "0cb8fbf7c380928063201a7ab4905d124b74e1e53407055cbbffc7c1e3f12b42"
-    },
-    {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
       "backup": "files/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
       "bytes": 77,
@@ -4157,60 +4139,6 @@
       "backup": "files/10 学习/课程/编译原理/PPT/符号表-Display表-活动记录关系图解.html",
       "bytes": 54806,
       "sha256": "53ae21d35c64a9eb04b1d3af30204af47b35227272c329d10c482ee2da8cf5c6"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/00_选题与研究报告.md",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/00_选题与研究报告.md",
-      "bytes": 21087,
-      "sha256": "3170d32091cbd62f8b2c213c262a243c066328fbd354169d2ed5003cce004c98"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/01_逐页汇报与两周安排.md",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/01_逐页汇报与两周安排.md",
-      "bytes": 10497,
-      "sha256": "a69641bb96e7276945d83b2f311aac06d258fc50e52f03b38b9b508457d7c1a2"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/02_实验方案与操作.md",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/02_实验方案与操作.md",
-      "bytes": 11195,
-      "sha256": "588e0eaef16ad32533dbf678660401620460aeb58a99aa93e7e176b27b8abe5c"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/03_资料清单与阅读顺序.md",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/03_资料清单与阅读顺序.md",
-      "bytes": 10687,
-      "sha256": "e02c417b4994246dd2c567cd09aeb9c558338d8a6d1361413cbd9f53b9d21ef1"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/04_最新方向与课堂展示方案_2026-10.md",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/04_最新方向与课堂展示方案_2026-10.md",
-      "bytes": 8186,
-      "sha256": "28a56541e4a55150de6cba979f8b7be9786b3ee07fbd8782dce4f7a224963448"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/demo.py",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/demo.py",
-      "bytes": 9393,
-      "sha256": "66ac84a89118f05bdb8608bbcecc367d8701a87888b9bfdeba604711b7eb52b5"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/复跑结果_2026-10-20.json",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/复跑结果_2026-10-20.json",
-      "bytes": 3159,
-      "sha256": "9ab1f2d1549cec1877f7fbcf7ae67c5b8fe9910404b0ec0150c8cffdb875fb5c"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/实验/已验证结果.json",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/实验/已验证结果.json",
-      "bytes": 3159,
-      "sha256": "0bde53a3f214b6348a0cfeed392e7548be423580667bd280f507dacd8e6a08fd"
-    },
-    {
-      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/AI与编译器小组汇报/参考论文/下载来源与校验.json",
-      "backup": "files/10 学习/课程/编译原理/AI与编译器小组汇报/参考论文/下载来源与校验.json",
-      "bytes": 921,
-      "sha256": "3912049c7be33b5bd8e794be5f27f0a159d9e0d9301a8908cc32c24e46b265fa"
     },
     {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-build/ai-compiler-ppt-v1/build_deck.mjs",
