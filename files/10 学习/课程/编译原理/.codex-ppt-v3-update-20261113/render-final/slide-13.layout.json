@@ -1,0 +1,10 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/hgzapcr6","index":12,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/dsr6t8bu","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"验证后采用，失败时保留原程序","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/q50nydsj","kind":"textbox","name":"v3-text-85","position":{"left":72,"top":114,"width":1136,"height":54},"text":"先依据支持范围与 Alive2 证明选择候选，再独立检查最终采用的程序","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/bq9orito","kind":"textbox","name":"v3-text-86","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/o3i5w3ad","kind":"textbox","name":"v3-text-87","position":{"left":1120,"top":670,"width":88,"height":26},"text":"13","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/ov2tknu9","kind":"table","position":{"left":72,"top":205,"width":1136,"height":276},"text":"对象\t采用模型候选\t回退原程序\t最终验证通过\t保留有效优化\nFTD\t11\t7\t18/18\t5/9\nQwen\t11\t7\t18/18\t3/9","rows":3,"cols":5},
+{"id":"sh/21gnuts7","kind":"textbox","name":"v3-text-88","position":{"left":72,"top":528,"width":1136,"height":52},"text":"18/18 是验证与回退共同构成的系统结果。","style":{"fontSize":32,"typeface":"Arial","color":"#087F8C","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/32ponyts","kind":"textbox","name":"v3-text-89","position":{"left":72,"top":597,"width":1136,"height":56},"text":"模型自身仍是 11/18 通过。选择过程没有读取保留测试的结果。","style":{"fontSize":25,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

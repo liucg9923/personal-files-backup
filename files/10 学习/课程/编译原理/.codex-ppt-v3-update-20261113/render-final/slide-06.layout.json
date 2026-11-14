@@ -1,0 +1,10 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/x8f69ofe","index":5,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/lkrqp4ra","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"预检失败，正式实验就停止","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/yhg7epsj","kind":"textbox","name":"v3-text-41","position":{"left":72,"top":114,"width":1136,"height":54},"text":"开发题检查“能否获得有效判定”，语义反例也属于可判定结果","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/zi98nu94","kind":"textbox","name":"v3-text-42","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/87ipkzal","kind":"textbox","name":"v3-text-43","position":{"left":1120,"top":670,"width":88,"height":26},"text":"06","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/4fqlgze9","kind":"table","position":{"left":72,"top":200,"width":1136,"height":315},"text":"阶段\tFTD 开发题\tQwen 开发题\t流程决定\n校准 A\t6/6 验证通过\t4/6 通过，2 题格式失败\t停止正式模型生成\n校准 B\t复用相同输入的 6 个候选并重评\t增加唯一代码块约束，6/6 通过\t允许冻结后运行","rows":3,"cols":4},
+{"id":"sh/ml07i9sv","kind":"textbox","name":"v3-text-44","position":{"left":72,"top":558,"width":1136,"height":42},"text":"B 只调整 Qwen 的输出格式要求，没有增加优化答案。","style":{"fontSize":27,"typeface":"Arial","color":"#087F8C","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/7m98ru9g","kind":"textbox","name":"v3-text-45","position":{"left":72,"top":613,"width":1136,"height":38},"text":"正式阶段启用 18 道新题；任务、评分器与生成设置在生成前冻结。","style":{"fontSize":23,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

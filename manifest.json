@@ -3523,6 +3523,228 @@
       "sha256": "c54844ef60e0c3f4e8c99b662873fb9341f18688d68cd28d39cede137fc5003a"
     },
     {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/audit_content.py",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/audit_content.py",
+      "bytes": 4474,
+      "sha256": "f30031c322569cd9ffe594905304ab771d8f3f310ea5297741449e7bbbdfced6"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/build_updated.mjs",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/build_updated.mjs",
+      "bytes": 31808,
+      "sha256": "2476771dda84bda863eb5d6c247f3bc405b165b526f180ac5c5564f199252c7f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/content-audit.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/content-audit.json",
+      "bytes": 363,
+      "sha256": "b2794d8cfe552e3cf2f77de7691cbb65fd88288d2d24122cea909e7aa61f938f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/delivery.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/delivery.json",
+      "bytes": 516,
+      "sha256": "7a0a552b5d1032f896d43f20d1f80cc980c6ad49921fdf4b0fe826bfc7840019"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/finalize_updated.mjs",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/finalize_updated.mjs",
+      "bytes": 1653,
+      "sha256": "90aef64a2919b357d7e2a13f6ceef463c0556cdd1a9e8da4d87b464c041e9f06"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/inspect_source.mjs",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/inspect_source.mjs",
+      "bytes": 1160,
+      "sha256": "1b0bc8c8dec54b07c2aa29e115b1862fc0a1607ca5b9cf8226b434041e352f48"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render_validated.mjs",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render_validated.mjs",
+      "bytes": 1144,
+      "sha256": "6de67e457e3bb8c50103150e19ab3855f30451cdafe077a9a7e1b9b4008b89f0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/validation-receipt-v2.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/validation-receipt-v2.json",
+      "bytes": 9356,
+      "sha256": "8eaf0b066c73a908555a2ce9a1e94434cd1845c8d3922c70155a74645a66b3f0"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/validation-receipt.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/validation-receipt.json",
+      "bytes": 9356,
+      "sha256": "2f33b6dea7bd8253b7007ac332af780ccef88cc5eeab3502b45dd37f85b6da0a"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/.chart-data-B0NqmI/chart-data-snapshot.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/.chart-data-B0NqmI/chart-data-snapshot.json",
+      "bytes": 1259,
+      "sha256": "6c5f0a07ea59809a40fc89455bf743377e58ed0092a454e8d5c54f6951095628"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/.chart-data-ALH0rK/chart-data-snapshot.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/.chart-data-ALH0rK/chart-data-snapshot.json",
+      "bytes": 1259,
+      "sha256": "3ced08e4eadbf5f5287e4153523f48f2d5f90e7b5e72d58582249e66ee6f7bd2"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/application-ftd.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/application-ftd.json",
+      "bytes": 3520,
+      "sha256": "bfa08e2c58c5fe5d2f9c0c9cefa3e7fc9d6481f7ba08ba1cebbf2a56fa63b736"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/application-qwen.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/application-qwen.json",
+      "bytes": 3514,
+      "sha256": "153157788508bf772354f18ee1d3998372b113a016730677628630355be22bdb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/summary.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/summary.json",
+      "bytes": 24057,
+      "sha256": "be232c59fa25308941b41540eba18f215902f96f29a6080b716b1ab0ccb6f995"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/urls.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/urls.json",
+      "bytes": 3145,
+      "sha256": "cf8a44d98dadb40eed2772f6446992d5837b0036e19efdf22833b4342bc9d9a5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-01.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-01.layout.json",
+      "bytes": 6051,
+      "sha256": "93656409f09bef508b41e71b70018586f41ef9de2780ab0981a7360227504210"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-02.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-02.layout.json",
+      "bytes": 5006,
+      "sha256": "3d12257481f0b422834b9c12f915931d1fa9073c58cf4b948cea4aeae8a26ad5"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-03.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-03.layout.json",
+      "bytes": 2676,
+      "sha256": "0ddd684962469e76587ed01c75797f5f4ed46e14ff0edb601782301d1fba09ee"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-04.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-04.layout.json",
+      "bytes": 4459,
+      "sha256": "c550b9cdfccac5e14c68be541d13c6a2e08431b62ff69a2417b20bc3e69c8885"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-05.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-05.layout.json",
+      "bytes": 2211,
+      "sha256": "5e57c547749cd85aa01d37c19d47e6b55835fc2c95f41a8419a3f9803a7b5a4f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-06.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-06.layout.json",
+      "bytes": 2382,
+      "sha256": "944b92c08a0499ceab2e53db9ce9db5c215bfd5a7bb38bd7bdfb78aaed137bdb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-07.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-07.layout.json",
+      "bytes": 2993,
+      "sha256": "5b799301ee43c98e2e4424ffde88de2e53844e530c469159175b858bb6e57ebb"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-08.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-08.layout.json",
+      "bytes": 2062,
+      "sha256": "4c78859a308585768a81373c63872ac07da36de7b92c0c01d82fa0a15df77580"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-09.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-09.layout.json",
+      "bytes": 2102,
+      "sha256": "c9ca6bade54c867f8254bc59439cabb83431fc41b5a297718e62c89ab9e5023f"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-10.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-10.layout.json",
+      "bytes": 4047,
+      "sha256": "038f6371c3a210a423926b6ab81ba1d78a9dc9c3c2910c6f31130ff6bc87259b"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-11.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-11.layout.json",
+      "bytes": 3329,
+      "sha256": "e45a4f220b2b2697edaa331bd445efd8fef4e6bb361e0da8cc20cb3549687786"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-12.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-12.layout.json",
+      "bytes": 2330,
+      "sha256": "f1b9f3682438b36bb12043777b37ef6535728f77c6710ca9e3a9cb4135425df9"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-13.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-13.layout.json",
+      "bytes": 2250,
+      "sha256": "57d0ed82ba26aed73210d47261dd3d8071ab26ee6d56d8e9323168b2b400eac8"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-14.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-14.layout.json",
+      "bytes": 3635,
+      "sha256": "5ac8e63381e35c06dd0ad4ffd81f02c3af796e596a03a8a84ca9c7d8bde6fe8e"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-15.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-15.layout.json",
+      "bytes": 2252,
+      "sha256": "eda16f7a70a5177bf2b8e8b6c02253e2f5dce005b5df87cef746ce80ecd26688"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-16.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-16.layout.json",
+      "bytes": 7223,
+      "sha256": "87bb5b63486ec5e8b462d685ce8388173b8a330c486c5deb3d24480a537c6928"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-17.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-17.layout.json",
+      "bytes": 2328,
+      "sha256": "a8580bd410c95deaa0573540b4dc2090f8e1c885789df811d649fdddcfe30ee7"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-18.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-18.layout.json",
+      "bytes": 2136,
+      "sha256": "d53e13079d530e938269f02ec25c6ed5faeaae724163d28d74ffdfea88953257"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-19.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-19.layout.json",
+      "bytes": 2357,
+      "sha256": "cd38b2912fbf2146f37b72ee6f13a30504244f4d365de4987b5a0bd3c9ceadb4"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-20.layout.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-final/slide-20.layout.json",
+      "bytes": 4929,
+      "sha256": "8a0b95a9149bc7869c575d4aa8d3e80c9032bdf6931a2efd807e2cc3044d8a1c"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/.chart-data-6Lp9UY/chart-data-snapshot.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/.chart-data-6Lp9UY/chart-data-snapshot.json",
+      "bytes": 1259,
+      "sha256": "261b7bbece4928848ece7dc4e96324cba802298659cc0767a96bdc96a083dd8d"
+    },
+    {
+      "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-validated/comparison.json",
+      "backup": "files/10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/render-validated/comparison.json",
+      "bytes": 26,
+      "sha256": "2e0e44ee2f9e50d4b5545b8c266b296eb8ad253c311b40d95aafec805e15b554"
+    },
+    {
       "source": "/Users/liucg/我的文件/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
       "backup": "files/10 学习/课程/编译原理/暂存资料/InstructionStatistics.txt",
       "bytes": 77,
@@ -28145,6 +28367,16 @@
     {
       "path": "10 学习/课程/计算机网络/06_网络管理平台/NetBox本机实验/官方部署/docker-compose.test.override.yml",
       "reason": "命中凭据模式，仅由私密快照覆盖"
+    },
+    {
+      "path": "10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/edited.proto.json",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 12064920
+    },
+    {
+      "path": "10 学习/课程/编译原理/.codex-ppt-v3-update-20261113/source/imported.json",
+      "reason": "超过 Git 文本快照单文件 2 MiB 阈值",
+      "bytes": 12226496
     },
     {
       "path": "10 学习/英语/run/.markdownlinks.json",

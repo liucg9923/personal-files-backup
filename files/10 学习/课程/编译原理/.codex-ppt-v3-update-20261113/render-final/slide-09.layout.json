@@ -1,0 +1,10 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/udsvah03","index":8,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/eponml43","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"验证正确之后，还要看完成了多少优化","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/1cfmhgne","kind":"textbox","name":"v3-text-58","position":{"left":72,"top":114,"width":1136,"height":54},"text":"分母是 9 个预定优化机会；限制题不计入这个分母","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/0b65obm9","kind":"textbox","name":"v3-text-59","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/nex4jq5k","kind":"textbox","name":"v3-text-60","position":{"left":1120,"top":670,"width":88,"height":26},"text":"09","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"ch/axgza94z","kind":"chart","position":{"left":72,"top":180,"width":1136,"height":380},"chartType":"bar"},
+{"id":"sh/9gzml0nq","kind":"textbox","name":"v3-text-61","position":{"left":72,"top":581,"width":1136,"height":42},"text":"原样返回能保持正确，但没有贡献任何预定优化。","style":{"fontSize":28,"typeface":"Arial","color":"#087F8C","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ofq5svm5","kind":"textbox","name":"v3-text-62","position":{"left":72,"top":628,"width":1136,"height":34},"text":"本轮衡量静态 IR 简化目标，没有把它等同于运行时间提升。","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

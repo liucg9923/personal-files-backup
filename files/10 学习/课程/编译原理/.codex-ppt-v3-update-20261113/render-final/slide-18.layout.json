@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/14bup87q","index":17,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/e9wvu54r","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"同一评分器下的开发集输入对照","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/1c7e50ni","kind":"textbox","name":"v3-text-110","position":{"left":72,"top":114,"width":1136,"height":54},"text":"每行均为同一组 6 道开发题；这些结果不加入正式集分母","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/gbedwfmx","kind":"textbox","name":"v3-text-111","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验，保留成功与失败的预检记录","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/rm5czq50","kind":"textbox","name":"v3-text-112","position":{"left":1120,"top":670,"width":88,"height":26},"text":"附录 A2","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/nmhc72xk","kind":"table","position":{"left":72,"top":190,"width":1136,"height":384},"text":"模型\t开发输入形式\t通过\t语义反例\t格式失败\nFTD\t旧多示例提示\t3/6\t3\t0\nFTD\t原生单任务\t6/6\t0\t0\nQwen\t旧多示例提示\t6/6\t0\t0\nQwen\t原生任务，无额外格式约束\t4/6\t0\t2\nQwen\t原生任务，加唯一代码块约束\t6/6\t0\t0","rows":6,"cols":5},
+{"id":"sh/t8ne10n6","kind":"textbox","name":"v3-text-113","position":{"left":72,"top":614,"width":1136,"height":52},"text":"FTD 原生输入在 B 中未变，复用候选并重评；不计作新的模型调用。","style":{"fontSize":23,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

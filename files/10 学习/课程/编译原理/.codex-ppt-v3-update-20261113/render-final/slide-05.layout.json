@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/i107q5of","index":4,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/qd0bahob","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"旧实验暴露的三个设计问题","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/dgbulwnm","kind":"textbox","name":"v3-text-37","position":{"left":72,"top":114,"width":1136,"height":54},"text":"历史记录：FTD 的 24 个正式候选都没有进入语义验证","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/cf2tcr61","kind":"textbox","name":"v3-text-38","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/z2tcnm5s","kind":"textbox","name":"v3-text-39","position":{"left":1120,"top":670,"width":88,"height":26},"text":"05","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/nad4jits","kind":"table","position":{"left":72,"top":192,"width":1136,"height":376},"text":"环节\t旧设计的问题\t本轮修正\n输入适配\t多示例和同名函数混用\n自由式复查干扰当前题\t只给一份当前 IR，按模型接口组织输入\n输出与评分\t新增元数据、属性组一律拒绝\t用 LLVM 解析器检查结构，分开记录各类失败\n实验流程\t开发题全部被拒绝\n仍启动正式实验\t先检验可判定覆盖，失败时停止并重新冻结","rows":4,"cols":3},
+{"id":"sh/l4bupwny","kind":"textbox","name":"v3-text-40","position":{"left":72,"top":604,"width":1136,"height":50},"text":"旧版 0/24 反映的是零验证覆盖，无法据此给 FTD 的语义能力排名。","style":{"fontSize":25,"typeface":"Arial","color":"#BC4A32","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

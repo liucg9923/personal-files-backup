@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/y5wne50z","index":18,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/vqlkjuto","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"候选结果如何分类","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/wrelszu9","kind":"textbox","name":"v3-text-114","position":{"left":72,"top":114,"width":1136,"height":54},"text":"合法表示可保留，新增语义假设要检查；函数体、标志和内存操作不做静默修复","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/hsn2l4bu","kind":"textbox","name":"v3-text-115","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验，评分器支持范围与结果标签","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/itw3upcf","kind":"textbox","name":"v3-text-116","position":{"left":1120,"top":670,"width":88,"height":26},"text":"附录 A3","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/edgralsf","kind":"table","position":{"left":72,"top":188,"width":1136,"height":414},"text":"检查结果\t记录方式\t解释\n无法唯一提取代码\t格式失败\t尚未得到可评估的唯一候选\nLLVM 解析或 verify 失败\t非法 IR\t例如错误的 SSA 编号或不存在的符号\n接口冲突、范围不支持或超时\t分别单列\t尚未建立语义结论\nAlive2 或执行发现反例\t语义错误\t保存原始反例与对应输入输出\nAlive2 证明且保留执行一致\t验证通过\t再检查是否达到预定优化目标","rows":6,"cols":3},
+{"id":"sh/4felwzu5","kind":"textbox","name":"v3-text-117","position":{"left":72,"top":626,"width":1136,"height":40},"text":"本轮 105 项评分器验收检查全部通过，包含正确变换、故意错误和属性回归案例。","style":{"fontSize":22,"typeface":"Arial","color":"#087F8C","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

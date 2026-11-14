@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "slide_count": 20,
+  "editable_charts": 2,
+  "editable_tables": 11,
+  "updated_notes": 20,
+  "main_seconds": 870,
+  "primary_and_stratified_counts_match_frozen_source": true,
+  "hint_and_application_counts_match": true,
+  "no_obsolete_main_results": true,
+  "pptx_sha256": "7f39be36ac6bb57c899372996bb63b3e8f4689667ee8bbd17f82229263a07201"
+}

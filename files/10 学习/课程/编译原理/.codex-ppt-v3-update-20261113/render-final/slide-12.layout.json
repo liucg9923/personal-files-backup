@@ -1,0 +1,10 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/8f2psfyx","index":11,"layout":{"id":"ly/14ra9krq","name":"Blank"},"backgroundColor":"rgba(249,251,253,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/edk3ed4j","kind":"textbox","name":"slide-title","position":{"left":72,"top":44,"width":1136,"height":62},"text":"相同语义提示有局部帮助，也会引入回归","style":{"fontSize":40,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/1gbm9s3a","kind":"textbox","name":"v3-text-80","position":{"left":72,"top":114,"width":1136,"height":54},"text":"配对的 6 道题，包含 3 个机会；每种条件只生成一个候选","style":{"fontSize":22,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/0f2lgnmp","kind":"textbox","name":"v3-text-81","position":{"left":72,"top":674,"width":1050,"height":22},"text":"V3 受控实验","style":{"fontSize":13,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ra943il8","kind":"textbox","name":"v3-text-82","position":{"left":1120,"top":670,"width":88,"height":26},"text":"12","style":{"fontSize":16,"typeface":"Arial","color":"#536B7B","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/j2xwnmtg","kind":"table","position":{"left":72,"top":190,"width":1136,"height":330},"text":"模型\t条件\t验证通过 / 6\t有效优化 / 3\nFTD\t仅原始任务\t3\t1\nFTD\t追加相同语义提示\t3\t2\nQwen\t仅原始任务\t3\t1\nQwen\t追加相同语义提示\t4\t1","rows":5,"cols":4},
+{"id":"sh/dcbm583y","kind":"textbox","name":"v3-text-83","position":{"left":72,"top":554,"width":1136,"height":44},"text":"FTD：一题修正并完成优化，也有一题从正确变成非法 IR。","style":{"fontSize":25,"typeface":"Arial","color":"#112D40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/sb2lcnmd","kind":"textbox","name":"v3-text-84","position":{"left":72,"top":610,"width":1136,"height":54},"text":"提示来自人工错误程序的反例。测量的是共同信息对重新生成的影响。","style":{"fontSize":23,"typeface":"Arial","color":"#536B7B","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}
