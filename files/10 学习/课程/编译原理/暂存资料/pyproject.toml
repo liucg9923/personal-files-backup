@@ -1,7 +1,0 @@
-[tool.pytest.ini_options]
-testpaths = [
-  "03_编译实验/00_教材同步实验/测试",
-  "03_编译实验/分阶段实验",
-  "03_编译实验/07_三层模型学习环境/tests",
-]
-addopts = "-q -p no:cacheprovider"
